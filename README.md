@@ -2,7 +2,7 @@
 
 Authors: Cheng-Yu Hsueh and Bertrand Chin-Ming Tan (Department of Biomedical Sciences, College of Medicine, Chang Gung University, Taoyuan City 33302, Taiwan).
 
-Repository: [repository URL]. Archived version used for the manuscript: [DOI].
+Repository: https://github.com/badboybert/edqtl-rarely-edited-sites. The version used for the manuscript is release v1.0.0, archived at Zenodo.
 
 ## What this is
 

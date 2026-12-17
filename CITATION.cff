@@ -11,6 +11,6 @@ authors:
     orcid: "https://orcid.org/0000-0002-2218-7115"
     affiliation: "Department of Biomedical Sciences, College of Medicine, Chang Gung University, Taoyuan City 33302, Taiwan"
 license: MIT
-repository-code: "[repository URL]"
-doi: "[DOI]"
+repository-code: "https://github.com/badboybert/edqtl-rarely-edited-sites"
+version: "1.0.0"
 date-released: "2026-12-17"
