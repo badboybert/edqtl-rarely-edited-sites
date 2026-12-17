@@ -1,0 +1,8 @@
+gene	outcome	tissue	edQTL_lead	edQTL_p	coloc_PP_H4	sQTL_min_p_host	sQTL_lead_vid	edQTL_lead_is_host_sQTL	outcome_p_at_edQTL_lead
+PALMD	AF	Adipose-Subcutaneous	rs1933723	7.0e-10	0.992	8.2e-16	chr1_99698991_A_G_b38	True	5.3e-07
+GGCX	HF	Liver	rs6750847	6.7e-11	0.92	2.0e-10	chr2_85561052_T_A_b38	True	9.0e-06
+FAM213A	eGFR	Adipose-Subcutaneous	rs3195899	7.8e-13	0.918	7.1e-31	chr10_80421678_C_T_b38	True	4.2e-06
+CEBPZOS	Stroke	Heart-Left-Ventricle	rs1137453	1.9e-17	0.895	2.0e-21	chr2_37213212_T_C_b38	True	3.3e-05
+CRLF3	Stroke	Whole-Blood	rs8069884	6.1e-16	0.865	7.1e-24	chr17_30773668_T_G_b38	True	9.6e-04
+ORAI2	eGFR	Whole-Blood	rs112860423	3.8e-06	0.834	1.6e-64	chr7_102436115_G_A_b38	True	2.6e-05
+TXNDC15	HF	Artery-Tibial	rs3733897	2.8e-24	0.772	1.8e-08	chr5_134921829_G_A_b38	True	1.3e-04

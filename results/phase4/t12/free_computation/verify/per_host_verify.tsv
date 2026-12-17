@@ -1,0 +1,313 @@
+host	stratum	x	analysis
+ENSG00000003400	median_above_zero	-0.00447515841076699	MAIN Spearman
+ENSG00000055332	median_above_zero	-0.0571999320667781	MAIN Spearman
+ENSG00000067560	median_above_zero	-0.331748896050247	MAIN Spearman
+ENSG00000087157	median_above_zero	0.107316909909409	MAIN Spearman
+ENSG00000089639	median_above_zero	-0.180038017259316	MAIN Spearman
+ENSG00000096996	median_above_zero	0.197182252597416	MAIN Spearman
+ENSG00000100883	median_above_zero	0.264837561428424	MAIN Spearman
+ENSG00000103942	median_above_zero	-0.044933436706531	MAIN Spearman
+ENSG00000108187	median_above_zero	-0.573613760329935	MAIN Spearman
+ENSG00000108669	median_above_zero	-0.0211994339899845	MAIN Spearman
+ENSG00000113621	median_above_zero	0.0556010871773754	MAIN Spearman
+ENSG00000119820	median_above_zero	0.456262126502213	MAIN Spearman
+ENSG00000120253	median_above_zero	-0.598019776104982	MAIN Spearman
+ENSG00000122378	median_above_zero	-0.218178962610098	MAIN Spearman
+ENSG00000131023	median_above_zero	0.127496713676038	MAIN Spearman
+ENSG00000138744	median_above_zero	0.0353209609804661	MAIN Spearman
+ENSG00000140398	median_above_zero	-0.0934631340141732	MAIN Spearman
+ENSG00000141480	median_above_zero	-0.197316654144635	MAIN Spearman
+ENSG00000142789	median_above_zero	0.042593794287551	MAIN Spearman
+ENSG00000147454	median_above_zero	0.154395450205095	MAIN Spearman
+ENSG00000158717	median_above_zero	0.237098054193607	MAIN Spearman
+ENSG00000160991	median_above_zero	-0.0353030159463927	MAIN Spearman
+ENSG00000161533	median_above_zero	-0.109285960629532	MAIN Spearman
+ENSG00000162438	median_above_zero	0.0831923791933823	MAIN Spearman
+ENSG00000162813	median_above_zero	-0.15381429812554	MAIN Spearman
+ENSG00000163131	median_above_zero	-0.580120196633105	MAIN Spearman
+ENSG00000164733	median_above_zero	-0.331094754198756	MAIN Spearman
+ENSG00000169609	median_above_zero	-0.373071087499626	MAIN Spearman
+ENSG00000175066	median_above_zero	-0.103639273605308	MAIN Spearman
+ENSG00000176390	median_above_zero	0.144585482735226	MAIN Spearman
+ENSG00000180353	median_above_zero	0.289522334432023	MAIN Spearman
+ENSG00000180573	median_above_zero	0.322987548224269	MAIN Spearman
+ENSG00000182180	median_above_zero	-0.688764857284529	MAIN Spearman
+ENSG00000185324	median_above_zero	0.425393754631097	MAIN Spearman
+ENSG00000188895	median_above_zero	0.0512778493118015	MAIN Spearman
+ENSG00000197879	median_above_zero	-0.083950870145841	MAIN Spearman
+ENSG00000198625	median_above_zero	0.153635415388895	MAIN Spearman
+ENSG00000204219	median_above_zero	-0.357682597010996	MAIN Spearman
+ENSG00000215704	median_above_zero	-0.00690574927014447	MAIN Spearman
+ENSG00000218739	median_above_zero	-0.19425500737342	MAIN Spearman
+ENSG00000219073	median_above_zero	0.237281164832235	MAIN Spearman
+ENSG00000231925	median_above_zero	-0.198727077676335	MAIN Spearman
+ENSG00000240053	median_above_zero	0.180398810126167	MAIN Spearman
+ENSG00000241258	median_above_zero	0.806680639546103	MAIN Spearman
+ENSG00000254470	median_above_zero	0.0261921768071279	MAIN Spearman
+ENSG00000271605	median_above_zero	-0.0744540554396707	MAIN Spearman
+ENSG00000055211	median_zero	-0.521104376478677	MAIN Spearman
+ENSG00000067208	median_zero	0.63039230201017	MAIN Spearman
+ENSG00000067560	median_zero	-0.592314398594269	MAIN Spearman
+ENSG00000089639	median_zero	-0.246066339165386	MAIN Spearman
+ENSG00000103942	median_zero	0.0923739355380813	MAIN Spearman
+ENSG00000108187	median_zero	-0.659691008841871	MAIN Spearman
+ENSG00000108433	median_zero	-0.055427521907813	MAIN Spearman
+ENSG00000114302	median_zero	-0.233466477334122	MAIN Spearman
+ENSG00000114790	median_zero	-0.707258298429439	MAIN Spearman
+ENSG00000115486	median_zero	-0.481054105697906	MAIN Spearman
+ENSG00000117280	median_zero	-0.3608262463735	MAIN Spearman
+ENSG00000117448	median_zero	0.030952620653205	MAIN Spearman
+ENSG00000122378	median_zero	-0.50579562395279	MAIN Spearman
+ENSG00000125347	median_zero	-0.201323826754859	MAIN Spearman
+ENSG00000128829	median_zero	-0.507748009030294	MAIN Spearman
+ENSG00000131067	median_zero	-0.0810704692647252	MAIN Spearman
+ENSG00000133706	median_zero	-0.763021771294877	MAIN Spearman
+ENSG00000135074	median_zero	-0.124283971650363	MAIN Spearman
+ENSG00000145020	median_zero	-0.233066722289966	MAIN Spearman
+ENSG00000145592	median_zero	0.0554446647594868	MAIN Spearman
+ENSG00000146223	median_zero	0.164941589618255	MAIN Spearman
+ENSG00000147454	median_zero	-0.0899479828865524	MAIN Spearman
+ENSG00000149084	median_zero	-0.288534768145027	MAIN Spearman
+ENSG00000156398	median_zero	-0.818241996477622	MAIN Spearman
+ENSG00000157350	median_zero	-0.364984135750213	MAIN Spearman
+ENSG00000162909	median_zero	-0.439351980103572	MAIN Spearman
+ENSG00000163041	median_zero	0.299013322211768	MAIN Spearman
+ENSG00000164695	median_zero	-0.462383532518847	MAIN Spearman
+ENSG00000164733	median_zero	-0.611566995704213	MAIN Spearman
+ENSG00000164776	median_zero	-0.388104634688212	MAIN Spearman
+ENSG00000167077	median_zero	-0.938741879946271	MAIN Spearman
+ENSG00000168872	median_zero	-0.0390118020416251	MAIN Spearman
+ENSG00000196968	median_zero	-0.267531611745254	MAIN Spearman
+ENSG00000197119	median_zero	-0.0177604925594988	MAIN Spearman
+ENSG00000204219	median_zero	0.0664496452716739	MAIN Spearman
+ENSG00000204516	median_zero	-0.574825569682514	MAIN Spearman
+ENSG00000214087	median_zero	-0.331570275546254	MAIN Spearman
+ENSG00000231925	median_zero	-0.217930530661976	MAIN Spearman
+ENSG00000241258	median_zero	-0.921204497633316	MAIN Spearman
+ENSG00000241399	median_zero	-0.313874482639646	MAIN Spearman
+ENSG00000247556	median_zero	0.189215601005414	MAIN Spearman
+ENSG00000254470	median_zero	-0.0719383773476207	MAIN Spearman
+ENSG00000257727	median_zero	0.235981600946927	MAIN Spearman
+ENSG00000271605	median_zero	-0.275247569451596	MAIN Spearman
+ENSG00000003400	median_above_zero	-0.00447515841076699	SUPP Spearman, hosts in both strata removed
+ENSG00000055332	median_above_zero	-0.0571999320667781	SUPP Spearman, hosts in both strata removed
+ENSG00000087157	median_above_zero	0.107316909909409	SUPP Spearman, hosts in both strata removed
+ENSG00000096996	median_above_zero	0.197182252597416	SUPP Spearman, hosts in both strata removed
+ENSG00000100883	median_above_zero	0.264837561428424	SUPP Spearman, hosts in both strata removed
+ENSG00000108669	median_above_zero	-0.0211994339899845	SUPP Spearman, hosts in both strata removed
+ENSG00000113621	median_above_zero	0.0556010871773754	SUPP Spearman, hosts in both strata removed
+ENSG00000119820	median_above_zero	0.456262126502213	SUPP Spearman, hosts in both strata removed
+ENSG00000120253	median_above_zero	-0.598019776104982	SUPP Spearman, hosts in both strata removed
+ENSG00000131023	median_above_zero	0.127496713676038	SUPP Spearman, hosts in both strata removed
+ENSG00000138744	median_above_zero	0.0353209609804661	SUPP Spearman, hosts in both strata removed
+ENSG00000140398	median_above_zero	-0.0934631340141732	SUPP Spearman, hosts in both strata removed
+ENSG00000141480	median_above_zero	-0.197316654144635	SUPP Spearman, hosts in both strata removed
+ENSG00000142789	median_above_zero	0.042593794287551	SUPP Spearman, hosts in both strata removed
+ENSG00000158717	median_above_zero	0.237098054193607	SUPP Spearman, hosts in both strata removed
+ENSG00000160991	median_above_zero	-0.0353030159463927	SUPP Spearman, hosts in both strata removed
+ENSG00000161533	median_above_zero	-0.109285960629532	SUPP Spearman, hosts in both strata removed
+ENSG00000162438	median_above_zero	0.0831923791933823	SUPP Spearman, hosts in both strata removed
+ENSG00000162813	median_above_zero	-0.15381429812554	SUPP Spearman, hosts in both strata removed
+ENSG00000163131	median_above_zero	-0.580120196633105	SUPP Spearman, hosts in both strata removed
+ENSG00000169609	median_above_zero	-0.373071087499626	SUPP Spearman, hosts in both strata removed
+ENSG00000175066	median_above_zero	-0.103639273605308	SUPP Spearman, hosts in both strata removed
+ENSG00000176390	median_above_zero	0.144585482735226	SUPP Spearman, hosts in both strata removed
+ENSG00000180353	median_above_zero	0.289522334432023	SUPP Spearman, hosts in both strata removed
+ENSG00000180573	median_above_zero	0.322987548224269	SUPP Spearman, hosts in both strata removed
+ENSG00000182180	median_above_zero	-0.688764857284529	SUPP Spearman, hosts in both strata removed
+ENSG00000185324	median_above_zero	0.425393754631097	SUPP Spearman, hosts in both strata removed
+ENSG00000188895	median_above_zero	0.0512778493118015	SUPP Spearman, hosts in both strata removed
+ENSG00000197879	median_above_zero	-0.083950870145841	SUPP Spearman, hosts in both strata removed
+ENSG00000198625	median_above_zero	0.153635415388895	SUPP Spearman, hosts in both strata removed
+ENSG00000215704	median_above_zero	-0.00690574927014447	SUPP Spearman, hosts in both strata removed
+ENSG00000218739	median_above_zero	-0.19425500737342	SUPP Spearman, hosts in both strata removed
+ENSG00000219073	median_above_zero	0.237281164832235	SUPP Spearman, hosts in both strata removed
+ENSG00000240053	median_above_zero	0.180398810126167	SUPP Spearman, hosts in both strata removed
+ENSG00000055211	median_zero	-0.521104376478677	SUPP Spearman, hosts in both strata removed
+ENSG00000067208	median_zero	0.63039230201017	SUPP Spearman, hosts in both strata removed
+ENSG00000108433	median_zero	-0.055427521907813	SUPP Spearman, hosts in both strata removed
+ENSG00000114302	median_zero	-0.233466477334122	SUPP Spearman, hosts in both strata removed
+ENSG00000114790	median_zero	-0.707258298429439	SUPP Spearman, hosts in both strata removed
+ENSG00000115486	median_zero	-0.481054105697906	SUPP Spearman, hosts in both strata removed
+ENSG00000117280	median_zero	-0.3608262463735	SUPP Spearman, hosts in both strata removed
+ENSG00000117448	median_zero	0.030952620653205	SUPP Spearman, hosts in both strata removed
+ENSG00000125347	median_zero	-0.201323826754859	SUPP Spearman, hosts in both strata removed
+ENSG00000128829	median_zero	-0.507748009030294	SUPP Spearman, hosts in both strata removed
+ENSG00000131067	median_zero	-0.0810704692647252	SUPP Spearman, hosts in both strata removed
+ENSG00000133706	median_zero	-0.763021771294877	SUPP Spearman, hosts in both strata removed
+ENSG00000135074	median_zero	-0.124283971650363	SUPP Spearman, hosts in both strata removed
+ENSG00000145020	median_zero	-0.233066722289966	SUPP Spearman, hosts in both strata removed
+ENSG00000145592	median_zero	0.0554446647594868	SUPP Spearman, hosts in both strata removed
+ENSG00000146223	median_zero	0.164941589618255	SUPP Spearman, hosts in both strata removed
+ENSG00000149084	median_zero	-0.288534768145027	SUPP Spearman, hosts in both strata removed
+ENSG00000156398	median_zero	-0.818241996477622	SUPP Spearman, hosts in both strata removed
+ENSG00000157350	median_zero	-0.364984135750213	SUPP Spearman, hosts in both strata removed
+ENSG00000162909	median_zero	-0.439351980103572	SUPP Spearman, hosts in both strata removed
+ENSG00000163041	median_zero	0.299013322211768	SUPP Spearman, hosts in both strata removed
+ENSG00000164695	median_zero	-0.462383532518847	SUPP Spearman, hosts in both strata removed
+ENSG00000164776	median_zero	-0.388104634688212	SUPP Spearman, hosts in both strata removed
+ENSG00000167077	median_zero	-0.938741879946271	SUPP Spearman, hosts in both strata removed
+ENSG00000168872	median_zero	-0.0390118020416251	SUPP Spearman, hosts in both strata removed
+ENSG00000196968	median_zero	-0.267531611745254	SUPP Spearman, hosts in both strata removed
+ENSG00000197119	median_zero	-0.0177604925594988	SUPP Spearman, hosts in both strata removed
+ENSG00000204516	median_zero	-0.574825569682514	SUPP Spearman, hosts in both strata removed
+ENSG00000214087	median_zero	-0.331570275546254	SUPP Spearman, hosts in both strata removed
+ENSG00000241399	median_zero	-0.313874482639646	SUPP Spearman, hosts in both strata removed
+ENSG00000247556	median_zero	0.189215601005414	SUPP Spearman, hosts in both strata removed
+ENSG00000257727	median_zero	0.235981600946927	SUPP Spearman, hosts in both strata removed
+ENSG00000003400	median_above_zero	0.0052977060736695	SUPP Pearson
+ENSG00000055332	median_above_zero	-0.105687835023395	SUPP Pearson
+ENSG00000067560	median_above_zero	-0.394951026594471	SUPP Pearson
+ENSG00000087157	median_above_zero	0.201640685746518	SUPP Pearson
+ENSG00000089639	median_above_zero	-0.3976300022898	SUPP Pearson
+ENSG00000096996	median_above_zero	0.304823573481423	SUPP Pearson
+ENSG00000100883	median_above_zero	0.274517861275117	SUPP Pearson
+ENSG00000103942	median_above_zero	-0.0641230895200415	SUPP Pearson
+ENSG00000108187	median_above_zero	-0.727446109789326	SUPP Pearson
+ENSG00000108669	median_above_zero	-0.0464017935956414	SUPP Pearson
+ENSG00000113621	median_above_zero	0.146985760763451	SUPP Pearson
+ENSG00000119820	median_above_zero	0.404978600638496	SUPP Pearson
+ENSG00000120253	median_above_zero	-0.702713134805556	SUPP Pearson
+ENSG00000122378	median_above_zero	-0.277810640118657	SUPP Pearson
+ENSG00000131023	median_above_zero	0.329086750858553	SUPP Pearson
+ENSG00000138744	median_above_zero	0.00276137808704311	SUPP Pearson
+ENSG00000140398	median_above_zero	-0.0230722606089135	SUPP Pearson
+ENSG00000141480	median_above_zero	-0.667646688421958	SUPP Pearson
+ENSG00000142789	median_above_zero	0.0783450757339575	SUPP Pearson
+ENSG00000147454	median_above_zero	0.237977870360781	SUPP Pearson
+ENSG00000158717	median_above_zero	0.240138433277971	SUPP Pearson
+ENSG00000160991	median_above_zero	-0.167382676916225	SUPP Pearson
+ENSG00000161533	median_above_zero	0.114573016780036	SUPP Pearson
+ENSG00000162438	median_above_zero	0.0195378055972168	SUPP Pearson
+ENSG00000162813	median_above_zero	-0.145831120251469	SUPP Pearson
+ENSG00000163131	median_above_zero	-0.669051269424905	SUPP Pearson
+ENSG00000164733	median_above_zero	-0.261383673240121	SUPP Pearson
+ENSG00000169609	median_above_zero	-0.438602565098082	SUPP Pearson
+ENSG00000175066	median_above_zero	-0.112926483998681	SUPP Pearson
+ENSG00000176390	median_above_zero	0.204617765928554	SUPP Pearson
+ENSG00000180353	median_above_zero	0.561750193347902	SUPP Pearson
+ENSG00000180573	median_above_zero	0.374286834846731	SUPP Pearson
+ENSG00000182180	median_above_zero	-0.709541905565927	SUPP Pearson
+ENSG00000185324	median_above_zero	0.517034442990695	SUPP Pearson
+ENSG00000188895	median_above_zero	0.117603310910561	SUPP Pearson
+ENSG00000197879	median_above_zero	-0.126434157532144	SUPP Pearson
+ENSG00000198625	median_above_zero	0.351745105378395	SUPP Pearson
+ENSG00000204219	median_above_zero	-0.377809992102959	SUPP Pearson
+ENSG00000215704	median_above_zero	-0.0191164846250695	SUPP Pearson
+ENSG00000218739	median_above_zero	-0.395095166873813	SUPP Pearson
+ENSG00000219073	median_above_zero	0.362837316014437	SUPP Pearson
+ENSG00000231925	median_above_zero	-0.302500544631297	SUPP Pearson
+ENSG00000240053	median_above_zero	0.233811945799535	SUPP Pearson
+ENSG00000241258	median_above_zero	0.836386435087136	SUPP Pearson
+ENSG00000254470	median_above_zero	-0.11023425876964	SUPP Pearson
+ENSG00000271605	median_above_zero	-0.272334507630025	SUPP Pearson
+ENSG00000055211	median_zero	-0.724607602986024	SUPP Pearson
+ENSG00000067208	median_zero	0.599143340403617	SUPP Pearson
+ENSG00000067560	median_zero	-0.592365505155183	SUPP Pearson
+ENSG00000089639	median_zero	-0.46055334468348	SUPP Pearson
+ENSG00000103942	median_zero	0.101380309413123	SUPP Pearson
+ENSG00000108187	median_zero	-0.797946370347215	SUPP Pearson
+ENSG00000108433	median_zero	0.109407207734746	SUPP Pearson
+ENSG00000114302	median_zero	-0.232560443990974	SUPP Pearson
+ENSG00000114790	median_zero	-0.770718476691524	SUPP Pearson
+ENSG00000115486	median_zero	-0.596247629207846	SUPP Pearson
+ENSG00000117280	median_zero	-0.51093979635242	SUPP Pearson
+ENSG00000117448	median_zero	0.0735732902347554	SUPP Pearson
+ENSG00000122378	median_zero	-0.552538337778839	SUPP Pearson
+ENSG00000125347	median_zero	-0.246963170757111	SUPP Pearson
+ENSG00000128829	median_zero	-0.670803638800729	SUPP Pearson
+ENSG00000131067	median_zero	-0.151980957592616	SUPP Pearson
+ENSG00000133706	median_zero	-0.967704038098666	SUPP Pearson
+ENSG00000135074	median_zero	-0.228901790178198	SUPP Pearson
+ENSG00000145020	median_zero	-0.298073548666821	SUPP Pearson
+ENSG00000145592	median_zero	-0.00790472159463661	SUPP Pearson
+ENSG00000146223	median_zero	0.212480417174102	SUPP Pearson
+ENSG00000147454	median_zero	-0.0490583561717246	SUPP Pearson
+ENSG00000149084	median_zero	-0.68878681495631	SUPP Pearson
+ENSG00000156398	median_zero	-0.803729478102785	SUPP Pearson
+ENSG00000157350	median_zero	-0.415128714872657	SUPP Pearson
+ENSG00000162909	median_zero	-0.518627703990618	SUPP Pearson
+ENSG00000163041	median_zero	0.392725695836328	SUPP Pearson
+ENSG00000164695	median_zero	-0.464373383302234	SUPP Pearson
+ENSG00000164733	median_zero	-0.586432380776259	SUPP Pearson
+ENSG00000164776	median_zero	-0.350022896554773	SUPP Pearson
+ENSG00000167077	median_zero	-0.975039231142824	SUPP Pearson
+ENSG00000168872	median_zero	-0.0828851650776656	SUPP Pearson
+ENSG00000196968	median_zero	-0.387666488870879	SUPP Pearson
+ENSG00000197119	median_zero	-0.0266229867230271	SUPP Pearson
+ENSG00000204219	median_zero	0.126428704700182	SUPP Pearson
+ENSG00000204516	median_zero	-0.65432062776803	SUPP Pearson
+ENSG00000214087	median_zero	-0.670382688715772	SUPP Pearson
+ENSG00000231925	median_zero	-0.263901808654575	SUPP Pearson
+ENSG00000241258	median_zero	-0.935522169544105	SUPP Pearson
+ENSG00000241399	median_zero	-0.411830410743665	SUPP Pearson
+ENSG00000247556	median_zero	0.434115364058784	SUPP Pearson
+ENSG00000254470	median_zero	-0.0858753973432433	SUPP Pearson
+ENSG00000257727	median_zero	0.555401510062551	SUPP Pearson
+ENSG00000271605	median_zero	-0.450383730723028	SUPP Pearson
+ENSG00000003400	median_above_zero	0.0052977060736695	EXTRA Pearson, hosts in both strata removed
+ENSG00000055332	median_above_zero	-0.105687835023395	EXTRA Pearson, hosts in both strata removed
+ENSG00000087157	median_above_zero	0.201640685746518	EXTRA Pearson, hosts in both strata removed
+ENSG00000096996	median_above_zero	0.304823573481423	EXTRA Pearson, hosts in both strata removed
+ENSG00000100883	median_above_zero	0.274517861275117	EXTRA Pearson, hosts in both strata removed
+ENSG00000108669	median_above_zero	-0.0464017935956414	EXTRA Pearson, hosts in both strata removed
+ENSG00000113621	median_above_zero	0.146985760763451	EXTRA Pearson, hosts in both strata removed
+ENSG00000119820	median_above_zero	0.404978600638496	EXTRA Pearson, hosts in both strata removed
+ENSG00000120253	median_above_zero	-0.702713134805556	EXTRA Pearson, hosts in both strata removed
+ENSG00000131023	median_above_zero	0.329086750858553	EXTRA Pearson, hosts in both strata removed
+ENSG00000138744	median_above_zero	0.00276137808704311	EXTRA Pearson, hosts in both strata removed
+ENSG00000140398	median_above_zero	-0.0230722606089135	EXTRA Pearson, hosts in both strata removed
+ENSG00000141480	median_above_zero	-0.667646688421958	EXTRA Pearson, hosts in both strata removed
+ENSG00000142789	median_above_zero	0.0783450757339575	EXTRA Pearson, hosts in both strata removed
+ENSG00000158717	median_above_zero	0.240138433277971	EXTRA Pearson, hosts in both strata removed
+ENSG00000160991	median_above_zero	-0.167382676916225	EXTRA Pearson, hosts in both strata removed
+ENSG00000161533	median_above_zero	0.114573016780036	EXTRA Pearson, hosts in both strata removed
+ENSG00000162438	median_above_zero	0.0195378055972168	EXTRA Pearson, hosts in both strata removed
+ENSG00000162813	median_above_zero	-0.145831120251469	EXTRA Pearson, hosts in both strata removed
+ENSG00000163131	median_above_zero	-0.669051269424905	EXTRA Pearson, hosts in both strata removed
+ENSG00000169609	median_above_zero	-0.438602565098082	EXTRA Pearson, hosts in both strata removed
+ENSG00000175066	median_above_zero	-0.112926483998681	EXTRA Pearson, hosts in both strata removed
+ENSG00000176390	median_above_zero	0.204617765928554	EXTRA Pearson, hosts in both strata removed
+ENSG00000180353	median_above_zero	0.561750193347902	EXTRA Pearson, hosts in both strata removed
+ENSG00000180573	median_above_zero	0.374286834846731	EXTRA Pearson, hosts in both strata removed
+ENSG00000182180	median_above_zero	-0.709541905565927	EXTRA Pearson, hosts in both strata removed
+ENSG00000185324	median_above_zero	0.517034442990695	EXTRA Pearson, hosts in both strata removed
+ENSG00000188895	median_above_zero	0.117603310910561	EXTRA Pearson, hosts in both strata removed
+ENSG00000197879	median_above_zero	-0.126434157532144	EXTRA Pearson, hosts in both strata removed
+ENSG00000198625	median_above_zero	0.351745105378395	EXTRA Pearson, hosts in both strata removed
+ENSG00000215704	median_above_zero	-0.0191164846250695	EXTRA Pearson, hosts in both strata removed
+ENSG00000218739	median_above_zero	-0.395095166873813	EXTRA Pearson, hosts in both strata removed
+ENSG00000219073	median_above_zero	0.362837316014437	EXTRA Pearson, hosts in both strata removed
+ENSG00000240053	median_above_zero	0.233811945799535	EXTRA Pearson, hosts in both strata removed
+ENSG00000055211	median_zero	-0.724607602986024	EXTRA Pearson, hosts in both strata removed
+ENSG00000067208	median_zero	0.599143340403617	EXTRA Pearson, hosts in both strata removed
+ENSG00000108433	median_zero	0.109407207734746	EXTRA Pearson, hosts in both strata removed
+ENSG00000114302	median_zero	-0.232560443990974	EXTRA Pearson, hosts in both strata removed
+ENSG00000114790	median_zero	-0.770718476691524	EXTRA Pearson, hosts in both strata removed
+ENSG00000115486	median_zero	-0.596247629207846	EXTRA Pearson, hosts in both strata removed
+ENSG00000117280	median_zero	-0.51093979635242	EXTRA Pearson, hosts in both strata removed
+ENSG00000117448	median_zero	0.0735732902347554	EXTRA Pearson, hosts in both strata removed
+ENSG00000125347	median_zero	-0.246963170757111	EXTRA Pearson, hosts in both strata removed
+ENSG00000128829	median_zero	-0.670803638800729	EXTRA Pearson, hosts in both strata removed
+ENSG00000131067	median_zero	-0.151980957592616	EXTRA Pearson, hosts in both strata removed
+ENSG00000133706	median_zero	-0.967704038098666	EXTRA Pearson, hosts in both strata removed
+ENSG00000135074	median_zero	-0.228901790178198	EXTRA Pearson, hosts in both strata removed
+ENSG00000145020	median_zero	-0.298073548666821	EXTRA Pearson, hosts in both strata removed
+ENSG00000145592	median_zero	-0.00790472159463661	EXTRA Pearson, hosts in both strata removed
+ENSG00000146223	median_zero	0.212480417174102	EXTRA Pearson, hosts in both strata removed
+ENSG00000149084	median_zero	-0.68878681495631	EXTRA Pearson, hosts in both strata removed
+ENSG00000156398	median_zero	-0.803729478102785	EXTRA Pearson, hosts in both strata removed
+ENSG00000157350	median_zero	-0.415128714872657	EXTRA Pearson, hosts in both strata removed
+ENSG00000162909	median_zero	-0.518627703990618	EXTRA Pearson, hosts in both strata removed
+ENSG00000163041	median_zero	0.392725695836328	EXTRA Pearson, hosts in both strata removed
+ENSG00000164695	median_zero	-0.464373383302234	EXTRA Pearson, hosts in both strata removed
+ENSG00000164776	median_zero	-0.350022896554773	EXTRA Pearson, hosts in both strata removed
+ENSG00000167077	median_zero	-0.975039231142824	EXTRA Pearson, hosts in both strata removed
+ENSG00000168872	median_zero	-0.0828851650776656	EXTRA Pearson, hosts in both strata removed
+ENSG00000196968	median_zero	-0.387666488870879	EXTRA Pearson, hosts in both strata removed
+ENSG00000197119	median_zero	-0.0266229867230271	EXTRA Pearson, hosts in both strata removed
+ENSG00000204516	median_zero	-0.65432062776803	EXTRA Pearson, hosts in both strata removed
+ENSG00000214087	median_zero	-0.670382688715772	EXTRA Pearson, hosts in both strata removed
+ENSG00000241399	median_zero	-0.411830410743665	EXTRA Pearson, hosts in both strata removed
+ENSG00000247556	median_zero	0.434115364058784	EXTRA Pearson, hosts in both strata removed
+ENSG00000257727	median_zero	0.555401510062551	EXTRA Pearson, hosts in both strata removed

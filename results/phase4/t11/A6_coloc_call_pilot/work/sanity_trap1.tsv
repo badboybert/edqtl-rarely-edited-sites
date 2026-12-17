@@ -1,0 +1,11 @@
+check	nSNP_pilot_code	nSNP_project	n_eqtl	H	pilot_code	project	absdiff
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H0_1e5	1.65717187372237e-88	1.65730172528158e-88	1.2985155920841e-92
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H1_1e5	1.01066961349024e-87	1.01074530469377e-87	7.56912035304788e-92
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H2_1e5	0.000214797176123844	0.000214802120565477	4.94444163287285e-09
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H3_1e5	0.000310522081900663	0.00031054772832034	2.56464196766982e-08
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H4_1e5	0.999474680741974	0.999474650151113	3.05908615105821e-08
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H0_1e6	1.64937384313107e-87	1.64950263165709e-87	1.28788526021284e-91
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H1_1e6	1.00591378056267e-86	1.00598883992844e-86	7.50593657736798e-91
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H2_1e6	0.00213786421007311	0.00213791283598693	4.86259138171921e-08
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H3_1e6	0.00309060881205471	0.00309086322246179	2.54410407081029e-07
+engine sanity: edQTL chr16_3678761 x TRAP1 eQTL, Adipose-Subcutaneous, +/-250 kb, released scale	743	744	581	H4_1e6	0.994771526977884	0.994771223941564	3.03036319704297e-07

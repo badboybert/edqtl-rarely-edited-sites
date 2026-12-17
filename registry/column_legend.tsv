@@ -1,0 +1,206 @@
+table	column	status	block	definition
+coloc_records.tsv	record_key	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	editing_site	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	tissue	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	outcome	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	outcome_accession	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	gene	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	ensg	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	recoding	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	nSNP	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H0_1e5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H1_1e5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H2_1e5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H3_1e5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H4_1e5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H012_1e5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	RCP_1e5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	tier_1e5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H0_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H1_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H2_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H3_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H4_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	H012_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	RCP_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	tier_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	class_1e6	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	edqtl_lead_gtex	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	ed_lead_cis	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	ed_lead_cis_p	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	ed_lead_cis_ties	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	ed_lead_merged	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	ed_lead_merged_p	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	ed_lead_merged_ties	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	out_lead	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	out_lead_ties	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	same_lead_variant	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	top_snp_H4	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	top_snp_PP	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	kidney_cortex_status	carried from S2 (registry/_archive_v2)	S2 column	membership in the GTEx Kidney-Cortex .edsite table (tested), not detection
+coloc_records.tsv	host_qtl_unlinked_index	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	anygene_qtl_unlinked_index	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	host_qtl_unlinked_9tissue	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	anygene_qtl_unlinked_9tissue	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	mr_rep_site	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	mr_rep_tissue	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	mr_rep_rsid	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	mr_gene_fdr	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	is_mr_rep_record	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	mr_rep_coloc_H4	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	mr_rep_coloc_tier	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	coding_screen	carried from S2 (registry/_archive_v2)	S2 column	three-state coding/neighbor-gene proxy screen of the COLOC-SIDE lead(s) (registry vocabulary): Stage B = the lead cis-edQTL variant; P2.2 (20 records, v3) = status_coloc_side_roles. P2.2's union over all roles is coding_screen_p22_status_any_role
+coloc_records.tsv	coding_screen_variant	carried from S2 (registry/_archive_v2)	S2 column	the screened coloc-side lead variant(s), ';'-joined (Stage B: its one lead; P2.2: the coloc-side leads of label_by_role)
+coloc_records.tsv	antisense_status	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	gene_v2	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	host_status	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	gene_unit	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	antisense_class	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+coloc_records.tsv	mr_gene_fdr_host_only	carried from S2 (registry/_archive_v2)	S2 column	BH FDR over host-gene units only (script 29); 'not a host-gene unit (no edited-strand host)' / 'no gene-level MR row' otherwise
+coloc_records.tsv	gene_id	added in v3 (S3)	host v3 (S3 a)	canonical versionless GENCODE v26 gene_id of the edited-strand host; 'none (intergenic)' / 'none (no edited-strand host)' otherwise
+coloc_records.tsv	edited_strand	added in v3 (S3)	host v3 (S3 a)	strand of the edited adenosine (+ if the GRCh38 reference base is A, - if T); results/mr_screen_hits_annotated.tsv (S2)
+coloc_records.tsv	host_support	added in v3 (S3)	host v3 (S3 a)	basic / non-basic only / none (...): transcript support of the host (p45 rule R2)
+coloc_records.tsv	site_location	added in v3 (S3)	host v3 (S3 a)	location of the site in the host's candidate transcripts (exonic / intronic / intergenic / not assessed; p45 rule R4)
+coloc_records.tsv	site_location_detail	added in v3 (S3)	host v3 (S3 a)	finer location: CDS / UTR (5') / UTR (3') / exon (non-coding transcript) / intronic / intergenic / not assessed (p45)
+coloc_records.tsv	host_gene_type	added in v3 (S3)	host v3 (S3 a)	GENCODE v26 gene_type of the host; 'NA (no edited-strand host)' otherwise
+coloc_records.tsv	host_v2_gene_id	added in v3 (S3)	host v3 (S3 a)	versionless gene_id of the v2 strand-blind host (scripts/08); traceability next to gene_v2
+coloc_records.tsv	edqtl_lead_official	added in v3 (S3)	official edQTL lead (S3 c/d)	GTEx v8 official edQTL call-set lead of the record's site and tissue (.edsite variant_id, GRCh38)
+coloc_records.tsv	edqtl_lead_official_rsid	added in v3 (S3)	official edQTL lead (S3 c/d)	dbSNP151 rsID of the official lead (.edsite rs_id_dbSNP151_GRCh38p7)
+coloc_records.tsv	edqtl_lead_official_p	added in v3 (S3)	official edQTL lead (S3 c/d)	.edsite pval_nominal of the official lead (official call-set scale)
+coloc_records.tsv	edqtl_lead_official_vs_allpairs	added in v3 (S3)	official edQTL lead (S3 c/d)	official lead vs the allpairs all-cis min-P variant (identity = rsID + b38 position; allpairs carry no alleles)
+coloc_records.tsv	calib_status	added in v3 (S3)	calibrated coloc, p46 (S3 c)	p46 calibration: 'calibrated' or 'not calibratable (...)'
+coloc_records.tsv	calib_c	added in v3 (S3)	calibrated coloc, p46 (S3 c)	p46 per-site SE scale factor c = median |z| ratio allpairs/official over shared significant pairs (blank when not calibratable)
+coloc_records.tsv	calib_c_min	added in v3 (S3)	calibrated coloc, p46 (S3 c)	p46 minimum per-pair |z| ratio
+coloc_records.tsv	calib_c_max	added in v3 (S3)	calibrated coloc, p46 (S3 c)	p46 maximum per-pair |z| ratio
+coloc_records.tsv	calib_n_shared	added in v3 (S3)	calibrated coloc, p46 (S3 c)	official significant pairs joined one-to-one to allpairs with a valid z (0 when not calibratable)
+coloc_records.tsv	H4_1e5_cal	added in v3 (S3)	calibrated coloc, p46 (S3 c)	coloc.abf PP.H4 with the edQTL SE rescaled by c, p12=1e-5 (p46)
+coloc_records.tsv	H4_1e6_cal	added in v3 (S3)	calibrated coloc, p46 (S3 c)	same, p12=1e-6
+coloc_records.tsv	tier_1e5_cal	added in v3 (S3)	calibrated coloc, p46 (S3 c)	registry tier of the calibrated posteriors, p12=1e-5
+coloc_records.tsv	tier_1e6_cal	added in v3 (S3)	calibrated coloc, p46 (S3 c)	same, p12=1e-6
+coloc_records.tsv	class_1e6_cal	added in v3 (S3)	calibrated coloc, p46 (S3 c)	conservative-prior class of the calibrated posteriors
+coloc_records.tsv	calib_tier_change_1e5	added in v3 (S3)	calibrated coloc, p46 (S3 c)	tier at median c vs primary: unchanged / changed / not calibratable
+coloc_records.tsv	calib_tier_change_1e6	added in v3 (S3)	calibrated coloc, p46 (S3 c)	same, p12=1e-6
+coloc_records.tsv	calib_tier_change_at_extreme_only_1e5	added in v3 (S3)	calibrated coloc, p46 (S3 c)	True when the tier changes only at c_min or c_max
+coloc_records.tsv	calib_tier_change_at_extreme_only_1e6	added in v3 (S3)	calibrated coloc, p46 (S3 c)	same, p12=1e-6
+coloc_records.tsv	calib_tier_across_c_range_1e5	added in v3 (S3)	calibrated coloc, p46 (S3 c)	tier-changed records: stability across c_min / median / c_max; 'n/a (tier unchanged at median c)' or 'not calibratable' otherwise
+coloc_records.tsv	calib_tier_across_c_range_1e6	added in v3 (S3)	calibrated coloc, p46 (S3 c)	same, p12=1e-6
+coloc_records.tsv	calib_SM_status_1e5	added in v3 (S3)	calibrated coloc, p46 (S3 c)	Strong/Moderate membership after calibration: S/M retained / S/M ENTERS / S/M LEAVES / not S/M (both) / not calibratable
+coloc_records.tsv	coding_screen_source	added in v3 (S3)	coding screen P2.2 (S3 c)	which screen produced coding_screen (Stage B 11 records / P2.2 20 records / not screened)
+coloc_records.tsv	coding_screen_proxy_variant	added in v3 (S3)	coding screen P2.2 (S3 c)	the r2>=0.8 protein-altering proxy rsID(s) behind a positive coding_screen (coloc-side; Stage B: any gene, from coding_proxies); 'none (no qualifying coding proxy at r2>=0.8)' for screened negatives; 'not screened' otherwise
+coloc_records.tsv	coding_screen_role_qualifier	added in v3 (S3)	coding screen P2.2 (S3 c)	P2.2 records: 'roles agree ...' or 'coloc-side leads screened negative; positive only via the gene-MR representative lead <rsID> (...)'; Stage B records: 'n/a (Stage B screened only the lead cis-edQTL variant)'; 'not screened' otherwise
+coloc_records.tsv	coding_screen_p22_scope	added in v3 (S3)	coding screen P2.2 (S3 c)	P2.2 scope: primary (5 core records) / supplementary_mr_rep_site / other_site_same_gene; 'not screened' otherwise. The scope names use the registry v2 gene label (gene_v2: CELA2B / ALDOA / DNASE1 / RABGEF1), not the host v3 gene ('other_site_same_gene' = another site whose v2 label is the same gene; e.g. v3 host TRAP1 / RP11-792A8.4)
+coloc_records.tsv	coding_screen_p22_status_any_role	added in v3 (S3)	coding screen P2.2 (S3 c)	P2.2 record-level status (union over roles) mapped to the registry vocabulary
+coloc_records.tsv	coding_screen_p22_status_gene_mr_rep	added in v3 (S3)	coding screen P2.2 (S3 c)	P2.2 status of the gene-MR representative lead alone, mapped to the registry vocabulary
+coloc_records.tsv	coding_screen_p22_label_any_role	added in v3 (S3)	coding screen P2.2 (S3 c)	P2.2 record-level label verbatim = UNION over all screened lead roles (coloc-side leads AND the gene-MR representative lead); names the neighbor gene and its gene_id. Not the coloc-side status (that is coding_screen)
+coloc_records.tsv	coding_screen_p22_label_by_role	added in v3 (S3)	coding screen P2.2 (S3 c)	P2.2 coding_screen_label_by_role verbatim: 'coloc-side leads [..]: result || gene-MR representative [..]: result'
+coloc_records.tsv	coding_screen_p22_ld_coverage	added in v3 (S3)	coding screen P2.2 (S3 c)	P2.2 LD coverage of the screened leads (1000G EUR panel, GRCh37)
+coloc_records.tsv	coding_screen_p22_n_subthreshold	added in v3 (S3)	coding screen P2.2 (S3 c)	P2.2 number of 0.6<=r2<0.8 protein-altering/splice proxies (sub-threshold concerns, not negatives)
+coloc_records.tsv	kidney_edqtl_x_kidney_eqtl	added in v3 (S3)	kidney P2.3 (S3 c)	P2.3: edQTL vs GTEx Kidney-Cortex eQTL coloc over the locus genes (tiers at both priors)
+coloc_records.tsv	kidney_host_eqtl_H4_1e5	added in v3 (S3)	kidney P2.3 (S3 c)	P2.3 coloc.abf edQTL x host-gene (gene_id) Kidney-Cortex eQTL, p12=1e-5
+coloc_records.tsv	kidney_host_eqtl_H4_1e6	added in v3 (S3)	kidney P2.3 (S3 c)	same, p12=1e-6
+coloc_records.tsv	kidney_host_eqtl_tier_1e5	added in v3 (S3)	kidney P2.3 (S3 c)	tier of the host kidney-eQTL coloc, p12=1e-5
+coloc_records.tsv	kidney_host_eqtl_tier_1e6	added in v3 (S3)	kidney P2.3 (S3 c)	same, p12=1e-6
+coloc_records.tsv	kidney_host_eqtl_x_outcome_H4_1e5	added in v3 (S3)	kidney P2.3 (S3 c)	P2.3 host Kidney-Cortex eQTL x the record outcome, p12=1e-5 (blank where P2.3 did not run it, e.g. AF)
+coloc_records.tsv	kidney_host_eqtl_x_outcome_H4_1e6	added in v3 (S3)	kidney P2.3 (S3 c)	same, p12=1e-6
+coloc_records.tsv	kidney_eqtl_x_outcome	added in v3 (S3)	kidney P2.3 (S3 c)	P2.3: kidney eQTL vs the record outcome (summary)
+coloc_records.tsv	kidney_eqtl_x_BUN	added in v3 (S3)	kidney P2.3 (S3 c)	P2.3: kidney eQTL vs BUN (summary)
+coloc_records.tsv	kidney_editing_rediportal	added in v3 (S3)	kidney P2.3 (S3 c)	P2.3 REDIportal kidney-cortex flag at the exact site (undocumented semantics)
+coloc_records.tsv	kidney_outcome_window_signal	added in v3 (S3)	kidney P2.3 (S3 c)	P2.3 minimum eGFR / BUN P in the GRCh38 site +/-1 Mb window
+coloc_records.tsv	kidney_editing_s12v3	added in v3 (S3)	S12 v3 kidney editing, p47 (S3 c)	GTEx Kidney-Cortex editing at the exact adenosine (p47): detected / not detected at available coverage / not assessed; 'outside S12 v3 scope (site not among the 4 S12 v3 sites)' for every other site
+coloc_records.tsv	kidney_editing_s12v3_mean	added in v3 (S3)	S12 v3 kidney editing, p47 (S3 c)	p47 Kidney-Cortex mean editing ratio at the exact adenosine (blank when not assessed / out of scope)
+coloc_records.tsv	kidney_editing_s12v3_n_quantified	added in v3 (S3)	S12 v3 kidney editing, p47 (S3 c)	p47 Kidney-Cortex quantified samples at the exact adenosine (0 = no matrix row; blank = out of scope)
+coloc_records.tsv	index_tissue_editing_s12v3	added in v3 (S3)	S12 v3 kidney editing, p47 (S3 c)	p47 editing status in the record's own tissue (three-state); out-of-scope label elsewhere
+coloc_records.tsv	bun_coloc_status	added in v3 (S3)	BUN coloc P2.4 (S3 c)	P2.4 BUN coloc scope label, with the BUN sample size parsed from the P2.4 file
+coloc_records.tsv	bun_edqtl_H4_1e5	added in v3 (S3)	BUN coloc P2.4 (S3 c)	P2.4 coloc.abf edQTL x BUN (beta/se input), p12=1e-5
+coloc_records.tsv	bun_edqtl_H4_1e6	added in v3 (S3)	BUN coloc P2.4 (S3 c)	same, p12=1e-6
+coloc_records.tsv	bun_edqtl_tier_1e5	added in v3 (S3)	BUN coloc P2.4 (S3 c)	registry tier of edQTL x BUN, p12=1e-5
+coloc_records.tsv	bun_edqtl_tier_1e6	added in v3 (S3)	BUN coloc P2.4 (S3 c)	same, p12=1e-6
+coloc_records.tsv	bun_edqtl_H4_1e5_pval_input	added in v3 (S3)	BUN coloc P2.4 (S3 c)	P2.4 edQTL x BUN with BUN as P-value+MAF+N (sensitivity), p12=1e-5
+coloc_records.tsv	bun_egfr_x_bun_H4_1e5	added in v3 (S3)	BUN coloc P2.4 (S3 c)	P2.4 coloc.abf eGFR x BUN in the same window, p12=1e-5
+coloc_records.tsv	bun_egfr_x_bun_H4_1e6	added in v3 (S3)	BUN coloc P2.4 (S3 c)	same, p12=1e-6
+coloc_records.tsv	bun_window_lead	added in v3 (S3)	BUN coloc P2.4 (S3 c)	BUN lead variant of the edQTL x BUN coloc input set (P2.4)
+coloc_records.tsv	source_bridge_status	added in v3 (S3)	source bridge P2.4 (S3 c)	P2.4 source bridge scope label (official call set vs public allpairs)
+coloc_records.tsv	allpairs_vs_official_c_median	added in v3 (S3)	source bridge P2.4 (S3 c)	P2.4 median z-ratio allpairs/official (asserted == p46 calib_c)
+coloc_records.tsv	allpairs_vs_official_disagreement	added in v3 (S3)	source bridge P2.4 (S3 c)	P2.4 description of the allpairs vs official statistic disagreement
+coloc_records.tsv	official_lead_eq_coloc_input_lead	added in v3 (S3)	source bridge P2.4 (S3 c)	P2.4: the official lead equals the allpairs coloc-input min-P variant (TRUE/FALSE)
+coloc_records.tsv	susie_flagged	added in v3 (S3)	SuSiE P2.4 (S3 c)	P2.4 SuSiE model status 1/4: flagged for coloc.susie
+coloc_records.tsv	susie_attempted	added in v3 (S3)	SuSiE P2.4 (S3 c)	model status 2/4: yes / no; 'not attempted (outside the P2.4 SuSiE scope)' for records P2.4 did not flag
+coloc_records.tsv	susie_converged	added in v3 (S3)	SuSiE P2.4 (S3 c)	model status 3/4, led by its scope: 'yes (common set and every full set)' or 'common set only (full-set fit not converged for <trait>)', then P2.4's convergence_scope verbatim
+coloc_records.tsv	susie_resolved	added in v3 (S3)	SuSiE P2.4 (S3 c)	model status 4/4: coloc.susie CS-level result | P2.4 state
+coloc_records.tsv	susie_H4_1e5	added in v3 (S3)	SuSiE P2.4 (S3 c)	P2.4 coloc.susie max PP.H4, p12=1e-5 (blank when no CS-level shared result or not attempted)
+coloc_records.tsv	susie_H4_1e6	added in v3 (S3)	SuSiE P2.4 (S3 c)	same, p12=1e-6
+coloc_records.tsv	susie_qualifiers	added in v3 (S3)	SuSiE P2.4 (S3 c)	P2.4 qualifiers of the coloc.susie result
+coloc_records.tsv	susie_edqtl_x_BUN	added in v3 (S3)	SuSiE P2.4 (S3 c)	P2.4 coloc.susie status, edQTL x BUN
+coloc_records.tsv	susie_egfr_x_BUN	added in v3 (S3)	SuSiE P2.4 (S3 c)	P2.4 coloc.susie status, eGFR x BUN
+coloc_records.tsv	p26_status	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	P2.6 scope label (one record: the TRAP1 site, Adipose-Subcutaneous, eGFR)
+coloc_records.tsv	p26_host_eqtl_coloc_H4_1e5	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	P2.6 coloc.abf edQTL x host (TRAP1) eQTL, index tissue, +/-250 kb, published scale, p12=1e-5
+coloc_records.tsv	p26_host_eqtl_coloc_H4_1e6	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	same, p12=1e-6
+coloc_records.tsv	p26_host_eqtl_coloc_tier_1e5	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	registry-rule tier, p12=1e-5
+coloc_records.tsv	p26_host_eqtl_coloc_tier_1e6	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	same, p12=1e-6
+coloc_records.tsv	p26_host_eqtl_x_outcome_H4_1e5	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	P2.6 host eQTL x eGFR, p12=1e-5
+coloc_records.tsv	p26_host_eqtl_x_outcome_H4_1e6	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	same, p12=1e-6
+coloc_records.tsv	p26_opposite_strand_gene_eqtl_coloc	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	P2.6 edQTL x eQTL of the opposite-strand gene(s) (DNASE1), with gene_id and tiers
+coloc_records.tsv	p26_kidney_host_eqtl_x_outcome	added in v3 (S3)	TRAP1 locus P2.6 (S3 c)	P2.6 Kidney-Cortex host eQTL x eGFR
+gene_outcome_axes.tsv	gene	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	outcome	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	representative_record	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	representative_near_tied_dH4_lt_1e-5	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	n_SM_records	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	S_tier_default	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	S_H4_default	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	S_tier_conservative	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	S_class_conservative_prior	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	S_H4_conservative	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	S_H012_conservative	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	S_multisignal_flag	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	S_susie_status	carried from S2 (registry/_archive_v2)	S2 column	P2.4 coloc.susie status of the unit's core record (S3; replaces the hard-coded scripts/21 dict); 'not run' elsewhere
+gene_outcome_axes.tsv	M_host_qtl_unlinked_9tissue_any	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	M_anygene_qtl_unlinked_9tissue_any	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	M_coding_screen	carried from S2 (registry/_archive_v2)	S2 column	coloc-side coding screen (coding_screen) aggregated over the pair's S/M records (Stage B + P2.2; host > neighbor > negative), with '[not all records screened]'; gene-MR-representative-only positives are named in M_coding_screen_role_note
+gene_outcome_axes.tsv	M_antisense_status	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	M_edlead_equals_outlead_any	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	M_kidney_cortex	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	V_BUN	carried from S2 (registry/_archive_v2)	S2 column	P2.4 edQTL x BUN coloc (core eGFR units) + BUN P at the eGFR regional lead (scripts/31)
+gene_outcome_axes.tsv	V_EAS_variant_outcome	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	V_independent_edQTL	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	mr_gene_fdr	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	mr_rep_is_representative_record	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	mr_rep_coloc_H4	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	mr_rep_coloc_tier	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	gene_id	carried from S2 (registry/_archive_v2)	S2 column	canonical versionless GENCODE v26 gene_id of the edited-strand host; 'none (intergenic)' / 'none (no edited-strand host)' otherwise
+gene_outcome_axes.tsv	gene_unit	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	host_status	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	gene_v2	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	M_antisense_best_class	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+gene_outcome_axes.tsv	mr_gene_fdr_host_only	carried from S2 (registry/_archive_v2)	S2 column	BH FDR over host-gene units only (script 29); 'not a host-gene unit (no edited-strand host)' / 'no gene-level MR row' otherwise
+gene_outcome_axes.tsv	S_calib_status	added in v3 (S3)	S3 (axes/bridges)	calibration status of the representative record
+gene_outcome_axes.tsv	S_calib_tier_default	added in v3 (S3)	S3 (axes/bridges)	calibrated tier (p12=1e-5) of the representative record
+gene_outcome_axes.tsv	S_calib_tier_conservative	added in v3 (S3)	S3 (axes/bridges)	calibrated tier (p12=1e-6) of the representative record
+gene_outcome_axes.tsv	M_kidney_editing_s12v3	added in v3 (S3)	S3 (axes/bridges)	S12 v3 kidney editing of the pair's S/M records ('record: status'; out-of-scope label when none is in scope)
+gene_outcome_axes.tsv	M_kidney_competing_expression	added in v3 (S3)	S3 (axes/bridges)	P2.3 competing kidney-expression verdict of the pair's S/M records ('record: verdict'; 'not screened' otherwise)
+gene_outcome_axes.tsv	M_coding_screen_role_note	added in v3 (S3)	S3 (axes/bridges)	S/M records of the pair positive only via the gene-MR representative lead ('record: qualifier'); 'roles agree ...' when every P2.2-screened S/M record has equal role statuses; 'not screened' when no S/M record of the pair is in P2.2
+core_bridges.tsv	gene	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	gene_id	carried from S2 (registry/_archive_v2)	S2 column	canonical versionless GENCODE v26 gene_id of the edited-strand host; 'none (intergenic)' / 'none (no edited-strand host)' otherwise
+core_bridges.tsv	host_status	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	gene_v2	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	editing_site	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	headline_record	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	headline_H4_default	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	role	carried from S2 (registry/_archive_v2)	S2 column	variant role; 'edQTL lead (official)' = the .edsite lead; allpairs min-P roles say '(not official lead)' / '(= official lead)'
+core_bridges.tsv	rsid	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	tie_note	added in v3 (S3)	S3 (axes/bridges)	number of tied variants behind the role, 'none' if unique
+core_bridges.tsv	variant_id_b38	added in v3 (S3)	S3 (axes/bridges)	GRCh38 variant id(s) of the rsID (GTEx v8 lookup; the .edsite variant_id for the official lead)
+core_bridges.tsv	variant_id_b37	added in v3 (S3)	S3 (axes/bridges)	GRCh37 variant id(s) of the rsID (GTEx v8 lookup variant_id_b37)
+core_bridges.tsv	panel_match	added in v3 (S3)	S3 (axes/bridges)	identity of the rsID in the 1000G EUR panel: rsID + GRCh37 position (GTEx v8 lookup b37 id) + alleles
+core_bridges.tsv	in_1000G_EUR_panel	carried from S2 (registry/_archive_v2)	S2 column	True only when matched by rsID + GRCh37 position + alleles
+core_bridges.tsv	r2_with_official_edQTL_lead	added in v3 (S3)	S3 (axes/bridges)	r2 with the official edQTL lead
+core_bridges.tsv	r2_with_allpairs_min_P_all_cis	added in v3 (S3)	S3 (axes/bridges)	r2 with the allpairs all-cis min-P variant
+core_bridges.tsv	r2_with_allpairs_min_P_coloc_input	added in v3 (S3)	S3 (axes/bridges)	r2 with the allpairs min-P variant of the coloc input set
+core_bridges.tsv	r2_with_eGFR_lead	carried from S2 (registry/_archive_v2)	S2 column	r2 with the eGFR lead (coloc input)
+core_bridges.tsv	r2_with_BUN_lead	added in v3 (S3)	S3 (axes/bridges)	r2 with the BUN lead of the P2.4 edQTL x BUN coloc input
+core_bridges.tsv	mr_rep_site	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	mr_rep_coloc_H4	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	mr_rep_coloc_tier	carried from S2 (registry/_archive_v2)	S2 column	carried unchanged from S2 (definition: scripts/_archive_v2/36_build_registry.S2_hostv3_round2.py)
+core_bridges.tsv	kidney_cortex_status	carried from S2 (registry/_archive_v2)	S2 column	membership in the GTEx Kidney-Cortex .edsite table (tested), not detection
+core_bridges.tsv	kidney_editing_s12v3	added in v3 (S3)	S3 (axes/bridges)	GTEx Kidney-Cortex editing at the exact adenosine (p47): detected / not detected at available coverage / not assessed; 'outside S12 v3 scope (site not among the 4 S12 v3 sites)' for every other site
+core_bridges.tsv	r2_estimator	added in v3 (S3)	S3 (axes/bridges)	the LD estimator used for every r2_with_* column

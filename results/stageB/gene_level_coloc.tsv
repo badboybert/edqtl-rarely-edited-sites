@@ -1,0 +1,72 @@
+gene	outcome	best_tier	best_PP_H4	max_PP_H3	n_sites	n_tissues	n_leads	n_SM_sites	recoding	editing_specific_gene	strict_gene	coding_confounded	needs_susie	gene_id	gene_unit	host_status
+AHSA2	AF	Moderate	0.808	0.288	2	2	2	2	False	False	False	False	True	ENSG00000173209	ENSG00000173209	host
+ALDOA	eGFR	Moderate	0.627	0.024	1	1	1	1	False	True	False	False	False	ENSG00000149925	ENSG00000149925	host
+AP5B1	CKD	Strong	0.943	0.166	2	1	2	2	False	False	False	False	True	ENSG00000254470	ENSG00000254470	host
+APOC1	NAFLD	Strong	0.977	0.734	4	1	3	1	False	True	True	False	True	ENSG00000130208	ENSG00000130208	host
+ARL16	AF	Moderate	0.545	0.085	13	3	6	3	False	False	False	False	True	ENSG00000214087	ENSG00000214087	host
+ARRB2	AF	Moderate	0.541	0.223	6	1	1	6	False	False	False	False	False	ENSG00000141480	ENSG00000141480	host
+BPNT1	NAFLD	Strong	0.918	0.007	1	1	1	1	False	True	False	False	False	ENSG00000162813	ENSG00000162813	host
+CD302	AF	Moderate	0.568	0.205	2	1	1	1	False	False	False	False	False	ENSG00000241399	ENSG00000241399	host
+CDK10	eGFR	Strong	0.921	0.997	3	1	3	1	False	False	False	False	True	ENSG00000185324	ENSG00000185324	host
+CEBPZOS	AF	Moderate	0.792	0.321	2	2	2	2	False	False	False	False	True	ENSG00000218739	ENSG00000218739	host
+CEBPZOS	Stroke	Strong	0.895	0.12	10	4	7	9	False	False	False	False	True	ENSG00000218739	ENSG00000218739	host
+CELA2B	eGFR	Strong	0.934	0.054	1	1	1	1	False	True	False	False	False	ENSG00000215704	ENSG00000215704	host
+CEP104	eGFR	Moderate	0.593	0.026	2	1	1	2	False	False	False	False	False	ENSG00000116198	ENSG00000116198	host
+CRCP	AF	Moderate	0.612	0.198	1	1	1	1	False	False	False	False	False	ENSG00000241258	ENSG00000241258	host
+CRCP	eGFR	Moderate	0.775	0.981	13	4	12	1	False	False	False	False	True	ENSG00000241258	ENSG00000241258	host
+CRLF3	Stroke	Strong	0.865	0.119	2	1	2	1	False	False	False	False	True	ENSG00000176390	ENSG00000176390	host
+CTSB	eGFR	Strong	0.977	1.0	13	6	13	1	False	False	False	False	True	ENSG00000164733	ENSG00000164733	host
+CWF19L1	eGFR	Moderate	0.508	0.104	2	1	2	1	False	False	False	False	True	ENSG00000095485	ENSG00000095485	host
+CYTH1	AF	Strong	0.876	0.229	3	3	2	3	False	False	False	False	True	ENSG00000108669	ENSG00000108669	host
+CYTH1	HF	Strong	0.898	0.928	4	3	3	3	False	False	False	False	True	ENSG00000108669	ENSG00000108669	host
+EGFL8	eGFR	Strong	0.954	1.0	4	1	3	1	False	False	False	False	True	ENSG00000241404	ENSG00000241404	host
+EIF2AK2	HF	Moderate	0.689	1.0	19	3	4	2	False	False	False	False	True	ENSG00000055332	ENSG00000055332	host
+FAM213A	eGFR	Strong	0.918	0.976	47	5	20	24	False	False	False	True	True	ENSG00000122378	ENSG00000122378	host
+FUT11	eGFR	Moderate	0.754	0.372	5	4	5	2	False	False	False	False	True	ENSG00000196968	ENSG00000196968	host
+GGCX	HF	Strong	0.92	0.085	3	3	3	3	False	False	False	False	True	ENSG00000115486	ENSG00000115486	host
+GGNBP2	CKD	Strong	0.846	0.147	1	1	1	1	False	False	False	False	False	ENSG00000278311	ENSG00000278311	host
+GGNBP2	eGFR	Moderate	0.767	0.226	1	1	1	1	False	False	False	False	False	ENSG00000278311	ENSG00000278311	host
+GINM1	eGFR	Moderate	0.507	0.24	4	1	4	1	False	False	False	False	True	ENSG00000055211	ENSG00000055211	host
+GNB4	AF	Strong	0.992	0.01	3	1	1	3	False	False	False	False	False	ENSG00000114450	ENSG00000114450	host
+HSD17B12	HF	Moderate	0.674	0.308	1	1	1	1	False	False	False	False	False	ENSG00000149084	ENSG00000149084	host
+HSPB7	HF	Strong	0.937	0.91	2	1	2	1	False	False	False	False	True	ENSG00000173641	ENSG00000173641	host
+INPP5B	AF	Moderate	0.565	0.134	5	2	2	2	False	False	False	False	True	ENSG00000204084	ENSG00000204084	host
+LAMC1	Stroke	Moderate	0.51	0.232	1	1	1	1	False	False	False	False	False	ENSG00000135862	ENSG00000135862	host
+LARS	Stroke	Moderate	0.734	0.282	12	6	12	12	False	False	False	False	True	ENSG00000133706	ENSG00000133706	host
+LATS1	eGFR	Moderate	0.605	0.201	3	3	3	2	False	False	False	False	True	ENSG00000131023	ENSG00000131023	host
+MDM4	AF	Moderate	0.737	0.36	4	2	4	3	False	False	False	False	True	ENSG00000198625	ENSG00000198625	host
+MEGF9	eGFR	Strong	0.804	0.199	10	1	8	4	False	False	False	False	True	ENSG00000106780	ENSG00000106780	host
+MMP24-AS1	Stroke	Strong	0.921	0.994	7	1	4	5	False	False	False	False	True	ENSG00000126005	ENSG00000126005	host
+MYO1C	Stroke	Strong	0.932	0.016	1	1	1	1	False	False	False	False	False	ENSG00000197879	ENSG00000197879	host
+MYOZ1	AF	Strong	0.977	0.023	1	1	1	1	False	False	False	False	False	ENSG00000177791	ENSG00000177791	host
+MYOZ1	HF	Strong	0.996	0.004	1	1	1	1	False	False	False	False	False	ENSG00000177791	ENSG00000177791	host
+NBEAL1	Stroke	Moderate	0.779	0.221	1	1	1	1	False	False	False	False	False	ENSG00000144426	ENSG00000144426	host
+NPC1	HF	Moderate	0.689	0.192	1	1	1	1	False	False	False	False	False	ENSG00000141458	ENSG00000141458	host
+NPLOC4	eGFR	Strong	0.851	0.128	4	1	4	4	False	False	False	False	True	ENSG00000182446	ENSG00000182446	host
+NUP43	eGFR	Moderate	0.51	0.231	4	3	4	1	False	False	False	False	True	ENSG00000120253	ENSG00000120253	host
+ORAI2	eGFR	Strong	0.834	0.099	1	1	1	1	False	False	False	False	False	ENSG00000160991	ENSG00000160991	host
+PALMD	AF	Strong	0.992	0.605	6	2	4	5	False	False	False	False	True	ENSG00000099260	ENSG00000099260	host
+PNPLA3	HF	Moderate	0.735	0.077	7	1	6	7	False	True	False	True	True	ENSG00000100344	ENSG00000100344	host
+PNPLA3	NAFLD	Moderate	0.812	1.0	18	1	13	1	False	True	False	True	True	ENSG00000100344	ENSG00000100344	host
+RAB29	AF	Strong	0.977	0.463	9	4	6	6	False	False	False	False	True	ENSG00000117280	ENSG00000117280	host
+RASA4	eGFR	Strong	0.97	0.367	3	1	3	2	False	False	False	False	True	ENSG00000105808	ENSG00000105808	host
+RHOA	HF	Moderate	0.744	0.998	6	3	3	1	False	False	False	False	True	ENSG00000067560	ENSG00000067560	host
+RP11-792A8.4	AF	Moderate	0.739	0.186	4	1	3	4	False	True	False	False	True	ENSG00000272831	ENSG00000272831	host
+RP11-792A8.4	eGFR	Strong	0.843	0.319	4	1	3	4	False	True	False	False	True	ENSG00000272831	ENSG00000272831	host
+SLC25A29	eGFR	Moderate	0.674	0.698	3	3	3	1	False	False	False	True	True	ENSG00000197119	ENSG00000197119	host
+SMC6	HF	Moderate	0.742	0.068	1	1	1	1	False	False	False	False	False	ENSG00000163029	ENSG00000163029	host
+TCEA3	AF	Moderate	0.77	0.052	5	1	1	2	False	False	False	False	False	ENSG00000204219	ENSG00000204219	host
+TCTA	HF	Moderate	0.797	0.203	1	1	1	1	False	False	False	False	False	ENSG00000145022	ENSG00000145022	host
+TNFSF10	AF	Moderate	0.593	0.208	3	1	2	3	False	False	False	False	True	ENSG00000121858	ENSG00000121858	host
+TOM1L2	Stroke	Moderate	0.73	0.249	1	1	1	1	False	False	False	False	False	ENSG00000175662	ENSG00000175662	host
+TRAP1	AF	Moderate	0.7	0.192	4	1	1	2	False	False	False	False	False	ENSG00000126602	ENSG00000126602	host
+TRAP1	eGFR	Strong	0.986	0.549	6	2	2	3	False	False	False	False	True	ENSG00000126602	ENSG00000126602	host
+TRIM65	eGFR	Moderate	0.585	0.11	5	2	2	1	True	False	False	False	True	ENSG00000141569	ENSG00000141569	host
+TXNDC15	HF	Moderate	0.772	0.084	29	3	10	28	False	False	False	False	True	ENSG00000113621	ENSG00000113621	host
+WHAMM	eGFR	Strong	0.979	0.137	9	2	7	9	False	False	False	False	True	ENSG00000156232	ENSG00000156232	host
+intergenic (nearest gene: AP5B1)	CKD	Strong	0.957	0.463	6	1	4	5	False	NA	False	False	True	NA	intergenic:ENSG00000254470	intergenic
+intergenic (nearest gene: RP11-770G2.2)	CKD	Strong	0.876	0.122	1	1	1	1	False	NA	False	False	False	NA	intergenic:ENSG00000255557	intergenic
+intergenic (nearest gene: RP11-770G2.2)	eGFR	Moderate	0.774	0.224	1	1	1	1	False	NA	False	False	False	NA	intergenic:ENSG00000255557	intergenic
+intergenic (nearest gene: RUFY3)	AF	Strong	0.891	0.463	3	1	3	2	False	NA	False	False	True	NA	intergenic:ENSG00000018189	intergenic
+no edited-strand host (overlapping: DMGDH)	eGFR	Strong	0.95	0.763	4	3	4	3	False	NA	False	False	True	NA	unannotated:ENSG00000132837	none on edited strand
+no edited-strand host (overlapping: OIP5-AS1)	eGFR	Strong	0.95	0.044	1	1	1	1	False	NA	False	False	False	NA	unannotated:ENSG00000247556	none on edited strand

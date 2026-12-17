@@ -1,0 +1,27 @@
+{
+ "tissue": "Artery-Tibial",
+ "n_edsite": 55813,
+ "n_significant_sites": 5467,
+ "n_sig_lead_in_signif_pairs": 5467,
+ "sig_by_host_source": {
+  "host_v3_allsites": 4884,
+  "gtf_unique_span": 307,
+  "registry": 276
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 4368,
+  "registry": 264,
+  "gtf_unique_span": 166
+ },
+ "n_sig_lead_is_host_eqtl": 1925,
+ "matrix_rows": 68697,
+ "matrix_rows_matching_plus1": 54456,
+ "matrix_rows_matching_0": 9018,
+ "n_matrix_samples": 584,
+ "n_tpm_samples": 663,
+ "n_common": 584,
+ "n_signif_TRAP1_eqtl_variants": 256,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.151094,
+ "tpm_file": "results/phase4/t11/A2_expression_adjustment/downloads/gene_tpm_2017-06-05_v8_artery_tibial.gct.gz",
+ "kept_rows": 2062
+}

@@ -1,0 +1,832 @@
+unit	gene_name	gene_id	kind	trait	group	n_rows	n_tissues	max_H4	n_site_tissue	n_assessable	n_pattern	assessable	pattern_every	pattern_any
+AAK1 | body mass index	AAK1	ENSG00000115977	gene	body mass index	Anthropometric	2	2	0.9886208	7	2	1	TRUE	FALSE	TRUE
+ACVRL1 | body mass index	ACVRL1	ENSG00000139567	gene	body mass index	Anthropometric	1	1	0.9937833	0	0	0	FALSE	FALSE	FALSE
+AFG3L2 | body mass index	AFG3L2	ENSG00000141385	gene	body mass index	Anthropometric	1	1	0.9904998	0	0	0	FALSE	FALSE	FALSE
+ARPC1B | body mass index	ARPC1B	ENSG00000130429	gene	body mass index	Anthropometric	2	2	0.9644171	2	2	2	TRUE	TRUE	TRUE
+ARRDC1-AS1 | body mass index	ARRDC1-AS1	ENSG00000203993	gene	body mass index	Anthropometric	1	1	0.9586444	0	0	0	FALSE	FALSE	FALSE
+ASB16 | body mass index	ASB16	ENSG00000161664	gene	body mass index	Anthropometric	1	1	0.9836281	1	1	0	TRUE	FALSE	FALSE
+ASB16-AS1 | body mass index	ASB16-AS1	ENSG00000267080	gene	body mass index	Anthropometric	1	1	0.9836282	5	0	0	FALSE	FALSE	FALSE
+BAG5 | body mass index	BAG5	ENSG00000166170	gene	body mass index	Anthropometric	2	2	0.9268306	0	0	0	FALSE	FALSE	FALSE
+BAIAP2L2 | body mass index	BAIAP2L2	ENSG00000128298	gene	body mass index	Anthropometric	1	1	0.9372986	0	0	0	FALSE	FALSE	FALSE
+BORCS7-ASMT | body mass index	BORCS7-ASMT	ENSG00000270316	gene	body mass index	Anthropometric	1	1	0.984262	0	0	0	FALSE	FALSE	FALSE
+C18orf8 | body mass index	C18orf8	ENSG00000141452	gene	body mass index	Anthropometric	2	2	0.9791905	0	0	0	FALSE	FALSE	FALSE
+C1GALT1 | body mass index	C1GALT1	ENSG00000106392	gene	body mass index	Anthropometric	1	1	0.9334087	0	0	0	FALSE	FALSE	FALSE
+C3orf18 | body mass index	C3orf18	ENSG00000088543	gene	body mass index	Anthropometric	1	1	0.9448744	1	1	1	TRUE	TRUE	TRUE
+C6orf132 | body mass index	C6orf132	ENSG00000188112	gene	body mass index	Anthropometric	1	1	0.9543404	7	0	0	FALSE	FALSE	FALSE
+CCNYL1 | body mass index	CCNYL1	ENSG00000163249	gene	body mass index	Anthropometric	1	1	0.9390598	1	0	0	FALSE	FALSE	FALSE
+CENPV | body mass index	CENPV	ENSG00000166582	gene	body mass index	Anthropometric	1	1	0.9688325	0	0	0	FALSE	FALSE	FALSE
+CEP70 | body mass index	CEP70	ENSG00000114107	gene	body mass index	Anthropometric	1	1	0.9733506	0	0	0	FALSE	FALSE	FALSE
+CHMP3 | body mass index	CHMP3	ENSG00000115561	gene	body mass index	Anthropometric	8	8	0.9938557	7	3	3	TRUE	TRUE	TRUE
+CLMP | body mass index	CLMP	ENSG00000166250	gene	body mass index	Anthropometric	1	1	0.9810687	1	0	0	FALSE	FALSE	FALSE
+COQ4 | body mass index	COQ4	ENSG00000167113	gene	body mass index	Anthropometric	3	3	0.9957756	9	0	0	FALSE	FALSE	FALSE
+COQ7 | body mass index	COQ7	ENSG00000167186	gene	body mass index	Anthropometric	1	1	0.9154541	0	0	0	FALSE	FALSE	FALSE
+CPNE1 | body mass index	CPNE1	ENSG00000214078	gene	body mass index	Anthropometric	1	1	0.9965474	1	0	0	FALSE	FALSE	FALSE
+CTSB | body mass index	CTSB	ENSG00000164733	gene	body mass index	Anthropometric	10	10	0.995147	47	7	0	TRUE	FALSE	FALSE
+CXCL16 | body mass index	CXCL16	ENSG00000161921	gene	body mass index	Anthropometric	2	2	0.9959621	2	2	2	TRUE	TRUE	TRUE
+CYB5D1 | body mass index	CYB5D1	ENSG00000182224	gene	body mass index	Anthropometric	1	1	0.9963271	0	0	0	FALSE	FALSE	FALSE
+CYTH2 | body mass index	CYTH2	ENSG00000105443	gene	body mass index	Anthropometric	1	1	0.9234268	0	0	0	FALSE	FALSE	FALSE
+DNAJC14 | body mass index	DNAJC14	ENSG00000135392	gene	body mass index	Anthropometric	1	1	0.9982956	0	0	0	FALSE	FALSE	FALSE
+DNASE2 | body mass index	DNASE2	ENSG00000105612	gene	body mass index	Anthropometric	1	1	0.9872361	18	18	18	TRUE	TRUE	TRUE
+DNPEP | body mass index	DNPEP	ENSG00000123992	gene	body mass index	Anthropometric	1	1	0.9037084	0	0	0	FALSE	FALSE	FALSE
+DYNC1I2 | body mass index	DYNC1I2	ENSG00000077380	gene	body mass index	Anthropometric	1	1	0.9626841	0	0	0	FALSE	FALSE	FALSE
+EML1 | body mass index	EML1	ENSG00000066629	gene	body mass index	Anthropometric	1	1	0.9812736	0	0	0	FALSE	FALSE	FALSE
+EPB41L4A | body mass index	EPB41L4A	ENSG00000129595	gene	body mass index	Anthropometric	1	1	0.9773383	0	0	0	FALSE	FALSE	FALSE
+EVI5 | body mass index	EVI5	ENSG00000067208	gene	body mass index	Anthropometric	1	1	0.9502376	0	0	0	FALSE	FALSE	FALSE
+EXOG | body mass index	EXOG	ENSG00000157036	gene	body mass index	Anthropometric	7	7	0.9412912	5	3	3	TRUE	TRUE	TRUE
+EXOSC10 | body mass index	EXOSC10	ENSG00000171824	gene	body mass index	Anthropometric	2	2	0.9671784	3	1	0	TRUE	FALSE	FALSE
+FAM177A1 | body mass index	FAM177A1	ENSG00000151327	gene	body mass index	Anthropometric	1	1	0.990131	0	0	0	FALSE	FALSE	FALSE
+FAM69A | body mass index	FAM69A	ENSG00000154511	gene	body mass index	Anthropometric	1	1	0.9334325	12	12	12	TRUE	TRUE	TRUE
+FGD5-AS1 | body mass index	FGD5-AS1	ENSG00000225733	gene	body mass index	Anthropometric	1	1	0.9169575	7	3	0	TRUE	FALSE	FALSE
+FNBP4 | body mass index	FNBP4	ENSG00000109920	gene	body mass index	Anthropometric	17	17	0.9815647	17	3	0	TRUE	FALSE	FALSE
+GAS5 | body mass index	GAS5	ENSG00000234741	gene	body mass index	Anthropometric	1	1	0.9089351	0	0	0	FALSE	FALSE	FALSE
+GATC | body mass index	GATC	ENSG00000257218	gene	body mass index	Anthropometric	1	1	0.9914787	1	1	0	TRUE	FALSE	FALSE
+GGNBP2 | body mass index	GGNBP2	ENSG00000278311	gene	body mass index	Anthropometric	2	2	0.9504472	3	2	0	TRUE	FALSE	FALSE
+GPI | body mass index	GPI	ENSG00000105220	gene	body mass index	Anthropometric	1	1	0.9903787	0	0	0	FALSE	FALSE	FALSE
+GTF2H3 | body mass index	GTF2H3	ENSG00000111358	gene	body mass index	Anthropometric	1	1	0.9328039	2	0	0	FALSE	FALSE	FALSE
+GTF2IRD1 | body mass index	GTF2IRD1	ENSG00000006704	gene	body mass index	Anthropometric	1	1	0.9669651	1	0	0	FALSE	FALSE	FALSE
+HINT1 | body mass index	HINT1	ENSG00000169567	gene	body mass index	Anthropometric	2	2	0.942173	5	5	0	TRUE	FALSE	FALSE
+IRAK2 | body mass index	IRAK2	ENSG00000134070	gene	body mass index	Anthropometric	1	1	0.9647873	1	0	0	FALSE	FALSE	FALSE
+ISG20L2 | body mass index	ISG20L2	ENSG00000143319	gene	body mass index	Anthropometric	1	1	0.9266459	0	0	0	FALSE	FALSE	FALSE
+JMJD7-PLA2G4B | body mass index	JMJD7-PLA2G4B	ENSG00000168970	gene	body mass index	Anthropometric	9	9	0.9639871	0	0	0	FALSE	FALSE	FALSE
+KCNJ3 | body mass index	KCNJ3	ENSG00000162989	gene	body mass index	Anthropometric	1	1	0.9877295	1	1	1	TRUE	TRUE	TRUE
+KLC1 | body mass index	KLC1	ENSG00000126214	gene	body mass index	Anthropometric	1	1	0.9487638	1	0	0	FALSE	FALSE	FALSE
+LINC00969 | body mass index	LINC00969	ENSG00000242086	gene	body mass index	Anthropometric	2	2	0.993299	0	0	0	FALSE	FALSE	FALSE
+LINC01578 | body mass index	LINC01578	ENSG00000272888	gene	body mass index	Anthropometric	1	1	0.9279316	1	0	0	FALSE	FALSE	FALSE
+LOC107133515 | body mass index	LOC107133515	NA	not a GENCODE v26 symbol	body mass index	Anthropometric	1	1	0.925153	0	0	0	FALSE	FALSE	FALSE
+LOC171391 | body mass index	LOC171391	NA	not a GENCODE v26 symbol	body mass index	Anthropometric	1	1	0.9342379	0	0	0	FALSE	FALSE	FALSE
+LONP2 | body mass index	LONP2	ENSG00000102910	gene	body mass index	Anthropometric	1	1	0.9701732	0	0	0	FALSE	FALSE	FALSE
+LONRF2 | body mass index	LONRF2	ENSG00000170500	gene	body mass index	Anthropometric	1	1	0.9517917	1	0	0	FALSE	FALSE	FALSE
+LRIG1 | body mass index	LRIG1	ENSG00000144749	gene	body mass index	Anthropometric	1	1	0.993888	2	0	0	FALSE	FALSE	FALSE
+MAP3K12 | body mass index	MAP3K12	ENSG00000139625	gene	body mass index	Anthropometric	2	2	0.9659196	2	0	0	FALSE	FALSE	FALSE
+MAP3K13 | body mass index	MAP3K13	ENSG00000073803	gene	body mass index	Anthropometric	1	1	0.983194	0	0	0	FALSE	FALSE	FALSE
+MFAP2 | body mass index	MFAP2	ENSG00000117122	gene	body mass index	Anthropometric	2	2	0.9910263	2	2	2	TRUE	TRUE	TRUE
+MICALL2 | body mass index	MICALL2	ENSG00000164877	gene	body mass index	Anthropometric	1	1	0.9390953	1	0	0	FALSE	FALSE	FALSE
+MIR5096 | body mass index	MIR5096	ENSG00000266270	gene	body mass index	Anthropometric	1	1	0.924222	0	0	0	FALSE	FALSE	FALSE
+MIS12 | body mass index	MIS12	ENSG00000167842	gene	body mass index	Anthropometric	1	1	0.9314207	0	0	0	FALSE	FALSE	FALSE
+MRPS21 | body mass index	MRPS21	ENSG00000266472	gene	body mass index	Anthropometric	1	1	0.9942517	4	0	0	FALSE	FALSE	FALSE
+MTHFR | body mass index	MTHFR	ENSG00000177000	gene	body mass index	Anthropometric	1	1	0.972633	3	1	1	TRUE	TRUE	TRUE
+NEIL2 | body mass index	NEIL2	ENSG00000154328	gene	body mass index	Anthropometric	1	1	0.9325741	0	0	0	FALSE	FALSE	FALSE
+NFATC2IP | body mass index	NFATC2IP	ENSG00000176953	gene	body mass index	Anthropometric	2	2	0.9573768	2	0	0	FALSE	FALSE	FALSE
+NRIP2 | body mass index	NRIP2	ENSG00000053702	gene	body mass index	Anthropometric	1	1	0.9576978	0	0	0	FALSE	FALSE	FALSE
+NSFL1C | body mass index	NSFL1C	ENSG00000088833	gene	body mass index	Anthropometric	1	1	0.9094613	0	0	0	FALSE	FALSE	FALSE
+NSRP1 | body mass index	NSRP1	ENSG00000126653	gene	body mass index	Anthropometric	14	12	0.9876087	19	4	0	TRUE	FALSE	FALSE
+NT5C2 | body mass index	NT5C2	ENSG00000076685	gene	body mass index	Anthropometric	1	1	0.9570679	1	1	1	TRUE	TRUE	TRUE
+NUP62 | body mass index	NUP62	ENSG00000213024	gene	body mass index	Anthropometric	1	1	0.9864048	0	0	0	FALSE	FALSE	FALSE
+OGFOD1 | body mass index	OGFOD1	ENSG00000087263	gene	body mass index	Anthropometric	2	2	0.9887373	0	0	0	FALSE	FALSE	FALSE
+P2RX7 | body mass index	P2RX7	ENSG00000089041	gene	body mass index	Anthropometric	1	1	0.9795861	0	0	0	FALSE	FALSE	FALSE
+PABPC1L | body mass index	PABPC1L	ENSG00000101104	gene	body mass index	Anthropometric	4	4	0.9832788	3	2	2	TRUE	TRUE	TRUE
+PCBP2 | body mass index	PCBP2	ENSG00000197111	gene	body mass index	Anthropometric	1	1	0.9315605	0	0	0	FALSE	FALSE	FALSE
+PCSK7 | body mass index	PCSK7	ENSG00000160613	gene	body mass index	Anthropometric	1	1	0.92827	2	0	0	FALSE	FALSE	FALSE
+PICALM | body mass index	PICALM	ENSG00000073921	gene	body mass index	Anthropometric	1	1	0.9560632	13	13	13	TRUE	TRUE	TRUE
+PLXDC2 | body mass index	PLXDC2	ENSG00000120594	gene	body mass index	Anthropometric	1	1	0.9838307	2	0	0	FALSE	FALSE	FALSE
+PNPLA2 | body mass index	PNPLA2	ENSG00000177666	gene	body mass index	Anthropometric	14	14	0.9970361	14	5	1	TRUE	FALSE	TRUE
+POLK | body mass index	POLK	ENSG00000122008	gene	body mass index	Anthropometric	1	1	0.9892091	0	0	0	FALSE	FALSE	FALSE
+PPDPF | body mass index	PPDPF	ENSG00000125534	gene	body mass index	Anthropometric	1	1	0.9970152	0	0	0	FALSE	FALSE	FALSE
+PPP6R3 | body mass index	PPP6R3	ENSG00000110075	gene	body mass index	Anthropometric	5	5	0.9570258	5	0	0	FALSE	FALSE	FALSE
+RABEP1 | body mass index	RABEP1	ENSG00000029725	gene	body mass index	Anthropometric	2	2	0.9862473	6	5	1	TRUE	FALSE	TRUE
+RBM5 | body mass index	RBM5	ENSG00000003756	gene	body mass index	Anthropometric	1	1	0.9957497	7	3	0	TRUE	FALSE	FALSE
+REEP3 | body mass index	REEP3	ENSG00000165476	gene	body mass index	Anthropometric	2	2	0.9781186	2	0	0	FALSE	FALSE	FALSE
+REEP5 | body mass index	REEP5	ENSG00000129625	gene	body mass index	Anthropometric	1	1	0.9038296	5	0	0	FALSE	FALSE	FALSE
+RMDN1 | body mass index	RMDN1	ENSG00000176623	gene	body mass index	Anthropometric	3	3	0.9215896	4	2	2	TRUE	TRUE	TRUE
+RNF123 | body mass index	RNF123	ENSG00000164068	gene	body mass index	Anthropometric	1	1	0.9539956	0	0	0	FALSE	FALSE	FALSE
+SHTN1 | body mass index	SHTN1	ENSG00000187164	gene	body mass index	Anthropometric	1	1	0.9670658	0	0	0	FALSE	FALSE	FALSE
+SLC11A1 | body mass index	SLC11A1	ENSG00000018280	gene	body mass index	Anthropometric	1	1	0.9815041	0	0	0	FALSE	FALSE	FALSE
+SLC35E2 | body mass index	SLC35E2	ENSG00000215790	gene	body mass index	Anthropometric	8	8	0.9956626	204	55	0	TRUE	FALSE	FALSE
+SLC35E2B | body mass index	SLC35E2B	ENSG00000189339	gene	body mass index	Anthropometric	42	42	0.9969181	88	9	9	TRUE	TRUE	TRUE
+SMARCD2 | body mass index	SMARCD2	ENSG00000108604	gene	body mass index	Anthropometric	1	1	0.934847	2	2	1	TRUE	FALSE	TRUE
+SMCO4 | body mass index	SMCO4	ENSG00000166002	gene	body mass index	Anthropometric	17	17	0.9977544	17	0	0	FALSE	FALSE	FALSE
+SMIM14 | body mass index	SMIM14	ENSG00000163683	gene	body mass index	Anthropometric	1	1	0.9982266	4	0	0	FALSE	FALSE	FALSE
+SPATS2 | body mass index	SPATS2	ENSG00000123352	gene	body mass index	Anthropometric	1	1	0.9642236	1	0	0	FALSE	FALSE	FALSE
+STAG3L2 | body mass index	STAG3L2	ENSG00000277072	gene	body mass index	Anthropometric	2	2	0.978272	2	2	0	TRUE	FALSE	FALSE
+STK24 | body mass index	STK24	ENSG00000102572	gene	body mass index	Anthropometric	1	1	0.9713105	0	0	0	FALSE	FALSE	FALSE
+TARDBP | body mass index	TARDBP	ENSG00000120948	gene	body mass index	Anthropometric	1	1	0.9643262	4	0	0	FALSE	FALSE	FALSE
+TCTA | body mass index	TCTA	ENSG00000145022	gene	body mass index	Anthropometric	1	1	0.9971692	2	0	0	FALSE	FALSE	FALSE
+THUMPD3 | body mass index	THUMPD3	ENSG00000134077	gene	body mass index	Anthropometric	7	7	0.9463757	2	1	1	TRUE	TRUE	TRUE
+THUMPD3-AS1 | body mass index	THUMPD3-AS1	ENSG00000206573	gene	body mass index	Anthropometric	5	5	0.9356217	30	7	5	TRUE	FALSE	TRUE
+TNFRSF12A | body mass index	TNFRSF12A	ENSG00000006327	gene	body mass index	Anthropometric	1	1	0.9293624	0	0	0	FALSE	FALSE	FALSE
+TNFRSF14-AS1 | body mass index	TNFRSF14-AS1	NA	not a GENCODE v26 symbol	body mass index	Anthropometric	1	1	0.9972151	0	0	0	FALSE	FALSE	FALSE
+TPMT | body mass index	TPMT	ENSG00000137364	gene	body mass index	Anthropometric	1	1	0.9385784	0	0	0	FALSE	FALSE	FALSE
+TRIM65 | body mass index	TRIM65	ENSG00000141569	gene	body mass index	Anthropometric	2	2	0.9931976	2	2	0	TRUE	FALSE	FALSE
+TRIR | body mass index	TRIR	NA	not a GENCODE v26 symbol	body mass index	Anthropometric	1	1	0.9965708	0	0	0	FALSE	FALSE	FALSE
+TRUB2 | body mass index	TRUB2	ENSG00000167112	gene	body mass index	Anthropometric	3	3	0.996257	1	0	0	FALSE	FALSE	FALSE
+UBA52 | body mass index	UBA52	ENSG00000221983	gene	body mass index	Anthropometric	1	1	0.9330366	1	0	0	FALSE	FALSE	FALSE
+UBIAD1 | body mass index	UBIAD1	ENSG00000120942	gene	body mass index	Anthropometric	1	1	0.9681743	2	0	0	FALSE	FALSE	FALSE
+UBN1 | body mass index	UBN1	ENSG00000118900	gene	body mass index	Anthropometric	6	6	0.9752422	2	2	1	TRUE	FALSE	TRUE
+VKORC1 | body mass index	VKORC1	ENSG00000167397	gene	body mass index	Anthropometric	2	2	0.9976864	2	1	1	TRUE	TRUE	TRUE
+WBP2 | body mass index	WBP2	ENSG00000132471	gene	body mass index	Anthropometric	3	3	0.9860559	2	1	1	TRUE	TRUE	TRUE
+YJEFN3 | body mass index	YJEFN3	ENSG00000250067	gene	body mass index	Anthropometric	1	1	0.9405229	0	0	0	FALSE	FALSE	FALSE
+YME1L1 | body mass index	YME1L1	ENSG00000136758	gene	body mass index	Anthropometric	1	1	0.9814364	1	1	1	TRUE	TRUE	TRUE
+ZBTB7B | body mass index	ZBTB7B	ENSG00000160685	gene	body mass index	Anthropometric	15	15	0.9999922	15	7	7	TRUE	TRUE	TRUE
+ZSWIM7 | body mass index	ZSWIM7	ENSG00000214941	gene	body mass index	Anthropometric	2	2	0.9654113	4	0	0	FALSE	FALSE	FALSE
+chr12_123925994 | body mass index	chr12_123925994	NA	site identifier	body mass index	Anthropometric	1	1	0.9270715	0	0	0	FALSE	FALSE	FALSE
+chr12_123926007 | body mass index	chr12_123926007	NA	site identifier	body mass index	Anthropometric	1	1	0.9508681	0	0	0	FALSE	FALSE	FALSE
+chr1_201894527 | body mass index	chr1_201894527	NA	site identifier	body mass index	Anthropometric	1	1	0.9874975	0	0	0	FALSE	FALSE	FALSE
+chr2_86499909 | body mass index	chr2_86499909	NA	site identifier	body mass index	Anthropometric	3	3	0.9924687	0	0	0	FALSE	FALSE	FALSE
+chr6_24720409 | body mass index	chr6_24720409	NA	site identifier	body mass index	Anthropometric	1	1	0.9294408	0	0	0	FALSE	FALSE	FALSE
+44450 | height	44450	NA	not a GENCODE v26 symbol	height	Anthropometric	1	1	0.9945256	0	0	0	FALSE	FALSE	FALSE
+AAK1 | height	AAK1	ENSG00000115977	gene	height	Anthropometric	1	1	0.9669969	0	0	0	FALSE	FALSE	FALSE
+AASS | height	AASS	ENSG00000008311	gene	height	Anthropometric	1	1	0.9929145	0	0	0	FALSE	FALSE	FALSE
+ABR | height	ABR	ENSG00000159842	gene	height	Anthropometric	3	3	0.9972299	3	0	0	FALSE	FALSE	FALSE
+ACADL | height	ACADL	ENSG00000115361	gene	height	Anthropometric	1	1	0.9097713	0	0	0	FALSE	FALSE	FALSE
+ACOT8 | height	ACOT8	ENSG00000101473	gene	height	Anthropometric	1	1	0.9504735	0	0	0	FALSE	FALSE	FALSE
+ADA2 | height	ADA2	NA	not a GENCODE v26 symbol	height	Anthropometric	2	2	0.9864572	0	0	0	FALSE	FALSE	FALSE
+ADAMTS4 | height	ADAMTS4	ENSG00000158859	gene	height	Anthropometric	1	1	0.9596509	0	0	0	FALSE	FALSE	FALSE
+ADCY7 | height	ADCY7	ENSG00000121281	gene	height	Anthropometric	1	1	0.9187656	2	0	0	FALSE	FALSE	FALSE
+AJUBA | height	AJUBA	ENSG00000129474	gene	height	Anthropometric	1	1	0.9010933	0	0	0	FALSE	FALSE	FALSE
+AKR1A1 | height	AKR1A1	ENSG00000117448	gene	height	Anthropometric	11	9	0.9990848	13	0	0	FALSE	FALSE	FALSE
+AKTIP | height	AKTIP	ENSG00000166971	gene	height	Anthropometric	1	1	0.976303	0	0	0	FALSE	FALSE	FALSE
+ALDH6A1 | height	ALDH6A1	ENSG00000119711	gene	height	Anthropometric	1	1	0.9427837	2	0	0	FALSE	FALSE	FALSE
+AMT | height	AMT	ENSG00000145020	gene	height	Anthropometric	1	1	0.9147399	1	1	1	TRUE	TRUE	TRUE
+ANAPC16 | height	ANAPC16	ENSG00000166295	gene	height	Anthropometric	1	1	0.9311965	7	0	0	FALSE	FALSE	FALSE
+APOL1 | height	APOL1	ENSG00000100342	gene	height	Anthropometric	1	1	0.9291272	5	0	0	FALSE	FALSE	FALSE
+ARIH2 | height	ARIH2	ENSG00000177479	gene	height	Anthropometric	1	1	0.9914997	0	0	0	FALSE	FALSE	FALSE
+ARRDC1 | height	ARRDC1	ENSG00000197070	gene	height	Anthropometric	1	1	0.993318	4	4	0	TRUE	FALSE	FALSE
+ARSB | height	ARSB	ENSG00000113273	gene	height	Anthropometric	1	1	0.9920177	0	0	0	FALSE	FALSE	FALSE
+ATF7IP | height	ATF7IP	ENSG00000171681	gene	height	Anthropometric	1	1	0.9478719	0	0	0	FALSE	FALSE	FALSE
+ATP1B3 | height	ATP1B3	ENSG00000069849	gene	height	Anthropometric	1	1	0.9643001	1	0	0	FALSE	FALSE	FALSE
+AXL | height	AXL	ENSG00000167601	gene	height	Anthropometric	1	1	0.9373099	0	0	0	FALSE	FALSE	FALSE
+BAIAP2 | height	BAIAP2	ENSG00000175866	gene	height	Anthropometric	2	2	0.9430401	34	34	33	TRUE	FALSE	TRUE
+BCKDK | height	BCKDK	ENSG00000103507	gene	height	Anthropometric	1	1	0.9990843	0	0	0	FALSE	FALSE	FALSE
+BHMT2 | height	BHMT2	ENSG00000132840	gene	height	Anthropometric	1	1	0.9202669	0	0	0	FALSE	FALSE	FALSE
+BNIP2 | height	BNIP2	ENSG00000140299	gene	height	Anthropometric	1	1	0.999997	0	0	0	FALSE	FALSE	FALSE
+C15orf40 | height	C15orf40	ENSG00000169609	gene	height	Anthropometric	2	2	0.966866	3	0	0	FALSE	FALSE	FALSE
+C20orf194 | height	C20orf194	ENSG00000088854	gene	height	Anthropometric	1	1	0.916981	1	1	1	TRUE	TRUE	TRUE
+CACUL1 | height	CACUL1	ENSG00000151893	gene	height	Anthropometric	1	1	0.9994621	0	0	0	FALSE	FALSE	FALSE
+CALU | height	CALU	ENSG00000128595	gene	height	Anthropometric	35	35	0.9769949	35	3	1	TRUE	FALSE	TRUE
+CBX6 | height	CBX6	ENSG00000183741	gene	height	Anthropometric	1	1	0.9977496	0	0	0	FALSE	FALSE	FALSE
+CD46 | height	CD46	ENSG00000117335	gene	height	Anthropometric	16	16	0.9923734	37	25	8	TRUE	FALSE	TRUE
+CD68 | height	CD68	ENSG00000129226	gene	height	Anthropometric	3	3	0.9998307	0	0	0	FALSE	FALSE	FALSE
+CDC16 | height	CDC16	ENSG00000130177	gene	height	Anthropometric	2	2	0.9723494	14	14	3	TRUE	FALSE	TRUE
+CEP192 | height	CEP192	ENSG00000101639	gene	height	Anthropometric	15	15	0.9841135	42	42	42	TRUE	TRUE	TRUE
+CHMP3 | height	CHMP3	ENSG00000115561	gene	height	Anthropometric	8	8	0.9891957	4	3	3	TRUE	TRUE	TRUE
+CHP1 | height	CHP1	ENSG00000187446	gene	height	Anthropometric	1	1	0.9234754	0	0	0	FALSE	FALSE	FALSE
+CISD3 | height	CISD3	ENSG00000277972	gene	height	Anthropometric	1	1	0.951989	3	1	0	TRUE	FALSE	FALSE
+CNPY2 | height	CNPY2	ENSG00000257727	gene	height	Anthropometric	4	4	0.9700488	3	3	0	TRUE	FALSE	FALSE
+CRCP | height	CRCP	ENSG00000241258	gene	height	Anthropometric	3	2	0.95119	17	11	11	TRUE	TRUE	TRUE
+CRIPAK | height	CRIPAK	ENSG00000179979	gene	height	Anthropometric	6	6	0.9648935	15	15	15	TRUE	TRUE	TRUE
+CRK | height	CRK	ENSG00000167193	gene	height	Anthropometric	1	1	0.9740872	0	0	0	FALSE	FALSE	FALSE
+CTSA | height	CTSA	ENSG00000064601	gene	height	Anthropometric	4	4	0.9768144	22	17	2	TRUE	FALSE	TRUE
+CXCL16 | height	CXCL16	ENSG00000161921	gene	height	Anthropometric	1	1	0.9942984	0	0	0	FALSE	FALSE	FALSE
+CYB561 | height	CYB561	ENSG00000008283	gene	height	Anthropometric	1	1	0.9962022	1	0	0	FALSE	FALSE	FALSE
+CYCS | height	CYCS	ENSG00000172115	gene	height	Anthropometric	1	1	0.9502187	2	0	0	FALSE	FALSE	FALSE
+CYTH1 | height	CYTH1	ENSG00000108669	gene	height	Anthropometric	8	8	0.9771277	9	0	0	FALSE	FALSE	FALSE
+DCAF16 | height	DCAF16	ENSG00000163257	gene	height	Anthropometric	4	4	0.9534101	7	1	0	TRUE	FALSE	FALSE
+DCUN1D4 | height	DCUN1D4	ENSG00000109184	gene	height	Anthropometric	7	7	0.9686557	20	10	0	TRUE	FALSE	FALSE
+DDX51 | height	DDX51	ENSG00000185163	gene	height	Anthropometric	15	15	0.9938349	19	14	14	TRUE	TRUE	TRUE
+DENND4A | height	DENND4A	ENSG00000174485	gene	height	Anthropometric	1	1	0.9343411	0	0	0	FALSE	FALSE	FALSE
+DESI1 | height	DESI1	ENSG00000100418	gene	height	Anthropometric	1	1	0.9864585	2	0	0	FALSE	FALSE	FALSE
+DGKH | height	DGKH	ENSG00000102780	gene	height	Anthropometric	1	1	0.994757	0	0	0	FALSE	FALSE	FALSE
+DLG5 | height	DLG5	ENSG00000151208	gene	height	Anthropometric	4	4	0.9740776	5	5	5	TRUE	TRUE	TRUE
+DMPK | height	DMPK	ENSG00000104936	gene	height	Anthropometric	1	1	0.9788031	1	0	0	FALSE	FALSE	FALSE
+DMWD | height	DMWD	ENSG00000185800	gene	height	Anthropometric	1	1	0.9576954	4	0	0	FALSE	FALSE	FALSE
+DNAJC24 | height	DNAJC24	ENSG00000170946	gene	height	Anthropometric	1	1	0.9064916	5	1	1	TRUE	TRUE	TRUE
+DNASE2 | height	DNASE2	ENSG00000105612	gene	height	Anthropometric	1	1	0.9874412	0	0	0	FALSE	FALSE	FALSE
+DOPEY2 | height	DOPEY2	ENSG00000142197	gene	height	Anthropometric	1	1	0.905306	0	0	0	FALSE	FALSE	FALSE
+DYM | height	DYM	ENSG00000141627	gene	height	Anthropometric	1	1	0.9723353	0	0	0	FALSE	FALSE	FALSE
+EEF1E1-BLOC1S5 | height	EEF1E1-BLOC1S5	ENSG00000265818	gene	height	Anthropometric	1	1	0.9709832	0	0	0	FALSE	FALSE	FALSE
+ELL | height	ELL	ENSG00000105656	gene	height	Anthropometric	2	2	0.968667	2	2	0	TRUE	FALSE	FALSE
+ERO1A | height	ERO1A	ENSG00000197930	gene	height	Anthropometric	4	4	0.9519317	10	0	0	FALSE	FALSE	FALSE
+EVA1B | height	EVA1B	ENSG00000142694	gene	height	Anthropometric	4	4	0.9999893	0	0	0	FALSE	FALSE	FALSE
+EVI5 | height	EVI5	ENSG00000067208	gene	height	Anthropometric	5	5	0.9523813	9	7	0	TRUE	FALSE	FALSE
+EXOSC10 | height	EXOSC10	ENSG00000171824	gene	height	Anthropometric	1	1	0.9252857	1	1	1	TRUE	TRUE	TRUE
+EXOSC2 | height	EXOSC2	ENSG00000130713	gene	height	Anthropometric	1	1	0.9866777	1	0	0	FALSE	FALSE	FALSE
+EYA3 | height	EYA3	ENSG00000158161	gene	height	Anthropometric	4	4	0.9896467	5	5	5	TRUE	TRUE	TRUE
+FADS1 | height	FADS1	ENSG00000149485	gene	height	Anthropometric	11	11	0.9980403	12	11	4	TRUE	FALSE	TRUE
+FAM208A | height	FAM208A	ENSG00000163946	gene	height	Anthropometric	1	1	0.9755167	2	2	2	TRUE	TRUE	TRUE
+FAM20B | height	FAM20B	ENSG00000116199	gene	height	Anthropometric	1	1	0.961853	3	0	0	FALSE	FALSE	FALSE
+FAM60A | height	FAM60A	ENSG00000139146	gene	height	Anthropometric	1	1	0.937548	0	0	0	FALSE	FALSE	FALSE
+FAM69A | height	FAM69A	ENSG00000154511	gene	height	Anthropometric	1	1	0.9138206	9	9	9	TRUE	TRUE	TRUE
+FBLIM1 | height	FBLIM1	ENSG00000162458	gene	height	Anthropometric	1	1	0.9968614	0	0	0	FALSE	FALSE	FALSE
+FBXO27 | height	FBXO27	ENSG00000161243	gene	height	Anthropometric	1	1	0.9245888	5	5	5	TRUE	TRUE	TRUE
+FBXW8 | height	FBXW8	ENSG00000174989	gene	height	Anthropometric	1	1	0.944531	1	1	1	TRUE	TRUE	TRUE
+FOSL2 | height	FOSL2	ENSG00000075426	gene	height	Anthropometric	1	1	0.9903525	0	0	0	FALSE	FALSE	FALSE
+GCC2 | height	GCC2	ENSG00000135968	gene	height	Anthropometric	2	2	0.9645537	0	0	0	FALSE	FALSE	FALSE
+GFPT2 | height	GFPT2	ENSG00000131459	gene	height	Anthropometric	1	1	0.9976434	4	0	0	FALSE	FALSE	FALSE
+GGCX | height	GGCX	ENSG00000115486	gene	height	Anthropometric	1	1	0.9829784	0	0	0	FALSE	FALSE	FALSE
+GINS1 | height	GINS1	ENSG00000101003	gene	height	Anthropometric	1	1	0.9043795	4	4	0	TRUE	FALSE	FALSE
+GLG1 | height	GLG1	ENSG00000090863	gene	height	Anthropometric	2	2	0.9959436	0	0	0	FALSE	FALSE	FALSE
+GNA12 | height	GNA12	ENSG00000146535	gene	height	Anthropometric	1	1	0.9028185	6	6	6	TRUE	TRUE	TRUE
+GTF2IRD1 | height	GTF2IRD1	ENSG00000006704	gene	height	Anthropometric	1	1	0.9991919	1	0	0	FALSE	FALSE	FALSE
+GTPBP2 | height	GTPBP2	ENSG00000172432	gene	height	Anthropometric	1	1	0.9864675	0	0	0	FALSE	FALSE	FALSE
+IDH2 | height	IDH2	ENSG00000182054	gene	height	Anthropometric	1	1	0.9557627	1	0	0	FALSE	FALSE	FALSE
+IL1R1 | height	IL1R1	ENSG00000115594	gene	height	Anthropometric	1	1	0.9882271	0	0	0	FALSE	FALSE	FALSE
+ILF3-AS1 | height	ILF3-AS1	ENSG00000267100	gene	height	Anthropometric	6	6	0.9991302	2	2	2	TRUE	TRUE	TRUE
+INTS11 | height	INTS11	ENSG00000127054	gene	height	Anthropometric	1	1	0.9581971	0	0	0	FALSE	FALSE	FALSE
+IQCB1 | height	IQCB1	ENSG00000173226	gene	height	Anthropometric	1	1	0.9440272	9	6	0	TRUE	FALSE	FALSE
+JMJD6 | height	JMJD6	ENSG00000070495	gene	height	Anthropometric	1	1	0.9577455	0	0	0	FALSE	FALSE	FALSE
+JOSD1 | height	JOSD1	ENSG00000100221	gene	height	Anthropometric	1	1	0.9897335	0	0	0	FALSE	FALSE	FALSE
+KAT8 | height	KAT8	ENSG00000103510	gene	height	Anthropometric	35	35	0.9992192	168	151	0	TRUE	FALSE	FALSE
+KIAA1161 | height	KIAA1161	ENSG00000164976	gene	height	Anthropometric	3	3	0.9965669	1	0	0	FALSE	FALSE	FALSE
+KIDINS220 | height	KIDINS220	ENSG00000134313	gene	height	Anthropometric	1	1	0.9501831	0	0	0	FALSE	FALSE	FALSE
+KIF1B | height	KIF1B	ENSG00000054523	gene	height	Anthropometric	2	2	0.9956191	2	0	0	FALSE	FALSE	FALSE
+LDB3 | height	LDB3	ENSG00000122367	gene	height	Anthropometric	1	1	0.9375983	2	0	0	FALSE	FALSE	FALSE
+LIAS | height	LIAS	ENSG00000121897	gene	height	Anthropometric	1	1	0.9709929	0	0	0	FALSE	FALSE	FALSE
+LIME1 | height	LIME1	ENSG00000203896	gene	height	Anthropometric	1	1	0.9926918	1	0	0	FALSE	FALSE	FALSE
+LINC-PINT | height	LINC-PINT	ENSG00000231721	gene	height	Anthropometric	1	1	0.9208675	1	0	0	FALSE	FALSE	FALSE
+LINC00094 | height	LINC00094	ENSG00000235106	gene	height	Anthropometric	3	3	0.9921816	0	0	0	FALSE	FALSE	FALSE
+LINC00963 | height	LINC00963	ENSG00000204054	gene	height	Anthropometric	1	1	0.9994126	2	1	1	TRUE	TRUE	TRUE
+LINC02210 | height	LINC02210	ENSG00000204650	gene	height	Anthropometric	14	14	0.9878699	134	117	91	TRUE	FALSE	TRUE
+LLPH | height	LLPH	ENSG00000139233	gene	height	Anthropometric	2	2	0.988442	1	0	0	FALSE	FALSE	FALSE
+LOC100506990 | height	LOC100506990	NA	not a GENCODE v26 symbol	height	Anthropometric	7	7	0.9946475	0	0	0	FALSE	FALSE	FALSE
+LOC105369486 | height	LOC105369486	NA	not a GENCODE v26 symbol	height	Anthropometric	1	1	0.9616995	0	0	0	FALSE	FALSE	FALSE
+LOC105375690 | height	LOC105375690	NA	not a GENCODE v26 symbol	height	Anthropometric	1	1	0.996889	0	0	0	FALSE	FALSE	FALSE
+LOC728975 | height	LOC728975	NA	not a GENCODE v26 symbol	height	Anthropometric	1	1	0.9737335	0	0	0	FALSE	FALSE	FALSE
+LRRC37A2 | height	LRRC37A2	ENSG00000238083	gene	height	Anthropometric	35	35	0.9837327	70	69	69	TRUE	TRUE	TRUE
+LRRC37A4P | height	LRRC37A4P	ENSG00000214425	gene	height	Anthropometric	1	1	0.9713876	0	0	0	FALSE	FALSE	FALSE
+MAN2C1 | height	MAN2C1	ENSG00000140400	gene	height	Anthropometric	1	1	0.9346449	1	1	1	TRUE	TRUE	TRUE
+MAP2K2 | height	MAP2K2	ENSG00000126934	gene	height	Anthropometric	1	1	0.9971448	0	0	0	FALSE	FALSE	FALSE
+MAP3K13 | height	MAP3K13	ENSG00000073803	gene	height	Anthropometric	1	1	0.992326	0	0	0	FALSE	FALSE	FALSE
+MAP3K20 | height	MAP3K20	ENSG00000091436	gene	height	Anthropometric	1	1	0.9955932	0	0	0	FALSE	FALSE	FALSE
+MEGF8 | height	MEGF8	ENSG00000105429	gene	height	Anthropometric	1	1	0.9931268	0	0	0	FALSE	FALSE	FALSE
+MEGF9 | height	MEGF9	ENSG00000106780	gene	height	Anthropometric	2	2	0.9901912	8	8	8	TRUE	TRUE	TRUE
+MFAP2 | height	MFAP2	ENSG00000117122	gene	height	Anthropometric	3	3	0.9878132	3	3	3	TRUE	TRUE	TRUE
+MFSD13A | height	MFSD13A	ENSG00000138111	gene	height	Anthropometric	4	3	0.9955573	5	3	0	TRUE	FALSE	FALSE
+MICAL1 | height	MICAL1	ENSG00000135596	gene	height	Anthropometric	1	1	0.9724494	1	0	0	FALSE	FALSE	FALSE
+MIR6723 | height	MIR6723	ENSG00000278791	gene	height	Anthropometric	1	1	0.9409376	0	0	0	FALSE	FALSE	FALSE
+MPP3 | height	MPP3	ENSG00000161647	gene	height	Anthropometric	1	1	0.9845034	0	0	0	FALSE	FALSE	FALSE
+MRM2 | height	MRM2	ENSG00000122687	gene	height	Anthropometric	1	1	0.9722956	0	0	0	FALSE	FALSE	FALSE
+MRPL37 | height	MRPL37	ENSG00000116221	gene	height	Anthropometric	1	1	0.9808705	0	0	0	FALSE	FALSE	FALSE
+MS4A7 | height	MS4A7	ENSG00000166927	gene	height	Anthropometric	1	1	0.998758	0	0	0	FALSE	FALSE	FALSE
+MSRB3 | height	MSRB3	ENSG00000174099	gene	height	Anthropometric	1	1	0.925153	0	0	0	FALSE	FALSE	FALSE
+MYH11 | height	MYH11	ENSG00000133392	gene	height	Anthropometric	1	1	0.9922964	0	0	0	FALSE	FALSE	FALSE
+N4BP2L2 | height	N4BP2L2	ENSG00000244754	gene	height	Anthropometric	1	1	0.9928379	0	0	0	FALSE	FALSE	FALSE
+NABP2 | height	NABP2	ENSG00000139579	gene	height	Anthropometric	1	1	0.972295	1	0	0	FALSE	FALSE	FALSE
+NASP | height	NASP	ENSG00000132780	gene	height	Anthropometric	1	1	0.9257927	1	1	0	TRUE	FALSE	FALSE
+NEIL1 | height	NEIL1	ENSG00000140398	gene	height	Anthropometric	6	6	0.9820746	58	47	9	TRUE	FALSE	TRUE
+NFAT5 | height	NFAT5	ENSG00000102908	gene	height	Anthropometric	2	2	0.9987976	2	0	0	FALSE	FALSE	FALSE
+NFATC4 | height	NFATC4	ENSG00000100968	gene	height	Anthropometric	1	1	0.9501019	0	0	0	FALSE	FALSE	FALSE
+NICN1 | height	NICN1	ENSG00000145029	gene	height	Anthropometric	4	4	0.9999214	3	0	0	FALSE	FALSE	FALSE
+NIPBL-AS1 | height	NIPBL-AS1	NA	not a GENCODE v26 symbol	height	Anthropometric	24	15	0.9979997	0	0	0	FALSE	FALSE	FALSE
+NOL9 | height	NOL9	ENSG00000162408	gene	height	Anthropometric	1	1	0.9789756	0	0	0	FALSE	FALSE	FALSE
+NOP58 | height	NOP58	ENSG00000055044	gene	height	Anthropometric	9	9	0.994487	41	5	0	TRUE	FALSE	FALSE
+NPHP3 | height	NPHP3	ENSG00000113971	gene	height	Anthropometric	1	1	0.9930242	0	0	0	FALSE	FALSE	FALSE
+NPTXR | height	NPTXR	ENSG00000221890	gene	height	Anthropometric	1	1	0.9939866	0	0	0	FALSE	FALSE	FALSE
+NUMBL | height	NUMBL	ENSG00000105245	gene	height	Anthropometric	1	1	0.9958352	1	0	0	FALSE	FALSE	FALSE
+OBSCN | height	OBSCN	ENSG00000154358	gene	height	Anthropometric	1	1	0.9690636	3	0	0	FALSE	FALSE	FALSE
+OIP5-AS1 | height	OIP5-AS1	ENSG00000247556	gene	height	Anthropometric	2	2	0.9979762	4	2	0	TRUE	FALSE	FALSE
+OLFML1 | height	OLFML1	ENSG00000183801	gene	height	Anthropometric	1	1	0.9840724	0	0	0	FALSE	FALSE	FALSE
+OLFML2A | height	OLFML2A	ENSG00000185585	gene	height	Anthropometric	1	1	0.979393	0	0	0	FALSE	FALSE	FALSE
+PABPC1L | height	PABPC1L	ENSG00000101104	gene	height	Anthropometric	4	4	0.9954641	5	3	3	TRUE	TRUE	TRUE
+PACSIN2 | height	PACSIN2	ENSG00000100266	gene	height	Anthropometric	27	27	0.980236	26	5	0	TRUE	FALSE	FALSE
+PAICS | height	PAICS	ENSG00000128050	gene	height	Anthropometric	1	1	0.9834127	3	0	0	FALSE	FALSE	FALSE
+PAPD4 | height	PAPD4	ENSG00000164329	gene	height	Anthropometric	6	6	0.9969239	3	1	0	TRUE	FALSE	FALSE
+PARP10 | height	PARP10	ENSG00000178685	gene	height	Anthropometric	2	2	0.9150344	0	0	0	FALSE	FALSE	FALSE
+PATJ | height	PATJ	ENSG00000132849	gene	height	Anthropometric	1	1	0.9978805	1	0	0	FALSE	FALSE	FALSE
+PDXDC2P-NPIPB14P | height	PDXDC2P-NPIPB14P	NA	not a GENCODE v26 symbol	height	Anthropometric	1	1	0.9863444	0	0	0	FALSE	FALSE	FALSE
+PDZD7 | height	PDZD7	ENSG00000186862	gene	height	Anthropometric	2	2	0.9932475	9	7	1	TRUE	FALSE	TRUE
+PHKG2 | height	PHKG2	ENSG00000156873	gene	height	Anthropometric	1	1	0.998742	0	0	0	FALSE	FALSE	FALSE
+PIAS1 | height	PIAS1	ENSG00000033800	gene	height	Anthropometric	1	1	0.9751566	44	44	44	TRUE	TRUE	TRUE
+PIGP | height	PIGP	ENSG00000185808	gene	height	Anthropometric	5	5	0.9874829	22	15	15	TRUE	TRUE	TRUE
+PIK3R1 | height	PIK3R1	ENSG00000145675	gene	height	Anthropometric	1	1	0.9854589	1	0	0	FALSE	FALSE	FALSE
+PLEKHA1 | height	PLEKHA1	ENSG00000107679	gene	height	Anthropometric	6	6	0.9989776	1	1	0	TRUE	FALSE	FALSE
+PLEKHM1 | height	PLEKHM1	ENSG00000225190	gene	height	Anthropometric	2	2	0.9742463	3	3	3	TRUE	TRUE	TRUE
+PLIN4 | height	PLIN4	ENSG00000167676	gene	height	Anthropometric	1	1	0.996078	1	0	0	FALSE	FALSE	FALSE
+PLPP5 | height	PLPP5	ENSG00000147535	gene	height	Anthropometric	2	2	0.9759955	2	0	0	FALSE	FALSE	FALSE
+PNO1 | height	PNO1	ENSG00000115946	gene	height	Anthropometric	1	1	0.9771681	1	1	1	TRUE	TRUE	TRUE
+PNPO | height	PNPO	ENSG00000108439	gene	height	Anthropometric	2	2	0.9610981	3	0	0	FALSE	FALSE	FALSE
+PPIF | height	PPIF	ENSG00000108179	gene	height	Anthropometric	1	1	0.9936731	2	0	0	FALSE	FALSE	FALSE
+PQLC2 | height	PQLC2	ENSG00000040487	gene	height	Anthropometric	2	2	0.9991023	2	0	0	FALSE	FALSE	FALSE
+PRKCSH | height	PRKCSH	ENSG00000130175	gene	height	Anthropometric	1	1	0.9471933	9	0	0	FALSE	FALSE	FALSE
+PRRG4 | height	PRRG4	ENSG00000135378	gene	height	Anthropometric	1	1	0.9459458	0	0	0	FALSE	FALSE	FALSE
+PSMG3 | height	PSMG3	ENSG00000157778	gene	height	Anthropometric	1	1	0.9670952	0	0	0	FALSE	FALSE	FALSE
+PSPH | height	PSPH	ENSG00000146733	gene	height	Anthropometric	8	8	0.9999998	19	1	0	TRUE	FALSE	FALSE
+PTGIS | height	PTGIS	ENSG00000124212	gene	height	Anthropometric	1	1	0.9419203	3	0	0	FALSE	FALSE	FALSE
+PURB | height	PURB	ENSG00000146676	gene	height	Anthropometric	1	1	0.9999572	0	0	0	FALSE	FALSE	FALSE
+PUS7 | height	PUS7	ENSG00000091127	gene	height	Anthropometric	1	1	0.9135681	0	0	0	FALSE	FALSE	FALSE
+PYGB | height	PYGB	ENSG00000100994	gene	height	Anthropometric	2	2	0.9491886	9	7	0	TRUE	FALSE	FALSE
+QSOX2 | height	QSOX2	ENSG00000165661	gene	height	Anthropometric	3	3	0.9997871	12	10	0	TRUE	FALSE	FALSE
+RAB29 | height	RAB29	ENSG00000117280	gene	height	Anthropometric	5	5	0.9998197	4	4	4	TRUE	TRUE	TRUE
+RBL2 | height	RBL2	ENSG00000103479	gene	height	Anthropometric	1	1	0.9037016	1	1	1	TRUE	TRUE	TRUE
+RBM48 | height	RBM48	ENSG00000127993	gene	height	Anthropometric	1	1	0.9257313	0	0	0	FALSE	FALSE	FALSE
+REEP3 | height	REEP3	ENSG00000165476	gene	height	Anthropometric	2	2	0.921983	2	0	0	FALSE	FALSE	FALSE
+RGPD4 | height	RGPD4	ENSG00000196862	gene	height	Anthropometric	4	4	0.9665183	0	0	0	FALSE	FALSE	FALSE
+RHOA | height	RHOA	ENSG00000067560	gene	height	Anthropometric	1	1	0.9140039	5	0	0	FALSE	FALSE	FALSE
+ROCK2 | height	ROCK2	ENSG00000134318	gene	height	Anthropometric	1	1	0.914121	0	0	0	FALSE	FALSE	FALSE
+RPL37A | height	RPL37A	ENSG00000197756	gene	height	Anthropometric	1	1	0.96532	21	0	0	FALSE	FALSE	FALSE
+RUFY3 | height	RUFY3	ENSG00000018189	gene	height	Anthropometric	1	1	0.92168	0	0	0	FALSE	FALSE	FALSE
+SAMD8 | height	SAMD8	ENSG00000156671	gene	height	Anthropometric	1	1	0.9227326	0	0	0	FALSE	FALSE	FALSE
+SAR1B | height	SAR1B	ENSG00000152700	gene	height	Anthropometric	1	1	0.9787685	1	0	0	FALSE	FALSE	FALSE
+SASH1 | height	SASH1	ENSG00000111961	gene	height	Anthropometric	1	1	0.9699751	0	0	0	FALSE	FALSE	FALSE
+SCAMP1 | height	SCAMP1	ENSG00000085365	gene	height	Anthropometric	1	1	0.9815415	0	0	0	FALSE	FALSE	FALSE
+SF3A2 | height	SF3A2	ENSG00000104897	gene	height	Anthropometric	2	2	0.9710569	2	0	0	FALSE	FALSE	FALSE
+SF3A3 | height	SF3A3	ENSG00000183431	gene	height	Anthropometric	14	14	0.9999895	17	15	15	TRUE	TRUE	TRUE
+SH3YL1 | height	SH3YL1	ENSG00000035115	gene	height	Anthropometric	1	1	0.9905353	0	0	0	FALSE	FALSE	FALSE
+SIRT2 | height	SIRT2	ENSG00000068903	gene	height	Anthropometric	1	1	0.9992324	1	0	0	FALSE	FALSE	FALSE
+SLC1A2 | height	SLC1A2	ENSG00000110436	gene	height	Anthropometric	1	1	0.9791994	0	0	0	FALSE	FALSE	FALSE
+SLC26A2 | height	SLC26A2	ENSG00000155850	gene	height	Anthropometric	1	1	0.9266455	0	0	0	FALSE	FALSE	FALSE
+SLC29A2 | height	SLC29A2	ENSG00000174669	gene	height	Anthropometric	1	1	0.9958137	0	0	0	FALSE	FALSE	FALSE
+SMPD2 | height	SMPD2	ENSG00000135587	gene	height	Anthropometric	1	1	0.9542371	1	1	1	TRUE	TRUE	TRUE
+SMYD4 | height	SMYD4	ENSG00000186532	gene	height	Anthropometric	6	6	0.9894187	8	7	3	TRUE	FALSE	TRUE
+SNAP23 | height	SNAP23	ENSG00000092531	gene	height	Anthropometric	3	3	0.918473	3	0	0	FALSE	FALSE	FALSE
+SNX21 | height	SNX21	ENSG00000124104	gene	height	Anthropometric	5	5	0.9551694	4	2	1	TRUE	FALSE	TRUE
+SSU72 | height	SSU72	ENSG00000160075	gene	height	Anthropometric	2	2	0.9751693	1	0	0	FALSE	FALSE	FALSE
+ST3GAL2 | height	ST3GAL2	ENSG00000157350	gene	height	Anthropometric	1	1	0.9980759	2	0	0	FALSE	FALSE	FALSE
+STAT6 | height	STAT6	ENSG00000166888	gene	height	Anthropometric	1	1	0.9660019	0	0	0	FALSE	FALSE	FALSE
+SYNPO2 | height	SYNPO2	ENSG00000172403	gene	height	Anthropometric	1	1	0.9499162	0	0	0	FALSE	FALSE	FALSE
+TCTA | height	TCTA	ENSG00000145022	gene	height	Anthropometric	2	2	0.9655358	2	1	0	TRUE	FALSE	FALSE
+TGIF2 | height	TGIF2	ENSG00000118707	gene	height	Anthropometric	1	1	0.9850296	0	0	0	FALSE	FALSE	FALSE
+THBS2 | height	THBS2	ENSG00000186340	gene	height	Anthropometric	1	1	0.9964083	0	0	0	FALSE	FALSE	FALSE
+THEM4 | height	THEM4	ENSG00000159445	gene	height	Anthropometric	1	1	0.9524661	5	5	0	TRUE	FALSE	FALSE
+THRAP3 | height	THRAP3	ENSG00000054118	gene	height	Anthropometric	1	1	0.9997474	4	0	0	FALSE	FALSE	FALSE
+TMEM184A | height	TMEM184A	ENSG00000164855	gene	height	Anthropometric	3	3	0.9770146	3	3	3	TRUE	TRUE	TRUE
+TNFRSF12A | height	TNFRSF12A	ENSG00000006327	gene	height	Anthropometric	1	1	0.9994584	0	0	0	FALSE	FALSE	FALSE
+TNFRSF14-AS1 | height	TNFRSF14-AS1	NA	not a GENCODE v26 symbol	height	Anthropometric	2	2	0.9611105	0	0	0	FALSE	FALSE	FALSE
+TOM1L1 | height	TOM1L1	ENSG00000141198	gene	height	Anthropometric	1	1	0.9219491	0	0	0	FALSE	FALSE	FALSE
+TOR1AIP2 | height	TOR1AIP2	ENSG00000169905	gene	height	Anthropometric	1	1	0.9096763	1	0	0	FALSE	FALSE	FALSE
+TPMT | height	TPMT	ENSG00000137364	gene	height	Anthropometric	1	1	0.9951361	0	0	0	FALSE	FALSE	FALSE
+TRIM22 | height	TRIM22	ENSG00000132274	gene	height	Anthropometric	1	1	0.9948426	5	5	5	TRUE	TRUE	TRUE
+TRIM5 | height	TRIM5	ENSG00000132256	gene	height	Anthropometric	1	1	0.9546325	0	0	0	FALSE	FALSE	FALSE
+UBN1 | height	UBN1	ENSG00000118900	gene	height	Anthropometric	1	1	0.9681839	0	0	0	FALSE	FALSE	FALSE
+UBXN2A | height	UBXN2A	ENSG00000173960	gene	height	Anthropometric	1	1	0.9547525	1	1	1	TRUE	TRUE	TRUE
+UGGT1 | height	UGGT1	ENSG00000136731	gene	height	Anthropometric	4	4	0.9851271	12	9	2	TRUE	FALSE	TRUE
+UPF3A | height	UPF3A	ENSG00000169062	gene	height	Anthropometric	1	1	0.9368142	1	1	0	TRUE	FALSE	FALSE
+USP34 | height	USP34	ENSG00000115464	gene	height	Anthropometric	2	2	0.998897	2	0	0	FALSE	FALSE	FALSE
+UVSSA | height	UVSSA	ENSG00000163945	gene	height	Anthropometric	4	4	0.9958828	14	10	8	TRUE	FALSE	TRUE
+VKORC1L1 | height	VKORC1L1	ENSG00000196715	gene	height	Anthropometric	2	2	0.9832085	4	3	3	TRUE	TRUE	TRUE
+VPS13C | height	VPS13C	ENSG00000129003	gene	height	Anthropometric	1	1	0.9831549	0	0	0	FALSE	FALSE	FALSE
+VPS28 | height	VPS28	ENSG00000160948	gene	height	Anthropometric	1	1	0.9286491	0	0	0	FALSE	FALSE	FALSE
+VPS41 | height	VPS41	ENSG00000006715	gene	height	Anthropometric	1	1	0.9962895	32	5	1	TRUE	FALSE	TRUE
+WAC-AS1 | height	WAC-AS1	ENSG00000254635	gene	height	Anthropometric	1	1	0.995144	22	22	8	TRUE	FALSE	TRUE
+WSB1 | height	WSB1	ENSG00000109046	gene	height	Anthropometric	7	7	0.9899139	73	16	3	TRUE	FALSE	TRUE
+XKR6 | height	XKR6	ENSG00000171044	gene	height	Anthropometric	2	2	0.9937547	4	0	0	FALSE	FALSE	FALSE
+XPOT | height	XPOT	ENSG00000184575	gene	height	Anthropometric	1	1	0.9945887	0	0	0	FALSE	FALSE	FALSE
+ZBTB7B | height	ZBTB7B	ENSG00000160685	gene	height	Anthropometric	15	15	0.9999929	15	7	7	TRUE	TRUE	TRUE
+ZFAS1 | height	ZFAS1	ENSG00000177410	gene	height	Anthropometric	2	2	0.991183	2	2	0	TRUE	FALSE	FALSE
+ZFP28 | height	ZFP28	ENSG00000196867	gene	height	Anthropometric	1	1	0.9802248	5	0	0	FALSE	FALSE	FALSE
+ZNF213-AS1 | height	ZNF213-AS1	ENSG00000263072	gene	height	Anthropometric	2	2	0.9704253	0	0	0	FALSE	FALSE	FALSE
+ZNF542P | height	ZNF542P	ENSG00000240225	gene	height	Anthropometric	1	1	0.9852347	0	0	0	FALSE	FALSE	FALSE
+ZNF680 | height	ZNF680	ENSG00000173041	gene	height	Anthropometric	1	1	0.9723528	0	0	0	FALSE	FALSE	FALSE
+ZNF747 | height	ZNF747	ENSG00000169955	gene	height	Anthropometric	1	1	0.9989471	0	0	0	FALSE	FALSE	FALSE
+chr10_68222160 | height	chr10_68222160	NA	site identifier	height	Anthropometric	1	1	0.9430191	0	0	0	FALSE	FALSE	FALSE
+chr10_68222195 | height	chr10_68222195	NA	site identifier	height	Anthropometric	1	1	0.9906619	0	0	0	FALSE	FALSE	FALSE
+chr10_86739196 | height	chr10_86739196	NA	site identifier	height	Anthropometric	1	1	0.9879213	0	0	0	FALSE	FALSE	FALSE
+chr12_132129790 | height	chr12_132129790	NA	site identifier	height	Anthropometric	1	1	0.9307869	0	0	0	FALSE	FALSE	FALSE
+chr12_132129791 | height	chr12_132129791	NA	site identifier	height	Anthropometric	1	1	0.9262662	0	0	0	FALSE	FALSE	FALSE
+chr12_132129798 | height	chr12_132129798	NA	site identifier	height	Anthropometric	1	1	0.9827278	0	0	0	FALSE	FALSE	FALSE
+chr12_132130041 | height	chr12_132130041	NA	site identifier	height	Anthropometric	1	1	0.9449469	0	0	0	FALSE	FALSE	FALSE
+chr14_105668359 | height	chr14_105668359	NA	site identifier	height	Anthropometric	1	1	0.9913963	0	0	0	FALSE	FALSE	FALSE
+chr15_41301051 | height	chr15_41301051	NA	site identifier	height	Anthropometric	1	1	0.9664013	0	0	0	FALSE	FALSE	FALSE
+chr15_41301136 | height	chr15_41301136	NA	site identifier	height	Anthropometric	1	1	0.9705608	0	0	0	FALSE	FALSE	FALSE
+chr15_41301151 | height	chr15_41301151	NA	site identifier	height	Anthropometric	1	1	0.980405	0	0	0	FALSE	FALSE	FALSE
+chr15_41301507 | height	chr15_41301507	NA	site identifier	height	Anthropometric	1	1	0.9642683	0	0	0	FALSE	FALSE	FALSE
+chr15_41302218 | height	chr15_41302218	NA	site identifier	height	Anthropometric	1	1	0.9252942	0	0	0	FALSE	FALSE	FALSE
+chr15_41302278 | height	chr15_41302278	NA	site identifier	height	Anthropometric	1	1	0.974977	0	0	0	FALSE	FALSE	FALSE
+chr15_41302292 | height	chr15_41302292	NA	site identifier	height	Anthropometric	1	1	0.9814167	0	0	0	FALSE	FALSE	FALSE
+chr15_41302329 | height	chr15_41302329	NA	site identifier	height	Anthropometric	1	1	0.9565981	0	0	0	FALSE	FALSE	FALSE
+chr15_41302336 | height	chr15_41302336	NA	site identifier	height	Anthropometric	1	1	0.9133611	0	0	0	FALSE	FALSE	FALSE
+chr15_41302383 | height	chr15_41302383	NA	site identifier	height	Anthropometric	1	1	0.962678	0	0	0	FALSE	FALSE	FALSE
+chr15_41302406 | height	chr15_41302406	NA	site identifier	height	Anthropometric	1	1	0.9977482	0	0	0	FALSE	FALSE	FALSE
+chr15_41302420 | height	chr15_41302420	NA	site identifier	height	Anthropometric	2	2	0.9777378	0	0	0	FALSE	FALSE	FALSE
+chr15_41302422 | height	chr15_41302422	NA	site identifier	height	Anthropometric	1	1	0.9886476	0	0	0	FALSE	FALSE	FALSE
+chr15_41302444 | height	chr15_41302444	NA	site identifier	height	Anthropometric	2	2	0.9968788	0	0	0	FALSE	FALSE	FALSE
+chr15_41302454 | height	chr15_41302454	NA	site identifier	height	Anthropometric	1	1	0.9892097	0	0	0	FALSE	FALSE	FALSE
+chr15_41302478 | height	chr15_41302478	NA	site identifier	height	Anthropometric	1	1	0.977096	0	0	0	FALSE	FALSE	FALSE
+chr15_41305250 | height	chr15_41305250	NA	site identifier	height	Anthropometric	1	1	0.9901633	0	0	0	FALSE	FALSE	FALSE
+chr15_41305271 | height	chr15_41305271	NA	site identifier	height	Anthropometric	1	1	0.9953925	0	0	0	FALSE	FALSE	FALSE
+chr15_41305287 | height	chr15_41305287	NA	site identifier	height	Anthropometric	2	2	0.9949734	0	0	0	FALSE	FALSE	FALSE
+chr15_41305308 | height	chr15_41305308	NA	site identifier	height	Anthropometric	1	1	0.9391699	0	0	0	FALSE	FALSE	FALSE
+chr15_41305322 | height	chr15_41305322	NA	site identifier	height	Anthropometric	5	5	0.9899409	0	0	0	FALSE	FALSE	FALSE
+chr15_41305348 | height	chr15_41305348	NA	site identifier	height	Anthropometric	1	1	0.963948	0	0	0	FALSE	FALSE	FALSE
+chr15_41305351 | height	chr15_41305351	NA	site identifier	height	Anthropometric	5	5	0.9966118	0	0	0	FALSE	FALSE	FALSE
+chr15_41305370 | height	chr15_41305370	NA	site identifier	height	Anthropometric	1	1	0.9822101	0	0	0	FALSE	FALSE	FALSE
+chr15_41305379 | height	chr15_41305379	NA	site identifier	height	Anthropometric	2	2	0.9886402	0	0	0	FALSE	FALSE	FALSE
+chr15_41305396 | height	chr15_41305396	NA	site identifier	height	Anthropometric	1	1	0.9465054	0	0	0	FALSE	FALSE	FALSE
+chr15_41305449 | height	chr15_41305449	NA	site identifier	height	Anthropometric	2	2	0.9850116	0	0	0	FALSE	FALSE	FALSE
+chr15_41305453 | height	chr15_41305453	NA	site identifier	height	Anthropometric	6	6	0.9972602	0	0	0	FALSE	FALSE	FALSE
+chr15_41305457 | height	chr15_41305457	NA	site identifier	height	Anthropometric	1	1	0.9859639	0	0	0	FALSE	FALSE	FALSE
+chr15_41305471 | height	chr15_41305471	NA	site identifier	height	Anthropometric	1	1	0.9400782	0	0	0	FALSE	FALSE	FALSE
+chr15_41305480 | height	chr15_41305480	NA	site identifier	height	Anthropometric	2	2	0.988206	0	0	0	FALSE	FALSE	FALSE
+chr15_41305489 | height	chr15_41305489	NA	site identifier	height	Anthropometric	2	2	0.9871987	0	0	0	FALSE	FALSE	FALSE
+chr15_41305492 | height	chr15_41305492	NA	site identifier	height	Anthropometric	4	4	0.9793414	0	0	0	FALSE	FALSE	FALSE
+chr15_84389100 | height	chr15_84389100	NA	site identifier	height	Anthropometric	1	1	0.9807831	0	0	0	FALSE	FALSE	FALSE
+chr15_84389124 | height	chr15_84389124	NA	site identifier	height	Anthropometric	2	2	0.9401949	0	0	0	FALSE	FALSE	FALSE
+chr16_30578826 | height	chr16_30578826	NA	site identifier	height	Anthropometric	1	1	0.9346718	0	0	0	FALSE	FALSE	FALSE
+chr16_31041968 | height	chr16_31041968	NA	site identifier	height	Anthropometric	1	1	0.9544519	0	0	0	FALSE	FALSE	FALSE
+chr16_31041987 | height	chr16_31041987	NA	site identifier	height	Anthropometric	1	1	0.9971887	0	0	0	FALSE	FALSE	FALSE
+chr16_31114463 | height	chr16_31114463	NA	site identifier	height	Anthropometric	1	1	0.9830599	0	0	0	FALSE	FALSE	FALSE
+chr16_31115643 | height	chr16_31115643	NA	site identifier	height	Anthropometric	1	1	0.9936949	0	0	0	FALSE	FALSE	FALSE
+chr16_31115719 | height	chr16_31115719	NA	site identifier	height	Anthropometric	2	2	0.9951134	0	0	0	FALSE	FALSE	FALSE
+chr16_31115755 | height	chr16_31115755	NA	site identifier	height	Anthropometric	1	1	0.9404633	0	0	0	FALSE	FALSE	FALSE
+chr17_45840892 | height	chr17_45840892	NA	site identifier	height	Anthropometric	2	2	0.9792033	0	0	0	FALSE	FALSE	FALSE
+chr17_81388399 | height	chr17_81388399	NA	site identifier	height	Anthropometric	3	3	0.9930445	0	0	0	FALSE	FALSE	FALSE
+chr17_81388764 | height	chr17_81388764	NA	site identifier	height	Anthropometric	3	3	0.987198	0	0	0	FALSE	FALSE	FALSE
+chr17_81388837 | height	chr17_81388837	NA	site identifier	height	Anthropometric	1	1	0.961542	0	0	0	FALSE	FALSE	FALSE
+chr17_81388971 | height	chr17_81388971	NA	site identifier	height	Anthropometric	2	2	0.9927412	0	0	0	FALSE	FALSE	FALSE
+chr19_48707629 | height	chr19_48707629	NA	site identifier	height	Anthropometric	1	1	0.9688182	0	0	0	FALSE	FALSE	FALSE
+chr19_54205886 | height	chr19_54205886	NA	site identifier	height	Anthropometric	3	3	0.9855054	0	0	0	FALSE	FALSE	FALSE
+chr19_54205897 | height	chr19_54205897	NA	site identifier	height	Anthropometric	2	2	0.9856541	0	0	0	FALSE	FALSE	FALSE
+chr19_54205916 | height	chr19_54205916	NA	site identifier	height	Anthropometric	2	2	0.9862705	0	0	0	FALSE	FALSE	FALSE
+chr19_54205920 | height	chr19_54205920	NA	site identifier	height	Anthropometric	1	1	0.9864465	0	0	0	FALSE	FALSE	FALSE
+chr19_54205998 | height	chr19_54205998	NA	site identifier	height	Anthropometric	1	1	0.9810752	0	0	0	FALSE	FALSE	FALSE
+chr19_54206090 | height	chr19_54206090	NA	site identifier	height	Anthropometric	1	1	0.9662092	0	0	0	FALSE	FALSE	FALSE
+chr19_54237097 | height	chr19_54237097	NA	site identifier	height	Anthropometric	1	1	0.979089	0	0	0	FALSE	FALSE	FALSE
+chr19_57304897 | height	chr19_57304897	NA	site identifier	height	Anthropometric	1	1	0.9928173	0	0	0	FALSE	FALSE	FALSE
+chr19_57305637 | height	chr19_57305637	NA	site identifier	height	Anthropometric	5	5	0.9947628	0	0	0	FALSE	FALSE	FALSE
+chr19_57305645 | height	chr19_57305645	NA	site identifier	height	Anthropometric	2	2	0.9830333	0	0	0	FALSE	FALSE	FALSE
+chr19_57305648 | height	chr19_57305648	NA	site identifier	height	Anthropometric	1	1	0.9885862	0	0	0	FALSE	FALSE	FALSE
+chr19_57305692 | height	chr19_57305692	NA	site identifier	height	Anthropometric	4	4	0.995729	0	0	0	FALSE	FALSE	FALSE
+chr1_1428949 | height	chr1_1428949	NA	site identifier	height	Anthropometric	1	1	0.9091508	0	0	0	FALSE	FALSE	FALSE
+chr1_1429006 | height	chr1_1429006	NA	site identifier	height	Anthropometric	1	1	0.9931135	0	0	0	FALSE	FALSE	FALSE
+chr1_1429013 | height	chr1_1429013	NA	site identifier	height	Anthropometric	1	1	0.998304	0	0	0	FALSE	FALSE	FALSE
+chr1_36325588 | height	chr1_36325588	NA	site identifier	height	Anthropometric	1	1	0.9967304	0	0	0	FALSE	FALSE	FALSE
+chr1_36325662 | height	chr1_36325662	NA	site identifier	height	Anthropometric	1	1	0.9976563	0	0	0	FALSE	FALSE	FALSE
+chr1_36325670 | height	chr1_36325670	NA	site identifier	height	Anthropometric	2	2	0.9999747	0	0	0	FALSE	FALSE	FALSE
+chr1_36325684 | height	chr1_36325684	NA	site identifier	height	Anthropometric	1	1	0.9960924	0	0	0	FALSE	FALSE	FALSE
+chr1_36325686 | height	chr1_36325686	NA	site identifier	height	Anthropometric	1	1	0.9999681	0	0	0	FALSE	FALSE	FALSE
+chr1_36325743 | height	chr1_36325743	NA	site identifier	height	Anthropometric	1	1	0.9542516	0	0	0	FALSE	FALSE	FALSE
+chr1_36325751 | height	chr1_36325751	NA	site identifier	height	Anthropometric	1	1	0.9999765	0	0	0	FALSE	FALSE	FALSE
+chr1_36325805 | height	chr1_36325805	NA	site identifier	height	Anthropometric	1	1	0.9999893	0	0	0	FALSE	FALSE	FALSE
+chr1_36328507 | height	chr1_36328507	NA	site identifier	height	Anthropometric	3	3	0.9999729	0	0	0	FALSE	FALSE	FALSE
+chr1_36328595 | height	chr1_36328595	NA	site identifier	height	Anthropometric	1	1	0.9997485	0	0	0	FALSE	FALSE	FALSE
+chr1_36328638 | height	chr1_36328638	NA	site identifier	height	Anthropometric	3	3	0.9999893	0	0	0	FALSE	FALSE	FALSE
+chr1_36328641 | height	chr1_36328641	NA	site identifier	height	Anthropometric	1	1	0.9986218	0	0	0	FALSE	FALSE	FALSE
+chr1_36328649 | height	chr1_36328649	NA	site identifier	height	Anthropometric	1	1	0.9997704	0	0	0	FALSE	FALSE	FALSE
+chr1_36328665 | height	chr1_36328665	NA	site identifier	height	Anthropometric	3	3	0.9999893	0	0	0	FALSE	FALSE	FALSE
+chr1_36328673 | height	chr1_36328673	NA	site identifier	height	Anthropometric	3	3	0.9999892	0	0	0	FALSE	FALSE	FALSE
+chr1_36328674 | height	chr1_36328674	NA	site identifier	height	Anthropometric	3	3	0.999989	0	0	0	FALSE	FALSE	FALSE
+chr1_36328705 | height	chr1_36328705	NA	site identifier	height	Anthropometric	1	1	0.9787334	0	0	0	FALSE	FALSE	FALSE
+chr1_36328706 | height	chr1_36328706	NA	site identifier	height	Anthropometric	1	1	0.9998706	0	0	0	FALSE	FALSE	FALSE
+chr1_36328717 | height	chr1_36328717	NA	site identifier	height	Anthropometric	1	1	0.999873	0	0	0	FALSE	FALSE	FALSE
+chr1_36328742 | height	chr1_36328742	NA	site identifier	height	Anthropometric	1	1	0.9965145	0	0	0	FALSE	FALSE	FALSE
+chr1_36328754 | height	chr1_36328754	NA	site identifier	height	Anthropometric	1	1	0.9997738	0	0	0	FALSE	FALSE	FALSE
+chr1_36328759 | height	chr1_36328759	NA	site identifier	height	Anthropometric	1	1	0.9538551	0	0	0	FALSE	FALSE	FALSE
+chr1_36328798 | height	chr1_36328798	NA	site identifier	height	Anthropometric	1	1	0.999985	0	0	0	FALSE	FALSE	FALSE
+chr1_36328799 | height	chr1_36328799	NA	site identifier	height	Anthropometric	2	2	0.9999893	0	0	0	FALSE	FALSE	FALSE
+chr2_86499909 | height	chr2_86499909	NA	site identifier	height	Anthropometric	2	2	0.9326396	0	0	0	FALSE	FALSE	FALSE
+chr2_86500682 | height	chr2_86500682	NA	site identifier	height	Anthropometric	1	1	0.9395682	0	0	0	FALSE	FALSE	FALSE
+chr2_86501125 | height	chr2_86501125	NA	site identifier	height	Anthropometric	1	1	0.9029593	0	0	0	FALSE	FALSE	FALSE
+chr2_86501138 | height	chr2_86501138	NA	site identifier	height	Anthropometric	1	1	0.9485987	0	0	0	FALSE	FALSE	FALSE
+chr4_165502344 | height	chr4_165502344	NA	site identifier	height	Anthropometric	1	1	0.9651863	0	0	0	FALSE	FALSE	FALSE
+chr6_17599054 | height	chr6_17599054	NA	site identifier	height	Anthropometric	1	1	0.91905	0	0	0	FALSE	FALSE	FALSE
+chr6_17599058 | height	chr6_17599058	NA	site identifier	height	Anthropometric	1	1	0.9091446	0	0	0	FALSE	FALSE	FALSE
+chr6_43030788 | height	chr6_43030788	NA	site identifier	height	Anthropometric	1	1	0.9914998	0	0	0	FALSE	FALSE	FALSE
+44257 | HDL cholesterol	44257	NA	not a GENCODE v26 symbol	HDL cholesterol	Cardiometabolic	2	1	0.9999795	0	0	0	FALSE	FALSE	FALSE
+ADH4 | HDL cholesterol	ADH4	ENSG00000198099	gene	HDL cholesterol	Cardiometabolic	1	1	0.9199315	0	0	0	FALSE	FALSE	FALSE
+ARFGAP2 | HDL cholesterol	ARFGAP2	ENSG00000149182	gene	HDL cholesterol	Cardiometabolic	1	1	0.9719155	2	1	0	TRUE	FALSE	FALSE
+ARL6IP4 | HDL cholesterol	ARL6IP4	ENSG00000182196	gene	HDL cholesterol	Cardiometabolic	3	3	0.9992316	2	1	0	TRUE	FALSE	FALSE
+CCDC18-AS1 | HDL cholesterol	CCDC18-AS1	ENSG00000223745	gene	HDL cholesterol	Cardiometabolic	1	1	0.9856415	8	8	8	TRUE	TRUE	TRUE
+CLMP | HDL cholesterol	CLMP	ENSG00000166250	gene	HDL cholesterol	Cardiometabolic	1	1	0.9983672	1	0	0	FALSE	FALSE	FALSE
+CTSA | HDL cholesterol	CTSA	ENSG00000064601	gene	HDL cholesterol	Cardiometabolic	2	1	0.9877348	0	0	0	FALSE	FALSE	FALSE
+DDB2 | HDL cholesterol	DDB2	ENSG00000134574	gene	HDL cholesterol	Cardiometabolic	2	2	0.9979733	4	1	0	TRUE	FALSE	FALSE
+FADS1 | HDL cholesterol	FADS1	ENSG00000149485	gene	HDL cholesterol	Cardiometabolic	7	4	0.9845773	4	3	1	TRUE	FALSE	TRUE
+FNBP4 | HDL cholesterol	FNBP4	ENSG00000109920	gene	HDL cholesterol	Cardiometabolic	2	2	0.9726363	2	0	0	FALSE	FALSE	FALSE
+GFOD2 | HDL cholesterol	GFOD2	ENSG00000141098	gene	HDL cholesterol	Cardiometabolic	1	1	0.9070782	2	2	2	TRUE	TRUE	TRUE
+ILF3-AS1 | HDL cholesterol	ILF3-AS1	ENSG00000267100	gene	HDL cholesterol	Cardiometabolic	1	1	0.9905306	1	1	1	TRUE	TRUE	TRUE
+KCTD10 | HDL cholesterol	KCTD10	ENSG00000110906	gene	HDL cholesterol	Cardiometabolic	2	1	0.9672078	0	0	0	FALSE	FALSE	FALSE
+LOC100652768 | HDL cholesterol	LOC100652768	NA	not a GENCODE v26 symbol	HDL cholesterol	Cardiometabolic	1	1	0.9816444	0	0	0	FALSE	FALSE	FALSE
+MLXIP | HDL cholesterol	MLXIP	ENSG00000175727	gene	HDL cholesterol	Cardiometabolic	2	1	0.9892198	1	0	0	FALSE	FALSE	FALSE
+PAFAH1B2 | HDL cholesterol	PAFAH1B2	ENSG00000168092	gene	HDL cholesterol	Cardiometabolic	1	1	0.9867605	0	0	0	FALSE	FALSE	FALSE
+PPIEL | HDL cholesterol	PPIEL	ENSG00000243970	gene	HDL cholesterol	Cardiometabolic	4	2	0.9918799	3	0	0	FALSE	FALSE	FALSE
+PPM1K | HDL cholesterol	PPM1K	ENSG00000163644	gene	HDL cholesterol	Cardiometabolic	1	1	0.9795944	0	0	0	FALSE	FALSE	FALSE
+PPP1R3B | HDL cholesterol	PPP1R3B	ENSG00000173281	gene	HDL cholesterol	Cardiometabolic	1	1	0.986401	0	0	0	FALSE	FALSE	FALSE
+RBM5 | HDL cholesterol	RBM5	ENSG00000003756	gene	HDL cholesterol	Cardiometabolic	7	7	0.9971814	16	3	0	TRUE	FALSE	FALSE
+RNF123 | HDL cholesterol	RNF123	ENSG00000164068	gene	HDL cholesterol	Cardiometabolic	1	1	0.97611	0	0	0	FALSE	FALSE	FALSE
+STK4 | HDL cholesterol	STK4	ENSG00000101109	gene	HDL cholesterol	Cardiometabolic	2	1	0.9891676	2	0	0	FALSE	FALSE	FALSE
+ZDHHC18 | HDL cholesterol	ZDHHC18	ENSG00000204160	gene	HDL cholesterol	Cardiometabolic	2	1	0.9739754	0	0	0	FALSE	FALSE	FALSE
+chr12_123925992 | HDL cholesterol	chr12_123925992	NA	site identifier	HDL cholesterol	Cardiometabolic	1	1	0.9266894	0	0	0	FALSE	FALSE	FALSE
+chr12_123925994 | HDL cholesterol	chr12_123925994	NA	site identifier	HDL cholesterol	Cardiometabolic	1	1	0.9269347	0	0	0	FALSE	FALSE	FALSE
+chr12_123926007 | HDL cholesterol	chr12_123926007	NA	site identifier	HDL cholesterol	Cardiometabolic	1	1	0.9231413	0	0	0	FALSE	FALSE	FALSE
+chr9_15164445 | HDL cholesterol	chr9_15164445	NA	site identifier	HDL cholesterol	Cardiometabolic	2	1	0.9733234	0	0	0	FALSE	FALSE	FALSE
+ABO | LDL cholesterol	ABO	ENSG00000175164	gene	LDL cholesterol	Cardiometabolic	2	1	0.9960891	3	3	3	TRUE	TRUE	TRUE
+APOC1 | LDL cholesterol	APOC1	ENSG00000130208	gene	LDL cholesterol	Cardiometabolic	2	1	0.9999987	10	0	0	FALSE	FALSE	FALSE
+BLOC1S3 | LDL cholesterol	BLOC1S3	ENSG00000189114	gene	LDL cholesterol	Cardiometabolic	1	1	0.9581954	0	0	0	FALSE	FALSE	FALSE
+C12orf43 | LDL cholesterol	C12orf43	ENSG00000157895	gene	LDL cholesterol	Cardiometabolic	1	1	0.9715488	0	0	0	FALSE	FALSE	FALSE
+CD68 | LDL cholesterol	CD68	ENSG00000129226	gene	LDL cholesterol	Cardiometabolic	1	1	0.9999855	0	0	0	FALSE	FALSE	FALSE
+DOCK7 | LDL cholesterol	DOCK7	ENSG00000116641	gene	LDL cholesterol	Cardiometabolic	2	1	0.9116041	0	0	0	FALSE	FALSE	FALSE
+EVI5 | LDL cholesterol	EVI5	ENSG00000067208	gene	LDL cholesterol	Cardiometabolic	1	1	0.9481038	0	0	0	FALSE	FALSE	FALSE
+FADS1 | LDL cholesterol	FADS1	ENSG00000149485	gene	LDL cholesterol	Cardiometabolic	7	4	0.9936399	1	1	1	TRUE	TRUE	TRUE
+FAM69A | LDL cholesterol	FAM69A	ENSG00000154511	gene	LDL cholesterol	Cardiometabolic	1	1	0.9328447	12	12	12	TRUE	TRUE	TRUE
+FOSL2 | LDL cholesterol	FOSL2	ENSG00000075426	gene	LDL cholesterol	Cardiometabolic	1	1	0.9951861	0	0	0	FALSE	FALSE	FALSE
+FUT2 | LDL cholesterol	FUT2	ENSG00000176920	gene	LDL cholesterol	Cardiometabolic	5	5	0.9928301	17	15	7	TRUE	FALSE	TRUE
+KANK2 | LDL cholesterol	KANK2	ENSG00000197256	gene	LDL cholesterol	Cardiometabolic	1	1	0.9745865	0	0	0	FALSE	FALSE	FALSE
+NPHP3 | LDL cholesterol	NPHP3	ENSG00000113971	gene	LDL cholesterol	Cardiometabolic	1	1	0.9245301	0	0	0	FALSE	FALSE	FALSE
+PARP10 | LDL cholesterol	PARP10	ENSG00000178685	gene	LDL cholesterol	Cardiometabolic	4	3	0.9898394	1	1	0	TRUE	FALSE	FALSE
+PLEC | LDL cholesterol	PLEC	ENSG00000178209	gene	LDL cholesterol	Cardiometabolic	2	1	0.9996247	2	2	2	TRUE	TRUE	TRUE
+POLK | LDL cholesterol	POLK	ENSG00000122008	gene	LDL cholesterol	Cardiometabolic	1	1	0.952076	1	0	0	FALSE	FALSE	FALSE
+PPP1R3B | LDL cholesterol	PPP1R3B	ENSG00000173281	gene	LDL cholesterol	Cardiometabolic	1	1	0.9873815	0	0	0	FALSE	FALSE	FALSE
+RBM39 | LDL cholesterol	RBM39	ENSG00000131051	gene	LDL cholesterol	Cardiometabolic	1	1	0.9925362	1	0	0	FALSE	FALSE	FALSE
+RSRP1 | LDL cholesterol	RSRP1	ENSG00000117616	gene	LDL cholesterol	Cardiometabolic	2	1	0.9575349	0	0	0	FALSE	FALSE	FALSE
+TIMM29 | LDL cholesterol	TIMM29	ENSG00000142444	gene	LDL cholesterol	Cardiometabolic	1	1	0.933443	5	0	0	FALSE	FALSE	FALSE
+TM2D1 | LDL cholesterol	TM2D1	ENSG00000162604	gene	LDL cholesterol	Cardiometabolic	1	1	0.9513184	0	0	0	FALSE	FALSE	FALSE
+ZDHHC18 | LDL cholesterol	ZDHHC18	ENSG00000204160	gene	LDL cholesterol	Cardiometabolic	2	1	0.9626567	0	0	0	FALSE	FALSE	FALSE
+chr19_48707073 | LDL cholesterol	chr19_48707073	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9767286	0	0	0	FALSE	FALSE	FALSE
+chr19_48707089 | LDL cholesterol	chr19_48707089	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9847106	0	0	0	FALSE	FALSE	FALSE
+chr19_48707237 | LDL cholesterol	chr19_48707237	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9908064	0	0	0	FALSE	FALSE	FALSE
+chr19_48707240 | LDL cholesterol	chr19_48707240	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9491986	0	0	0	FALSE	FALSE	FALSE
+chr19_48707276 | LDL cholesterol	chr19_48707276	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9908139	0	0	0	FALSE	FALSE	FALSE
+chr19_48707301 | LDL cholesterol	chr19_48707301	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9391069	0	0	0	FALSE	FALSE	FALSE
+chr19_48707322 | LDL cholesterol	chr19_48707322	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9914846	0	0	0	FALSE	FALSE	FALSE
+chr19_48707370 | LDL cholesterol	chr19_48707370	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9724315	0	0	0	FALSE	FALSE	FALSE
+chr19_48707549 | LDL cholesterol	chr19_48707549	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9723353	0	0	0	FALSE	FALSE	FALSE
+chr19_48707553 | LDL cholesterol	chr19_48707553	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9911984	0	0	0	FALSE	FALSE	FALSE
+chr19_48707578 | LDL cholesterol	chr19_48707578	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9936308	0	0	0	FALSE	FALSE	FALSE
+chr19_48707603 | LDL cholesterol	chr19_48707603	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9932672	0	0	0	FALSE	FALSE	FALSE
+chr19_48707609 | LDL cholesterol	chr19_48707609	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9938846	0	0	0	FALSE	FALSE	FALSE
+chr19_48707629 | LDL cholesterol	chr19_48707629	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9932531	0	0	0	FALSE	FALSE	FALSE
+chr19_48707641 | LDL cholesterol	chr19_48707641	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.950428	0	0	0	FALSE	FALSE	FALSE
+chr19_48707649 | LDL cholesterol	chr19_48707649	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9895271	0	0	0	FALSE	FALSE	FALSE
+chr19_48707658 | LDL cholesterol	chr19_48707658	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9857712	0	0	0	FALSE	FALSE	FALSE
+chr3_12549816 | LDL cholesterol	chr3_12549816	NA	site identifier	LDL cholesterol	Cardiometabolic	1	1	0.9824449	0	0	0	FALSE	FALSE	FALSE
+chr9_133251556 | LDL cholesterol	chr9_133251556	NA	site identifier	LDL cholesterol	Cardiometabolic	6	3	0.9964813	0	0	0	FALSE	FALSE	FALSE
+chr9_133251573 | LDL cholesterol	chr9_133251573	NA	site identifier	LDL cholesterol	Cardiometabolic	2	1	0.9879059	0	0	0	FALSE	FALSE	FALSE
+chr9_133251610 | LDL cholesterol	chr9_133251610	NA	site identifier	LDL cholesterol	Cardiometabolic	4	2	0.9971173	0	0	0	FALSE	FALSE	FALSE
+GGCX | coronary artery disease	GGCX	ENSG00000115486	gene	coronary artery disease	Cardiometabolic	11	11	0.9882585	52	42	18	TRUE	FALSE	TRUE
+JCAD | coronary artery disease	JCAD	NA	not a GENCODE v26 symbol	coronary artery disease	Cardiometabolic	1	1	0.9447447	0	0	0	FALSE	FALSE	FALSE
+RASSF1 | coronary artery disease	RASSF1	ENSG00000068028	gene	coronary artery disease	Cardiometabolic	1	1	0.9887542	1	0	0	FALSE	FALSE	FALSE
+SH3PXD2A | coronary artery disease	SH3PXD2A	ENSG00000107957	gene	coronary artery disease	Cardiometabolic	1	1	0.9112792	0	0	0	FALSE	FALSE	FALSE
+SLC25A29 | coronary artery disease	SLC25A29	ENSG00000197119	gene	coronary artery disease	Cardiometabolic	1	1	0.9384325	1	0	0	FALSE	FALSE	FALSE
+SWAP70 | coronary artery disease	SWAP70	ENSG00000133789	gene	coronary artery disease	Cardiometabolic	7	7	0.9672184	5	0	0	FALSE	FALSE	FALSE
+TCTA | coronary artery disease	TCTA	ENSG00000145022	gene	coronary artery disease	Cardiometabolic	2	1	0.9956233	2	0	0	FALSE	FALSE	FALSE
+TIMM29 | coronary artery disease	TIMM29	ENSG00000142444	gene	coronary artery disease	Cardiometabolic	1	1	0.9229282	5	0	0	FALSE	FALSE	FALSE
+chr2_203222152 | coronary artery disease	chr2_203222152	NA	site identifier	coronary artery disease	Cardiometabolic	1	1	0.9542593	0	0	0	FALSE	FALSE	FALSE
+chr9_133251556 | coronary artery disease	chr9_133251556	NA	site identifier	coronary artery disease	Cardiometabolic	3	3	0.9779087	0	0	0	FALSE	FALSE	FALSE
+chr9_133251573 | coronary artery disease	chr9_133251573	NA	site identifier	coronary artery disease	Cardiometabolic	1	1	0.9750504	0	0	0	FALSE	FALSE	FALSE
+chr9_133251610 | coronary artery disease	chr9_133251610	NA	site identifier	coronary artery disease	Cardiometabolic	1	1	0.9894719	0	0	0	FALSE	FALSE	FALSE
+ABO | total cholesterol	ABO	ENSG00000175164	gene	total cholesterol	Cardiometabolic	2	1	0.996062	3	3	3	TRUE	TRUE	TRUE
+ALOX5 | total cholesterol	ALOX5	ENSG00000012779	gene	total cholesterol	Cardiometabolic	1	1	0.9484128	0	0	0	FALSE	FALSE	FALSE
+APOC1 | total cholesterol	APOC1	ENSG00000130208	gene	total cholesterol	Cardiometabolic	1	1	0.9872394	2	0	0	FALSE	FALSE	FALSE
+BLOC1S3 | total cholesterol	BLOC1S3	ENSG00000189114	gene	total cholesterol	Cardiometabolic	1	1	0.9974318	0	0	0	FALSE	FALSE	FALSE
+C12orf43 | total cholesterol	C12orf43	ENSG00000157895	gene	total cholesterol	Cardiometabolic	1	1	0.9195075	1	0	0	FALSE	FALSE	FALSE
+CD68 | total cholesterol	CD68	ENSG00000129226	gene	total cholesterol	Cardiometabolic	1	1	0.9998702	0	0	0	FALSE	FALSE	FALSE
+DDX56 | total cholesterol	DDX56	ENSG00000136271	gene	total cholesterol	Cardiometabolic	1	1	0.9127847	0	0	0	FALSE	FALSE	FALSE
+DOCK7 | total cholesterol	DOCK7	ENSG00000116641	gene	total cholesterol	Cardiometabolic	2	1	0.9096333	0	0	0	FALSE	FALSE	FALSE
+EVI5 | total cholesterol	EVI5	ENSG00000067208	gene	total cholesterol	Cardiometabolic	3	2	0.9911802	1	0	0	FALSE	FALSE	FALSE
+FADS1 | total cholesterol	FADS1	ENSG00000149485	gene	total cholesterol	Cardiometabolic	6	3	0.9883672	1	1	1	TRUE	TRUE	TRUE
+FAM69A | total cholesterol	FAM69A	ENSG00000154511	gene	total cholesterol	Cardiometabolic	2	1	0.9909176	12	12	12	TRUE	TRUE	TRUE
+FOSL2 | total cholesterol	FOSL2	ENSG00000075426	gene	total cholesterol	Cardiometabolic	1	1	0.9937981	0	0	0	FALSE	FALSE	FALSE
+FUT2 | total cholesterol	FUT2	ENSG00000176920	gene	total cholesterol	Cardiometabolic	4	4	0.9928642	17	15	7	TRUE	FALSE	TRUE
+KCTD10 | total cholesterol	KCTD10	ENSG00000110906	gene	total cholesterol	Cardiometabolic	1	1	0.9497174	0	0	0	FALSE	FALSE	FALSE
+MYADM | total cholesterol	MYADM	ENSG00000179820	gene	total cholesterol	Cardiometabolic	1	1	0.9242171	4	0	0	FALSE	FALSE	FALSE
+PARP10 | total cholesterol	PARP10	ENSG00000178685	gene	total cholesterol	Cardiometabolic	1	1	0.9155363	0	0	0	FALSE	FALSE	FALSE
+PLEC | total cholesterol	PLEC	ENSG00000178209	gene	total cholesterol	Cardiometabolic	1	1	0.9299853	2	2	2	TRUE	TRUE	TRUE
+PPP1R3B | total cholesterol	PPP1R3B	ENSG00000173281	gene	total cholesterol	Cardiometabolic	1	1	0.9850167	0	0	0	FALSE	FALSE	FALSE
+RBM39 | total cholesterol	RBM39	ENSG00000131051	gene	total cholesterol	Cardiometabolic	1	1	0.9976304	1	0	0	FALSE	FALSE	FALSE
+RSRP1 | total cholesterol	RSRP1	ENSG00000117616	gene	total cholesterol	Cardiometabolic	1	1	0.9432533	0	0	0	FALSE	FALSE	FALSE
+STK4 | total cholesterol	STK4	ENSG00000101109	gene	total cholesterol	Cardiometabolic	1	1	0.9362658	2	0	0	FALSE	FALSE	FALSE
+TIMM29 | total cholesterol	TIMM29	ENSG00000142444	gene	total cholesterol	Cardiometabolic	2	1	0.9724789	5	0	0	FALSE	FALSE	FALSE
+TM2D1 | total cholesterol	TM2D1	ENSG00000162604	gene	total cholesterol	Cardiometabolic	1	1	0.9517102	0	0	0	FALSE	FALSE	FALSE
+TMED4 | total cholesterol	TMED4	ENSG00000158604	gene	total cholesterol	Cardiometabolic	4	4	0.9173777	7	4	0	TRUE	FALSE	FALSE
+chr19_48707073 | total cholesterol	chr19_48707073	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.976808	0	0	0	FALSE	FALSE	FALSE
+chr19_48707089 | total cholesterol	chr19_48707089	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9847902	0	0	0	FALSE	FALSE	FALSE
+chr19_48707237 | total cholesterol	chr19_48707237	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9908546	0	0	0	FALSE	FALSE	FALSE
+chr19_48707240 | total cholesterol	chr19_48707240	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9486156	0	0	0	FALSE	FALSE	FALSE
+chr19_48707276 | total cholesterol	chr19_48707276	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9908665	0	0	0	FALSE	FALSE	FALSE
+chr19_48707301 | total cholesterol	chr19_48707301	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.938986	0	0	0	FALSE	FALSE	FALSE
+chr19_48707322 | total cholesterol	chr19_48707322	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.991525	0	0	0	FALSE	FALSE	FALSE
+chr19_48707370 | total cholesterol	chr19_48707370	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9725112	0	0	0	FALSE	FALSE	FALSE
+chr19_48707549 | total cholesterol	chr19_48707549	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.972479	0	0	0	FALSE	FALSE	FALSE
+chr19_48707553 | total cholesterol	chr19_48707553	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9912482	0	0	0	FALSE	FALSE	FALSE
+chr19_48707578 | total cholesterol	chr19_48707578	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9936697	0	0	0	FALSE	FALSE	FALSE
+chr19_48707603 | total cholesterol	chr19_48707603	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9933075	0	0	0	FALSE	FALSE	FALSE
+chr19_48707609 | total cholesterol	chr19_48707609	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.993922	0	0	0	FALSE	FALSE	FALSE
+chr19_48707629 | total cholesterol	chr19_48707629	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9932902	0	0	0	FALSE	FALSE	FALSE
+chr19_48707641 | total cholesterol	chr19_48707641	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9499613	0	0	0	FALSE	FALSE	FALSE
+chr19_48707649 | total cholesterol	chr19_48707649	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9895721	0	0	0	FALSE	FALSE	FALSE
+chr19_48707658 | total cholesterol	chr19_48707658	NA	site identifier	total cholesterol	Cardiometabolic	1	1	0.9858266	0	0	0	FALSE	FALSE	FALSE
+chr9_133251556 | total cholesterol	chr9_133251556	NA	site identifier	total cholesterol	Cardiometabolic	6	3	0.9964812	0	0	0	FALSE	FALSE	FALSE
+chr9_133251573 | total cholesterol	chr9_133251573	NA	site identifier	total cholesterol	Cardiometabolic	2	1	0.9878415	0	0	0	FALSE	FALSE	FALSE
+chr9_133251610 | total cholesterol	chr9_133251610	NA	site identifier	total cholesterol	Cardiometabolic	4	2	0.9971185	0	0	0	FALSE	FALSE	FALSE
+BFAR | triglycerides	BFAR	ENSG00000103429	gene	triglycerides	Cardiometabolic	1	1	0.9944667	6	0	0	FALSE	FALSE	FALSE
+CTSA | triglycerides	CTSA	ENSG00000064601	gene	triglycerides	Cardiometabolic	14	9	0.9999887	31	1	0	TRUE	FALSE	FALSE
+DOCK7 | triglycerides	DOCK7	ENSG00000116641	gene	triglycerides	Cardiometabolic	1	1	0.9457949	0	0	0	FALSE	FALSE	FALSE
+FADS1 | triglycerides	FADS1	ENSG00000149485	gene	triglycerides	Cardiometabolic	5	3	0.9874076	3	3	1	TRUE	FALSE	TRUE
+LOC100506990 | triglycerides	LOC100506990	NA	not a GENCODE v26 symbol	triglycerides	Cardiometabolic	2	2	0.9721552	0	0	0	FALSE	FALSE	FALSE
+MYO1F | triglycerides	MYO1F	ENSG00000142347	gene	triglycerides	Cardiometabolic	3	3	0.9980092	14	8	5	TRUE	FALSE	TRUE
+PATJ | triglycerides	PATJ	ENSG00000132849	gene	triglycerides	Cardiometabolic	1	1	0.9152543	3	3	0	TRUE	FALSE	FALSE
+PPIEL | triglycerides	PPIEL	ENSG00000243970	gene	triglycerides	Cardiometabolic	2	2	0.9925939	3	0	0	FALSE	FALSE	FALSE
+REEP3 | triglycerides	REEP3	ENSG00000165476	gene	triglycerides	Cardiometabolic	4	4	0.9607365	4	0	0	FALSE	FALSE	FALSE
+VKORC1 | triglycerides	VKORC1	ENSG00000167397	gene	triglycerides	Cardiometabolic	1	1	0.9698592	1	0	0	FALSE	FALSE	FALSE
+ZDHHC18 | triglycerides	ZDHHC18	ENSG00000204160	gene	triglycerides	Cardiometabolic	1	1	0.9358463	0	0	0	FALSE	FALSE	FALSE
+chr12_123925994 | triglycerides	chr12_123925994	NA	site identifier	triglycerides	Cardiometabolic	1	1	0.9403704	0	0	0	FALSE	FALSE	FALSE
+chr12_123926007 | triglycerides	chr12_123926007	NA	site identifier	triglycerides	Cardiometabolic	1	1	0.9703196	0	0	0	FALSE	FALSE	FALSE
+chr16_31114454 | triglycerides	chr16_31114454	NA	site identifier	triglycerides	Cardiometabolic	2	2	0.9559706	0	0	0	FALSE	FALSE	FALSE
+chr16_31115566 | triglycerides	chr16_31115566	NA	site identifier	triglycerides	Cardiometabolic	2	2	0.9802409	0	0	0	FALSE	FALSE	FALSE
+ERAP2 | Crohn's disease	ERAP2	ENSG00000164308	gene	Crohn's disease	Immune-mediated	7	7	0.943275	11	11	7	TRUE	FALSE	TRUE
+FDPS | Crohn's disease	FDPS	ENSG00000160752	gene	Crohn's disease	Immune-mediated	3	3	0.9197369	4	0	0	FALSE	FALSE	FALSE
+FUT2 | Crohn's disease	FUT2	ENSG00000176920	gene	Crohn's disease	Immune-mediated	4	4	0.9679257	8	6	2	TRUE	FALSE	TRUE
+IRF1 | Crohn's disease	IRF1	ENSG00000125347	gene	Crohn's disease	Immune-mediated	1	1	0.9937695	4	0	0	FALSE	FALSE	FALSE
+LIME1 | Crohn's disease	LIME1	ENSG00000203896	gene	Crohn's disease	Immune-mediated	1	1	0.9571379	1	0	0	FALSE	FALSE	FALSE
+LYRM7 | Crohn's disease	LYRM7	ENSG00000186687	gene	Crohn's disease	Immune-mediated	1	1	0.9418556	12	1	1	TRUE	TRUE	TRUE
+REEP3 | Crohn's disease	REEP3	ENSG00000165476	gene	Crohn's disease	Immune-mediated	1	1	0.9920163	1	0	0	FALSE	FALSE	FALSE
+SDCCAG3 | Crohn's disease	SDCCAG3	ENSG00000165689	gene	Crohn's disease	Immune-mediated	1	1	0.9363294	0	0	0	FALSE	FALSE	FALSE
+SYT11 | Crohn's disease	SYT11	ENSG00000132718	gene	Crohn's disease	Immune-mediated	1	1	0.9233403	0	0	0	FALSE	FALSE	FALSE
+TCAP | Crohn's disease	TCAP	ENSG00000173991	gene	Crohn's disease	Immune-mediated	1	1	0.9449502	0	0	0	FALSE	FALSE	FALSE
+chr19_48707073 | Crohn's disease	chr19_48707073	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.94303	0	0	0	FALSE	FALSE	FALSE
+chr19_48707237 | Crohn's disease	chr19_48707237	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9486996	0	0	0	FALSE	FALSE	FALSE
+chr19_48707240 | Crohn's disease	chr19_48707240	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9406872	0	0	0	FALSE	FALSE	FALSE
+chr19_48707276 | Crohn's disease	chr19_48707276	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9555171	0	0	0	FALSE	FALSE	FALSE
+chr19_48707301 | Crohn's disease	chr19_48707301	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9570994	0	0	0	FALSE	FALSE	FALSE
+chr19_48707322 | Crohn's disease	chr19_48707322	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9525638	0	0	0	FALSE	FALSE	FALSE
+chr19_48707370 | Crohn's disease	chr19_48707370	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9490201	0	0	0	FALSE	FALSE	FALSE
+chr19_48707553 | Crohn's disease	chr19_48707553	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9491916	0	0	0	FALSE	FALSE	FALSE
+chr19_48707578 | Crohn's disease	chr19_48707578	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.957071	0	0	0	FALSE	FALSE	FALSE
+chr19_48707603 | Crohn's disease	chr19_48707603	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9577501	0	0	0	FALSE	FALSE	FALSE
+chr19_48707609 | Crohn's disease	chr19_48707609	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9588766	0	0	0	FALSE	FALSE	FALSE
+chr19_48707629 | Crohn's disease	chr19_48707629	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9495614	0	0	0	FALSE	FALSE	FALSE
+chr19_48707641 | Crohn's disease	chr19_48707641	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9458272	0	0	0	FALSE	FALSE	FALSE
+chr19_48707649 | Crohn's disease	chr19_48707649	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9590372	0	0	0	FALSE	FALSE	FALSE
+chr19_48707658 | Crohn's disease	chr19_48707658	NA	site identifier	Crohn's disease	Immune-mediated	1	1	0.9480185	0	0	0	FALSE	FALSE	FALSE
+GSDMB | asthma	GSDMB	ENSG00000073605	gene	asthma	Immune-mediated	5	3	0.9952353	5	4	4	TRUE	TRUE	TRUE
+IL1R1 | asthma	IL1R1	ENSG00000115594	gene	asthma	Immune-mediated	3	2	0.9746654	0	0	0	FALSE	FALSE	FALSE
+NABP2 | asthma	NABP2	ENSG00000139579	gene	asthma	Immune-mediated	3	1	0.9999264	1	0	0	FALSE	FALSE	FALSE
+PNMT | asthma	PNMT	ENSG00000141744	gene	asthma	Immune-mediated	2	1	0.9763424	1	1	1	TRUE	TRUE	TRUE
+RSL1D1 | asthma	RSL1D1	ENSG00000171490	gene	asthma	Immune-mediated	3	1	0.9559001	1	0	0	FALSE	FALSE	FALSE
+STAT6 | asthma	STAT6	ENSG00000166888	gene	asthma	Immune-mediated	3	1	0.9510441	0	0	0	FALSE	FALSE	FALSE
+TCAP | asthma	TCAP	ENSG00000173991	gene	asthma	Immune-mediated	1	1	0.9417109	0	0	0	FALSE	FALSE	FALSE
+AP5B1 | atopic dermatitis	AP5B1	ENSG00000254470	gene	atopic dermatitis	Immune-mediated	2	2	0.9943251	2	0	0	FALSE	FALSE	FALSE
+DDX6 | atopic dermatitis	DDX6	ENSG00000110367	gene	atopic dermatitis	Immune-mediated	1	1	0.9260301	0	0	0	FALSE	FALSE	FALSE
+LIME1 | atopic dermatitis	LIME1	ENSG00000203896	gene	atopic dermatitis	Immune-mediated	1	1	0.9195293	1	0	0	FALSE	FALSE	FALSE
+MRPS21 | atopic dermatitis	MRPS21	ENSG00000266472	gene	atopic dermatitis	Immune-mediated	15	15	0.9477859	73	26	5	TRUE	FALSE	TRUE
+NBR2 | atopic dermatitis	NBR2	ENSG00000198496	gene	atopic dermatitis	Immune-mediated	1	1	0.992519	16	15	11	TRUE	FALSE	TRUE
+P3H4 | atopic dermatitis	P3H4	ENSG00000141696	gene	atopic dermatitis	Immune-mediated	1	1	0.9919906	0	0	0	FALSE	FALSE	FALSE
+LPP | autoimmune thyroid disease	LPP	ENSG00000145012	gene	autoimmune thyroid disease	Immune-mediated	1	1	0.9682274	16	0	0	FALSE	FALSE	FALSE
+CYP11A1 | celiac disease	CYP11A1	ENSG00000140459	gene	celiac disease	Immune-mediated	1	1	0.9966325	15	0	0	FALSE	FALSE	FALSE
+DDX6 | celiac disease	DDX6	ENSG00000110367	gene	celiac disease	Immune-mediated	5	5	0.9321527	5	1	0	TRUE	FALSE	FALSE
+EMP2 | celiac disease	EMP2	ENSG00000213853	gene	celiac disease	Immune-mediated	1	1	0.9997858	4	0	0	FALSE	FALSE	FALSE
+GLS | celiac disease	GLS	ENSG00000115419	gene	celiac disease	Immune-mediated	1	1	0.9828765	2	0	0	FALSE	FALSE	FALSE
+LPP | celiac disease	LPP	ENSG00000145012	gene	celiac disease	Immune-mediated	1	1	0.9313534	16	0	0	FALSE	FALSE	FALSE
+NUDT3 | celiac disease	NUDT3	ENSG00000272325	gene	celiac disease	Immune-mediated	1	1	0.9710642	0	0	0	FALSE	FALSE	FALSE
+PPP2R1B | celiac disease	PPP2R1B	ENSG00000137713	gene	celiac disease	Immune-mediated	1	1	0.998905	1	0	0	FALSE	FALSE	FALSE
+RPL10A | celiac disease	RPL10A	ENSG00000198755	gene	celiac disease	Immune-mediated	3	3	0.9322236	3	3	0	TRUE	FALSE	FALSE
+SIK2 | celiac disease	SIK2	ENSG00000170145	gene	celiac disease	Immune-mediated	1	1	0.9986253	3	0	0	FALSE	FALSE	FALSE
+TNFRSF14 | celiac disease	TNFRSF14	ENSG00000157873	gene	celiac disease	Immune-mediated	1	1	0.9838908	1	1	1	TRUE	TRUE	TRUE
+DLD | inflammatory bowel disease	DLD	ENSG00000091140	gene	inflammatory bowel disease	Immune-mediated	1	1	0.9242782	0	0	0	FALSE	FALSE	FALSE
+ERAP2 | inflammatory bowel disease	ERAP2	ENSG00000164308	gene	inflammatory bowel disease	Immune-mediated	2	2	0.9501253	2	2	2	TRUE	TRUE	TRUE
+FGFR1OP | inflammatory bowel disease	FGFR1OP	ENSG00000213066	gene	inflammatory bowel disease	Immune-mediated	1	1	0.956284	2	0	0	FALSE	FALSE	FALSE
+LYRM7 | inflammatory bowel disease	LYRM7	ENSG00000186687	gene	inflammatory bowel disease	Immune-mediated	1	1	0.9542944	12	1	1	TRUE	TRUE	TRUE
+MAP3K8 | inflammatory bowel disease	MAP3K8	ENSG00000107968	gene	inflammatory bowel disease	Immune-mediated	3	3	0.963064	6	0	0	FALSE	FALSE	FALSE
+REEP3 | inflammatory bowel disease	REEP3	ENSG00000165476	gene	inflammatory bowel disease	Immune-mediated	1	1	0.9974798	1	0	0	FALSE	FALSE	FALSE
+SAR1B | inflammatory bowel disease	SAR1B	ENSG00000152700	gene	inflammatory bowel disease	Immune-mediated	1	1	0.997595	0	0	0	FALSE	FALSE	FALSE
+SDCCAG3 | inflammatory bowel disease	SDCCAG3	ENSG00000165689	gene	inflammatory bowel disease	Immune-mediated	1	1	0.9337125	0	0	0	FALSE	FALSE	FALSE
+TCAP | inflammatory bowel disease	TCAP	ENSG00000173991	gene	inflammatory bowel disease	Immune-mediated	1	1	0.9506062	0	0	0	FALSE	FALSE	FALSE
+TNFRSF14 | inflammatory bowel disease	TNFRSF14	ENSG00000157873	gene	inflammatory bowel disease	Immune-mediated	3	3	0.9446839	2	1	1	TRUE	TRUE	TRUE
+TNFRSF14-AS1 | inflammatory bowel disease	TNFRSF14-AS1	NA	not a GENCODE v26 symbol	inflammatory bowel disease	Immune-mediated	2	2	0.9907466	0	0	0	FALSE	FALSE	FALSE
+TYK2 | lupus	TYK2	ENSG00000105397	gene	lupus	Immune-mediated	4	4	0.9962922	20	12	0	TRUE	FALSE	FALSE
+AHI1 | multiple sclerosis	AHI1	ENSG00000135541	gene	multiple sclerosis	Immune-mediated	1	1	0.934571	1	1	1	TRUE	TRUE	TRUE
+DDX6 | multiple sclerosis	DDX6	ENSG00000110367	gene	multiple sclerosis	Immune-mediated	2	2	0.9054925	1	0	0	FALSE	FALSE	FALSE
+EVI5 | multiple sclerosis	EVI5	ENSG00000067208	gene	multiple sclerosis	Immune-mediated	1	1	0.9099229	1	1	0	TRUE	FALSE	FALSE
+KLC1 | multiple sclerosis	KLC1	ENSG00000126214	gene	multiple sclerosis	Immune-mediated	1	1	0.9359242	1	0	0	FALSE	FALSE	FALSE
+LOC101928295 | multiple sclerosis	LOC101928295	NA	not a GENCODE v26 symbol	multiple sclerosis	Immune-mediated	1	1	0.9952204	0	0	0	FALSE	FALSE	FALSE
+NUP62 | multiple sclerosis	NUP62	ENSG00000213024	gene	multiple sclerosis	Immune-mediated	1	1	0.9413448	1	0	0	FALSE	FALSE	FALSE
+PNPLA2 | multiple sclerosis	PNPLA2	ENSG00000177666	gene	multiple sclerosis	Immune-mediated	1	1	0.9262838	0	0	0	FALSE	FALSE	FALSE
+TNFRSF14 | multiple sclerosis	TNFRSF14	ENSG00000157873	gene	multiple sclerosis	Immune-mediated	1	1	0.9288809	1	1	1	TRUE	TRUE	TRUE
+TNFRSF14-AS1 | multiple sclerosis	TNFRSF14-AS1	NA	not a GENCODE v26 symbol	multiple sclerosis	Immune-mediated	2	2	0.9729668	0	0	0	FALSE	FALSE	FALSE
+TYMP | multiple sclerosis	TYMP	ENSG00000025708	gene	multiple sclerosis	Immune-mediated	3	3	0.9988775	5	3	3	TRUE	TRUE	TRUE
+DDX6 | primary biliary cirrhosis	DDX6	ENSG00000110367	gene	primary biliary cirrhosis	Immune-mediated	14	14	0.9825394	13	2	0	TRUE	FALSE	FALSE
+EMP2 | primary biliary cirrhosis	EMP2	ENSG00000213853	gene	primary biliary cirrhosis	Immune-mediated	1	1	0.9744885	20	18	11	TRUE	FALSE	TRUE
+GALNT15 | primary biliary cirrhosis	GALNT15	ENSG00000131386	gene	primary biliary cirrhosis	Immune-mediated	1	1	0.9065531	4	0	0	FALSE	FALSE	FALSE
+GSDMB | primary biliary cirrhosis	GSDMB	ENSG00000073605	gene	primary biliary cirrhosis	Immune-mediated	3	3	0.9938446	8	7	7	TRUE	TRUE	TRUE
+MPZL2 | primary biliary cirrhosis	MPZL2	ENSG00000149573	gene	primary biliary cirrhosis	Immune-mediated	1	1	0.9826955	0	0	0	FALSE	FALSE	FALSE
+PRDX5 | primary biliary cirrhosis	PRDX5	ENSG00000126432	gene	primary biliary cirrhosis	Immune-mediated	1	1	0.9717771	1	0	0	FALSE	FALSE	FALSE
+STAC2 | primary biliary cirrhosis	STAC2	ENSG00000141750	gene	primary biliary cirrhosis	Immune-mediated	1	1	0.9673936	0	0	0	FALSE	FALSE	FALSE
+TCAP | primary biliary cirrhosis	TCAP	ENSG00000173991	gene	primary biliary cirrhosis	Immune-mediated	1	1	0.9276833	0	0	0	FALSE	FALSE	FALSE
+TYK2 | primary biliary cirrhosis	TYK2	ENSG00000105397	gene	primary biliary cirrhosis	Immune-mediated	4	4	0.9999985	20	12	0	TRUE	FALSE	FALSE
+chr11_64325272 | primary biliary cirrhosis	chr11_64325272	NA	site identifier	primary biliary cirrhosis	Immune-mediated	1	1	0.9205443	0	0	0	FALSE	FALSE	FALSE
+chr11_64325296 | primary biliary cirrhosis	chr11_64325296	NA	site identifier	primary biliary cirrhosis	Immune-mediated	1	1	0.9211476	0	0	0	FALSE	FALSE	FALSE
+chr11_64325316 | primary biliary cirrhosis	chr11_64325316	NA	site identifier	primary biliary cirrhosis	Immune-mediated	1	1	0.9702589	0	0	0	FALSE	FALSE	FALSE
+ABI2 | primary sclerosing cholangitis	ABI2	ENSG00000138443	gene	primary sclerosing cholangitis	Immune-mediated	1	1	0.9549554	1	0	0	FALSE	FALSE	FALSE
+TNFRSF14-AS1 | primary sclerosing cholangitis	TNFRSF14-AS1	NA	not a GENCODE v26 symbol	primary sclerosing cholangitis	Immune-mediated	1	1	0.9427024	0	0	0	FALSE	FALSE	FALSE
+BCL7C | psoriasis	BCL7C	ENSG00000099385	gene	psoriasis	Immune-mediated	1	1	0.9626287	0	0	0	FALSE	FALSE	FALSE
+CARD14 | psoriasis	CARD14	ENSG00000141527	gene	psoriasis	Immune-mediated	1	1	0.9995078	1	1	1	TRUE	TRUE	TRUE
+CFAP126 | psoriasis	CFAP126	ENSG00000188931	gene	psoriasis	Immune-mediated	1	1	0.9288582	0	0	0	FALSE	FALSE	FALSE
+CISD3 | psoriasis	CISD3	ENSG00000277972	gene	psoriasis	Immune-mediated	1	1	0.934446	11	0	0	FALSE	FALSE	FALSE
+GSN | psoriasis	GSN	ENSG00000148180	gene	psoriasis	Immune-mediated	1	1	0.982517	0	0	0	FALSE	FALSE	FALSE
+HSD3B7 | psoriasis	HSD3B7	ENSG00000099377	gene	psoriasis	Immune-mediated	1	1	0.9755962	0	0	0	FALSE	FALSE	FALSE
+KIAA1161 | psoriasis	KIAA1161	ENSG00000164976	gene	psoriasis	Immune-mediated	1	1	0.9889512	0	0	0	FALSE	FALSE	FALSE
+QRSL1 | psoriasis	QRSL1	ENSG00000130348	gene	psoriasis	Immune-mediated	1	1	0.9485741	0	0	0	FALSE	FALSE	FALSE
+STAC2 | psoriasis	STAC2	ENSG00000141750	gene	psoriasis	Immune-mediated	1	1	0.9597025	0	0	0	FALSE	FALSE	FALSE
+STK4 | psoriasis	STK4	ENSG00000101109	gene	psoriasis	Immune-mediated	1	1	0.9173625	1	0	0	FALSE	FALSE	FALSE
+TYK2 | psoriasis	TYK2	ENSG00000105397	gene	psoriasis	Immune-mediated	4	4	0.992348	30	13	0	TRUE	FALSE	FALSE
+ZFP90 | psoriasis	ZFP90	ENSG00000184939	gene	psoriasis	Immune-mediated	2	2	0.960969	0	0	0	FALSE	FALSE	FALSE
+chr16_31041968 | psoriasis	chr16_31041968	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9707063	0	0	0	FALSE	FALSE	FALSE
+chr1_161368957 | psoriasis	chr1_161368957	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9477758	0	0	0	FALSE	FALSE	FALSE
+chr1_161368975 | psoriasis	chr1_161368975	NA	site identifier	psoriasis	Immune-mediated	1	1	0.932321	0	0	0	FALSE	FALSE	FALSE
+chr1_161368999 | psoriasis	chr1_161368999	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9445283	0	0	0	FALSE	FALSE	FALSE
+chr1_161369014 | psoriasis	chr1_161369014	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9565175	0	0	0	FALSE	FALSE	FALSE
+chr1_161369019 | psoriasis	chr1_161369019	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9498042	0	0	0	FALSE	FALSE	FALSE
+chr1_161369022 | psoriasis	chr1_161369022	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9568605	0	0	0	FALSE	FALSE	FALSE
+chr1_161369033 | psoriasis	chr1_161369033	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9665593	0	0	0	FALSE	FALSE	FALSE
+chr1_161369042 | psoriasis	chr1_161369042	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9587432	0	0	0	FALSE	FALSE	FALSE
+chr1_161369043 | psoriasis	chr1_161369043	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9443004	0	0	0	FALSE	FALSE	FALSE
+chr1_161369052 | psoriasis	chr1_161369052	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9536398	0	0	0	FALSE	FALSE	FALSE
+chr1_161369078 | psoriasis	chr1_161369078	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9381744	0	0	0	FALSE	FALSE	FALSE
+chr1_161369101 | psoriasis	chr1_161369101	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9451839	0	0	0	FALSE	FALSE	FALSE
+chr1_161369109 | psoriasis	chr1_161369109	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9569318	0	0	0	FALSE	FALSE	FALSE
+chr1_161369115 | psoriasis	chr1_161369115	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9410626	0	0	0	FALSE	FALSE	FALSE
+chr1_161369119 | psoriasis	chr1_161369119	NA	site identifier	psoriasis	Immune-mediated	1	1	0.931824	0	0	0	FALSE	FALSE	FALSE
+chr1_161369126 | psoriasis	chr1_161369126	NA	site identifier	psoriasis	Immune-mediated	1	1	0.938413	0	0	0	FALSE	FALSE	FALSE
+chr1_161369136 | psoriasis	chr1_161369136	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9271286	0	0	0	FALSE	FALSE	FALSE
+chr1_161369158 | psoriasis	chr1_161369158	NA	site identifier	psoriasis	Immune-mediated	1	1	0.9171016	0	0	0	FALSE	FALSE	FALSE
+DDX6 | rheumatoid arthritis	DDX6	ENSG00000110367	gene	rheumatoid arthritis	Immune-mediated	5	5	0.928525	5	0	0	FALSE	FALSE	FALSE
+GSN | rheumatoid arthritis	GSN	ENSG00000148180	gene	rheumatoid arthritis	Immune-mediated	1	1	0.9257522	2	0	0	FALSE	FALSE	FALSE
+INPP5B | rheumatoid arthritis	INPP5B	ENSG00000204084	gene	rheumatoid arthritis	Immune-mediated	24	24	0.9985696	69	36	24	TRUE	FALSE	TRUE
+KCTD20 | rheumatoid arthritis	KCTD20	ENSG00000112078	gene	rheumatoid arthritis	Immune-mediated	1	1	0.9545199	1	0	0	FALSE	FALSE	FALSE
+PSMD5 | rheumatoid arthritis	PSMD5	ENSG00000095261	gene	rheumatoid arthritis	Immune-mediated	1	1	0.9669284	1	0	0	FALSE	FALSE	FALSE
+PXK | rheumatoid arthritis	PXK	ENSG00000168297	gene	rheumatoid arthritis	Immune-mediated	1	1	0.9820856	1	0	0	FALSE	FALSE	FALSE
+TCAP | rheumatoid arthritis	TCAP	ENSG00000173991	gene	rheumatoid arthritis	Immune-mediated	1	1	0.9501125	0	0	0	FALSE	FALSE	FALSE
+TNFRSF14-AS1 | rheumatoid arthritis	TNFRSF14-AS1	NA	not a GENCODE v26 symbol	rheumatoid arthritis	Immune-mediated	1	1	0.9469995	0	0	0	FALSE	FALSE	FALSE
+TYK2 | rheumatoid arthritis	TYK2	ENSG00000105397	gene	rheumatoid arthritis	Immune-mediated	4	4	0.9968151	30	13	0	TRUE	FALSE	FALSE
+DDX6 | systemic sclerosis	DDX6	ENSG00000110367	gene	systemic sclerosis	Immune-mediated	19	19	0.9808718	17	3	0	TRUE	FALSE	FALSE
+DGKQ | systemic sclerosis	DGKQ	ENSG00000145214	gene	systemic sclerosis	Immune-mediated	8	8	0.9961729	5	5	5	TRUE	TRUE	TRUE
+GAS5 | systemic sclerosis	GAS5	ENSG00000234741	gene	systemic sclerosis	Immune-mediated	1	1	0.9015618	0	0	0	FALSE	FALSE	FALSE
+GSDMB | systemic sclerosis	GSDMB	ENSG00000073605	gene	systemic sclerosis	Immune-mediated	1	1	0.9293136	2	1	1	TRUE	TRUE	TRUE
+SLC16A5 | systemic sclerosis	SLC16A5	ENSG00000170190	gene	systemic sclerosis	Immune-mediated	1	1	0.9764442	2	1	1	TRUE	TRUE	TRUE
+ZNF721 | systemic sclerosis	ZNF721	ENSG00000182903	gene	systemic sclerosis	Immune-mediated	1	1	0.9937156	0	0	0	FALSE	FALSE	FALSE
+ATP5B | type 1 diabetes	ATP5B	ENSG00000110955	gene	type 1 diabetes	Immune-mediated	1	1	0.9812325	0	0	0	FALSE	FALSE	FALSE
+EML1 | type 1 diabetes	EML1	ENSG00000066629	gene	type 1 diabetes	Immune-mediated	2	1	0.9758123	0	0	0	FALSE	FALSE	FALSE
+EMP2 | type 1 diabetes	EMP2	ENSG00000213853	gene	type 1 diabetes	Immune-mediated	2	1	0.9831866	20	18	11	TRUE	FALSE	TRUE
+EVL | type 1 diabetes	EVL	ENSG00000196405	gene	type 1 diabetes	Immune-mediated	3	2	0.983563	0	0	0	FALSE	FALSE	FALSE
+FUT2 | type 1 diabetes	FUT2	ENSG00000176920	gene	type 1 diabetes	Immune-mediated	10	5	0.994448	17	15	7	TRUE	FALSE	TRUE
+GSDMB | type 1 diabetes	GSDMB	ENSG00000073605	gene	type 1 diabetes	Immune-mediated	2	2	0.9549231	5	5	5	TRUE	TRUE	TRUE
+RRAGD | type 1 diabetes	RRAGD	ENSG00000025039	gene	type 1 diabetes	Immune-mediated	1	1	0.9262934	0	0	0	FALSE	FALSE	FALSE
+TCAP | type 1 diabetes	TCAP	ENSG00000173991	gene	type 1 diabetes	Immune-mediated	1	1	0.9446096	0	0	0	FALSE	FALSE	FALSE
+TYK2 | type 1 diabetes	TYK2	ENSG00000105397	gene	type 1 diabetes	Immune-mediated	8	4	0.9999976	30	13	0	TRUE	FALSE	FALSE
+chr19_48707073 | type 1 diabetes	chr19_48707073	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9925227	0	0	0	FALSE	FALSE	FALSE
+chr19_48707089 | type 1 diabetes	chr19_48707089	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9565053	0	0	0	FALSE	FALSE	FALSE
+chr19_48707237 | type 1 diabetes	chr19_48707237	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9920394	0	0	0	FALSE	FALSE	FALSE
+chr19_48707240 | type 1 diabetes	chr19_48707240	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9804502	0	0	0	FALSE	FALSE	FALSE
+chr19_48707276 | type 1 diabetes	chr19_48707276	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.992723	0	0	0	FALSE	FALSE	FALSE
+chr19_48707301 | type 1 diabetes	chr19_48707301	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.992016	0	0	0	FALSE	FALSE	FALSE
+chr19_48707322 | type 1 diabetes	chr19_48707322	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9917718	0	0	0	FALSE	FALSE	FALSE
+chr19_48707370 | type 1 diabetes	chr19_48707370	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9791985	0	0	0	FALSE	FALSE	FALSE
+chr19_48707549 | type 1 diabetes	chr19_48707549	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9765146	0	0	0	FALSE	FALSE	FALSE
+chr19_48707553 | type 1 diabetes	chr19_48707553	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9913486	0	0	0	FALSE	FALSE	FALSE
+chr19_48707578 | type 1 diabetes	chr19_48707578	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9952374	0	0	0	FALSE	FALSE	FALSE
+chr19_48707603 | type 1 diabetes	chr19_48707603	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9952867	0	0	0	FALSE	FALSE	FALSE
+chr19_48707609 | type 1 diabetes	chr19_48707609	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9956323	0	0	0	FALSE	FALSE	FALSE
+chr19_48707629 | type 1 diabetes	chr19_48707629	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9935338	0	0	0	FALSE	FALSE	FALSE
+chr19_48707641 | type 1 diabetes	chr19_48707641	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.955668	0	0	0	FALSE	FALSE	FALSE
+chr19_48707649 | type 1 diabetes	chr19_48707649	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9927715	0	0	0	FALSE	FALSE	FALSE
+chr19_48707658 | type 1 diabetes	chr19_48707658	NA	site identifier	type 1 diabetes	Immune-mediated	2	1	0.9848313	0	0	0	FALSE	FALSE	FALSE
+ADCY7 | ulcerative colitis	ADCY7	ENSG00000121281	gene	ulcerative colitis	Immune-mediated	1	1	0.9501092	2	0	0	FALSE	FALSE	FALSE
+AMZ1 | ulcerative colitis	AMZ1	ENSG00000174945	gene	ulcerative colitis	Immune-mediated	10	10	0.9627915	4	0	0	FALSE	FALSE	FALSE
+DLD | ulcerative colitis	DLD	ENSG00000091140	gene	ulcerative colitis	Immune-mediated	1	1	0.9662103	0	0	0	FALSE	FALSE	FALSE
+SAR1B | ulcerative colitis	SAR1B	ENSG00000152700	gene	ulcerative colitis	Immune-mediated	1	1	0.9969765	0	0	0	FALSE	FALSE	FALSE
+SDCCAG3 | ulcerative colitis	SDCCAG3	ENSG00000165689	gene	ulcerative colitis	Immune-mediated	1	1	0.9348458	0	0	0	FALSE	FALSE	FALSE
+TCAP | ulcerative colitis	TCAP	ENSG00000173991	gene	ulcerative colitis	Immune-mediated	1	1	0.951733	0	0	0	FALSE	FALSE	FALSE
+TNFRSF14 | ulcerative colitis	TNFRSF14	ENSG00000157873	gene	ulcerative colitis	Immune-mediated	3	3	0.9295676	2	1	1	TRUE	TRUE	TRUE
+TNFRSF14-AS1 | ulcerative colitis	TNFRSF14-AS1	NA	not a GENCODE v26 symbol	ulcerative colitis	Immune-mediated	2	2	0.9900551	0	0	0	FALSE	FALSE	FALSE
+BCKDK | Alzheimer's disease	BCKDK	ENSG00000103507	gene	Alzheimer's disease	Neurological and psychiatric	1	1	0.9821125	0	0	0	FALSE	FALSE	FALSE
+DAPK2 | Alzheimer's disease	DAPK2	ENSG00000035664	gene	Alzheimer's disease	Neurological and psychiatric	1	1	0.9434062	3	0	0	FALSE	FALSE	FALSE
+KAT8 | Alzheimer's disease	KAT8	ENSG00000103510	gene	Alzheimer's disease	Neurological and psychiatric	35	35	0.9922808	171	159	0	TRUE	FALSE	FALSE
+PHKG2 | Alzheimer's disease	PHKG2	ENSG00000156873	gene	Alzheimer's disease	Neurological and psychiatric	1	1	0.9847062	0	0	0	FALSE	FALSE	FALSE
+PIGR | Alzheimer's disease	PIGR	ENSG00000162896	gene	Alzheimer's disease	Neurological and psychiatric	1	1	0.960175	0	0	0	FALSE	FALSE	FALSE
+TOMM40 | Alzheimer's disease	TOMM40	ENSG00000130204	gene	Alzheimer's disease	Neurological and psychiatric	1	1	0.9021857	7	0	0	FALSE	FALSE	FALSE
+ZNF747 | Alzheimer's disease	ZNF747	ENSG00000169955	gene	Alzheimer's disease	Neurological and psychiatric	1	1	0.9873036	0	0	0	FALSE	FALSE	FALSE
+chr16_31041987 | Alzheimer's disease	chr16_31041987	NA	site identifier	Alzheimer's disease	Neurological and psychiatric	1	1	0.985905	0	0	0	FALSE	FALSE	FALSE
+chr16_31114463 | Alzheimer's disease	chr16_31114463	NA	site identifier	Alzheimer's disease	Neurological and psychiatric	1	1	0.9691007	0	0	0	FALSE	FALSE	FALSE
+chr16_31115643 | Alzheimer's disease	chr16_31115643	NA	site identifier	Alzheimer's disease	Neurological and psychiatric	1	1	0.981313	0	0	0	FALSE	FALSE	FALSE
+chr16_31115719 | Alzheimer's disease	chr16_31115719	NA	site identifier	Alzheimer's disease	Neurological and psychiatric	2	2	0.9791533	0	0	0	FALSE	FALSE	FALSE
+GAK | Parkinson's disease	GAK	ENSG00000178950	gene	Parkinson's disease	Neurological and psychiatric	6	6	0.9887823	6	1	1	TRUE	TRUE	TRUE
+LINC02210 | Parkinson's disease	LINC02210	ENSG00000204650	gene	Parkinson's disease	Neurological and psychiatric	2	1	0.9658742	6	5	3	TRUE	FALSE	TRUE
+LRRC37A2 | Parkinson's disease	LRRC37A2	ENSG00000238083	gene	Parkinson's disease	Neurological and psychiatric	12	11	0.9615785	22	21	21	TRUE	TRUE	TRUE
+chr17_45840892 | Parkinson's disease	chr17_45840892	NA	site identifier	Parkinson's disease	Neurological and psychiatric	1	1	0.9468087	0	0	0	FALSE	FALSE	FALSE
+chr4_1006305 | Parkinson's disease	chr4_1006305	NA	site identifier	Parkinson's disease	Neurological and psychiatric	1	1	0.9273306	0	0	0	FALSE	FALSE	FALSE
+ARRDC2 | amyotrophic lateral sclerosis	ARRDC2	ENSG00000105643	gene	amyotrophic lateral sclerosis	Neurological and psychiatric	2	1	0.9977816	1	0	0	FALSE	FALSE	FALSE
+BAG5 | depression	BAG5	ENSG00000166170	gene	depression	Neurological and psychiatric	5	5	0.9587243	4	4	4	TRUE	TRUE	TRUE
+CCNYL1 | depression	CCNYL1	ENSG00000163249	gene	depression	Neurological and psychiatric	1	1	0.9666501	1	0	0	FALSE	FALSE	FALSE
+MICALL2 | depression	MICALL2	ENSG00000164877	gene	depression	Neurological and psychiatric	1	1	0.9117138	1	0	0	FALSE	FALSE	FALSE
+RHOA | depression	RHOA	ENSG00000067560	gene	depression	Neurological and psychiatric	1	1	0.9851233	2	0	0	FALSE	FALSE	FALSE
+UBA7 | depression	UBA7	ENSG00000182179	gene	depression	Neurological and psychiatric	6	5	0.9366162	10	0	0	FALSE	FALSE	FALSE
+ABHD11 | neuroticism	ABHD11	ENSG00000106077	gene	neuroticism	Neurological and psychiatric	1	1	0.9472915	2	2	2	TRUE	TRUE	TRUE
+CTSB | neuroticism	CTSB	ENSG00000164733	gene	neuroticism	Neurological and psychiatric	7	7	0.9851663	45	10	0	TRUE	FALSE	FALSE
+FAM120AOS | neuroticism	FAM120AOS	ENSG00000188938	gene	neuroticism	Neurological and psychiatric	1	1	0.9036348	0	0	0	FALSE	FALSE	FALSE
+HSD3B7 | neuroticism	HSD3B7	ENSG00000099377	gene	neuroticism	Neurological and psychiatric	4	4	0.9357805	0	0	0	FALSE	FALSE	FALSE
+LINC02210 | neuroticism	LINC02210	ENSG00000204650	gene	neuroticism	Neurological and psychiatric	1	1	0.9843731	5	4	2	TRUE	FALSE	TRUE
+LRRC37A2 | neuroticism	LRRC37A2	ENSG00000238083	gene	neuroticism	Neurological and psychiatric	32	31	0.9931336	62	62	62	TRUE	TRUE	TRUE
+LRRC37A4P | neuroticism	LRRC37A4P	ENSG00000214425	gene	neuroticism	Neurological and psychiatric	1	1	0.9327896	0	0	0	FALSE	FALSE	FALSE
+TSR1 | neuroticism	TSR1	ENSG00000167721	gene	neuroticism	Neurological and psychiatric	1	1	0.9548484	0	0	0	FALSE	FALSE	FALSE
+USP28 | neuroticism	USP28	ENSG00000048028	gene	neuroticism	Neurological and psychiatric	1	1	0.9607091	0	0	0	FALSE	FALSE	FALSE
+XKR6 | neuroticism	XKR6	ENSG00000171044	gene	neuroticism	Neurological and psychiatric	2	2	0.9307933	8	0	0	FALSE	FALSE	FALSE
+chr16_31041959 | neuroticism	chr16_31041959	NA	site identifier	neuroticism	Neurological and psychiatric	1	1	0.9154587	0	0	0	FALSE	FALSE	FALSE
+chr16_31041968 | neuroticism	chr16_31041968	NA	site identifier	neuroticism	Neurological and psychiatric	3	3	0.910467	0	0	0	FALSE	FALSE	FALSE
+chr16_31041969 | neuroticism	chr16_31041969	NA	site identifier	neuroticism	Neurological and psychiatric	1	1	0.9185885	0	0	0	FALSE	FALSE	FALSE
+chr16_31042294 | neuroticism	chr16_31042294	NA	site identifier	neuroticism	Neurological and psychiatric	1	1	0.9123883	0	0	0	FALSE	FALSE	FALSE
+chr17_45840892 | neuroticism	chr17_45840892	NA	site identifier	neuroticism	Neurological and psychiatric	1	1	0.9814677	0	0	0	FALSE	FALSE	FALSE
+chr8_12008918 | neuroticism	chr8_12008918	NA	site identifier	neuroticism	Neurological and psychiatric	1	1	0.9037941	0	0	0	FALSE	FALSE	FALSE
+AHSA2 | schizophrenia	AHSA2	ENSG00000173209	gene	schizophrenia	Neurological and psychiatric	1	1	0.988961	0	0	0	FALSE	FALSE	FALSE
+APOPT1 | schizophrenia	APOPT1	ENSG00000256053	gene	schizophrenia	Neurological and psychiatric	1	1	0.9723925	0	0	0	FALSE	FALSE	FALSE
+ARL6IP4 | schizophrenia	ARL6IP4	ENSG00000182196	gene	schizophrenia	Neurological and psychiatric	7	7	0.966207	6	1	0	TRUE	FALSE	FALSE
+AS3MT | schizophrenia	AS3MT	ENSG00000214435	gene	schizophrenia	Neurological and psychiatric	1	1	0.9574481	5	0	0	FALSE	FALSE	FALSE
+BORCS7 | schizophrenia	BORCS7	ENSG00000166275	gene	schizophrenia	Neurological and psychiatric	2	2	0.9053086	2	2	0	TRUE	FALSE	FALSE
+BORCS7-ASMT | schizophrenia	BORCS7-ASMT	ENSG00000270316	gene	schizophrenia	Neurological and psychiatric	1	1	0.916049	0	0	0	FALSE	FALSE	FALSE
+CAMKK2 | schizophrenia	CAMKK2	ENSG00000110931	gene	schizophrenia	Neurological and psychiatric	1	1	0.9606852	1	0	0	FALSE	FALSE	FALSE
+CLIP1 | schizophrenia	CLIP1	ENSG00000130779	gene	schizophrenia	Neurological and psychiatric	1	1	0.9013324	2	0	0	FALSE	FALSE	FALSE
+COQ10B | schizophrenia	COQ10B	ENSG00000115520	gene	schizophrenia	Neurological and psychiatric	2	1	0.9818234	0	0	0	FALSE	FALSE	FALSE
+ESAM | schizophrenia	ESAM	ENSG00000149564	gene	schizophrenia	Neurological and psychiatric	7	4	0.9887393	5	0	0	FALSE	FALSE	FALSE
+FGFR1 | schizophrenia	FGFR1	ENSG00000077782	gene	schizophrenia	Neurological and psychiatric	1	1	0.9018724	0	0	0	FALSE	FALSE	FALSE
+GATC | schizophrenia	GATC	ENSG00000257218	gene	schizophrenia	Neurological and psychiatric	1	1	0.9248919	2	1	0	TRUE	FALSE	FALSE
+HSPD1 | schizophrenia	HSPD1	ENSG00000144381	gene	schizophrenia	Neurological and psychiatric	2	1	0.9631157	2	0	0	FALSE	FALSE	FALSE
+IL20RB | schizophrenia	IL20RB	ENSG00000174564	gene	schizophrenia	Neurological and psychiatric	2	2	0.9130584	3	3	0	TRUE	FALSE	FALSE
+IREB2 | schizophrenia	IREB2	ENSG00000136381	gene	schizophrenia	Neurological and psychiatric	2	1	0.9736045	0	0	0	FALSE	FALSE	FALSE
+LOC100419583 | schizophrenia	LOC100419583	NA	not a GENCODE v26 symbol	schizophrenia	Neurological and psychiatric	1	1	0.9577608	0	0	0	FALSE	FALSE	FALSE
+MATR3 | schizophrenia	MATR3	NA	ambiguous symbol	schizophrenia	Neurological and psychiatric	2	1	0.9822277	0	0	0	FALSE	FALSE	FALSE
+NEK4 | schizophrenia	NEK4	ENSG00000114904	gene	schizophrenia	Neurological and psychiatric	1	1	0.9616423	0	0	0	FALSE	FALSE	FALSE
+NGEF | schizophrenia	NGEF	ENSG00000066248	gene	schizophrenia	Neurological and psychiatric	10	10	0.9675025	10	0	0	FALSE	FALSE	FALSE
+PSMB2 | schizophrenia	PSMB2	ENSG00000126067	gene	schizophrenia	Neurological and psychiatric	1	1	0.9222202	2	0	0	FALSE	FALSE	FALSE
+PTGIS | schizophrenia	PTGIS	ENSG00000124212	gene	schizophrenia	Neurological and psychiatric	10	10	0.982228	145	0	0	FALSE	FALSE	FALSE
+SCPEP1 | schizophrenia	SCPEP1	ENSG00000121064	gene	schizophrenia	Neurological and psychiatric	1	1	0.9921878	0	0	0	FALSE	FALSE	FALSE
+SLC2A5 | schizophrenia	SLC2A5	ENSG00000142583	gene	schizophrenia	Neurological and psychiatric	3	2	0.9850141	0	0	0	FALSE	FALSE	FALSE
+SLC35E2 | schizophrenia	SLC35E2	ENSG00000215790	gene	schizophrenia	Neurological and psychiatric	1	1	0.9801586	45	0	0	FALSE	FALSE	FALSE
+SRSF1 | schizophrenia	SRSF1	ENSG00000136450	gene	schizophrenia	Neurological and psychiatric	1	1	0.9529183	0	0	0	FALSE	FALSE	FALSE
+chr15_84389100 | schizophrenia	chr15_84389100	NA	site identifier	schizophrenia	Neurological and psychiatric	1	1	0.9270986	0	0	0	FALSE	FALSE	FALSE

@@ -1,0 +1,5 @@
+rung	scope	coloc_spec	coloc_units	other_spec	other_units
+r1	host gene, index tissue	38	141	193	397
+r2	any gene, index tissue	16	151	102	425
+r3	host gene, nine tissues	14	134	101	371
+r4	any gene, nine tissues	1	144	22	399

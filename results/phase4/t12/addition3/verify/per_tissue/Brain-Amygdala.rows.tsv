@@ -1,0 +1,7 @@
+row_id	route	reason	site
+1063	ref_SNP	NA	chr1_1663501
+3969	NA	no_site_of_host_in_tissue	NA
+5865	NA	not_in_gencode_v26	NA
+5866	NA	no_site_of_host_in_tissue	NA
+17312	gene	NA	chr2_232878817
+20321	NA	no_site_of_host_in_tissue	NA

@@ -1,0 +1,13 @@
+site_class	lookup_call	SHARED	DISTINCT	undecided	total
+(all pairs)	lead is host eQTL	38	35	54	127
+(all pairs)	lead is host sQTL only	0	4	18	22
+(all pairs)	editing-specific	0	4	55	59
+rarely edited	lead is host eQTL	28	10	25	63
+rarely edited	lead is host sQTL only	0	0	5	5
+rarely edited	editing-specific	0	0	24	24
+other	lead is host eQTL	10	25	29	64
+other	lead is host sQTL only	0	4	13	17
+other	editing-specific	0	4	31	35
+class not available	lead is host eQTL	0	0	0	0
+class not available	lead is host sQTL only	0	0	0	0
+class not available	editing-specific	0	0	0	0

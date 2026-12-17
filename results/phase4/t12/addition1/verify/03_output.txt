@@ -1,0 +1,94 @@
+=== Counts lost at each step (significant site-tissue pairs) === 
+HELD-OUT (40 tissues) 
+  significant site-tissue pairs: 122786 | distinct sites: 41472 
+  not in host table: 0 
+  host status: host 106431; intergenic 9022; none on edited strand 7333; NA 0 
+  edited strand: - 58556; + 64230; NA 0 
+  with strand-aware host: 106431 
+  ... and matrix row: 99730 (no matrix row: 6701 ) 
+  ... and lead is significant eQTL of host = ENTERING: 41945 
+  entering: median zero 27845 | median above zero 14100 
+  entering with a slope of exactly 0 (dropped from sign counts): 0 
+  .edsite lead not itself among the site's significant pairs: 0 ; of entering: 0 
+  entering, in existing table Y: 26337  N: 15608 
+NINE tissues 
+  significant site-tissue pairs: 33609 | distinct sites: 17557 
+  not in host table: 0 
+  host status: host 29826; intergenic 1952; none on edited strand 1831; NA 0 
+  edited strand: - 16300; + 17309; NA 0 
+  with strand-aware host: 29826 
+  ... and matrix row: 29055 (no matrix row: 771 ) 
+  ... and lead is significant eQTL of host = ENTERING: 11942 
+  entering: median zero 7802 | median above zero 4140 
+  entering with a slope of exactly 0 (dropped from sign counts): 0 
+  .edsite lead not itself among the site's significant pairs: 0 ; of entering: 0 
+  entering, in existing table Y: 11134  N: 808 
+
+=== Positive control (C3): nine tissues, existing host table, site-tissue pairs === 
+  median zero: opposite 6714 of 7245  (plan: 6,998 of 7,567) 
+  median above zero: opposite 1935 of 3889  (plan: 2,029 of 4,066) 
+  [all strand-step hosts, nine tissues] Z: 7215 / 7802  P: 2066 / 4140 
+  [pair-level, held-out, not a planned headline] Z: 25596 / 27845  P: 6754 / 14100 
+
+===  PRIMARY: 40 held-out tissues, host gene within tissue  === 
+  pairs: median zero 27845 | above zero 14100 | distinct host genes 2312 
+  median-zero share (host gene within tissue): 6848 / 7589 = 0.9024  [95% CI 0.8855, 0.9182]  (ties dropped 68; blocks resampled 815; units spanning >1 block 79) 
+  above-zero share (host gene within tissue): 1855 / 3700 = 0.5014  [95% CI 0.4589, 0.5448]  (ties dropped 250; blocks resampled 502; units spanning >1 block 29) 
+  difference (zero - above): 0.4010  [95% CI 0.3565, 0.4463]  (joint resample of 864 blocks; share CIs from the joint resample: Z [0.8850, 0.9176], P [0.4572, 0.5460]) 
+  eligible tissues (>=20 non-tied host genes in both strata): 31; with median-zero share >= 0.65: 31 (1.0000) 
+  [alt: eligibility counting tied host genes too: 31 eligible, 31 >= 0.65] 
+  per-tissue median-zero share among eligible: min 0.8448 max 0.9589 | tissues in data: 40 
+  conditions: share>=0.80 TRUE | diff>=0.20 & CI excludes 0 TRUE | >=3/4 eligible tissues at >=0.65 TRUE 
+  OUTCOME: CONFIRMED 
+
+===  SECOND ROW: host genes never among entering pairs of the nine tissues  === 
+  pairs: median zero 4430 | above zero 1940 | distinct host genes 1368 
+  median-zero share (host gene within tissue): 1713 / 1920 = 0.8922  [95% CI 0.8728, 0.9111]  (ties dropped 4; blocks resampled 622; units spanning >1 block 13) 
+  above-zero share (host gene within tissue): 424 / 789 = 0.5374  [95% CI 0.4828, 0.5890]  (ties dropped 36; blocks resampled 319; units spanning >1 block 6) 
+  difference (zero - above): 0.3548  [95% CI 0.3000, 0.4072]  (joint resample of 675 blocks; share CIs from the joint resample: Z [0.8722, 0.9109], P [0.4861, 0.5907]) 
+  eligible tissues (>=20 non-tied host genes in both strata): 11; with median-zero share >= 0.65: 11 (1.0000) 
+  [alt: eligibility counting tied host genes too: 11 eligible, 11 >= 0.65] 
+  per-tissue median-zero share among eligible: min 0.8235 max 0.9664 | tissues in data: 35 
+  conditions: share>=0.80 TRUE | diff>=0.20 & CI excludes 0 TRUE | >=3/4 eligible tissues at >=0.65 TRUE 
+  OUTCOME: CONFIRMED 
+
+=== CONTROL (i): lead vs eQTLs of non-host genes, at median-zero entering pairs (held-out) === 
+  median-zero entering pairs: 27845 | with >=1 non-host eQTL gene at the lead: 18486 | pair x non-host-gene comparisons: 49048 
+  comparisons with a slope of exactly 0 (dropped): 0 | spanning-gene comparisons: 2177 | non-spanning: 46871 
+  non-host genes NOT spanning the site (category row): 6728 / 11526 = 0.5837  [95% CI 0.5510, 0.6167]  (ties dropped 268; blocks resampled 637; units spanning >1 block 271) 
+     category: HOST-SPECIFIC | comparisons: 46871 opposite 28763 = 0.6137 
+    ... lead <= 150 bp from site: 386 / 690 = 0.5594  [95% CI 0.4906, 0.6236]  (ties dropped 6; blocks resampled 136; units spanning >1 block 0) 
+     category: HOST-SPECIFIC | comparisons: 1198 opposite 633 = 0.5284 
+    ... lead > 150 bp from site: 6608 / 11323 = 0.5836  [95% CI 0.5523, 0.6159]  (ties dropped 245; blocks resampled 632; units spanning >1 block 260) 
+     category: HOST-SPECIFIC | comparisons: 45673 opposite 28130 = 0.6159 
+     [distance bands: distinct pairs <=150: 589 ; >150: 17508 ] 
+  spanning non-host genes (separate row): 491 / 620 = 0.7919  [95% CI 0.7117, 0.8572]  (ties dropped 3; blocks resampled 147; units spanning >1 block 2) 
+     category: PARTIAL | comparisons: 2177 opposite 1752 = 0.8048 
+  [alt] all non-host genes, spanning and not pooled into one unit: 7138 / 12026 = 0.5935  [95% CI 0.5631, 0.6259]  (ties dropped 273; blocks resampled 643; units spanning >1 block 273) 
+     category: HOST-SPECIFIC | comparisons: 49048 opposite 30515 = 0.6221 
+  [alt] units whose gene spans none of its sites in the tissue: 6647 / 11411 = 0.5825  [95% CI 0.5509, 0.6136]  (ties dropped 265; blocks resampled 637; units spanning >1 block 267) 
+     category: HOST-SPECIFIC | comparisons: 46271 opposite 28370 = 0.6131 
+  share of non-host eQTL slopes with the same sign as the host eQTL slope (comparison level): 
+     non-spanning: 29494 / 46871 = 0.6293 | spanning: 1455 / 2177 = 0.6684 | all non-host: 30949 / 49048 = 0.6310 
+     [alt, distinct tissue x lead x host x non-host gene] non-spanning: 20273 / 32401 = 0.6257 | all: 21247 / 33802 = 0.6286 
+
+=== CONTROL (ii): groups (tissue, host gene, lead) holding both kinds of site (held-out) === 
+ -- as planned (entering pairs, zero slopes dropped) 
+     mixed groups: 1182 | median-zero sites in them: 2778 of which opposite 2358 | groups whose median-zero sites are mostly opposite: 963 , mostly same: 209 , tied: 10 
+     all mixed groups, sites with median > 0: groups 1182 | sites (within tissue) 2273 | opposite 1161 = 0.5108 [95% CI 0.4011, 0.6300] | blocks 190 | category SITE-LEVEL 
+     all mixed groups, sites with median >= 0.05: groups 749 | sites (within tissue) 1356 | opposite 538 = 0.3968 [95% CI 0.3126, 0.5095] | blocks 147 | category SITE-LEVEL 
+     groups with median-zero sites mostly opposite, median > 0: groups 963 | sites (within tissue) 1647 | opposite 1038 = 0.6302 [95% CI 0.5499, 0.7226] | blocks 166 | category MIXED 
+     groups with median-zero sites mostly opposite, median >= 0.05: groups 585 | sites (within tissue) 963 | opposite 440 = 0.4569 [95% CI 0.3754, 0.5752] | blocks 126 | category SITE-LEVEL 
+     within mixed groups: above-zero sites with the same edQTL slope sign as the lead's median-zero majority: 1522 of 2248 
+     [0.05 boundary: above-zero entering pairs with median exactly 0.05: 214 ] 
+
+=== OVERLAP of held-out with the nine tissues (entering pairs) === 
+  host genes: held-out 2312 | nine 1196 | shared 944 (0.4083 of held-out) 
+  LD blocks: held-out 900 | nine 645 | shared 579 (0.6433 of held-out) 
+  sites: held-out 14875 | nine 6275 | shared 4095 (0.2753 of held-out) 
+  lead variants: held-out 16177 | nine 5835 | shared 2712 (0.1676 of held-out) 
+  held-out entering PAIRS whose host gene is also in the nine: 35575 of 41945 | whose block is: 40214 | whose site is: 24989 
+  leads mapping to no ldetect block (own block): held-out 55 of 16177 
+  donors (from matrix sample IDs): held-out 836 | nine 823 | shared 821 (0.9821 of held-out) 
+
+seed 20261128 | resamples 2000 | R R version 4.4.1 (2024-06-14 ucrt) | RNG Mersenne-Twister/Inversion/Rejection 

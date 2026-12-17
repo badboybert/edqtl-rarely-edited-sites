@@ -1,0 +1,27 @@
+{
+ "tissue": "Liver",
+ "n_edsite": 48456,
+ "n_significant_sites": 1663,
+ "n_sig_lead_in_signif_pairs": 1663,
+ "sig_by_host_source": {
+  "host_v3_allsites": 1371,
+  "registry": 158,
+  "gtf_unique_span": 134
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 1159,
+  "registry": 150,
+  "gtf_unique_span": 88
+ },
+ "n_sig_lead_is_host_eqtl": 305,
+ "matrix_rows": 42293,
+ "matrix_rows_matching_plus1": 37664,
+ "matrix_rows_matching_0": 6370,
+ "n_matrix_samples": 208,
+ "n_tpm_samples": 226,
+ "n_common": 208,
+ "n_signif_TRAP1_eqtl_variants": 1,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.157332,
+ "tpm_file": "results/phase4/t11/A2_expression_adjustment/downloads/gene_tpm_2017-06-05_v8_liver.gct.gz",
+ "kept_rows": 410
+}

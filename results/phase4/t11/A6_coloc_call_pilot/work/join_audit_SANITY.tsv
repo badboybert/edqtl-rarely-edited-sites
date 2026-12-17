@@ -1,0 +1,2 @@
+editing_site	tissue	host	ed_rows	ed_not_rsid	ed_after_filters	ed_dup_rsid_pos	ed_ambiguous_in_lookup	ed_unmapped	ed_dup_vid	ed_mapped	eq_rows	eq_after_filters	eq_dup_vid_rows	eq_variants	eq_pos_min	eq_pos_max	eq_an_max	ed_mapped_in_eq_span	eq_in_ed_span	n_shared	rsid_agree	maf_abs_diff_median	yield_vs_smaller_in_overlap
+chr16_3678761	Adipose-Subcutaneous	ENSG00000126602	4336	4	4332	0	5	4	0	744	7904	7904	354	7715	2717796	4678704	1162	744	1590	743	743	0.0	0.9986559139784946

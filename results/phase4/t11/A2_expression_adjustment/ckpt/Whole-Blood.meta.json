@@ -1,0 +1,27 @@
+{
+ "tissue": "Whole-Blood",
+ "n_edsite": 32785,
+ "n_significant_sites": 3859,
+ "n_sig_lead_in_signif_pairs": 3859,
+ "sig_by_host_source": {
+  "host_v3_allsites": 3446,
+  "gtf_unique_span": 247,
+  "registry": 166
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 3098,
+  "gtf_unique_span": 167,
+  "registry": 154
+ },
+ "n_sig_lead_is_host_eqtl": 1538,
+ "matrix_rows": 70020,
+ "matrix_rows_matching_plus1": 32785,
+ "matrix_rows_matching_0": 5386,
+ "n_matrix_samples": 670,
+ "n_tpm_samples": 755,
+ "n_common": 670,
+ "n_signif_TRAP1_eqtl_variants": 168,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.0858714,
+ "tpm_file": "results/phase4/t11/A2_expression_adjustment/downloads/gene_tpm_2017-06-05_v8_whole_blood.gct.gz",
+ "kept_rows": 1576
+}

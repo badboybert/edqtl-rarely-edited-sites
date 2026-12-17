@@ -1,0 +1,50 @@
+outcome	gene	tissue	PP.H4	n_neighbor_qtl_genes	cisNAT_partner	is_cisNAT_substrate	editing_site	gene_id	host_status	edited_strand	anchor	cisNAT_partner_ids	antisense_class
+eGFR	CTSB	Whole-Blood	0.977	5		False	chr8_11843081	ENSG00000164733	host	-	host gene body		no antisense partner within 5 kb
+CKD	intergenic (nearest gene: AP5B1)	Whole-Blood	0.957	6	RP11-770G2.2 [3001 bp from site]	True	chr11_65774586	NA	intergenic	-	editing site (no edited-strand host)	ENSG00000255557	partner within 5 kb, no overlap
+eGFR	EGFL8	Adipose-Subcutaneous	0.954	14		False	chr6_32165738	ENSG00000241404	host	+	host gene body		no antisense partner within 5 kb
+eGFR	no edited-strand host (overlapping: DMGDH)	Artery-Tibial	0.95	2		False	chr5_79089877	NA	none on edited strand	+	editing site (no edited-strand host)		no antisense partner within 5 kb
+eGFR	no edited-strand host (overlapping: OIP5-AS1)	Adipose-Visceral-Omentum	0.95	2	OIP5-AS1 [spans site]	True	chr15_41305492	NA	none on edited strand	-	editing site (no edited-strand host)	ENSG00000247556	partner spans editing site
+CKD	AP5B1	Whole-Blood	0.943	6	RP11-770G2.2 [4308 bp from host body]	True	chr11_65777096	ENSG00000254470	host	-	host gene body	ENSG00000255557	partner within 5 kb, no overlap
+eGFR	CELA2B	Pancreas	0.934	1		False	chr1_15490612	ENSG00000215704	host	+	host gene body		no antisense partner within 5 kb
+eGFR	FAM213A	Adipose-Subcutaneous	0.918	2		False	chr10_80435602	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+CKD	intergenic (nearest gene: AP5B1)	Whole-Blood	0.898	6	RP11-770G2.2 [2989 bp from site]	True	chr11_65774574	NA	intergenic	-	editing site (no edited-strand host)	ENSG00000255557	partner within 5 kb, no overlap
+eGFR	FAM213A	Adipose-Visceral-Omentum	0.88	2		False	chr10_80436384	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+AF	CYTH1	Whole-Blood	0.876	1		False	chr17_78674793	ENSG00000108669	host	-	host gene body		no antisense partner within 5 kb
+CKD	intergenic (nearest gene: RP11-770G2.2)	Whole-Blood	0.876	6	RP11-770G2.2 [1297 bp from site]	True	chr11_65772882	NA	intergenic	-	editing site (no edited-strand host)	ENSG00000255557	partner within 5 kb, no overlap
+HF	CYTH1	Whole-Blood	0.871	1		False	chr17_78674793	ENSG00000108669	host	-	host gene body		no antisense partner within 5 kb
+eGFR	FAM213A	Adipose-Subcutaneous	0.864	2		False	chr10_80432520	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+eGFR	FAM213A	Adipose-Visceral-Omentum	0.862	2		False	chr10_80432530	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+AF	CYTH1	Artery-Tibial	0.86	1		False	chr17_78674658	ENSG00000108669	host	-	host gene body		no antisense partner within 5 kb
+eGFR	FAM213A	Adipose-Subcutaneous	0.859	2		False	chr10_80434029	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+eGFR	no edited-strand host (overlapping: DMGDH)	Adipose-Subcutaneous	0.858	3		False	chr5_79089880	NA	none on edited strand	+	editing site (no edited-strand host)		no antisense partner within 5 kb
+eGFR	FAM213A	Adipose-Subcutaneous	0.856	2		False	chr10_80434012	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+eGFR	FAM213A	Adipose-Subcutaneous	0.855	2		False	chr10_80436279	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+eGFR	RP11-792A8.4	Artery-Tibial	0.843	9	RABGEF1 [spans site]	True	chr7_66740097	ENSG00000272831	host	-	host gene body	ENSG00000154710	partner spans editing site
+eGFR	FAM213A	Adipose-Subcutaneous	0.841	2		False	chr10_80435607	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+eGFR	FAM213A	Adipose-Subcutaneous	0.841	2		False	chr10_80436164	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+eGFR	FAM213A	Adipose-Subcutaneous	0.828	2		False	chr10_80435557	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+CKD	intergenic (nearest gene: AP5B1)	Whole-Blood	0.817	8	RP11-770G2.2 [2994 bp from site]	True	chr11_65774579	NA	intergenic	-	editing site (no edited-strand host)	ENSG00000255557	partner within 5 kb, no overlap
+eGFR	FAM213A	Artery-Aorta	0.809	1		False	chr10_80432593	ENSG00000122378	host	+	host gene body		no antisense partner within 5 kb
+HF	CYTH1	Artery-Tibial	0.804	1		False	chr17_78674658	ENSG00000108669	host	-	host gene body		no antisense partner within 5 kb
+CKD	intergenic (nearest gene: AP5B1)	Whole-Blood	0.799	8	RP11-770G2.2 [2965 bp from site]	True	chr11_65774550	NA	intergenic	-	editing site (no edited-strand host)	ENSG00000255557	partner within 5 kb, no overlap
+HF	TCTA	Artery-Tibial	0.797	13	AMT [300 bp from host body]; RHOA [overlaps host body]	True	chr3_49415409	ENSG00000145022	host	+	host gene body	ENSG00000145020;ENSG00000067560	partner overlaps host body, not the site
+CKD	AP5B1	Whole-Blood	0.778	5		False	chr11_65775976	ENSG00000254470	host	-	host gene body		no antisense partner within 5 kb
+eGFR	CRCP	Liver	0.775	6		False	chr7_66153254	ENSG00000241258	host	+	host gene body		no antisense partner within 5 kb
+eGFR	intergenic (nearest gene: RP11-770G2.2)	Whole-Blood	0.774	6	RP11-770G2.2 [1297 bp from site]	True	chr11_65772882	NA	intergenic	-	editing site (no edited-strand host)	ENSG00000255557	partner within 5 kb, no overlap
+HF	TXNDC15	Artery-Aorta	0.759	1		False	chr5_134900591	ENSG00000113621	host	+	host gene body		no antisense partner within 5 kb
+eGFR	FUT11	Artery-Aorta	0.754	3		False	chr10_73777755	ENSG00000196968	host	+	host gene body		no antisense partner within 5 kb
+eGFR	RP11-792A8.4	Artery-Tibial	0.753	10	RABGEF1 [spans site]	True	chr7_66740100	ENSG00000272831	host	-	host gene body	ENSG00000154710	partner spans editing site
+HF	RHOA	Adipose-Subcutaneous	0.744	20	TCTA [overlaps host body]	True	chr3_49360990	ENSG00000067560	host	-	host gene body	ENSG00000145022	partner overlaps host body, not the site
+AF	RP11-792A8.4	Artery-Tibial	0.739	10	RABGEF1 [spans site]	True	chr7_66740090	ENSG00000272831	host	-	host gene body	ENSG00000154710	partner spans editing site
+eGFR	no edited-strand host (overlapping: DMGDH)	Artery-Tibial	0.725	1		False	chr5_79089900	NA	none on edited strand	+	editing site (no edited-strand host)		no antisense partner within 5 kb
+eGFR	RP11-792A8.4	Artery-Tibial	0.716	10	RABGEF1 [spans site]	True	chr7_66740059	ENSG00000272831	host	-	host gene body	ENSG00000154710	partner spans editing site
+AF	RP11-792A8.4	Artery-Tibial	0.714	10	RABGEF1 [spans site]	True	chr7_66740100	ENSG00000272831	host	-	host gene body	ENSG00000154710	partner spans editing site
+AF	RP11-792A8.4	Artery-Tibial	0.71	10	RABGEF1 [spans site]	True	chr7_66740059	ENSG00000272831	host	-	host gene body	ENSG00000154710	partner spans editing site
+HF	TXNDC15	Artery-Aorta	0.705	1		False	chr5_134900968	ENSG00000113621	host	+	host gene body		no antisense partner within 5 kb
+CKD	intergenic (nearest gene: AP5B1)	Whole-Blood	0.688	6	RP11-770G2.2 [3000 bp from site]	True	chr11_65774585	NA	intergenic	-	editing site (no edited-strand host)	ENSG00000255557	partner within 5 kb, no overlap
+eGFR	RP11-792A8.4	Artery-Tibial	0.68	10	RABGEF1 [spans site]	True	chr7_66740090	ENSG00000272831	host	-	host gene body	ENSG00000154710	partner spans editing site
+AF	RP11-792A8.4	Artery-Tibial	0.638	9	RABGEF1 [spans site]	True	chr7_66740097	ENSG00000272831	host	-	host gene body	ENSG00000154710	partner spans editing site
+eGFR	ALDOA	Artery-Tibial	0.627	3		False	chr16_30068553	ENSG00000149925	host	+	host gene body		no antisense partner within 5 kb
+AF	CRCP	Liver	0.612	6		False	chr7_66153254	ENSG00000241258	host	+	host gene body		no antisense partner within 5 kb
+AF	intergenic (nearest gene: RUFY3)	Artery-Tibial	0.61	1		False	chr4_70807721	NA	intergenic	+	editing site (no edited-strand host)		no antisense partner within 5 kb
+eGFR	LATS1	Artery-Aorta	0.555	6		False	chr6_149659305	ENSG00000131023	host	-	host gene body		no antisense partner within 5 kb

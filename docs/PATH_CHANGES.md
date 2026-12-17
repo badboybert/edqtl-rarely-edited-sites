@@ -1,0 +1,89 @@
+# Changes made to the copies in this repository
+
+The working project held absolute paths in some scripts and in a few data files. In this repository they were replaced as follows. Nothing else in any script was changed.
+
+- Project root: a literal path to the project folder became a value read from the environment variable `EDQTL_ROOT`, with the current directory as default. In Python: `__import__("os").environ.get("EDQTL_ROOT", ".")`; in R: `Sys.getenv("EDQTL_ROOT", ".")`; in shell: `${EDQTL_ROOT:-.}`. A literal that continued with a sub-path was joined to it by concatenation (Python `+`, R `paste0`).
+- Sibling data folder (locally stored GWAS files, eQTL Catalogue files, PLINK, 1000 Genomes panel, held outside the project): the literal prefix became `EDQTL_EXTERNAL`, read in the same way.
+- One scratch-folder literal in `scripts/38_p22_coding_11_gate.py` (default when no argument is given) became the relative name `p22_gate_scratch`.
+- Data files that recorded a path as text (`*.done.json`, `provenance_check/gwas/local_*.json`) have the prefix replaced by the placeholder `<EDQTL_ROOT>` or `<EDQTL_EXTERNAL>`.
+- `registry/coloc_records.tsv` and `registry/column_legend.tsv`: 3 columns (`kidney_p23_status`, `kidney_competing_expression`, `kidney_susztak_lookup`) were removed. They hold lookups of kidney expression data of other groups, which the manuscript does not use and whose results are not ours to release.
+- All other files were copied byte for byte.
+
+Each file, with one example of the change (the private part of each path is not shown):
+
+- `results/phase4/t11/A6_coloc_call_pilot/01_extract.py` (Python): `"<absolute path of the sibling data folder>/paper 6/analysis/data/eqtl"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/eqtl")`
+- `results/phase4/t11/A6_coloc_call_pilot/work/edqtl_Artery-Aorta.done.json` (data/text file): `<absolute project path>` -> `<EDQTL_ROOT>`
+- `results/phase4/t11/A6_coloc_call_pilot/work/edqtl_Pancreas.done.json` (data/text file): `<absolute project path>` -> `<EDQTL_ROOT>`
+- `results/phase4/t11/A6_coloc_call_pilot/work/edqtl_Whole-Blood.done.json` (data/text file): `<absolute project path>` -> `<EDQTL_ROOT>`
+- `results/phase4/t11/A6_coloc_call_pilot/work/eqtl_Artery-Aorta.done.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `results/phase4/t11/A6_coloc_call_pilot/work/eqtl_Pancreas.done.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `results/phase4/t11/A6_coloc_call_pilot/work/eqtl_Whole-Blood.done.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `results/phase4/t11/A6_coloc_call_pilot/work/lookup_sub.done.json` (data/text file): `<absolute project path>` -> `<EDQTL_ROOT>`
+- `results/phase4/t11/V6_rederive/check_trap1.py` (Python): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `results/phase4/t11/V6_rederive/common.py` (Python) (2 replacements; first shown): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition2/verify/01_extract.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition2/verify/02_ldblocks.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition2/verify/03_simulation.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition2/verify/03b_simulation_seed2.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition2/verify/04_analysis.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition2/verify/05_diag.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition2/verify/06_simtab.R` (R): `"<absolute project path>/results/phase4/t12/addition2/verify"` -> `paste0(Sys.getenv("EDQTL_ROOT", "."), "/results/phase4/t12/addition2/verify")`
+- `results/phase4/t12/addition5/verify/01_processed.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition5/verify/02_analysis.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition5/verify/03_simulation.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/addition5/verify/03b_simulation_diag.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `results/phase4/t12/provenance_check/gwas/10_local_profile.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/data/outcomes"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/outcomes")`
+- `results/phase4/t12/provenance_check/gwas/local_AF.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `results/phase4/t12/provenance_check/gwas/local_CKD.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `results/phase4/t12/provenance_check/gwas/local_HF.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `results/phase4/t12/provenance_check/gwas/local_NAFLD.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `results/phase4/t12/provenance_check/gwas/local_Stroke.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `results/phase4/t12/provenance_check/gwas/local_eGFR.json` (data/text file): `<absolute path of the sibling data folder>` -> `<EDQTL_EXTERNAL>`
+- `scripts/07_mr_screen.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/data/outcomes"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/outcomes")`
+- `scripts/10_stageB_extract.sh` (shell) (2 replacements; first shown): `<absolute path of the sibling data folder>` -> `${EDQTL_EXTERNAL:-.}`
+- `scripts/17_replication.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/data/outcomes/eas/eGFR_EAS_TWB2BBJ.gz"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/outcomes/eas/eGFR_EAS_TWB2BBJ.gz")`
+- `scripts/21_coloc_susie.R` (R): `"<absolute path of the sibling data folder>/lhcmr_eas_refs/1000G_EUR_Phase3_plink"` -> `paste0(Sys.getenv("EDQTL_EXTERNAL", "."), "/lhcmr_eas_refs/1000G_EUR_Phase3_plink")`
+- `scripts/38_p22_coding_09_lead_identity.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz")`
+- `scripts/38_p22_coding_11_gate.py` (Python): `"<absolute scratch path>/p22_gate_scratch"` -> `"p22_gate_scratch"`
+- `scripts/38_p22_coding_common.py` (Python) (4 replacements; first shown): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_00_builds.py` (Python) (2 replacements; first shown): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_01_extract.sh` (shell) (3 replacements; first shown): `<absolute project path>` -> `${EDQTL_ROOT:-.}`
+- `scripts/39_p23_kidney_01b_extract_genewindows.sh` (shell) (2 replacements; first shown): `<absolute project path>` -> `${EDQTL_ROOT:-.}`
+- `scripts/39_p23_kidney_a1_variantset_ld.py` (Python) (3 replacements; first shown): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_a2_susztak_lookup.py` (Python) (2 replacements; first shown): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_b1_coloc_inputs.py` (Python): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_b2_coloc.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_b3_seed_lookup_ld.py` (Python) (3 replacements; first shown): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_b4_gwas_window_audit.py` (Python): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_b5_coloc_sensitivity.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_b6_coloc_t58_sensitivity.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_c1_rediportal.py` (Python): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_c2_editing_exact.py` (Python): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_d0_input_manifest.py` (Python) (2 replacements; first shown): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_d1_locus_status.py` (Python): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_d2_findings_gate.py` (Python): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/39_p23_kidney_d3_embed_status.py` (Python): `"<absolute project path>"` -> `__import__("os").environ.get("EDQTL_ROOT", ".")`
+- `scripts/40_p24_bridges_a2_reverify.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz")`
+- `scripts/40_p24_bridges_b_official_gwas.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz")`
+- `scripts/40_p24_bridges_c2_source_bridge.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/tools/plink19/plink.exe"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/tools/plink19/plink.exe")`
+- `scripts/40_p24_bridges_c_source_bridge.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/tools/plink19/plink.exe"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/tools/plink19/plink.exe")`
+- `scripts/40_p24_bridges_d_coloc.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/40_p24_bridges_e_susie_inputs.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/tools/plink19/plink.exe"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/tools/plink19/plink.exe")`
+- `scripts/40_p24_bridges_f_susie.R` (R) (2 replacements; first shown): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/40_p24_bridges_g_cela2b_nonconv.R` (R) (3 replacements; first shown): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/40_p24_bridges_i_extra_ld.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/tools/plink19/plink.exe"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/tools/plink19/plink.exe")`
+- `scripts/40_p24_bridges_k_mrrep_bridge.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/tools/plink19/plink.exe"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/tools/plink19/plink.exe")`
+- `scripts/40_p24_bridges_l_susie_fullsets.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/tools/plink19/plink.exe"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/tools/plink19/plink.exe")`
+- `scripts/42_p26_dnase1_01b_download_v2.sh` (shell): `<absolute path of the sibling data folder>` -> `${EDQTL_EXTERNAL:-.}`
+- `scripts/42_p26_dnase1_03_eqtlcat_region.py` (Python): `"<absolute path of the sibling data folder>/paper 6/analysis/data/eqtl/QTD000261.all.tsv.gz"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/eqtl/QTD000261.all.tsv.gz")`
+- `scripts/42_p26_dnase1_05_gwas_lookup_build.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz")`
+- `scripts/42_p26_dnase1_07_pairwise_coloc.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/42_p26_dnase1_08_ld.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/tools/plink19/plink.exe"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/tools/plink19/plink.exe")`
+- `scripts/42_p26_dnase1_11_susie.R` (R) (3 replacements; first shown): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/42_p26_dnase1_14_findings_claims.py` (Python): `"<absolute path of the sibling data folder>/lhcmr_eas_refs/1000G_EUR_Phase3_plink/1000G.EUR.QC.16.fam"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/lhcmr_eas_refs/1000G_EUR_Phase3_plink/1000G.EUR.QC.16.fam")`
+- `scripts/45_host_v3_03_verify_R.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/46_calib883_02_coloc.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/46_calib883_05_verify_c_R.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/46_calib883_06_verify_tiers_R.R` (R): `"<absolute project path>"` -> `Sys.getenv("EDQTL_ROOT", ".")`
+- `scripts/47_s12v3_verify_awk.sh` (shell): `<absolute project path>` -> `${EDQTL_ROOT:-.}`
+- `scripts/49_registry_v3_lib.py` (Python) (2 replacements; first shown): `"<absolute path of the sibling data folder>/paper 6/analysis/tools/plink19/plink.exe"` -> `(__import__("os").environ.get("EDQTL_EXTERNAL", ".") + "/paper 6/analysis/tools/plink19/plink.exe")`

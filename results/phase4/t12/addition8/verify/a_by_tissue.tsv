@@ -1,0 +1,99 @@
+tissue	sig_with_matrix	records	coordinates	host_genes	entering	opp_pairs	units	units_opp	pair_share	unit_share	set
+Adipose-Subcutaneous	6995	84	84	56	45	40	36	33	0.888888888888889	0.916666666666667	no_edited_read
+Adipose-Visceral-Omentum	4082	67	67	36	28	24	21	19	0.857142857142857	0.904761904761905	no_edited_read
+Adrenal-Gland	2192	85	85	48	35	30	21	18	0.857142857142857	0.857142857142857	no_edited_read
+Artery-Aorta	3712	103	103	50	53	53	26	26	1	1	no_edited_read
+Artery-Coronary	1273	42	42	20	24	24	16	16	1		no_edited_read
+Artery-Tibial	5409	62	62	33	31	31	20	20	1	1	no_edited_read
+Brain-Amygdala	323	20	20	14	12	10	7	6			no_edited_read
+Brain-Anterior-cingulate-cortex-BA24	631	27	27	17	9	9	8	8			no_edited_read
+Brain-Caudate-basal-ganglia	1115	45	45	24	20	20	12	12	1		no_edited_read
+Brain-Cerebellar-Hemisphere	3055	108	108	49	41	39	26	24	0.951219512195122	0.923076923076923	no_edited_read
+Brain-Cerebellum	3815	149	149	69	63	56	46	39	0.888888888888889	0.847826086956522	no_edited_read
+Brain-Cortex	1274	53	53	23	24	24	14	14	1		no_edited_read
+Brain-Frontal-Cortex-BA9	999	54	54	23	26	25	15	14	0.961538461538461		no_edited_read
+Brain-Hippocampus	555	25	25	13	8	8	6	6			no_edited_read
+Brain-Hypothalamus	750	25	25	16	11	11	9	9			no_edited_read
+Brain-Nucleus-accumbens-basal-ganglia	1264	40	40	20	17	17	9	9			no_edited_read
+Brain-Putamen-basal-ganglia	672	39	39	23	19	19	13	13			no_edited_read
+Brain-Spinal-cord-cervical-c-1	537	39	39	20	23	22	10	9	0.956521739130435		no_edited_read
+Brain-Substantia-nigra	249	19	19	6	10	10	2	2			no_edited_read
+Breast-Mammary-Tissue	4079	92	92	62	38	34	31	28	0.894736842105263	0.903225806451613	no_edited_read
+Cells-Cultured-fibroblasts	6357	204	204	117	107	91	78	66	0.850467289719626	0.846153846153846	no_edited_read
+Cells-EBV-transformed-lymphocytes	1442	76	76	44	28	27	21	20	0.964285714285714	0.952380952380952	no_edited_read
+Colon-Sigmoid	2988	74	74	40	24	18	17	15	0.75		no_edited_read
+Colon-Transverse	3326	58	58	44	33	27	29	25	0.818181818181818	0.862068965517241	no_edited_read
+Esophagus-Gastroesophageal-Junction	3171	68	68	41	30	28	26	24	0.933333333333333	0.923076923076923	no_edited_read
+Esophagus-Mucosa	5459	78	78	51	42	41	34	33	0.976190476190476	0.970588235294118	no_edited_read
+Esophagus-Muscularis	4814	76	76	45	41	37	29	26	0.902439024390244	0.896551724137931	no_edited_read
+Heart-Atrial-Appendage	2716	85	85	47	46	46	32	32	1	1	no_edited_read
+Heart-Left-Ventricle	1968	73	73	44	28	26	20	18	0.928571428571429	0.9	no_edited_read
+Kidney-Cortex	70	3	3	2	0	0	0	0			no_edited_read
+Liver	1516	53	53	21	14	14	11	11			no_edited_read
+Lung	5258	52	52	35	29	26	24	22	0.896551724137931	0.916666666666667	no_edited_read
+Minor-Salivary-Gland	910	69	69	29	15	15	10	10			no_edited_read
+Muscle-Skeletal	5595	89	89	59	53	52	37	36	0.981132075471698	0.972972972972973	no_edited_read
+Nerve-Tibial	8621	119	119	74	55	52	46	43	0.945454545454546	0.934782608695652	no_edited_read
+Ovary	1617	64	64	31	23	23	14	14	1		no_edited_read
+Pancreas	2487	97	97	58	44	41	40	38	0.931818181818182	0.95	no_edited_read
+Pituitary	3301	93	93	51	39	30	30	27	0.769230769230769	0.9	no_edited_read
+Prostate	2113	65	65	41	28	23	22	20	0.821428571428571	0.909090909090909	no_edited_read
+Skin-Not-Sun-Exposed-Suprapubic	6203	91	91	55	46	42	33	30	0.91304347826087	0.909090909090909	no_edited_read
+Skin-Sun-Exposed-Lower-leg	7800	106	106	69	52	43	41	33	0.826923076923077	0.804878048780488	no_edited_read
+Small-Intestine-Terminal-Ileum	1216	47	47	28	24	14	14	12	0.583333333333333		no_edited_read
+Spleen	3127	100	100	53	36	27	26	22	0.75	0.846153846153846	no_edited_read
+Stomach	2298	57	57	40	18	17	16	15			no_edited_read
+Testis	4193	145	145	76	99	87	51	43	0.878787878787879	0.843137254901961	no_edited_read
+Thyroid	10546	141	141	75	70	60	49	45	0.857142857142857	0.918367346938776	no_edited_read
+Uterus	799	41	41	15	13	13	6	6			no_edited_read
+Vagina	715	48	48	19	11	11	10	10			no_edited_read
+Whole-Blood	3859	41	41	17	17	17	8	8			no_edited_read
+Adipose-Subcutaneous	6995	518	518	242	267	239	152	138	0.895131086142322	0.907894736842105	at_most_three_edited
+Adipose-Visceral-Omentum	4082	344	344	157	172	156	82	79	0.906976744186047	0.963414634146341	at_most_three_edited
+Adrenal-Gland	2192	316	316	150	123	114	73	67	0.926829268292683	0.917808219178082	at_most_three_edited
+Artery-Aorta	3712	438	438	168	225	218	90	84	0.968888888888889	0.933333333333333	at_most_three_edited
+Artery-Coronary	1273	147	147	59	62	57	30	28	0.919354838709677	0.933333333333333	at_most_three_edited
+Artery-Tibial	5409	389	389	157	203	191	98	90	0.940886699507389	0.918367346938776	at_most_three_edited
+Brain-Amygdala	323	58	58	28	25	19	13	11	0.76		at_most_three_edited
+Brain-Anterior-cingulate-cortex-BA24	631	94	94	45	29	28	22	21	0.96551724137931	0.954545454545455	at_most_three_edited
+Brain-Caudate-basal-ganglia	1115	158	158	75	60	56	32	30	0.933333333333333	0.9375	at_most_three_edited
+Brain-Cerebellar-Hemisphere	3055	315	315	131	109	101	66	59	0.926605504587156	0.893939393939394	at_most_three_edited
+Brain-Cerebellum	3815	462	462	172	162	145	96	85	0.895061728395062	0.885416666666667	at_most_three_edited
+Brain-Cortex	1274	192	192	83	82	79	44	41	0.963414634146341	0.931818181818182	at_most_three_edited
+Brain-Frontal-Cortex-BA9	999	131	131	55	48	46	27	25	0.958333333333333	0.925925925925926	at_most_three_edited
+Brain-Hippocampus	555	85	85	43	33	33	21	21	1	1	at_most_three_edited
+Brain-Hypothalamus	750	93	93	42	37	36	21	20	0.972972972972973	0.952380952380952	at_most_three_edited
+Brain-Nucleus-accumbens-basal-ganglia	1264	138	138	64	55	50	31	28	0.909090909090909	0.903225806451613	at_most_three_edited
+Brain-Putamen-basal-ganglia	672	109	109	54	48	45	30	28	0.9375	0.933333333333333	at_most_three_edited
+Brain-Spinal-cord-cervical-c-1	537	96	96	41	54	52	19	18	0.962962962962963		at_most_three_edited
+Brain-Substantia-nigra	249	42	42	19	15	15	7	7			at_most_three_edited
+Breast-Mammary-Tissue	4079	380	380	175	155	139	85	81	0.896774193548387	0.952941176470588	at_most_three_edited
+Cells-Cultured-fibroblasts	6357	886	886	407	468	408	234	209	0.871794871794872	0.893162393162393	at_most_three_edited
+Cells-EBV-transformed-lymphocytes	1442	227	227	113	88	86	49	47	0.977272727272727	0.959183673469388	at_most_three_edited
+Colon-Sigmoid	2988	345	345	145	128	118	77	72	0.921875	0.935064935064935	at_most_three_edited
+Colon-Transverse	3326	313	313	170	161	142	91	83	0.881987577639752	0.912087912087912	at_most_three_edited
+Esophagus-Gastroesophageal-Junction	3171	314	314	152	136	128	78	74	0.941176470588235	0.948717948717949	at_most_three_edited
+Esophagus-Mucosa	5459	507	507	238	239	226	137	129	0.94560669456067	0.941605839416058	at_most_three_edited
+Esophagus-Muscularis	4814	366	366	173	188	169	105	95	0.898936170212766	0.904761904761905	at_most_three_edited
+Heart-Atrial-Appendage	2716	396	396	171	128	126	76	75	0.984375	0.986842105263158	at_most_three_edited
+Heart-Left-Ventricle	1968	311	311	142	115	110	60	55	0.956521739130435	0.916666666666667	at_most_three_edited
+Kidney-Cortex	70	11	11	7	2	2	2	2			at_most_three_edited
+Liver	1516	164	164	56	42	42	26	26	1	1	at_most_three_edited
+Lung	5258	315	315	150	147	129	87	81	0.877551020408163	0.931034482758621	at_most_three_edited
+Minor-Salivary-Gland	910	182	182	77	48	47	27	26	0.979166666666667	0.962962962962963	at_most_three_edited
+Muscle-Skeletal	5595	519	519	243	253	238	133	123	0.940711462450593	0.924812030075188	at_most_three_edited
+Nerve-Tibial	8621	596	596	282	308	281	176	164	0.912337662337662	0.931818181818182	at_most_three_edited
+Ovary	1617	213	213	89	78	77	44	43	0.987179487179487	0.977272727272727	at_most_three_edited
+Pancreas	2487	408	408	184	175	164	95	89	0.937142857142857	0.936842105263158	at_most_three_edited
+Pituitary	3301	350	350	168	133	114	85	79	0.857142857142857	0.929411764705882	at_most_three_edited
+Prostate	2113	254	254	124	104	88	56	51	0.846153846153846	0.910714285714286	at_most_three_edited
+Skin-Not-Sun-Exposed-Suprapubic	6203	501	501	219	226	204	127	116	0.902654867256637	0.913385826771654	at_most_three_edited
+Skin-Sun-Exposed-Lower-leg	7800	550	550	298	265	219	160	136	0.826415094339623	0.85	at_most_three_edited
+Small-Intestine-Terminal-Ileum	1216	166	166	81	72	58	38	35	0.805555555555556	0.921052631578947	at_most_three_edited
+Spleen	3127	395	395	185	145	132	96	88	0.910344827586207	0.916666666666667	at_most_three_edited
+Stomach	2298	292	292	151	91	89	60	58	0.978021978021978	0.966666666666667	at_most_three_edited
+Testis	4193	585	585	255	299	259	140	120	0.866220735785953	0.857142857142857	at_most_three_edited
+Thyroid	10546	672	672	297	302	271	174	161	0.897350993377484	0.925287356321839	at_most_three_edited
+Uterus	799	130	130	48	43	43	20	20	1	1	at_most_three_edited
+Vagina	715	133	133	52	35	35	20	20	1	1	at_most_three_edited
+Whole-Blood	3859	222	222	80	107	106	45	44	0.990654205607477	0.977777777777778	at_most_three_edited

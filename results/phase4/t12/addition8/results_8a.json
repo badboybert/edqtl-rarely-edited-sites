@@ -1,0 +1,127 @@
+{
+ "significant_records_with_matrix_row": 147466,
+ "reference_all_rarely_edited_entering_pairs_49_tissues": {
+  "k": 8830,
+  "n": 9771,
+  "share": 0.9036946064885887,
+  "lo": 0.8873396979844886,
+  "hi": 0.9192308302428113,
+  "pairs": 35647,
+  "pairs_opposite": 32811
+ },
+ "no_edited_read": {
+  "records": 3491,
+  "distinct_coordinates": 1703,
+  "records_with_host": 2871,
+  "distinct_host_genes": 744,
+  "tissues_with_a_record": 49,
+  "entering_pairs": 1602,
+  "entering_pairs_opposite": 1454,
+  "entering_host_genes_distinct": 450,
+  "host_genes_within_tissue": {
+   "k": 1029,
+   "n": 1122,
+   "share": 0.9171122994652406,
+   "lo": 0.8789307754284157,
+   "hi": 0.949074957591179
+  },
+  "ties_dropped": 0,
+  "pairs": {
+   "k": 1454,
+   "n": 1602,
+   "share": 0.9076154806491885,
+   "lo": 0.8351786368031241,
+   "hi": 0.9586971587735544
+  },
+  "label": "INVERSE WITHOUT EDITED READS",
+  "tissues_listed": 49,
+  "published_pairs_with_pattern": 89,
+  "published_pairs_every_site_such_a_record": 0,
+  "published_pairs_one_or_more_sites_such_a_record": 17,
+  "published_pairs_listed": [],
+  "screen_tests_with_pattern": 56,
+  "screen_tests_at_such_a_record": 0
+ },
+ "at_most_three_samples_with_an_edited_read": {
+  "records": 14828,
+  "distinct_coordinates": 5453,
+  "records_with_host": 12211,
+  "distinct_host_genes": 1927,
+  "tissues_with_a_record": 49,
+  "entering_pairs": 6490,
+  "entering_pairs_opposite": 5930,
+  "entering_host_genes_distinct": 1047,
+  "host_genes_within_tissue": {
+   "k": 3282,
+   "n": 3557,
+   "share": 0.9226876581388811,
+   "lo": 0.897490423480901,
+   "hi": 0.9438487125198036
+  },
+  "ties_dropped": 6,
+  "pairs": {
+   "k": 5930,
+   "n": 6490,
+   "share": 0.9137134052388289,
+   "lo": 0.8672042372722194,
+   "hi": 0.950604247267371
+  },
+  "label": "INVERSE WITHOUT EDITED READS",
+  "tissues_listed": 49,
+  "published_pairs_with_pattern": 89,
+  "published_pairs_every_site_such_a_record": 8,
+  "published_pairs_one_or_more_sites_such_a_record": 36,
+  "published_pairs_listed": [
+   "EXOSC10|Height",
+   "FADS1|LDL cholesterol",
+   "FADS1|Total cholesterol",
+   "FAM208A|Height",
+   "GNA12|Height",
+   "TNFRSF14|Inflammatory-Bowel-Disease",
+   "TNFRSF14|Ulcerative-Colitis",
+   "UBXN2A|Height"
+  ],
+  "screen_tests_with_pattern": 56,
+  "screen_tests_at_such_a_record": 0
+ },
+ "one_to_three_samples_with_an_edited_read": {
+  "records": 11337,
+  "distinct_coordinates": 4806,
+  "records_with_host": 9340,
+  "distinct_host_genes": 1759,
+  "tissues_with_a_record": 49,
+  "entering_pairs": 4888,
+  "entering_pairs_opposite": 4476,
+  "entering_host_genes_distinct": 953,
+  "host_genes_within_tissue": {
+   "k": 2751,
+   "n": 2984,
+   "share": 0.921916890080429,
+   "lo": 0.8965864921727347,
+   "hi": 0.9444885774088109
+  },
+  "ties_dropped": 4,
+  "pairs": {
+   "k": 4476,
+   "n": 4888,
+   "share": 0.9157119476268413,
+   "lo": 0.8789092507873513,
+   "hi": 0.9473935533144638
+  },
+  "label": "INVERSE WITHOUT EDITED READS",
+  "tissues_listed": 49,
+  "published_pairs_with_pattern": 89,
+  "published_pairs_every_site_such_a_record": 6,
+  "published_pairs_one_or_more_sites_such_a_record": 35,
+  "published_pairs_listed": [
+   "EXOSC10|Height",
+   "FADS1|LDL cholesterol",
+   "FADS1|Total cholesterol",
+   "TNFRSF14|Inflammatory-Bowel-Disease",
+   "TNFRSF14|Ulcerative-Colitis",
+   "UBXN2A|Height"
+  ],
+  "screen_tests_with_pattern": 56,
+  "screen_tests_at_such_a_record": 0
+ }
+}

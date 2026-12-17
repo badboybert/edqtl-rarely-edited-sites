@@ -1,0 +1,10 @@
+The second analyst rebuilt all 49 tissues in R from the raw files (official edQTL files, significant pairs, eQTL and matrix archives, strand-step host table), not from the T12 extraction tables or S4 and S5 Tables. Every count of (a) to (e) is identical to the first analysis: the reproduction counts 218, 205, 97 and 56; the two-by-two in tests, sites and host genes; the 35 host genes (15, 7, 13) with their support levels and the seven that hold at the conservative prior; the four trait groups (56 of 115, 17 of 35, 11 of 25, 5 of 13; totals 831, 188, 89, 127); the pilot table by site class; and the TRAP1 and TNFRSF14 site lists. Files: `verify/rederive_notes.txt` and the tables beside it.
+
+Points raised by the second analyst:
+
+1. Where the 56 tests come from: three genes give 27 (LARS 12, WHAMM 9, RAB29 6) and subcutaneous adipose gives 24; 12 of the 14 stroke tests are LARS, all moderate, none holding at the conservative prior.
+2. Of the 15 host genes with the pattern at every site, 10 have moderate support only and 8 rest on one test; MYOZ1, RAB29 and WHAMM hold at the conservative prior.
+3. The share of assessable published pairs with the pattern is similar in every trait group (49%, 49%, 44%, 38%); height and body mass index are 56 of the 89 because they are 115 of the 188 assessable pairs.
+4. The class "other" includes sites that are barely edited: three of the four TRAP1 sites in it have a median level near 0.02 (the fourth, chr16:3679204, 0.20). No entering test has a median between 0 and 0.018.
+5. TNFRSF14 with inflammatory bowel disease and ulcerative colitis counts as having the pattern at every assessable site on the pituitary site alone, reached through the gene and not the reported variant; the better-edited spleen site has a lead that is not a host-gene eQTL and leaves the denominator.
+6. Choices the plan left open change little: counting every supported site of a gene (not only those with a host-eQTL lead) gives 13, 9 and 13 genes in place of 15, 7 and 13.

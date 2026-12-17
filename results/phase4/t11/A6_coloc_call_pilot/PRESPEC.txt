@@ -1,0 +1,57 @@
+Author: Bertrand Chin-Ming Tan
+A6 pilot: colocalization-based editing-specific call, expression arm, three tissues.
+Written 2026-11-27 BEFORE any extraction or colocalization was run. Not edited afterwards (deviations go in RESULTS.md).
+
+TISSUE RULE. A tissue is eligible when (a) it has registry colocalization tests with a host gene on the edited strand,
+(b) a full all-variant eQTL file for ALL genes is on disk (so that "host gene absent" means absent from the dataset, not
+"not extracted"), (c) the file carries ref and alt alleles (exact chr:pos:ref:alt matching), and (d) its identity can be
+established from the file plus metadata on disk. Among eligible tissues take the three with the most registry tests
+classed at the narrowest scope. Inventory before running: eligible = Whole-Blood (QTD000356; 121 tests), Pancreas
+(QTD000296; 63), Artery-Aorta (QTD000131; 50). These are the only three eligible tissues, so the rule selects them.
+Not chosen: Kidney-Cortex (QTD000261 full file on disk, but 0 registry tests); Liver (only per-gene derivative files of a
+candidate-gene subset, rsid/chr/pos/beta/se/maf without alleles or sample size, parent file not on disk; fails b, c, d);
+Adipose-Subcutaneous (one region of QTD000116 at the TRAP1 locus only; used for the engine sanity check, not for the
+pilot); Adipose-Visceral, Artery-Tibial, Heart-Atrial-Appendage, Heart-Left-Ventricle (no full statistics on disk);
+Artery-Coronary (not in the nine lookup tissues; none on disk).
+
+UNITS. Registry tests (registry/coloc_records.tsv) in the three tissues with assessable == True (host gene on the
+edited strand; host = host_v3_gene_id_versionless, as scripts/60_reframe_01/02 use them). One colocalization per
+editing site x tissue (the host gene is a property of the site; asserted).
+
+INPUTS. Trait 1: edQTL rows of the site from data/gtex_allpairs/<T>/<T>.nominal.allpairs.txt.gz (released scale),
+filters as the project (rsID present, slope_se > 0, 0 < maf < 1). Position = site + tss_distance. Mapped to the GTEx
+variant (chr, pos, ref, alt; GRCh38) through the GTEx v8 lookup table on (rsID, position); an (rsID, position) that
+maps to more than one lookup row is dropped. Calibrated scale: slope_se x c, c = per site-tissue median factor in
+results/phase2/p46_calib883/c_factors_site_tissue.tsv (as scripts/46_calib883_02_coloc.R); no c -> calibrated = NA.
+Trait 2: all rows of the host gene (gene_id == host) in the tissue's eQTL Catalogue file; se > 0, 0 < maf < 1.
+Join: exact on chromosome, position, ref, alt (GRCh38). No liftover expected (both GRCh38); verified, not assumed.
+Window: every variant shared by the two cis sets (edQTL: site +/- 1 Mb; eQTL: as distributed, TSS +/- 1 Mb).
+Minimum shared variants: 20 (project rule).
+coloc.abf (R coloc), both traits type quant, sdY estimated from N and MAF (project practice); N edQTL = project Ned
+(Whole-Blood 670, Pancreas 305, Artery-Aorta 387); N eQTL = max(an)/2 from the file; MAF = each trait's own maf;
+p1 = p2 = 1e-4; p12 = 1e-5 (primary) and 1e-6.
+
+CALL (primary: released scale, p12 = 1e-5):
+  SHARED          H4 >= 0.8
+  DISTINCT        H3 >= 0.8
+  NOT ASSESSABLE  everything else, with one reason, evaluated in this order:
+     NA1 host gene has no rows in the eQTL file
+     NA2 fewer than 20 shared variants
+     NA3 low power: H0+H1+H2 >= 0.8 (sub-label by the largest of H0, H1, H2:
+         H0 = neither trait, H1 = edQTL only (no eQTL signal), H2 = eQTL only (no edQTL signal))
+     NA4 ambiguous: none of the above
+  H0+H1+H2 is reported for every pair.
+Secondary calls, same rule: p12 = 1e-6; calibrated scale (both priors).
+
+REPORT. Counts only. Share not assessable by reason; shared vs distinct among assessable; cross-table against the
+lookup call at the narrowest scope (linked_r1 of results/phase4/reframe/definition_ladder_records.tsv; the edQTL lead
+is / is not a significant GTEx v8 eQTL or sQTL of the host gene in the test tissue), at the site x tissue pair level and
+at the test level; the same split by registry tier_1e5 Strong/Moderate versus other. No model, no P value.
+An additional lookup column restricted to expression (lead is a significant GTEx v8 eQTL of the host gene in the test
+tissue) is derived for the cross-table because this pilot has no splicing arm.
+
+SANITY. (i) Engine: the same code on chr16_3678761 x TRAP1 in Adipose-Subcutaneous (QTD000116 region on disk, +/-250 kb
+as in scripts/42) must reproduce the project H4 (0.9995 / 0.9948). (ii) Dataset identity: eQTL Catalogue z against the
+GTEx v8 significant eQTL pairs of the same tissue for the host genes (exact variant join). (iii) In-pilot pair checked
+against data/eqtl_sqtl/GTEx_Analysis_v8_eQTL/.
+STOP after this. No splicing arm, no other tissue, no download.

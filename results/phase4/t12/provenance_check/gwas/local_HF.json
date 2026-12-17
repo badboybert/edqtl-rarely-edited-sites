@@ -1,0 +1,37 @@
+{
+ "outcome": "HF",
+ "path": "<EDQTL_EXTERNAL>/paper 6/analysis/data/outcomes/HF_GCST90728695.tsv.gz",
+ "bytes": 400968242,
+ "md5": "62a6f0b1d9bc5a8edb6f3616c3d207e5",
+ "header": [
+  "chromosome",
+  "base_pair_location",
+  "effect_allele",
+  "other_allele",
+  "beta",
+  "standard_error",
+  "effect_allele_frequency",
+  "p_value",
+  "rsid",
+  "logP",
+  "n_case",
+  "N_total",
+  "isq_het",
+  "p_het",
+  "key",
+  "rsid2"
+ ],
+ "separator": "tab",
+ "first_rows": [
+  "1\t49298\tC\tT\t0.0157\t0.016\t0.5467\t0.3264\trs10399793\t0.486249849918177\t26184\t241501\t21\t0.2842\t01:000049298:C_T\t",
+  "1\t54676\tC\tT\t0.0052\t0.0155\t0.5187\t0.7359\trs2462492\t0.133181197073952\t26184\t241501\t7.8\t0.3543\t01:000054676:C_T\t",
+  "1\t522224\tA\tG\t0.0385\t0.0398\t0.0136\t0.3331\trs564572333\t0.477425367308823\t45146\t579237\t73.5\t0.0521\t01:000522224:A_G\t",
+  "1\t526057\tC\tT\t-0.0212\t0.0294\t0.0266\t0.4714\trs141459107\t0.326610421811695\t45146\t579237\t0\t0.7732\t01:000526057:C_T\t",
+  "1\t526832\tC\tG\t0.0042\t0.0219\t0.0477\t0.8493\trs192574259\t0.0709388759152345\t45146\t579237\t0\t0.9103\t01:000526832:C_G\t"
+ ],
+ "data_rows": 9871737,
+ "n_column": "N_total",
+ "n_min": 51696.0,
+ "n_max": 1685710.0,
+ "seconds": 38.9
+}

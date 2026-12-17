@@ -1,0 +1,10 @@
+site_class	direction	tests	sites_in_tissue	distinct_coordinates	host_genes	Strong	Moderate	supported_at_conservative	H4_cons_under_0.5
+rarely edited	inverse	56	55	55	22	22	34	13	43
+rarely edited	same	5	5	5	1	5	0	0	3
+other	inverse	27	25	25	14	12	15	4	21
+other	same	9	9	9	8	1	8	1	8
+rarely edited	(both)	61	60	60	23	27	34	13	46
+other	(both)	36	34	34	19	13	23	5	29
+(both)	inverse	83	80	80	30	34	49	17	64
+(both)	same	14	14	14	9	6	8	1	11
+(both)	(both)	97	94	94	35	40	57	18	75

@@ -1,0 +1,10 @@
+# Author: Bertrand Chin-Ming Tan. Genes named in Li et al. 2022 (PMC9790998) in text on colocalization or the Fig. 3 legend. Closed when written.
+gene	sentence
+TNFRSF14	For example, a top candidate dsRNA found in TNFRSF14 was shared in five diseases/traits.
+TNFRSF14	First, the overlap of two genes ( TNFRSF14 and TNFRSF14-AS1 ) transcribed in opposite directions was supported by strand-specific RNA sequencing data ( Fig. 3d , bottom;
+TNFRSF14	Third, using multiple GTEx tissues, the expression of both TNFRSF14 and TNFRSF14-AS1 was required to observe hyper-editing at the overlapping region and to achieve a significant colocalization score ( Fig. 3e ).
+CTSA	We expressed the CTSA – PLTP cis -NAT pair, as a proof of concept, in ADAR1 editing-deficient cells with inducible MDA5 so that the exogenous cis -NAT would not be edited to diminish its immunogenicity ( Extended Data Fig. 8a ;
+PLTP	We expressed the CTSA – PLTP cis -NAT pair, as a proof of concept, in ADAR1 editing-deficient cells with inducible MDA5 so that the exogenous cis -NAT would not be edited to diminish its immunogenicity ( Extended Data Fig. 8a ;
+CSTA	i , Real-time PCR measurements of representative ISGs in ADAR1 E912A cells, transfected with plasmids expressing CSTA – PLTP cis -NAT dsRNA (unedited), CSTA – PLTP cis -NAT dsRNA with scrambled sequences (scrambled) or single-stranded RNA (ssRNA control).
+PLTP	i , Real-time PCR measurements of representative ISGs in ADAR1 E912A cells, transfected with plasmids expressing CSTA – PLTP cis -NAT dsRNA (unedited), CSTA – PLTP cis -NAT dsRNA with scrambled sequences (scrambled) or single-stranded RNA (ssRNA control).
+TNFRSF14-AS1	Named with TNFRSF14 in the same sentences (Fig. 3d,e); not a GENCODE v26 gene name, so matched only if the sheet uses this name.

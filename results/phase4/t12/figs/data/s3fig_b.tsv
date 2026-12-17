@@ -1,0 +1,8 @@
+lookup_call_r1_3way	call_1e5_rel	pairs
+editing-specific	DISTINCT	4
+editing-specific	NOT ASSESSABLE	55
+lead is host eQTL	DISTINCT	35
+lead is host eQTL	NOT ASSESSABLE	54
+lead is host eQTL	SHARED	38
+lead is host sQTL only	DISTINCT	4
+lead is host sQTL only	NOT ASSESSABLE	18

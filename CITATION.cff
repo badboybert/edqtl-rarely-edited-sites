@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these derived tables, please cite the manuscript and this archive."
+title: "Code and derived tables: RNA-editing QTLs at rarely edited sites mirror host-gene expression QTLs, including at disease-colocalizing loci"
+type: software
+authors:
+  - family-names: Hsueh
+    given-names: Cheng-Yu
+    affiliation: "Department of Biomedical Sciences, College of Medicine, Chang Gung University, Taoyuan City 33302, Taiwan"
+  - family-names: Tan
+    given-names: Bertrand Chin-Ming
+    orcid: "https://orcid.org/0000-0002-2218-7115"
+    affiliation: "Department of Biomedical Sciences, College of Medicine, Chang Gung University, Taoyuan City 33302, Taiwan"
+license: MIT
+repository-code: "[repository URL]"
+doi: "[DOI]"
+date-released: "2026-12-17"

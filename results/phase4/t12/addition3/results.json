@@ -1,0 +1,111 @@
+{
+ "rows_H4_ge_0.9": 1974,
+ "rows_assessable": 567,
+ "rows_unassessable": 1407,
+ "unassessable_reasons_rows": {
+  "no assessable site (no matrix row, or lead not a host-gene eQTL)": 586,
+  "gene_name is a site identifier (intergenic)": 329,
+  "no significant site with this strand-aware host in the tissue": 430,
+  "gene name not in GENCODE v26": 60,
+  "gene name ambiguous in GENCODE v26": 2
+ },
+ "site_rule_rows": {
+  "sites reached through ref_SNP": 818,
+  "all sites of the gene": 335
+ },
+ "units_all_from_1974_rows": 831,
+ "units_assessable": 188,
+ "units_unassessable": 643,
+ "units_with_profile_conservative": 89,
+ "share_conservative_of_assessable": 0.4734042553191489,
+ "units_with_profile_any_site": 127,
+ "share_any_site_of_assessable": 0.675531914893617,
+ "lower_bound_over_all_units": 0.10709987966305656,
+ "rows_in_units_with_profile_conservative": 258,
+ "wording_category": "a fifth or more",
+ "traits_distinct_in_sheet": 30,
+ "trait_labels_in_sheet": 42,
+ "traits_in_primary_set": 28,
+ "traits_among_assessable_units": 25,
+ "traits_among_units_with_profile": 18,
+ "host_genes_assessable": 144,
+ "host_genes_with_profile": 69,
+ "sites_per_assessable_unit_median": 3.0,
+ "highlighted": {
+  "CSTA": {
+   "units_in_1974_rows": [],
+   "assessable": [],
+   "profile_conservative": [],
+   "profile_any_site": []
+  },
+  "CTSA": {
+   "units_in_1974_rows": [
+    "HDL cholesterol",
+    "Height",
+    "Triglycerides"
+   ],
+   "assessable": [
+    "Height",
+    "Triglycerides"
+   ],
+   "profile_conservative": [],
+   "profile_any_site": [
+    "Height"
+   ]
+  },
+  "PLTP": {
+   "units_in_1974_rows": [],
+   "assessable": [],
+   "profile_conservative": [],
+   "profile_any_site": []
+  },
+  "TNFRSF14": {
+   "units_in_1974_rows": [
+    "Celiac-Disease_Trynka_2011",
+    "Inflammatory-Bowel-Disease",
+    "Multiple-Sclerosis",
+    "Ulcerative-Colitis"
+   ],
+   "assessable": [
+    "Celiac-Disease_Trynka_2011",
+    "Inflammatory-Bowel-Disease",
+    "Multiple-Sclerosis",
+    "Ulcerative-Colitis"
+   ],
+   "profile_conservative": [
+    "Celiac-Disease_Trynka_2011",
+    "Inflammatory-Bowel-Disease",
+    "Multiple-Sclerosis",
+    "Ulcerative-Colitis"
+   ],
+   "profile_any_site": [
+    "Celiac-Disease_Trynka_2011",
+    "Inflammatory-Bowel-Disease",
+    "Multiple-Sclerosis",
+    "Ulcerative-Colitis"
+   ]
+  },
+  "TNFRSF14-AS1": {
+   "units_in_1974_rows": [
+    "BMI",
+    "Height",
+    "Inflammatory-Bowel-Disease",
+    "Multiple-Sclerosis",
+    "Primary-Sclerosing-Cholangitis_Ji_2017",
+    "Rheumatoid arthritis",
+    "Ulcerative-Colitis"
+   ],
+   "assessable": [],
+   "profile_conservative": [],
+   "profile_any_site": []
+  }
+ },
+ "secondary_eqtl_coloc_same_gene_trait_H4_ge_0.9": {
+  "profile_with": 69,
+  "profile_without": 20,
+  "other_with": 71,
+  "other_without": 28,
+  "odds_ratio": 1.36056338028169,
+  "fisher_p": 0.4046348136361492
+ }
+}

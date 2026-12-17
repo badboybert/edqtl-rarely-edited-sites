@@ -1,0 +1,37 @@
+group	trait	level	pairs_all	pairs_excluding_site_identifiers	pairs_gene_resolved	assessable	pattern_every_site	pattern_one_or_more	distinct_genes_assessable	distinct_genes_pattern_every
+Anthropometric	(group total)	group	461	353	340	115	56	78	109	51
+Anthropometric	height	trait	337	234	225	76	36	52	76	36
+Anthropometric	body mass index	trait	124	119	115	39	20	26	39	20
+Immune-mediated	(group total)	group	165	111	105	35	17	25	19	10
+Immune-mediated	psoriasis	trait	31	12	12	2	1	1	2	1
+Immune-mediated	type 1 diabetes	trait	26	9	9	4	1	3	4	1
+Immune-mediated	Crohn's disease	trait	25	10	10	3	1	3	3	1
+Immune-mediated	primary biliary cirrhosis	trait	12	9	9	4	1	2	4	1
+Immune-mediated	inflammatory bowel disease	trait	11	11	10	3	3	3	3	3
+Immune-mediated	celiac disease	trait	10	10	10	3	1	1	3	1
+Immune-mediated	multiple sclerosis	trait	10	10	8	4	3	3	4	3
+Immune-mediated	rheumatoid arthritis	trait	9	9	8	2	0	1	2	0
+Immune-mediated	ulcerative colitis	trait	8	8	7	1	1	1	1	1
+Immune-mediated	asthma	trait	7	7	7	2	2	2	2	2
+Immune-mediated	atopic dermatitis	trait	6	6	6	2	0	2	2	0
+Immune-mediated	systemic sclerosis	trait	6	6	6	4	3	3	4	3
+Immune-mediated	primary sclerosing cholangitis	trait	2	2	1	0	0	0	0	0
+Immune-mediated	autoimmune thyroid disease	trait	1	1	1	0	0	0	0	0
+Immune-mediated	lupus	trait	1	1	1	1	0	0	1	0
+Cardiometabolic	(group total)	group	141	88	84	25	11	17	18	7
+Cardiometabolic	total cholesterol	trait	44	24	24	6	4	5	6	4
+Cardiometabolic	LDL cholesterol	trait	43	22	22	6	4	5	6	4
+Cardiometabolic	HDL cholesterol	trait	27	23	21	8	3	4	8	3
+Cardiometabolic	triglycerides	trait	15	11	10	4	0	2	4	0
+Cardiometabolic	coronary artery disease	trait	12	8	7	1	0	1	1	0
+Cardiometabolic	type 2 diabetes	trait	0	0	0	0	0	0	0	0
+Neurological and psychiatric	(group total)	group	64	51	49	13	5	7	11	4
+Neurological and psychiatric	schizophrenia	trait	26	25	23	4	0	0	4	0
+Neurological and psychiatric	neuroticism	trait	16	10	10	4	2	3	4	2
+Neurological and psychiatric	Alzheimer's disease	trait	11	7	7	1	0	0	1	0
+Neurological and psychiatric	Parkinson's disease	trait	5	3	3	3	2	3	3	2
+Neurological and psychiatric	depression	trait	5	5	5	1	1	1	1	1
+Neurological and psychiatric	amyotrophic lateral sclerosis	trait	1	1	1	0	0	0	0	0
+Other	(group total)	group	0	0	0	0	0	0	0	0
+Other	exfoliation syndrome	trait	0	0	0	0	0	0	0	0
+(all)	(all)	all	831	603	578	188	89	127	144	69

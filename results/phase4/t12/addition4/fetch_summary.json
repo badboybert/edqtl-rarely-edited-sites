@@ -1,0 +1,34 @@
+{
+ "Adipose-Subcutaneous": {
+  "sites": 2759,
+  "matrix_samples": 581,
+  "no_recount3_file": [],
+  "more_than_one_id": 0,
+  "checkpoints": 581,
+  "failed": []
+ },
+ "Pancreas": {
+  "sites": 987,
+  "matrix_samples": 305,
+  "no_recount3_file": [],
+  "more_than_one_id": 1,
+  "checkpoints": 305,
+  "failed": []
+ },
+ "Heart-Atrial-Appendage": {
+  "sites": 943,
+  "matrix_samples": 372,
+  "no_recount3_file": [],
+  "more_than_one_id": 1,
+  "checkpoints": 372,
+  "failed": []
+ },
+ "Whole-Blood": {
+  "sites": 1569,
+  "matrix_samples": 670,
+  "no_recount3_file": [],
+  "more_than_one_id": 5,
+  "checkpoints": 670,
+  "failed": []
+ }
+}

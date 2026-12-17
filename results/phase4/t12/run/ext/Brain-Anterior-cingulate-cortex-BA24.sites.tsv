@@ -1,0 +1,764 @@
+tissue	site	lead	lead_dist	edqtl_slope	host_status	host_sa	host_sa_eqtl_slope	host_t11	host_t11_eqtl_slope	in_existing_table	edited_strand	region	region_detail	in_matrix	n_samples	n_missing	n_zero	median	n_nonzero_with_tpm	rho_nonzero_tpm
+Brain-Anterior-cingulate-cortex-BA24	chr10_101017482	chr10_101017704_T_C_b38	222	-0.523895	host	ENSG00000186862		ENSG00000186862		N	-	exonic	UTR (3')	1	147	65	18	0.053000000000000005		
+Brain-Anterior-cingulate-cortex-BA24	chr10_102863348	chr10_102863296_C_G_b38	-52	-0.665547	host	ENSG00000166275	-0.510524	ENSG00000166275	-0.510524	Y	+	exonic	UTR (3')	1	147	11	29	0.042499999999999996		
+Brain-Anterior-cingulate-cortex-BA24	chr10_11196760	chr10_11189319_A_G_b38	-7441	-0.397771	host	ENSG00000048740		ENSG00000048740		N	+	intronic	intronic	1	147	38	92	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_11196764	chr10_11183276_T_A_b38	-13488	-0.415222	host	ENSG00000048740		ENSG00000048740		N	+	intronic	intronic	1	147	38	92	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_117485572	chr10_117488156_A_C_b38	2584	0.335205	host	ENSG00000229847		ENSG00000229847		Y	-	exonic	exon (non-coding transcript)	1	147	12	0	0.286		
+Brain-Anterior-cingulate-cortex-BA24	chr10_123694789	chr10_123695607_A_C_b38	818	1.51499	intergenic					N	+	intergenic	intergenic	1	147	25	48	0.02		
+Brain-Anterior-cingulate-cortex-BA24	chr10_123694792	chr10_123695607_A_C_b38	815	1.62144	intergenic					N	+	intergenic	intergenic	1	147	25	59	0.009		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131966580	chr10_131917025_G_A_b38	-49555	0.419637	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	30	109	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131966637	chr10_131921167_C_T_b38	-45470	0.510802	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	21	123	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131966656	chr10_131956344_C_G_b38	-10312	0.478407	host	ENSG00000176171		ENSG00000176171		N	-	exonic	UTR (3')	1	147	19	118	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131966680	chr10_131935136_T_C_b38	-31544	0.386117	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	22	112	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131966695	chr10_131939793_CA_C_b38	-26902	0.368245	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	147	23	116	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131966699	chr10_131911002_A_T_b38	-55697	0.441226	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	147	24	118	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131967009	chr10_131944875_A_G_b38	-22134	0.303909	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	147	54	79	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131967048	chr10_131957692_G_A_b38	-9356	0.327629	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	147	61	85	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131967049	chr10_131971625_A_C_b38	4576	0.284764	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	147	62	83	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_131967139	chr10_131953703_TGTGTGGGGGGGTCACTGTCTTAGTGACTTGCTG_T_b38	-13436	0.343978	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	147	74	71	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_15075708	chr10_15085988_C_T_b38	10280	-0.496218	intergenic					N	-	intergenic	intergenic	1	147	1	0	0.0455		
+Brain-Anterior-cingulate-cortex-BA24	chr10_15075711	chr10_15063581_A_T_b38	-12130	-0.853721	intergenic					N	-	intergenic	intergenic	1	147	1	0	0.414		
+Brain-Anterior-cingulate-cortex-BA24	chr10_15076570	chr10_15077091_T_A_b38	521	-0.250623	intergenic					N	-	intergenic	intergenic	1	147	4	0	0.43		
+Brain-Anterior-cingulate-cortex-BA24	chr10_15077415	chr10_15070602_T_G_b38	-6813	-0.346682	intergenic					N	-	intergenic	intergenic	1	147	2	1	0.109		
+Brain-Anterior-cingulate-cortex-BA24	chr10_15108390	chr10_15956153_A_ATTC_b38	847763	0.547608	host	ENSG00000152465				N	-	exonic	UTR (3')	1	147	31	51	0.023		
+Brain-Anterior-cingulate-cortex-BA24	chr10_22536652	chr10_22536661_AATC_A_b38	9	1.33278	host	ENSG00000150867		ENSG00000150867		N	-	exonic	UTR (3')	1	147	21	111	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_28523105	chr10_28531841_TATGGAAAACGTTAGAAAGGG_T_b38	8736	0.449688	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	147	3	2	0.1035		
+Brain-Anterior-cingulate-cortex-BA24	chr10_28523185	chr10_28512828_G_A_b38	-10357	0.226981	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	147	10	136	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_28523221	chr10_28512828_G_A_b38	-10393	0.204758	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	147	6	141	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_28523223	chr10_28511094_C_T_b38	-12129	0.422255	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	147	7	2	0.099		
+Brain-Anterior-cingulate-cortex-BA24	chr10_42515991	chr10_42531089_T_C_b38	15098	0.68964	host	ENSG00000234420		ENSG00000234420		Y	-	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr10_5862026	chr10_5884253_G_A_b38	22227	-0.360972	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr10_5862040	chr10_5880766_T_C_b38	18726	-0.432171	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr10_72220249	chr10_71681784_T_G_b38	-538465	-0.462541	host	ENSG00000166295		ENSG00000166295		N	+	exonic	UTR (5')	1	147	2	45	0.026		
+Brain-Anterior-cingulate-cortex-BA24	chr10_73249097	chr10_73660422_C_T_b38	411325	-0.524464	host	ENSG00000182180				N	-	exonic	UTR (3')	1	147	0	3	0.039		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80142881	chr10_79891226_G_C_b38	-251655	0.38462	none on edited strand			ENSG00000189129		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	85	42	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80142901	chr10_80142554_G_A_b38	-347	0.815552	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	81	14	0.074		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80432426	chr10_80436537_T_C_b38	4111	0.694226	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	0	22	0.004		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80432476	chr10_80429722_C_T_b38	-2754	0.684327	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	0	24	0.005		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80432482	chr10_80436260_G_A_b38	3778	1.13482	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	0	22	0.006		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80432520	chr10_80435570_A_ACTC_b38	3050	0.217994	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	0	0	0.053		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80432547	chr10_80436260_G_A_b38	3713	0.468074	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	0	0	0.037		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80432601	chr10_80434508_G_A_b38	1907	0.438275	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	0	6	0.014		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80435093	chr10_80407351_T_G_b38	-27742	0.400154	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	33	3	0.1275		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80435134	chr10_80436473_C_T_b38	1339	0.833024	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	29	39	0.0415		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80435139	chr10_80407351_T_G_b38	-27788	0.447391	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	32	61	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80435557	chr10_80429722_C_T_b38	-5835	0.557984	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	21	48	0.024		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80435562	chr10_80407351_T_G_b38	-28211	0.643042	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	20	43	0.03		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80435603	chr10_80435570_A_ACTC_b38	-33	0.417281	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	32	0	0.238		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80436177	chr10_80251715_T_C_b38	-184462	0.272249	host	ENSG00000122378		ENSG00000122378		N	+	exonic	UTR (3')	1	147	26	0	0.333		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80436227	chr10_80436260_G_A_b38	33	0.769382	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	7	0	0.458		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80436232	chr10_80436537_T_C_b38	305	0.415481	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	6	0	0.297		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80436254	chr10_80437823_AC_A_b38	1569	-0.373811	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	5	1	0.108		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80436287	chr10_80411769_T_C_b38	-24518	0.431167	host	ENSG00000122378		ENSG00000122378		N	+	exonic	UTR (3')	1	147	3	1	0.143		
+Brain-Anterior-cingulate-cortex-BA24	chr10_80436326	chr10_80436305_A_G_b38	-21	0.295231	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	147	1	0	0.232		
+Brain-Anterior-cingulate-cortex-BA24	chr10_89331265	chr10_89332891_G_C_b38	1626	-0.416462	host	ENSG00000107798				N	-	intronic	intronic	1	147	51	0	0.455		
+Brain-Anterior-cingulate-cortex-BA24	chr10_89331335	chr10_89321016_T_G_b38	-10319	-0.658086	host	ENSG00000107798				N	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr10_89331742	chr10_89332891_G_C_b38	1149	0.510016	host	ENSG00000107798				N	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr10_99713807	chr10_99027770_T_C_b38	-686037	-0.440009	host	ENSG00000014919				N	-	exonic	UTR (3')	1	147	83	25	0.03		
+Brain-Anterior-cingulate-cortex-BA24	chr11_16756919	chr11_16630031_A_G_b38	-126888	0.380803	intergenic					Y	+	intergenic	intergenic	1	147	80	47	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_32604276	chr11_32687616_AGATT_A_b38	83340	0.708017	host	ENSG00000149100				N	+	exonic	UTR (3')	1	147	55	51	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_33078581	chr11_33571268_C_T_b38	492687	0.36624	host	ENSG00000280798		ENSG00000280798		Y	+	exonic	exon (non-coding transcript)	1	147	4	141	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_43860733	chr11_43794650_C_T_b38	-66083	-0.376556	none on edited strand			ENSG00000246250		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr11_43866168	chr11_43764763_A_G_b38	-101405	-0.734345	none on edited strand			ENSG00000246250		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr11_45933379	chr11_46034801_G_T_b38	101422	1.14701	host	ENSG00000135365		ENSG00000135365		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr11_62739748	chr11_62734653_C_CA_b38	-5095	-0.534324	host	ENSG00000162222	0.258911	ENSG00000162222	0.258911	Y	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr11_65996999	chr11_65005629_T_G_b38	-991370	0.788153	host	ENSG00000175376		ENSG00000175376		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr11_68614763	chr11_68602492_G_A_b38	-12271	-0.62579	host	ENSG00000110075		ENSG00000110075		Y	+	exonic	UTR (3')	1	147	1	73	0.004		
+Brain-Anterior-cingulate-cortex-BA24	chr11_767855	chr11_750849_A_T_b38	-17006	0.485379	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	147	0	4	0.046		
+Brain-Anterior-cingulate-cortex-BA24	chr11_767865	chr11_721570_C_T_b38	-46295	0.508766	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	147	0	8	0.034		
+Brain-Anterior-cingulate-cortex-BA24	chr11_769112	chr11_751726_C_T_b38	-17386	0.792232	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	147	3	6	0.069		
+Brain-Anterior-cingulate-cortex-BA24	chr11_770002	chr11_775651_T_A_b38	5649	-0.593043	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	147	1	72	0.006		
+Brain-Anterior-cingulate-cortex-BA24	chr11_781013	chr11_784340_C_G_b38	3327	-0.349608	host	ENSG00000255284	0.530387	ENSG00000255284	0.530387	N	+	intronic	intronic	1	147	51	81	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_781026	chr11_780827_C_T_b38	-199	-0.337168	host	ENSG00000255284	0.526518	ENSG00000255284	0.526518	N	+	intronic	intronic	1	147	51	91	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_781028	chr11_780827_C_T_b38	-201	-0.370966	host	ENSG00000255284	0.526518	ENSG00000255284	0.526518	N	+	intronic	intronic	1	147	51	82	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_781096	chr11_780827_C_T_b38	-269	-0.547694	host	ENSG00000255284	0.526518	ENSG00000255284	0.526518	Y	+	intronic	intronic	1	147	44	99	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_781109	chr11_784340_C_G_b38	3231	-0.447704	host	ENSG00000255284	0.530387	ENSG00000255284	0.530387	Y	+	intronic	intronic	1	147	45	73	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_781185	chr11_780827_C_T_b38	-358	-0.557207	host	ENSG00000255284	0.526518	ENSG00000255284	0.526518	N	+	intronic	intronic	1	147	47	99	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_781272	chr11_784340_C_G_b38	3068	-0.455068	host	ENSG00000255284	0.530387	ENSG00000255284	0.530387	N	+	intronic	intronic	1	147	51	62	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr11_9784388	chr11_10593926_C_T_b38	809538	-0.167703	host	ENSG00000133812				N	-	exonic	CDS	1	147	47	100	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_101386443	chr12_100792075_C_T_b38	-594368	0.535614	none on edited strand			ENSG00000120800		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr12_101745833	chr12_101791305_T_C_b38	45472	0.608697	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	1	85	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_102050193	chr12_102194697_G_A_b38	144504	-0.304069	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	54	92	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_102050203	chr12_102194697_G_A_b38	144494	-0.248281	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	55	92	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_102050258	chr12_102216681_G_T_b38	166423	-0.275409	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	84	62	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_106886645	chr12_105946508_C_CA_b38	-940137	0.921129	host	ENSG00000111785		ENSG00000111785		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr12_108785196	chr12_108769365_A_G_b38	-15831	-0.815299	host	ENSG00000084112		ENSG00000084112		Y	-	exonic	UTR (3')	1	147	84	3	0.105		
+Brain-Anterior-cingulate-cortex-BA24	chr12_108911790	chr12_108911745_T_C_b38	-45	-0.628133	host	ENSG00000166111		ENSG00000166111		N	-	exonic	UTR (3')	1	147	21	41	0.011		
+Brain-Anterior-cingulate-cortex-BA24	chr12_120461182	chr12_120500160_T_A_b38	38978	0.529789	host	ENSG00000257218	-0.886762	ENSG00000257218	-0.886762	N	+	exonic	UTR (3')	1	147	75	2	0.179		
+Brain-Anterior-cingulate-cortex-BA24	chr12_120461288	chr12_120442803_T_A_b38	-18485	-0.189934	none on edited strand			ENSG00000257218	0.885231	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	54	93	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_120763885	chr12_120858372_C_T_b38	94487	-0.864975	host	ENSG00000157837		ENSG00000157837		Y	-	exonic	UTR (3')	1	147	4	49	0.021		
+Brain-Anterior-cingulate-cortex-BA24	chr12_121002995	chr12_121014446_C_T_b38	11451	0.272231	host	ENSG00000157895		ENSG00000157895		N	-	exonic	UTR (3')	1	147	27	113	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_131922592	chr12_131927943_C_A_b38	5351	1.08451	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	147	0	2	0.178		
+Brain-Anterior-cingulate-cortex-BA24	chr12_132136852	chr12_132136830_A_G_b38	-22	-0.324585	host	ENSG00000185163	0.389529	ENSG00000185163	0.389529	Y	-	exonic	UTR (3')	1	147	17	120	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_132721559	chr12_132736651_T_C_b38	15092	-0.591369	host	ENSG00000247077		ENSG00000247077		N	+	exonic	UTR (3')	1	147	27	42	0.0215		
+Brain-Anterior-cingulate-cortex-BA24	chr12_132721669	chr12_132730003_C_T_b38	8334	-0.3107	host	ENSG00000247077		ENSG00000247077		N	+	exonic	UTR (3')	1	147	43	0	0.5495000000000001		
+Brain-Anterior-cingulate-cortex-BA24	chr12_132721824	chr12_132750415_C_T_b38	28591	0.758924	host	ENSG00000247077		ENSG00000247077		Y	+	exonic	UTR (3')	1	147	16	107	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_132840806	chr12_132871628_C_T_b38	30822	-0.590546	host	ENSG00000072609	0.419328	ENSG00000072609	0.419328	Y	-	exonic	UTR (3')	1	147	4	86	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_133106018	chr12_132956449_A_C_b38	-149569	0.709786	none on edited strand			ENSG00000196387		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr12_32744674	chr12_32358248_G_A_b38	-386426	0.410956	host	ENSG00000139131				N	-	intronic	intronic	1	147	1	120	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_50931497	chr12_49981661_G_A_b38	-949836	0.371419	host	ENSG00000185432		ENSG00000185432		Y	+	exonic	UTR (3')	1	147	6	0	0.148		
+Brain-Anterior-cingulate-cortex-BA24	chr12_51513581	chr12_51890663_C_T_b38	377082	0.916914	host	ENSG00000050438		ENSG00000050438		N	+	exonic	UTR (3')	1	147	83	52	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_56229741	chr12_56309938_G_A_b38	80197	1.47773	host	ENSG00000139579		ENSG00000139579		Y	+	exonic	UTR (3')	1	147	2	124	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_68843262	chr12_68830617_C_A_b38	-12645	-0.732597	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	147	3	23	0.056		
+Brain-Anterior-cingulate-cortex-BA24	chr12_68843263	chr12_68837854_A_AT_b38	-5409	-0.771227	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	147	3	0	0.461		
+Brain-Anterior-cingulate-cortex-BA24	chr12_68843729	chr12_68830617_C_A_b38	-13112	-0.294075	host	ENSG00000135679				N	+	exonic	UTR (3')	1	147	0	0	0.204		
+Brain-Anterior-cingulate-cortex-BA24	chr12_68843749	chr12_68837854_A_AT_b38	-5895	-0.217863	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	147	0	0	0.382		
+Brain-Anterior-cingulate-cortex-BA24	chr12_71703034	chr12_71740757_C_T_b38	37723	0.636423	host	ENSG00000139291		ENSG00000139291		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr12_98604855	chr12_98605333_C_T_b38	478	-0.471208	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	147	26	0	0.419		
+Brain-Anterior-cingulate-cortex-BA24	chr12_98605611	chr12_98068944_C_T_b38	-536667	0.768947	host	ENSG00000075415		ENSG00000075415		N	+	exonic	UTR (3')	1	147	5	123	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_98605622	chr12_98735844_A_G_b38	130222	0.737449	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	147	7	132	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr12_98735045	chr12_98623439_C_CTCA_b38	-111606	-0.583321	host	ENSG00000185046		ENSG00000185046		Y	-	exonic	UTR (3')	1	147	14	22	0.06		
+Brain-Anterior-cingulate-cortex-BA24	chr13_113821335	chr13_113821111_C_T_b38	-224	-0.36309	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr13_113821343	chr13_113816708_C_T_b38	-4635	-0.449185	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr13_113821356	chr13_113821510_G_C_b38	154	-0.391747	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr13_113821360	chr13_113821510_G_C_b38	150	-0.396891	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr13_21177849	chr13_21998358_A_G_b38	820509	-0.431539	host	ENSG00000173141		ENSG00000173141		N	+	exonic	UTR (3')	1	147	19	76	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr13_36846114	chr13_36822081_A_G_b38	-24033	-1.45513	host	ENSG00000120693		ENSG00000120693		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr14_100296407	chr14_100300327_G_A_b38	3920	-0.796278	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr14_100296637	chr14_100300327_G_A_b38	3690	-0.687615	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr14_100846308	chr14_100855451_G_A_b38	9143	0.328413	host	ENSG00000214548				N	+	exonic	exon (non-coding transcript)	1	147	1	0	0.08		
+Brain-Anterior-cingulate-cortex-BA24	chr14_100846310	chr14_100846532_G_A_b38	222	0.409759	host	ENSG00000214548				N	+	exonic	exon (non-coding transcript)	1	147	1	0	0.732		
+Brain-Anterior-cingulate-cortex-BA24	chr14_100850615	chr14_100848826_A_G_b38	-1789	1.99035	host	ENSG00000214548				N	+	intronic	intronic	1	147	2	96	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_100850616	chr14_100848826_A_G_b38	-1790	0.727837	host	ENSG00000214548				N	+	intronic	intronic	1	147	2	83	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_100850618	chr14_100849144_A_C_b38	-1474	0.942402	host	ENSG00000214548				N	+	intronic	intronic	1	147	2	81	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_100850621	chr14_100846532_G_A_b38	-4089	0.626392	host	ENSG00000214548				N	+	intronic	intronic	1	147	2	117	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_102342808	chr14_103189628_T_G_b38	846820	0.342343	host	ENSG00000100865		ENSG00000100865		N	-	exonic	UTR (3')	1	147	28	116	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_20449733	chr14_20450086_T_C_b38	353	1.1227	host	ENSG00000092094	0.609301	ENSG00000092094	0.609301	Y	-	intronic	intronic	1	147	64	10	0.242		
+Brain-Anterior-cingulate-cortex-BA24	chr14_20449814	chr14_20445981_C_A_b38	-3833	-0.539589	host	ENSG00000092094	0.572888	ENSG00000092094	0.572888	Y	-	intronic	intronic	1	147	76	19	0.045		
+Brain-Anterior-cingulate-cortex-BA24	chr14_20450182	chr14_20451033_C_T_b38	851	0.530968	host	ENSG00000092094	0.609301	ENSG00000092094	0.609301	Y	-	intronic	intronic	1	147	86	1	0.273		
+Brain-Anterior-cingulate-cortex-BA24	chr14_21024150	chr14_21024151_C_T_b38	1	-0.933161	host	ENSG00000165795		ENSG00000165795		Y	-	exonic	UTR (5')	1	147	21	44	0.032		
+Brain-Anterior-cingulate-cortex-BA24	chr14_21204973	chr14_21204968_CA_C_b38	-5	0.890369	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	79	46	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_31096092	chr14_30166614_T_C_b38	-929478	0.941871	host	ENSG00000100478		ENSG00000100478		N	+	exonic	UTR (3')	1	147	77	42	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_31292691	chr14_30614242_A_ATG_b38	-678449	0.57182	host	ENSG00000129493				N	-	exonic	UTR (3')	1	147	72	69	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_50326634	chr14_51086067_A_C_b38	759433	0.441773	host	ENSG00000259071		ENSG00000259071		Y	-	exonic	exon (non-coding transcript)	1	147	4	141	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_50326876	chr14_50355010_T_C_b38	28134	0.263015	host	ENSG00000125375				N	+	exonic	UTR (3')	1	147	22	115	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_50326958	chr14_50945788_T_C_b38	618830	1.09403	host	ENSG00000259071				N	-	intronic	intronic	1	147	16	91	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_50327072	chr14_50317180_G_T_b38	-9892	-0.436044	host	ENSG00000125375	-0.305776	ENSG00000125375	-0.305776	Y	+	exonic	UTR (3')	1	147	32	47	0.023		
+Brain-Anterior-cingulate-cortex-BA24	chr14_50634539	chr14_50637699_A_G_b38	3160	0.630651	host	ENSG00000151748		ENSG00000151748		Y	-	exonic	UTR (3')	1	147	74	67	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_55367486	chr14_55368509_T_C_b38	1023	0.560462	host	ENSG00000126775	0.308039	ENSG00000126775	0.308039	Y	-	exonic	UTR (3')	1	147	67	0	0.469		
+Brain-Anterior-cingulate-cortex-BA24	chr14_64482218	chr14_64510603_A_G_b38	28385	-0.437036	host	ENSG00000089775		ENSG00000089775		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr14_64934088	chr14_64888228_A_G_b38	-45860	-0.617997	host	ENSG00000258289	0.87921	ENSG00000258289	0.87921	Y	+	exonic	UTR (3')	1	147	7	78	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_64934109	chr14_64929925_C_T_b38	-4184	-0.556041	host	ENSG00000258289	0.912638	ENSG00000258289	0.912638	Y	+	exonic	UTR (3')	1	147	7	95	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_64934110	chr14_64910471_T_G_b38	-23639	-0.486856	host	ENSG00000258289	0.912638	ENSG00000258289	0.912638	Y	+	exonic	UTR (3')	1	147	7	108	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_64934111	chr14_64892981_A_G_b38	-41130	0.672832	host	ENSG00000258289	-0.724389			N	+	exonic	UTR (3')	1	147	8	39	0.022		
+Brain-Anterior-cingulate-cortex-BA24	chr14_64934114	chr14_64908726_T_G_b38	-25388	-0.594843	host	ENSG00000258289	0.925212	ENSG00000258289	0.925212	Y	+	exonic	UTR (3')	1	147	8	14	0.044		
+Brain-Anterior-cingulate-cortex-BA24	chr14_64934199	chr14_64888228_A_G_b38	-45971	-0.706977	host	ENSG00000258289	0.87921	ENSG00000258289	0.87921	Y	+	exonic	UTR (3')	1	147	4	35	0.02		
+Brain-Anterior-cingulate-cortex-BA24	chr14_64934298	chr14_64888228_A_G_b38	-46070	-0.446856	host	ENSG00000258289	0.87921	ENSG00000258289	0.87921	Y	+	exonic	UTR (3')	1	147	2	2	0.068		
+Brain-Anterior-cingulate-cortex-BA24	chr14_73885103	chr14_73850145_C_T_b38	-34958	0.508195	host	ENSG00000140043	-0.253614	ENSG00000140043	-0.253614	Y	+	exonic	UTR (3')	1	147	29	77	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_73885249	chr14_73852011_A_G_b38	-33238	0.306704	host	ENSG00000140043	-0.527193	ENSG00000140043	-0.527193	Y	+	exonic	UTR (3')	1	147	9	136	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_74059451	chr14_74033827_T_C_b38	-25624	0.262332	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	147	2	0	0.175		
+Brain-Anterior-cingulate-cortex-BA24	chr14_74060242	chr14_74087371_A_G_b38	27129	-0.218412	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	147	3	0	0.292		
+Brain-Anterior-cingulate-cortex-BA24	chr14_74200188	chr14_74203190_G_A_b38	3002	0.242138	host	ENSG00000205659	-0.435408	ENSG00000205659	-0.435408	Y	+	exonic	UTR (3')	1	147	67	77	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr14_92118850	chr14_92122344_G_A_b38	3494	0.608371	host	ENSG00000183648		ENSG00000183648		Y	-	exonic	UTR (5')	1	147	21	110	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr15_22777996	chr15_22777657_T_C_b38	-339	-0.331991	host	ENSG00000170113				N	+	intronic	intronic	1	147	24	0	0.368		
+Brain-Anterior-cingulate-cortex-BA24	chr15_34232421	chr15_34144861_C_T_b38	-87560	0.537913	host	ENSG00000140199		ENSG00000140199		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr15_40035232	chr15_39958531_G_C_b38	-76701	0.846215	host	ENSG00000128829		ENSG00000128829		N	+	exonic	UTR (3')	1	147	0	124	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr15_41305449	chr15_41338785_G_A_b38	33336	-0.362909	host	ENSG00000247556		ENSG00000247556		Y	+	exonic	exon (non-coding transcript)	1	147	0	0	0.67		
+Brain-Anterior-cingulate-cortex-BA24	chr15_41305471	chr15_41471721_C_T_b38	166250	-0.603527	host	ENSG00000247556		ENSG00000247556		Y	+	exonic	exon (non-coding transcript)	1	147	0	0	0.097		
+Brain-Anterior-cingulate-cortex-BA24	chr15_41839640	chr15_41679703_C_T_b38	-159937	0.625968	host	ENSG00000243708		ENSG00000243708		Y	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr15_42532148	chr15_42186576_A_C_b38	-345572	-0.872487	host	ENSG00000092531		ENSG00000092531		Y	+	exonic	UTR (3')	1	147	37	7	0.0945		
+Brain-Anterior-cingulate-cortex-BA24	chr15_42567551	chr15_42768970_A_C_b38	201419	0.489084	host	ENSG00000137814		ENSG00000137814		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr15_50369784	chr15_50317890_C_A_b38	-51894	-0.25302	host	ENSG00000244879	0.865452	ENSG00000244879	0.865452	Y	+	exonic	exon (non-coding transcript)	1	147	80	67	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr15_50369785	chr15_50317890_C_A_b38	-51895	-0.254529	host	ENSG00000244879	0.865452	ENSG00000244879	0.865452	Y	+	exonic	exon (non-coding transcript)	1	147	80	67	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr15_50369786	chr15_50317890_C_A_b38	-51896	-0.239293	host	ENSG00000244879	0.865452	ENSG00000244879	0.865452	Y	+	exonic	exon (non-coding transcript)	1	147	81	65	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr15_50370418	chr15_50317890_C_A_b38	-52528	-0.308878	host	ENSG00000244879	0.865452	ENSG00000244879	0.865452	Y	+	exonic	exon (non-coding transcript)	1	147	39	102	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr15_50370551	chr15_50317890_C_A_b38	-52661	-0.328359	host	ENSG00000244879	0.865452	ENSG00000244879	0.865452	Y	+	exonic	exon (non-coding transcript)	1	147	27	117	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr15_63070302	chr15_63062893_C_G_b38	-7409	1.69363	host	ENSG00000140416		ENSG00000140416		Y	+	exonic	UTR (3')	1	147	15	38	0.106		
+Brain-Anterior-cingulate-cortex-BA24	chr15_64154774	chr15_64154773_C_G_b38	-1	-0.949061	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	147	46	44	0.025		
+Brain-Anterior-cingulate-cortex-BA24	chr15_64154783	chr15_64681412_G_A_b38	526629	-0.443456	host	ENSG00000157734		ENSG00000157734		N	+	exonic	UTR (3')	1	147	53	3	0.1015		
+Brain-Anterior-cingulate-cortex-BA24	chr15_65117623	chr15_65126990_TG_T_b38	9367	-0.726196	host	ENSG00000090470		ENSG00000090470		N	-	exonic	UTR (3')	1	147	2	0	0.139		
+Brain-Anterior-cingulate-cortex-BA24	chr15_75353371	chr15_75342258_G_A_b38	-11113	0.983237	host	ENSG00000140398		ENSG00000140398		Y	+	intronic	intronic	1	147	69	3	0.352		
+Brain-Anterior-cingulate-cortex-BA24	chr15_84642160	chr15_84642662_G_A_b38	502	-0.468915	host	ENSG00000177082		ENSG00000177082		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr15_84643665	chr15_84643645_ACTTGGCTCCGTGTTCCAT_A_b38	-20	0.292085	host	ENSG00000177082				N	-	exonic	CDS	1	147	31	115	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr15_89899374	chr15_89896365_A_C_b38	-3009	0.634825	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr15_89901422	chr15_89863652_A_G_b38	-37770	-0.72528	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	147	70	0	0.207		
+Brain-Anterior-cingulate-cortex-BA24	chr15_89901453	chr15_89883457_A_G_b38	-17996	-0.646663	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr15_89901461	chr15_89828870_T_C_b38	-72591	-0.687811	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr15_90077890	chr15_90697084_G_A_b38	619194	-0.65637	host	ENSG00000259291				N	-	intronic	intronic	1	147	79	0	0.3145		
+Brain-Anterior-cingulate-cortex-BA24	chr15_90082853	chr15_90077910_A_AAAAG_b38	-4943	0.728928	intergenic					N	-	intergenic	intergenic	1	147	33	25	0.042499999999999996		
+Brain-Anterior-cingulate-cortex-BA24	chr15_90083360	chr15_90083359_C_A_b38	-1	-0.964579	host	ENSG00000182054		ENSG00000182054		Y	-	exonic	UTR (3')	1	147	3	7	0.0775		
+Brain-Anterior-cingulate-cortex-BA24	chr16_1361127	chr16_1361128_C_T_b38	1	-0.859383	host	ENSG00000090581		ENSG00000090581		Y	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr16_14650364	chr16_15125357_G_C_b38	474993	0.314821	host	ENSG00000103429		ENSG00000103429		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr16_23465865	chr16_24343895_C_A_b38	878030	-0.450392	host	ENSG00000103365		ENSG00000103365		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr16_29697826	chr16_29680956_T_A_b38	-16870	0.163488	host	ENSG00000103485	-0.450893	ENSG00000103485	-0.450893	N	+	exonic	UTR (3')	1	147	12	134	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr16_30578592	chr16_30493023_T_C_b38	-85569	0.416915	host	ENSG00000197162				N	-	exonic	UTR (3')	1	147	55	1	0.167		
+Brain-Anterior-cingulate-cortex-BA24	chr16_30578820	chr16_30755772_AG_A_b38	176952	1.09825	host	ENSG00000197162		ENSG00000197162		Y	-	exonic	UTR (3')	1	147	77	23	0.043		
+Brain-Anterior-cingulate-cortex-BA24	chr16_31122883	chr16_31119853_G_A_b38	-3030	0.24064	host	ENSG00000103510				N	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr16_50317895	chr16_50328475_T_C_b38	10580	0.420379	host	ENSG00000121281		ENSG00000121281		Y	+	exonic	UTR (3')	1	147	11	136	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr16_50317896	chr16_50328475_T_C_b38	10579	0.42303	host	ENSG00000121281				N	+	exonic	UTR (3')	1	147	12	135	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr16_58513168	chr16_58551465_C_A_b38	38297	1.17718	host	ENSG00000103034		ENSG00000103034		Y	+	exonic	UTR (3')	1	147	0	9	0.025		
+Brain-Anterior-cingulate-cortex-BA24	chr16_69322876	chr16_69322791_C_T_b38	-85	0.847118	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr16_69323322	chr16_69142953_A_C_b38	-180369	1.14683	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr16_69323450	chr16_69322791_C_T_b38	-659	0.720108	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr16_69702644	chr16_69590192_T_A_b38	-112452	-0.552907	host	ENSG00000102908		ENSG00000102908		Y	+	exonic	UTR (3')	1	147	24	9	0.081		
+Brain-Anterior-cingulate-cortex-BA24	chr16_70379810	chr16_70497851_T_G_b38	118041	-0.189037	host	ENSG00000157350		ENSG00000157350		Y	-	exonic	UTR (3')	1	147	18	128	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr16_70379848	chr16_71129899_C_G_b38	750051	0.650241	host	ENSG00000157350				N	-	exonic	UTR (3')	1	147	17	115	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr16_75444036	chr16_75440929_G_A_b38	-3107	-0.712553	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	1	147	22	36	0.04		
+Brain-Anterior-cingulate-cortex-BA24	chr16_75444055	chr16_75351520_T_A_b38	-92535	-0.51797	host	ENSG00000166822				N	-	exonic	UTR (3')	1	147	36	54	0.019		
+Brain-Anterior-cingulate-cortex-BA24	chr16_75445570	chr16_75463262_G_T_b38	17692	0.498267	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr16_80980779	chr16_80994358_C_T_b38	13579	0.244203	host	ENSG00000103121		ENSG00000103121		Y	-	exonic	UTR (3')	1	147	0	0	0.536		
+Brain-Anterior-cingulate-cortex-BA24	chr16_84667070	chr16_84671557_G_A_b38	4487	0.303544	host	ENSG00000135686		ENSG00000135686		Y	+	exonic	exon (non-coding transcript)	1	147	48	96	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr16_89563498	chr16_89563804_T_A_b38	306	1.1009	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	147	48	10	0.094		
+Brain-Anterior-cingulate-cortex-BA24	chr16_89563499	chr16_89509608_A_T_b38	-53891	0.709481	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	147	48	76	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr16_89564076	chr16_89526790_C_T_b38	-37286	0.385248	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	147	6	128	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr16_9110918	chr16_9106381_A_G_b38	-4537	-0.84061	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	147	31	14	0.066		
+Brain-Anterior-cingulate-cortex-BA24	chr16_9110958	chr16_9106375_GT_G_b38	-4583	-0.69642	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	147	18	53	0.02		
+Brain-Anterior-cingulate-cortex-BA24	chr16_9110959	chr16_9106375_GT_G_b38	-4584	-0.588438	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	147	19	40	0.025		
+Brain-Anterior-cingulate-cortex-BA24	chr16_9111026	chr16_9111050_C_CA_b38	24	-0.543948	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	147	13	8	0.063		
+Brain-Anterior-cingulate-cortex-BA24	chr17_1004014	chr17_1004075_C_T_b38	61	-0.805796	host	ENSG00000159842		ENSG00000159842		Y	-	exonic	UTR (3')	1	147	0	2	0.007		
+Brain-Anterior-cingulate-cortex-BA24	chr17_30186159	chr17_30110034_G_A_b38	-76125	0.47868	host	ENSG00000126653		ENSG00000126653		Y	+	exonic	UTR (3')	1	147	5	35	0.029		
+Brain-Anterior-cingulate-cortex-BA24	chr17_30783366	chr17_30568879_T_C_b38	-214487	-0.830055	host	ENSG00000176390	0.836538	ENSG00000176390	0.836538	Y	-	exonic	UTR (3')	1	147	83	34	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_30783604	chr17_30757557_T_G_b38	-26047	0.550102	host	ENSG00000176390	-0.839765	ENSG00000176390	-0.839765	Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_32328709	chr17_32412094_A_G_b38	83385	0.615984	host	ENSG00000108666				N	-	exonic	UTR (3')	1	147	52	0	0.259		
+Brain-Anterior-cingulate-cortex-BA24	chr17_32330038	chr17_32330039_C_T_b38	1	0.501669	host	ENSG00000108666				N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_3501741	chr17_3500733_T_A_b38	-1008	-0.592922	host	ENSG00000108381		ENSG00000108381		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_3661417	chr17_3661422_T_G_b38	5	0.796418	host	ENSG00000040531	-0.412991	ENSG00000040531	-0.412991	Y	+	exonic	UTR (3')	1	147	82	58	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_37477987	chr17_37477986_C_T_b38	-1	0.867923	host	ENSG00000276234		ENSG00000276234		Y	+	exonic	UTR (3')	1	147	73	51	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_38849562	chr17_39600575_G_A_b38	751013	0.466859	host	ENSG00000125691		ENSG00000125691		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_40185625	chr17_39997220_C_T_b38	-188405	0.410946	host	ENSG00000108352		ENSG00000108352		N	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_40185631	chr17_40486038_T_TG_b38	300407	0.835707	host	ENSG00000108352		ENSG00000108352		N	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_40283040	chr17_40232666_A_T_b38	-50374	0.90006	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	147	22	14	0.083		
+Brain-Anterior-cingulate-cortex-BA24	chr17_40283394	chr17_40261918_CCCGCCT_C_b38	-21476	1.64335	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	147	17	106	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_4162318	chr17_4162317_C_T_b38	-1	-0.68986	host	ENSG00000167740		ENSG00000167740		N	+	intronic	intronic	1	147	46	2	0.207		
+Brain-Anterior-cingulate-cortex-BA24	chr17_43877233	chr17_43894071_G_A_b38	16838	-0.822898	host	ENSG00000108852		ENSG00000108852		Y	-	exonic	UTR (3')	1	147	23	97	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_441947	chr17_490233_A_G_b38	48286	-0.20409	host	ENSG00000183688	0.891038	ENSG00000183688	0.891038	N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_45641463	chr17_45416138_C_T_b38	-225325	0.334493	host	ENSG00000204650	0.626103			N	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_46548839	chr17_45846971_A_C_b38	-701868	-0.790988	host	ENSG00000238083	1.1907	ENSG00000238083	1.1907	Y	+	exonic	CDS	1	147	34	113	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_46549288	chr17_46062296_C_T_b38	-486992	-0.683503	host	ENSG00000238083	1.22552			N	+	exonic	CDS	1	147	66	80	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_4787238	chr17_4785899_AC_A_b38	-1339	0.551172	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	61	10	0.0685		
+Brain-Anterior-cingulate-cortex-BA24	chr17_4787323	chr17_4787322_A_G_b38	-1	0.792253	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	56	11	0.089		
+Brain-Anterior-cingulate-cortex-BA24	chr17_4787551	chr17_4785234_AAATAAATAAATT_A_b38	-2317	-0.436869	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	55	13	0.066		
+Brain-Anterior-cingulate-cortex-BA24	chr17_4787552	chr17_4789759_G_A_b38	2207	0.489672	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	53	20	0.067		
+Brain-Anterior-cingulate-cortex-BA24	chr17_4787575	chr17_4785701_A_C_b38	-1874	0.497099	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	51	3	0.134		
+Brain-Anterior-cingulate-cortex-BA24	chr17_4787583	chr17_4786277_T_C_b38	-1306	-0.518269	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	58	7	0.111		
+Brain-Anterior-cingulate-cortex-BA24	chr17_518140	chr17_518022_T_C_b38	-118	1.53239	host	ENSG00000141252		ENSG00000141252		Y	-	exonic	UTR (3')	1	147	29	103	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_56888499	chr17_56890043_T_C_b38	1544	0.570161	host	ENSG00000121060		ENSG00000121060		Y	-	exonic	UTR (3')	1	147	87	39	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_63433246	chr17_62973910_C_T_b38	-459336	0.177016	host	ENSG00000008283	-0.38421	ENSG00000008283	-0.38421	N	-	exonic	UTR (3')	1	147	16	128	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_64322726	chr17_64314005_C_G_b38	-8721	1.10674	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	147	16	33	0.08		
+Brain-Anterior-cingulate-cortex-BA24	chr17_64322728	chr17_64300285_C_T_b38	-22443	0.455741	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	147	11	68	0.0035		
+Brain-Anterior-cingulate-cortex-BA24	chr17_7419167	chr17_7419142_C_G_b38	-25	0.991414	host	ENSG00000169992		ENSG00000169992		Y	+	exonic	UTR (3')	1	147	0	10	0.029		
+Brain-Anterior-cingulate-cortex-BA24	chr17_74770671	chr17_74774849_C_CTTTAT_b38	4178	1.19119	host	ENSG00000109065		ENSG00000109065		N	-	exonic	UTR (3')	1	147	1	86	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_74771372	chr17_74774612_G_A_b38	3240	0.497499	host	ENSG00000109065		ENSG00000109065		Y	-	exonic	UTR (3')	1	147	2	63	0.019		
+Brain-Anterior-cingulate-cortex-BA24	chr17_75889923	chr17_75890807_A_G_b38	884	1.49549	host	ENSG00000141569	0.517578	ENSG00000141569	0.517578	Y	-	exonic	UTR (3')	1	147	54	13	0.219		
+Brain-Anterior-cingulate-cortex-BA24	chr17_75942246	chr17_75072784_T_C_b38	-869462	0.799209	host	ENSG00000161533		ENSG00000161533		N	-	exonic	UTR (3')	1	147	24	96	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_77568231	chr17_77569070_A_G_b38	839	-1.11318	none on edited strand			ENSG00000267466		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	77	2	0.261		
+Brain-Anterior-cingulate-cortex-BA24	chr17_78674672	chr17_78673657_T_C_b38	-1015	0.910663	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	147	0	26	0.029		
+Brain-Anterior-cingulate-cortex-BA24	chr17_78674793	chr17_78681399_A_G_b38	6606	0.615968	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	147	0	61	0.008		
+Brain-Anterior-cingulate-cortex-BA24	chr17_81388399	chr17_81389928_C_T_b38	1529	-0.488487	host	ENSG00000262877	0.882336	ENSG00000262877	0.882336	Y	-	exonic	exon (non-coding transcript)	1	147	28	107	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_81388764	chr17_81389928_C_T_b38	1164	-0.539697	host	ENSG00000262877	0.882336	ENSG00000262877	0.882336	Y	-	exonic	exon (non-coding transcript)	1	147	40	97	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_81681241	chr17_81660537_T_C_b38	-20704	0.25507	host	ENSG00000214087	-0.481139	ENSG00000214087	-0.481139	Y	-	exonic	UTR (3')	1	147	1	142	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_81681405	chr17_81671090_C_T_b38	-10315	0.434576	host	ENSG00000214087	-0.732455	ENSG00000214087	-0.732455	Y	-	exonic	UTR (3')	1	147	1	131	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr17_82389704	chr17_82904112_C_T_b38	514408	0.394793	host	ENSG00000181396		ENSG00000181396		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr17_9914257	chr17_9911870_C_T_b38	-2387	-0.592225	host	ENSG00000007237		ENSG00000007237		N	-	exonic	UTR (3')	1	147	0	42	0.01		
+Brain-Anterior-cingulate-cortex-BA24	chr17_9914421	chr17_9916961_T_C_b38	2540	-0.543247	host	ENSG00000007237		ENSG00000007237		N	-	exonic	UTR (3')	1	147	7	38	0.014499999999999999		
+Brain-Anterior-cingulate-cortex-BA24	chr17_9914429	chr17_9915809_T_C_b38	1380	-0.694127	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	147	7	33	0.023		
+Brain-Anterior-cingulate-cortex-BA24	chr18_13103541	chr18_13098598_T_C_b38	-4943	0.271489	host	ENSG00000101639	-0.802106	ENSG00000101639	-0.802106	Y	+	exonic	CDS	1	147	50	97	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr18_35253649	chr18_34992112_G_A_b38	-261537	0.393031	host	ENSG00000186812				N	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr18_36793834	chr18_37194778_A_T_b38	400944	0.422699	host	ENSG00000134779		ENSG00000134779		N	-	intronic	intronic	1	147	84	56	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr18_62577765	chr18_62547601_G_A_b38	-30164	0.566866	host	ENSG00000141664		ENSG00000141664		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_10553581	chr19_10539273_C_A_b38	-14308	-0.190344	host	ENSG00000129347	0.41078	ENSG00000129347	0.41078	Y	-	exonic	UTR (3')	1	147	71	76	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_10933113	chr19_10930862_T_G_b38	-2251	1.21975	host	ENSG00000142444		ENSG00000142444		Y	+	intronic	intronic	1	147	25	63	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_11450283	chr19_11510616_C_T_b38	60333	0.575901	host	ENSG00000130175		ENSG00000130175		N	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_13772565	chr19_13773841_G_A_b38	1276	0.95226	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_13773270	chr19_13778976_T_C_b38	5706	0.440412	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	147	22	0	0.696		
+Brain-Anterior-cingulate-cortex-BA24	chr19_13773310	chr19_13761426_G_A_b38	-11884	0.16292	host	ENSG00000037757	-0.667547			N	+	exonic	UTR (3')	1	147	22	125	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_13773384	chr19_13772821_C_A_b38	-563	-0.646085	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	147	16	0	0.455		
+Brain-Anterior-cingulate-cortex-BA24	chr19_13773511	chr19_13787582_C_T_b38	14071	0.619976	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	147	17	6	0.098		
+Brain-Anterior-cingulate-cortex-BA24	chr19_13773912	chr19_13782533_A_C_b38	8621	1.07618	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	147	4	75	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_13773913	chr19_13777478_A_G_b38	3565	0.270273	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	147	3	0	0.218		
+Brain-Anterior-cingulate-cortex-BA24	chr19_16635105	chr19_16619385_T_C_b38	-15720	0.515419	host	ENSG00000269044		ENSG00000269044		Y	-	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_17342243	chr19_16352581_A_G_b38	-989662	0.765619	host	ENSG00000130299		ENSG00000130299		Y	+	exonic	UTR (3')	1	147	76	53	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_18365386	chr19_18371494_C_G_b38	6108	-0.411812	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_18367005	chr19_18367004_G_A_b38	-1	0.615325	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_18367006	chr19_18367004_G_A_b38	-2	0.445996	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_18367105	chr19_18371494_C_G_b38	4389	-0.68155	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_18781924	chr19_18781918_C_A_b38	-6	-1.10556	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	147	1	0	0.2105		
+Brain-Anterior-cingulate-cortex-BA24	chr19_18781979	chr19_18781918_C_A_b38	-61	-0.447757	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	147	1	0	0.214		
+Brain-Anterior-cingulate-cortex-BA24	chr19_18782010	chr19_18781918_C_A_b38	-92	-0.524291	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	147	1	0	0.1875		
+Brain-Anterior-cingulate-cortex-BA24	chr19_19756584	chr19_19757814_C_T_b38	1230	0.43207	intergenic					N	-	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_19756832	chr19_19767388_A_C_b38	10556	0.195205	intergenic					N	-	intergenic	intergenic	1	147	72	74	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_19786351	chr19_20025582_T_C_b38	239231	0.503289	host	ENSG00000081665	-0.508781	ENSG00000081665	-0.508781	Y	-	exonic	UTR (3')	1	147	39	0	0.167		
+Brain-Anterior-cingulate-cortex-BA24	chr19_2248198	chr19_2248153_T_TGGAGTCCACCCTCCAGCCCCC_b38	-45	1.82632	host	ENSG00000104897		ENSG00000104897		N	+	exonic	CDS	1	147	0	71	0.011		
+Brain-Anterior-cingulate-cortex-BA24	chr19_37632913	chr19_37742599_G_C_b38	109686	-0.277067	host	ENSG00000120784		ENSG00000120784		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_39400150	chr19_39400895_C_T_b38	745	-0.559604	host	ENSG00000063322		ENSG00000063322		N	+	exonic	UTR (3')	1	147	0	0	0.047		
+Brain-Anterior-cingulate-cortex-BA24	chr19_39491564	chr19_39442350_T_A_b38	-49214	0.53431	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_39493305	chr19_39455525_C_G_b38	-37780	0.704595	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_39493314	chr19_39448911_T_C_b38	-44403	-0.411367	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	1	147	77	0	0.174		
+Brain-Anterior-cingulate-cortex-BA24	chr19_40555738	chr19_40540348_G_T_b38	-15390	0.317392	host	ENSG00000160460		ENSG00000160460		N	+	intronic	intronic	1	147	23	118	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_43785915	chr19_43786083_C_T_b38	168	-0.411271	intergenic					N	-	intergenic	intergenic	1	147	50	85	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_43785918	chr19_43792107_C_T_b38	6189	-0.913282	intergenic					N	-	intergenic	intergenic	1	147	43	42	0.0225		
+Brain-Anterior-cingulate-cortex-BA24	chr19_43785928	chr19_43789204_T_C_b38	3276	-0.402571	intergenic					N	-	intergenic	intergenic	1	147	37	100	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_43785931	chr19_43789204_T_C_b38	3273	-1.06494	intergenic					N	-	intergenic	intergenic	1	147	35	6	0.1145		
+Brain-Anterior-cingulate-cortex-BA24	chr19_43785939	chr19_43792107_C_T_b38	6168	-0.652821	intergenic					N	-	intergenic	intergenic	1	147	34	81	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_43785944	chr19_43792107_C_T_b38	6163	-0.520537	intergenic					N	-	intergenic	intergenic	1	147	38	80	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_43785951	chr19_43787249_T_C_b38	1298	-0.827424	intergenic					N	-	intergenic	intergenic	1	147	39	36	0.0295		
+Brain-Anterior-cingulate-cortex-BA24	chr19_43785961	chr19_43786083_C_T_b38	122	-1.11026	intergenic					N	-	intergenic	intergenic	1	147	35	15	0.044		
+Brain-Anterior-cingulate-cortex-BA24	chr19_44228525	chr19_43360355_T_C_b38	-868170	0.410005	none on edited strand			ENSG00000131115		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_44665375	chr19_44642317_C_T_b38	-23058	-1.00414	host	ENSG00000279095		ENSG00000279095		Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_46467481	chr19_46467482_C_T_b38	1	0.912701	host	ENSG00000182013	-0.203758	ENSG00000182013	-0.203758	Y	-	exonic	UTR (3')	1	147	1	16	0.043		
+Brain-Anterior-cingulate-cortex-BA24	chr19_4653655	chr19_5577294_G_A_b38	923639	0.677427	host	ENSG00000074842				N	-	intronic	intronic	1	147	59	78	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_46647132	chr19_46820784_G_A_b38	173652	0.658679	intergenic					Y	-	intergenic	intergenic	1	147	68	69	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_52031863	chr19_52433122_A_T_b38	401259	0.397754	host	ENSG00000256087		ENSG00000256087		Y	-	exonic	UTR (3')	1	147	64	72	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_52568286	chr19_51595864_G_C_b38	-972422	-0.725065	host	ENSG00000167562		ENSG00000167562		N	+	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_52617465	chr19_52618551_C_T_b38	1086	1.03832	host	ENSG00000167766	0.36506	ENSG00000167766	0.36506	Y	-	exonic	UTR (5')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_52617468	chr19_52618551_C_T_b38	1083	1.18305	host	ENSG00000167766	0.36506	ENSG00000167766	0.36506	Y	-	exonic	UTR (5')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_52617474	chr19_52618551_C_T_b38	1077	1.09462	host	ENSG00000167766	0.36506	ENSG00000167766	0.36506	Y	-	exonic	UTR (5')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_53105013	chr19_53105972_C_CAAAT_b38	959	-0.43224	intergenic					N	-	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_53874769	chr19_53864343_A_C_b38	-10426	1.48454	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	147	72	61	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53875759	chr19_54342498_C_G_b38	466739	0.525112	host	ENSG00000179820				N	+	exonic	UTR (3')	1	147	12	129	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53875784	chr19_53736834_G_A_b38	-138950	0.627754	host	ENSG00000179820				N	+	exonic	UTR (3')	1	147	12	123	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53985713	chr19_53987207_A_G_b38	1494	-1.05053	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	67	0	0.7104999999999999		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53986617	chr19_53987207_A_G_b38	590	-1.03344	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	66	0	0.536		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53988422	chr19_53989651_G_A_b38	1229	-0.498762	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	32	47	0.016		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53988457	chr19_53988455_A_C_b38	-2	0.764531	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	28	57	0.006		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53988473	chr19_53988455_A_C_b38	-18	-0.375341	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	27	0	0.243		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53988479	chr19_53988455_A_C_b38	-24	-0.411167	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	25	5	0.063		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53988480	chr19_53965789_A_G_b38	-22691	-0.505852	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	25	6	0.058499999999999996		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53988503	chr19_53988054_CAAG_C_b38	-449	-0.481017	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	24	4	0.1		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53988532	chr19_53978426_C_T_b38	-10106	-0.323224	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	22	0	0.347		
+Brain-Anterior-cingulate-cortex-BA24	chr19_53988612	chr19_53989719_C_T_b38	1107	0.694256	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	147	11	28	0.033		
+Brain-Anterior-cingulate-cortex-BA24	chr19_54432769	chr19_54447600_T_G_b38	14831	-0.219011	host	ENSG00000167614				N	+	intronic	intronic	1	147	71	76	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_55039472	chr19_55039800_T_C_b38	328	1.03154	host	ENSG00000160439				N	-	exonic	exon (non-coding transcript)	1	147	54	1	0.286		
+Brain-Anterior-cingulate-cortex-BA24	chr19_57222528	chr19_57226425_T_C_b38	3897	0.98144	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	1	147	85	30	0.0305		
+Brain-Anterior-cingulate-cortex-BA24	chr19_57453370	chr19_57659691_C_T_b38	206321	0.405773	none on edited strand			ENSG00000268163		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_57494191	chr19_57481818_A_C_b38	-12373	0.185123	host	ENSG00000105136	-0.6723			N	+	exonic	UTR (3')	1	147	48	98	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr19_58263261	chr19_58264120_A_G_b38	859	-0.640265	host	ENSG00000198131		ENSG00000198131		Y	+	exonic	UTR (3')	1	147	79	6	0.095		
+Brain-Anterior-cingulate-cortex-BA24	chr19_58263376	chr19_58247085_G_T_b38	-16291	-0.432663	host	ENSG00000198131				N	+	exonic	UTR (3')	1	147	45	14	0.048		
+Brain-Anterior-cingulate-cortex-BA24	chr19_58582450	chr19_58583086_A_C_b38	636	-0.546129	host	ENSG00000268784		ENSG00000268784		Y	+	exonic	exon (non-coding transcript)	1	147	56	43	0.023		
+Brain-Anterior-cingulate-cortex-BA24	chr19_5913686	chr19_6688849_C_A_b38	775163	0.372713	host	ENSG00000105519				N	+	exonic	UTR (5')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr19_6441851	chr19_6436180_C_T_b38	-5671	1.29546	host	ENSG00000125648		ENSG00000125648		Y	-	exonic	UTR (3')	1	147	0	1	0.059		
+Brain-Anterior-cingulate-cortex-BA24	chr1_10377683	chr1_10333862_G_A_b38	-43821	0.589309	host	ENSG00000054523		ENSG00000054523		N	+	exonic	UTR (3')	1	147	0	28	0.018		
+Brain-Anterior-cingulate-cortex-BA24	chr1_10380496	chr1_10259189_G_A_b38	-121307	0.555745	host	ENSG00000054523		ENSG00000054523		Y	+	exonic	UTR (3')	1	147	0	54	0.004		
+Brain-Anterior-cingulate-cortex-BA24	chr1_10391984	chr1_10210328_G_C_b38	-181656	0.538169	intergenic					N	+	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_10396213	chr1_10396292_T_C_b38	79	1.15421	intergenic					N	+	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_10396779	chr1_10591546_T_C_b38	194767	0.692539	intergenic					N	+	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_108932268	chr1_108562120_C_T_b38	-370148	0.723703	host	ENSG00000121940				N	-	exonic	UTR (3')	1	147	11	113	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_109063621	chr1_108571155_C_G_b38	-492466	-0.892978	host	ENSG00000197780		ENSG00000197780		N	-	intronic	intronic	1	147	0	3	0.081		
+Brain-Anterior-cingulate-cortex-BA24	chr1_109735291	chr1_109731286_G_T_b38	-4005	-0.301399	host	ENSG00000134202	0.826087	ENSG00000134202	0.826087	Y	-	exonic	UTR (3')	1	147	12	132	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_109735304	chr1_109731286_G_T_b38	-4018	-0.29279	host	ENSG00000134202	0.826087	ENSG00000134202	0.826087	Y	-	exonic	UTR (3')	1	147	9	137	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_109735353	chr1_109731286_G_T_b38	-4067	-0.361031	host	ENSG00000134202	0.826087	ENSG00000134202	0.826087	Y	-	exonic	UTR (3')	1	147	14	132	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_11029382	chr1_11015454_T_C_b38	-13928	-0.697265	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_1429022	chr1_1430020_G_C_b38	998	0.731866	intergenic					N	+	intergenic	intergenic	1	147	52	0	0.244		
+Brain-Anterior-cingulate-cortex-BA24	chr1_150308645	chr1_150384535_G_A_b38	75890	0.693527	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	147	33	9	0.097		
+Brain-Anterior-cingulate-cortex-BA24	chr1_150308716	chr1_150297122_T_G_b38	-11594	-0.337629	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	147	7	0	0.304		
+Brain-Anterior-cingulate-cortex-BA24	chr1_150308756	chr1_150348590_T_G_b38	39834	0.273337	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	147	3	0	0.269		
+Brain-Anterior-cingulate-cortex-BA24	chr1_150308768	chr1_150323845_T_C_b38	15077	0.625103	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	147	8	1	0.162		
+Brain-Anterior-cingulate-cortex-BA24	chr1_150309236	chr1_150384535_G_A_b38	75299	-0.582574	intergenic					N	+	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_160142627	chr1_160141022_C_T_b38	-1605	1.27582	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	147	0	4	0.006		
+Brain-Anterior-cingulate-cortex-BA24	chr1_160142628	chr1_160141022_C_T_b38	-1606	0.990255	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	147	0	0	0.01		
+Brain-Anterior-cingulate-cortex-BA24	chr1_160142658	chr1_160141022_C_T_b38	-1636	-0.353285	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	147	0	0	0.111		
+Brain-Anterior-cingulate-cortex-BA24	chr1_160142662	chr1_160141022_C_T_b38	-1640	-1.09747	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	147	0	1	0.08		
+Brain-Anterior-cingulate-cortex-BA24	chr1_160142676	chr1_160141022_C_T_b38	-1654	-0.545627	host	ENSG00000018625		ENSG00000018625		N	+	exonic	UTR (3')	1	147	0	1	0.021		
+Brain-Anterior-cingulate-cortex-BA24	chr1_160142694	chr1_160141022_C_T_b38	-1672	0.39411	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	147	0	1	0.031		
+Brain-Anterior-cingulate-cortex-BA24	chr1_161369087	chr1_162160691_G_C_b38	791604	0.477669	host	ENSG00000143252		ENSG00000143252		N	+	exonic	UTR (3')	1	147	43	41	0.026		
+Brain-Anterior-cingulate-cortex-BA24	chr1_161369139	chr1_161340281_C_T_b38	-28858	0.554539	host	ENSG00000143252	-0.530451	ENSG00000143252	-0.530451	N	+	exonic	UTR (3')	1	147	23	118	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1663501	chr1_1734263_T_C_b38	70762	1.24528	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	147	15	30	0.051000000000000004		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1663506	chr1_1733576_G_A_b38	70070	0.97281	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	147	16	22	0.035		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1663644	chr1_1658830_C_G_b38	-4814	0.404802	host	ENSG00000189339	-0.914141	ENSG00000189339	-0.914141	Y	-	exonic	UTR (3')	1	147	17	122	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1664061	chr1_1741276_C_T_b38	77215	0.486279	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	147	37	5	0.0945		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1728605	chr1_1658830_C_G_b38	-69775	-0.465594	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	4	138	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729244	chr1_1665581_C_G_b38	-63663	-0.432915	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	79	45	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729246	chr1_1667948_A_G_b38	-61298	-0.341052	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	77	70	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729249	chr1_1665581_C_G_b38	-63668	-0.360258	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	71	74	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729250	chr1_1665581_C_G_b38	-63669	-0.302032	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	75	70	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729252	chr1_1667948_A_G_b38	-61304	-0.358845	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	71	75	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729411	chr1_1665581_C_G_b38	-63830	-1.06979	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	59	0	0.2		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729416	chr1_1665581_C_G_b38	-63835	-0.852075	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	63	1	0.199		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729449	chr1_1659060_G_A_b38	-70389	-0.657274	host	ENSG00000215790				N	-	intronic	intronic	1	147	85	1	0.20800000000000002		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729492	chr1_1659060_G_A_b38	-70432	-0.706615	host	ENSG00000215790				N	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729505	chr1_1658830_C_G_b38	-70675	-1.11988	host	ENSG00000215790				N	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729509	chr1_1665581_C_G_b38	-63928	-1.03998	host	ENSG00000215790				N	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729545	chr1_1658830_C_G_b38	-70715	-0.824793	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	83	20	0.0325		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729551	chr1_1668717_C_G_b38	-60834	-0.788837	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	81	13	0.048		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729552	chr1_1665581_C_G_b38	-63971	-0.576652	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	81	55	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729554	chr1_1665581_C_G_b38	-63973	-0.949192	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	82	7	0.057		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729556	chr1_1658830_C_G_b38	-70726	-0.85127	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	81	31	0.0155		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729557	chr1_1668717_C_G_b38	-60840	-0.862556	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	82	15	0.043		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729558	chr1_1665581_C_G_b38	-63977	-0.743759	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	82	29	0.023		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729559	chr1_1665581_C_G_b38	-63978	-0.88132	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	81	39	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729560	chr1_1665581_C_G_b38	-63979	-0.890882	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	82	21	0.027		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729563	chr1_1665581_C_G_b38	-63982	-0.828325	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	81	36	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729574	chr1_1668542_C_T_b38	-61032	-0.971675	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	68	16	0.046		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729576	chr1_1665581_C_G_b38	-63995	-0.811277	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	64	32	0.024		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729579	chr1_1658830_C_G_b38	-70749	-0.9603	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	66	12	0.077		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729584	chr1_1668542_C_T_b38	-61042	-0.900005	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	69	1	0.1615		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729585	chr1_1668717_C_G_b38	-60868	-0.912003	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	68	2	0.127		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729594	chr1_1667948_A_G_b38	-61646	-0.952548	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	55	5	0.1355		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729597	chr1_1659060_G_A_b38	-70537	-0.909224	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	57	7	0.112		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729599	chr1_1658830_C_G_b38	-70769	-0.827652	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	52	10	0.1		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729608	chr1_1668717_C_G_b38	-60891	-0.969485	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	51	0	0.303		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729613	chr1_1658830_C_G_b38	-70783	-0.716408	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	48	2	0.19		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729614	chr1_1668717_C_G_b38	-60897	-0.987168	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	46	0	0.271		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729616	chr1_1648636_G_A_b38	-80980	-0.508145	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	45	12	0.054		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729660	chr1_1658830_C_G_b38	-70830	-0.983195	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	29	0	0.47		
+Brain-Anterior-cingulate-cortex-BA24	chr1_1729665	chr1_1658830_C_G_b38	-70835	-1.53415	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	147	32	0	0.707		
+Brain-Anterior-cingulate-cortex-BA24	chr1_176862399	chr1_176856152_A_G_b38	-6247	2.48353	host	ENSG00000152092		ENSG00000152092		N	-	exonic	UTR (3')	1	147	2	105	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_179075033	chr1_179249721_C_T_b38	174688	1.0327	host	ENSG00000116199		ENSG00000116199		N	+	exonic	UTR (3')	1	147	39	68	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_179075137	chr1_179073389_T_C_b38	-1748	0.46152	host	ENSG00000116199		ENSG00000116199		Y	+	exonic	UTR (3')	1	147	48	43	0.022		
+Brain-Anterior-cingulate-cortex-BA24	chr1_186419563	chr1_186583140_G_A_b38	163577	0.517587	host	ENSG00000157181		ENSG00000157181		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_19259059	chr1_19254363_G_C_b38	-4696	-0.493217	host	ENSG00000053372	-0.304164	ENSG00000053372	-0.304164	Y	+	exonic	UTR (3')	1	147	9	0	0.3985		
+Brain-Anterior-cingulate-cortex-BA24	chr1_19293671	chr1_19287257_C_A_b38	-6414	-1.84578	intergenic					N	-	intergenic	intergenic	1	147	41	7	0.111		
+Brain-Anterior-cingulate-cortex-BA24	chr1_19329136	chr1_19354050_A_G_b38	24914	-0.416422	host	ENSG00000040487		ENSG00000040487		Y	+	exonic	UTR (3')	1	147	8	0	0.355		
+Brain-Anterior-cingulate-cortex-BA24	chr1_202585066	chr1_202582810_G_A_b38	-2256	-0.590634	host	ENSG00000077157		ENSG00000077157		Y	+	exonic	UTR (3')	1	147	78	4	0.138		
+Brain-Anterior-cingulate-cortex-BA24	chr1_204556405	chr1_204630721_C_T_b38	74316	0.806513	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	147	44	36	0.039		
+Brain-Anterior-cingulate-cortex-BA24	chr1_204556443	chr1_204483150_A_G_b38	-73293	-0.43948	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	147	45	26	0.046		
+Brain-Anterior-cingulate-cortex-BA24	chr1_220058640	chr1_220053390_T_C_b38	-5250	-0.817275	host	ENSG00000162813		ENSG00000162813		Y	-	exonic	UTR (3')	1	147	65	2	0.176		
+Brain-Anterior-cingulate-cortex-BA24	chr1_224192796	chr1_224190530_G_T_b38	-2266	-0.398194	host	ENSG00000143753		ENSG00000143753		Y	+	exonic	UTR (3')	1	147	0	0	0.106		
+Brain-Anterior-cingulate-cortex-BA24	chr1_225786970	chr1_225787276_G_T_b38	306	1.30899	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	UTR (3')	1	147	1	13	0.0695		
+Brain-Anterior-cingulate-cortex-BA24	chr1_234373130	chr1_234373210_A_C_b38	80	-0.316302	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	42	104	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_241235766	chr1_241221572_C_T_b38	-14194	0.517003	host	ENSG00000182901		ENSG00000182901		N	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_3061476	chr1_3061479_G_C_b38	3	0.491717	host	ENSG00000177133		ENSG00000177133		N	-	exonic	exon (non-coding transcript)	1	147	47	35	0.0325		
+Brain-Anterior-cingulate-cortex-BA24	chr1_35434090	chr1_35467390_CTATCA_C_b38	33300	0.574116	host	ENSG00000142687		ENSG00000142687		Y	-	exonic	UTR (3')	1	147	0	140	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_35602537	chr1_35641909_C_A_b38	39372	0.334326	host	ENSG00000126067		ENSG00000126067		N	-	exonic	UTR (3')	1	147	7	135	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_35602550	chr1_35641909_C_A_b38	39359	0.368115	host	ENSG00000126067		ENSG00000126067		N	-	exonic	UTR (3')	1	147	16	127	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_35602606	chr1_35589452_C_CAT_b38	-13154	-0.563593	host	ENSG00000126067		ENSG00000126067		Y	-	exonic	UTR (3')	1	147	33	93	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_3780493	chr1_3780199_C_CAG_b38	-294	1.15957	host	ENSG00000130764		ENSG00000130764		Y	-	exonic	UTR (3')	1	147	0	15	0.019		
+Brain-Anterior-cingulate-cortex-BA24	chr1_37861469	chr1_37332669_T_A_b38	-528800	-1.20398	host	ENSG00000204084		ENSG00000204084		Y	-	exonic	UTR (3')	1	147	31	3	0.143		
+Brain-Anterior-cingulate-cortex-BA24	chr1_37861785	chr1_37861775_T_C_b38	-10	0.431724	host	ENSG00000204084		ENSG00000204084		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_3812646	chr1_3805745_C_T_b38	-6901	-0.401309	host	ENSG00000116198		ENSG00000116198		N	-	exonic	UTR (3')	1	147	55	67	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_3813086	chr1_3815093_C_T_b38	2007	0.779883	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_3813267	chr1_3807144_G_A_b38	-6123	1.06755	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_39682184	chr1_39674099_C_G_b38	-8085	1.04782	host	ENSG00000116983		ENSG00000116983		N	-	exonic	UTR (3')	1	147	12	0	0.481		
+Brain-Anterior-cingulate-cortex-BA24	chr1_45494309	chr1_45480982_T_C_b38	-13327	-0.212365	host	ENSG00000280670	0.83687	ENSG00000280670	0.83687	N	-	exonic	UTR (3')	1	147	86	60	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_52912803	chr1_52951872_A_G_b38	39069	0.471771	host	ENSG00000121310		ENSG00000121310		Y	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_78642508	chr1_78645509_C_T_b38	3001	0.624341	host	ENSG00000137959		ENSG00000137959		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr1_86747497	chr1_86747316_A_G_b38	-181	1.45703	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	0	89	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_92022543	chr1_92035513_C_A_b38	12970	-0.438755	intergenic					N	-	intergenic	intergenic	1	147	65	0	0.286		
+Brain-Anterior-cingulate-cortex-BA24	chr1_9270963	chr1_9273069_C_A_b38	2106	0.298378	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	147	77	68	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_9270992	chr1_9271218_G_T_b38	226	0.265798	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	147	44	98	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_9271023	chr1_9271272_A_T_b38	249	0.279507	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	147	19	127	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr1_9271041	chr1_9268027_G_A_b38	-3014	0.567004	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	147	23	42	0.032		
+Brain-Anterior-cingulate-cortex-BA24	chr1_9271194	chr1_9271272_A_T_b38	78	0.312308	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	147	48	95	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr20_1443364	chr20_1437232_C_T_b38	-6132	0.180913	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	31	116	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr20_3184883	chr20_2479987_G_T_b38	-704896	-0.580158	intergenic					N	-	intergenic	intergenic	1	147	68	15	0.04		
+Brain-Anterior-cingulate-cortex-BA24	chr20_3871165	chr20_4488773_T_C_b38	617608	-0.553117	host	ENSG00000088888		ENSG00000088888		N	+	exonic	UTR (3')	1	147	26	50	0.023		
+Brain-Anterior-cingulate-cortex-BA24	chr20_3872353	chr20_4593234_C_T_b38	720881	0.614801	host	ENSG00000088888		ENSG00000088888		N	+	exonic	UTR (3')	1	147	67	0	0.349		
+Brain-Anterior-cingulate-cortex-BA24	chr20_3928486	chr20_4002842_T_G_b38	74356	-0.572676	host	ENSG00000125779				N	+	intronic	intronic	1	147	4	4	0.093		
+Brain-Anterior-cingulate-cortex-BA24	chr20_53944316	chr20_53942989_G_T_b38	-1327	0.546717	host	ENSG00000064787		ENSG00000064787		N	-	exonic	UTR (3')	1	147	2	93	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr20_6037722	chr20_6038065_G_A_b38	343	-0.171258	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	147	4	142	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr20_63737058	chr20_63717565_A_ATTGTTTTTTG_b38	-19493	-0.542708	host	ENSG00000203896				N	+	intronic	intronic	1	147	61	9	0.10350000000000001		
+Brain-Anterior-cingulate-cortex-BA24	chr21_33361762	chr21_33353924_T_C_b38	-7838	0.769587	intergenic					N	+	intergenic	intergenic	1	147	75	5	0.091		
+Brain-Anterior-cingulate-cortex-BA24	chr21_37072528	chr21_37084769_C_T_b38	12241	0.246819	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	147	49	97	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr21_37072529	chr21_37084769_C_T_b38	12240	0.27438	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	147	48	99	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr21_37072530	chr21_37084769_C_T_b38	12239	0.260136	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	147	47	100	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr21_37224360	chr21_36857503_G_T_b38	-366857	0.762193	host	ENSG00000157538				N	-	exonic	UTR (3')	1	147	29	102	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr21_44769552	chr21_44766783_G_A_b38	-2769	0.636479	host	ENSG00000184787		ENSG00000184787		Y	-	exonic	UTR (3')	1	147	0	24	0.017		
+Brain-Anterior-cingulate-cortex-BA24	chr22_18100247	chr22_18104455_C_G_b38	4208	-0.719705	host	ENSG00000215193		ENSG00000215193		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_18100258	chr22_18100248_T_C_b38	-10	0.395272	host	ENSG00000215193		ENSG00000215193		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_20065600	chr22_20062878_T_C_b38	-2722	0.579387	host	ENSG00000183597		ENSG00000183597		Y	+	exonic	UTR (3')	1	147	0	78	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_20407993	chr22_20406773_G_A_b38	-1220	0.569979	host	ENSG00000185252		ENSG00000185252		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_23391370	chr22_23389753_G_A_b38	-1617	3.16861	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	147	15	99	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_23391435	chr22_23391745_T_G_b38	310	0.909808	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	147	5	32	0.033		
+Brain-Anterior-cingulate-cortex-BA24	chr22_24576372	chr22_24508035_G_A_b38	-68337	0.393786	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	5	135	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_24576472	chr22_24542487_T_A_b38	-33985	-0.83828	host	ENSG00000100028		ENSG00000100028		N	+	intronic	intronic	1	147	4	1	0.191		
+Brain-Anterior-cingulate-cortex-BA24	chr22_25453341	chr22_25483507_T_G_b38	30166	-0.853079	host	ENSG00000100058	1.03648	ENSG00000100058	1.03648	Y	+	intronic	intronic	1	147	61	84	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_29439525	chr22_29437650_C_G_b38	-1875	0.438199	host	ENSG00000225465				N	-	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_36488432	chr22_36485523_T_C_b38	-2909	1.10217	host	ENSG00000100350		ENSG00000100350		N	-	exonic	UTR (3')	1	147	31	69	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_37948492	chr22_38166418_A_G_b38	217926	0.36427	host	ENSG00000279010				N	+	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_38292157	chr22_38761399_C_T_b38	469242	-0.40075	host	ENSG00000213923				N	-	intronic	intronic	1	147	21	82	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_39248269	chr22_39251085_A_G_b38	2816	-0.64047	intergenic					N	+	intergenic	intergenic	1	147	76	29	0.036		
+Brain-Anterior-cingulate-cortex-BA24	chr22_39248270	chr22_39248268_G_A_b38	-2	0.465216	intergenic					N	+	intergenic	intergenic	1	147	77	28	0.035		
+Brain-Anterior-cingulate-cortex-BA24	chr22_42511242	chr22_42506532_G_GC_b38	-4710	-0.43932	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	147	5	137	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_42511249	chr22_42507573_G_T_b38	-3676	-0.567229	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	147	6	121	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_42511255	chr22_42506866_C_T_b38	-4389	-0.509732	host	ENSG00000189306				N	-	exonic	UTR (3')	1	147	7	57	0.0135		
+Brain-Anterior-cingulate-cortex-BA24	chr22_45133186	chr22_45141216_G_A_b38	8030	-0.581418	host	ENSG00000226328		ENSG00000226328		N	-	exonic	exon (non-coding transcript)	1	147	55	31	0.041		
+Brain-Anterior-cingulate-cortex-BA24	chr22_45340857	chr22_45315973_G_A_b38	-24884	0.454929	host	ENSG00000100376	-1.44042	ENSG00000100376	-1.44042	Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_45340871	chr22_45305851_C_T_b38	-35020	0.572163	host	ENSG00000100376	-1.44517	ENSG00000100376	-1.44517	Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_45340872	chr22_45436993_C_G_b38	96121	-0.438433	host	ENSG00000100376	1.28737	ENSG00000100376	1.28737	Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_45340994	chr22_45393965_T_TA_b38	52971	-0.383436	host	ENSG00000100376	1.30777	ENSG00000100376	1.30777	Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_46685158	chr22_46685155_CTCTT_C_b38	-3	0.856241	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	147	9	125	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_46685159	chr22_46685155_CTCTT_C_b38	-4	0.920937	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	147	10	125	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_46685170	chr22_46685155_CTCTT_C_b38	-15	0.277686	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	3	131	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr22_47174680	chr22_47174673_ATGGACCACTCCTGCCC_A_b38	-7	0.740928	host	ENSG00000054611	-0.471561	ENSG00000054611	-0.471561	N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_47174696	chr22_47173962_G_C_b38	-734	0.72544	host	ENSG00000054611		ENSG00000054611		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr22_50623970	chr22_50617472_C_T_b38	-6498	-0.801199	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	147	32	17	0.091		
+Brain-Anterior-cingulate-cortex-BA24	chr22_50624025	chr22_50623794_G_C_b38	-231	0.527547	host	ENSG00000100299		ENSG00000100299		N	-	intronic	intronic	1	147	16	10	0.083		
+Brain-Anterior-cingulate-cortex-BA24	chr22_50624193	chr22_50623794_G_C_b38	-399	0.415671	host	ENSG00000100299		ENSG00000100299		N	-	intronic	intronic	1	147	85	9	0.0675		
+Brain-Anterior-cingulate-cortex-BA24	chr22_50624210	chr22_50623794_G_C_b38	-416	-0.418678	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_101271377	chr2_101213844_G_A_b38	-57533	-0.325604	host	ENSG00000163162	0.572294	ENSG00000163162	0.572294	Y	-	exonic	UTR (3')	1	147	9	122	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_127843852	chr2_127833887_TTTTA_T_b38	-9965	0.729857	host	ENSG00000144231		ENSG00000144231		Y	-	exonic	UTR (3')	1	147	8	1	0.231		
+Brain-Anterior-cingulate-cortex-BA24	chr2_127844009	chr2_127848488_A_G_b38	4479	0.90731	host	ENSG00000144231	-0.399401	ENSG00000144231	-0.399401	Y	-	exonic	UTR (3')	1	147	22	10	0.087		
+Brain-Anterior-cingulate-cortex-BA24	chr2_130152066	chr2_130148705_G_T_b38	-3361	0.568221	host	ENSG00000136699		ENSG00000136699		Y	-	exonic	UTR (3')	1	147	2	3	0.107		
+Brain-Anterior-cingulate-cortex-BA24	chr2_131469842	chr2_131487553_C_T_b38	17711	-0.648543	host	ENSG00000173272	-0.455722	ENSG00000173272	-0.455722	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_131469941	chr2_131473805_G_C_b38	3864	-0.698702	host	ENSG00000173272	-0.455722	ENSG00000173272	-0.455722	N	-	exonic	exon (non-coding transcript)	1	147	58	68	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_131469955	chr2_131474601_G_T_b38	4646	-0.555027	host	ENSG00000173272	-0.455722	ENSG00000173272	-0.455722	N	-	exonic	exon (non-coding transcript)	1	147	65	74	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_131469960	chr2_131473805_G_C_b38	3845	-0.683502	host	ENSG00000173272	-0.455722	ENSG00000173272	-0.455722	Y	-	exonic	exon (non-coding transcript)	1	147	65	81	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_131469981	chr2_131491759_AGACC_A_b38	21778	-0.614466	host	ENSG00000173272	-0.455722	ENSG00000173272	-0.455722	N	-	exonic	exon (non-coding transcript)	1	147	52	80	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_131470017	chr2_131540655_C_T_b38	70638	-0.808949	host	ENSG00000173272		ENSG00000173272		N	-	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_154857905	chr2_154847591_T_TTTC_b38	-10314	0.482829	host	ENSG00000162989	-0.148126	ENSG00000162989	-0.148126	N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_203429636	chr2_204194943_C_G_b38	765307	-0.493136	host	ENSG00000138443				N	+	exonic	UTR (3')	1	147	1	42	0.013		
+Brain-Anterior-cingulate-cortex-BA24	chr2_206118486	chr2_206121694_T_C_b38	3208	0.545502	host	ENSG00000023228		ENSG00000023228		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_206122486	chr2_206088333_A_G_b38	-34153	0.227744	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	79	64	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_206122509	chr2_206088333_A_G_b38	-34176	0.27724	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	67	78	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_206122514	chr2_206161747_C_T_b38	39233	0.281482	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	61	79	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_206122518	chr2_206088333_A_G_b38	-34185	0.283686	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	64	82	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_206122535	chr2_206088333_A_G_b38	-34202	0.316925	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	58	88	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_206122551	chr2_206101113_T_G_b38	-21438	0.306382	host	ENSG00000023228	-0.263519	ENSG00000023228	-0.263519	Y	-	exonic	UTR (3')	1	147	56	76	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_206122603	chr2_206017306_G_T_b38	-105297	-0.79433	host	ENSG00000023228		ENSG00000023228		Y	-	exonic	UTR (3')	1	147	80	49	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_206122976	chr2_206088333_A_G_b38	-34643	0.198174	host	ENSG00000023228	-0.263085	ENSG00000023228	-0.263085	Y	-	exonic	UTR (3')	1	147	74	73	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_20618525	chr2_20641962_G_A_b38	23437	0.951027	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	147	46	70	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_20618570	chr2_20617192_G_A_b38	-1378	0.906198	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	147	38	33	0.043		
+Brain-Anterior-cingulate-cortex-BA24	chr2_216501792	chr2_216502272_G_A_b38	480	0.400601	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	147	15	0	0.3125		
+Brain-Anterior-cingulate-cortex-BA24	chr2_216502120	chr2_216492062_T_G_b38	-10058	-0.452764	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	147	4	135	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_231051443	chr2_231418016_T_C_b38	366573	0.718263	intergenic					N	+	intergenic	intergenic	1	147	79	54	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_232878817	chr2_232879311_G_A_b38	494	-0.974654	host	ENSG00000066248		ENSG00000066248		N	-	exonic	UTR (3')	1	147	0	0	0.075		
+Brain-Anterior-cingulate-cortex-BA24	chr2_25158637	chr2_25124600_C_T_b38	-34037	-0.675621	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	147	0	10	0.033		
+Brain-Anterior-cingulate-cortex-BA24	chr2_25158660	chr2_25162092_T_C_b38	3432	0.469167	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	147	0	0	0.153		
+Brain-Anterior-cingulate-cortex-BA24	chr2_26779045	chr2_26670384_C_T_b38	-108661	0.435483	host	ENSG00000213699				N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_26779070	chr2_26715699_G_A_b38	-63371	0.5411	host	ENSG00000213699				N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_26779149	chr2_25839399_T_C_b38	-939750	0.719306	host	ENSG00000213699				N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_37202425	chr2_37240121_T_C_b38	37696	0.435522	host	ENSG00000218739	-0.391904	ENSG00000218739	-0.391904	Y	+	exonic	UTR (3')	1	147	17	91	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_37202491	chr2_37224548_TCTCTTTACATTTAAATTTTCC_T_b38	22057	0.396911	host	ENSG00000218739	-0.45892	ENSG00000218739	-0.45892	Y	+	exonic	UTR (3')	1	147	10	109	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_37202534	chr2_37220484_C_CA_b38	17950	0.543363	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	147	10	1	0.095		
+Brain-Anterior-cingulate-cortex-BA24	chr2_37202541	chr2_37344154_C_T_b38	141613	0.34392	host	ENSG00000218739	-0.455328	ENSG00000218739	-0.455328	Y	+	exonic	UTR (3')	1	147	9	126	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_37204461	chr2_37324615_A_AGCG_b38	120154	0.331035	host	ENSG00000218739	-0.36899	ENSG00000218739	-0.36899	Y	+	exonic	UTR (3')	1	147	0	0	0.155		
+Brain-Anterior-cingulate-cortex-BA24	chr2_37204463	chr2_37204497_TG_T_b38	34	0.855538	host	ENSG00000218739	-0.396733	ENSG00000218739	-0.396733	Y	+	exonic	UTR (3')	1	147	0	45	0.01		
+Brain-Anterior-cingulate-cortex-BA24	chr2_44318158	chr2_44299197_C_T_b38	-18961	0.84683	host	ENSG00000138078		ENSG00000138078		Y	-	exonic	UTR (3')	1	147	38	16	0.057		
+Brain-Anterior-cingulate-cortex-BA24	chr2_46905069	chr2_46913473_A_G_b38	8404	0.324694	host	ENSG00000180398	-0.606941	ENSG00000180398	-0.606941	Y	-	exonic	UTR (3')	1	147	17	128	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_46905080	chr2_46944816_C_T_b38	39736	0.38038	host	ENSG00000180398	-0.561293	ENSG00000180398	-0.561293	Y	-	exonic	UTR (3')	1	147	20	123	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_61124039	chr2_61179303_A_G_b38	55264	0.290126	host	ENSG00000162929				N	+	exonic	UTR (3')	1	147	19	123	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr2_73732670	chr2_73881481_T_G_b38	148811	-0.513105	host	ENSG00000144034		ENSG00000144034		N	-	exonic	CDS	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_85549486	chr2_85701860_C_T_b38	152374	0.78831	host	ENSG00000115486		ENSG00000115486		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_86024878	chr2_86005194_G_GAC_b38	-19684	0.516435	host	ENSG00000068654		ENSG00000068654		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr2_86499927	chr2_86479711_G_A_b38	-20216	3.24683	intergenic					Y	-	intergenic	intergenic	1	147	0	86	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_100178522	chr3_99179943_CA_C_b38	-998579	0.251633	host	ENSG00000184220		ENSG00000184220		N	+	exonic	UTR (3')	1	147	3	143	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10151791	chr3_10150988_G_A_b38	-803	-0.635625	host	ENSG00000134086		ENSG00000134086		Y	+	exonic	UTR (3')	1	147	9	0	0.2445		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10152941	chr3_10142571_G_A_b38	-10370	0.714273	intergenic					Y	+	intergenic	intergenic	1	147	1	6	0.054		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10152942	chr3_10145693_A_G_b38	-7249	0.951588	intergenic					Y	+	intergenic	intergenic	1	147	1	8	0.058499999999999996		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10153060	chr3_10153801_A_C_b38	741	-1.40577	intergenic					Y	+	intergenic	intergenic	1	147	4	50	0.02		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10153206	chr3_10149535_C_G_b38	-3671	-0.292088	intergenic					Y	+	intergenic	intergenic	1	147	0	0	0.089		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10153299	chr3_10150988_G_A_b38	-2311	-0.774745	intergenic					Y	+	intergenic	intergenic	1	147	0	0	0.042		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10153300	chr3_10150259_G_A_b38	-3041	-0.782203	intergenic					Y	+	intergenic	intergenic	1	147	0	0	0.092		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10153301	chr3_10151999_T_G_b38	-1302	-0.936958	intergenic					Y	+	intergenic	intergenic	1	147	0	9	0.028		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10153304	chr3_10138357_T_C_b38	-14947	0.270136	intergenic					Y	+	intergenic	intergenic	1	147	0	0	0.208		
+Brain-Anterior-cingulate-cortex-BA24	chr3_10153434	chr3_10152105_C_T_b38	-1329	1.21025	intergenic					Y	+	intergenic	intergenic	1	147	0	83	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_125773051	chr3_125768758_A_G_b38	-4293	-0.491843	intergenic					N	+	intergenic	intergenic	1	147	29	0	0.425		
+Brain-Anterior-cingulate-cortex-BA24	chr3_125773052	chr3_125773748_A_G_b38	696	-0.499536	intergenic					N	+	intergenic	intergenic	1	147	28	0	0.405		
+Brain-Anterior-cingulate-cortex-BA24	chr3_125773057	chr3_125768758_A_G_b38	-4299	-0.520519	intergenic					N	+	intergenic	intergenic	1	147	28	0	0.229		
+Brain-Anterior-cingulate-cortex-BA24	chr3_125773111	chr3_125773748_A_G_b38	637	-0.56078	intergenic					N	+	intergenic	intergenic	1	147	37	0	0.183		
+Brain-Anterior-cingulate-cortex-BA24	chr3_125773118	chr3_125773748_A_G_b38	630	-0.443941	intergenic					N	+	intergenic	intergenic	1	147	45	0	0.333		
+Brain-Anterior-cingulate-cortex-BA24	chr3_125773122	chr3_125773748_A_G_b38	626	-0.611807	intergenic					N	+	intergenic	intergenic	1	147	48	1	0.219		
+Brain-Anterior-cingulate-cortex-BA24	chr3_125773134	chr3_125773299_T_C_b38	165	-0.692489	intergenic					N	+	intergenic	intergenic	1	147	49	1	0.1655		
+Brain-Anterior-cingulate-cortex-BA24	chr3_127035808	chr3_126993915_C_T_b38	-41893	0.623209	host	ENSG00000114554		ENSG00000114554		Y	+	exonic	UTR (3')	1	147	12	105	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_127035871	chr3_127030174_T_C_b38	-5697	0.854861	host	ENSG00000114554		ENSG00000114554		Y	+	exonic	UTR (3')	1	147	6	56	0.012		
+Brain-Anterior-cingulate-cortex-BA24	chr3_14944591	chr3_14944928_T_C_b38	337	0.242637	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	147	1	0	0.267		
+Brain-Anterior-cingulate-cortex-BA24	chr3_14944630	chr3_14944928_T_C_b38	298	0.352146	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	147	0	0	0.552		
+Brain-Anterior-cingulate-cortex-BA24	chr3_14944643	chr3_14981593_G_A_b38	36950	-0.407941	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	147	0	1	0.054		
+Brain-Anterior-cingulate-cortex-BA24	chr3_14944946	chr3_14944928_T_C_b38	-18	0.489031	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	147	0	0	0.165		
+Brain-Anterior-cingulate-cortex-BA24	chr3_15410470	chr3_15397434_C_G_b38	-13036	-0.774231	host	ENSG00000206562		ENSG00000206562		Y	-	intronic	intronic	1	147	79	14	0.05		
+Brain-Anterior-cingulate-cortex-BA24	chr3_154119736	chr3_154069843_C_T_b38	-49893	-0.947373	host	ENSG00000243069		ENSG00000243069		N	-	exonic	exon (non-coding transcript)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr3_156540494	chr3_156541028_T_C_b38	534	-0.499242	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	147	54	0	0.519		
+Brain-Anterior-cingulate-cortex-BA24	chr3_156540497	chr3_156538618_T_G_b38	-1879	2.06781	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	147	42	76	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_156541574	chr3_156541559_G_A_b38	-15	-0.383796	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	147	3	0	0.255		
+Brain-Anterior-cingulate-cortex-BA24	chr3_156541617	chr3_156530474_C_T_b38	-11143	0.394552	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	147	0	0	0.505		
+Brain-Anterior-cingulate-cortex-BA24	chr3_170088954	chr3_171004021_T_A_b38	915067	0.566107	host	ENSG00000173889				N	-	exonic	UTR (3')	1	147	54	91	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_196734315	chr3_196728811_G_A_b38	-5504	-0.19728	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	18	129	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_196734362	chr3_196739291_C_T_b38	4929	-0.690468	host	ENSG00000163964	0.255176	ENSG00000163964	0.255176	Y	+	exonic	UTR (3')	1	147	11	69	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_197613097	chr3_197613037_C_G_b38	-60	-0.998396	host	ENSG00000214135		ENSG00000214135		Y	-	intronic	intronic	1	147	81	2	0.3005		
+Brain-Anterior-cingulate-cortex-BA24	chr3_40466111	chr3_39997411_T_C_b38	-468700	-0.930988	host	ENSG00000188846		ENSG00000188846		N	+	exonic	UTR (3')	1	147	72	0	0.217		
+Brain-Anterior-cingulate-cortex-BA24	chr3_53866227	chr3_53925877_T_C_b38	59650	-0.467092	intergenic					N	-	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr3_53866228	chr3_53866654_TATATTTTTA_T_b38	426	-0.669587	intergenic					N	-	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr3_53866272	chr3_53852885_C_T_b38	-13387	0.408182	intergenic					N	-	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr3_53866328	chr3_54275802_G_A_b38	409474	0.675493	intergenic					N	+	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr3_56620348	chr3_56064153_G_A_b38	-556195	0.366545	host	ENSG00000163946				N	-	exonic	exon (non-coding transcript)	1	147	2	142	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr3_57090491	chr3_57090490_C_T_b38	-1	-0.611328	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr3_58318761	chr3_57321894_C_T_b38	-996867	0.518271	host	ENSG00000163684		ENSG00000163684		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr3_58566143	chr3_58566602_C_G_b38	459	0.833641	host	ENSG00000168309		ENSG00000168309		Y	-	exonic	UTR (3')	1	147	0	2	0.005		
+Brain-Anterior-cingulate-cortex-BA24	chr3_69021911	chr3_68758326_C_T_b38	-263585	0.385952	host	ENSG00000144747				N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr3_9841564	chr3_9836099_G_A_b38	-5465	-0.679168	host	ENSG00000156990		ENSG00000156990		Y	-	intronic	intronic	1	147	7	39	0.023		
+Brain-Anterior-cingulate-cortex-BA24	chr3_9841748	chr3_9836099_G_A_b38	-5649	0.79943	host	ENSG00000156990		ENSG00000156990		Y	-	intronic	intronic	1	147	12	24	0.04		
+Brain-Anterior-cingulate-cortex-BA24	chr4_17632200	chr4_17615585_G_A_b38	-16615	0.490433	host	ENSG00000118579	0.384067	ENSG00000118579	0.384067	Y	+	exonic	UTR (3')	1	147	46	1	0.273		
+Brain-Anterior-cingulate-cortex-BA24	chr4_17632277	chr4_17674309_A_G_b38	42032	-0.454833	host	ENSG00000118579		ENSG00000118579		Y	+	exonic	UTR (3')	1	147	54	3	0.148		
+Brain-Anterior-cingulate-cortex-BA24	chr4_17801993	chr4_17794602_G_A_b38	-7391	0.612603	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	147	87	0	0.327		
+Brain-Anterior-cingulate-cortex-BA24	chr4_17801994	chr4_17801995_C_T_b38	1	1.15984	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr4_21618810	chr4_21622808_C_G_b38	3998	-0.562503	host	ENSG00000185774		ENSG00000185774		N	-	intronic	intronic	1	147	49	35	0.025		
+Brain-Anterior-cingulate-cortex-BA24	chr4_38944525	chr4_38695579_A_C_b38	-248946	0.410697	host	ENSG00000197712		ENSG00000197712		Y	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr4_39549411	chr4_39561631_A_C_b38	12220	-0.602669	host	ENSG00000163683		ENSG00000163683		Y	-	exonic	UTR (3')	1	147	63	2	0.214		
+Brain-Anterior-cingulate-cortex-BA24	chr4_56460987	chr4_56329200_A_G_b38	-131787	0.733989	host	ENSG00000128050		ENSG00000128050		Y	+	exonic	UTR (3')	1	147	0	98	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_112878012	chr5_112652698_T_G_b38	-225314	0.238648	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	147	2	137	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_112878016	chr5_112700937_C_A_b38	-177079	-0.333771	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	147	1	137	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_112878018	chr5_112867867_T_A_b38	-10151	0.24882	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	147	1	139	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_126497504	chr5_127346662_A_G_b38	849158	-0.368079	host	ENSG00000279118		ENSG00000279118		N	+	exonic	exon (non-coding transcript)	1	147	20	97	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_126542510	chr5_126538642_T_C_b38	-3868	-0.428681	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	147	16	3	0.143		
+Brain-Anterior-cingulate-cortex-BA24	chr5_126542513	chr5_126543857_C_T_b38	1344	-0.517187	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	147	21	33	0.0305		
+Brain-Anterior-cingulate-cortex-BA24	chr5_126544160	chr5_126544147_C_T_b38	-13	-0.439301	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	147	3	6	0.048		
+Brain-Anterior-cingulate-cortex-BA24	chr5_126625390	chr5_126625389_A_G_b38	-1	-0.928855	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	147	41	57	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_126626527	chr5_126627660_C_T_b38	1133	1.55957	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	147	7	115	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_131202361	chr5_131209750_G_A_b38	7389	0.688114	host	ENSG00000186687		ENSG00000186687		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr5_132693796	chr5_132684610_A_G_b38	-9186	0.505573	host	ENSG00000131437				N	-	exonic	UTR (3')	1	147	15	41	0.02		
+Brain-Anterior-cingulate-cortex-BA24	chr5_134900439	chr5_134916178_T_C_b38	15739	0.527124	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	147	17	0	0.34199999999999997		
+Brain-Anterior-cingulate-cortex-BA24	chr5_134900591	chr5_134887903_A_G_b38	-12688	0.550142	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	147	10	0	0.388		
+Brain-Anterior-cingulate-cortex-BA24	chr5_134900596	chr5_134971922_G_C_b38	71326	0.570826	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	147	7	0	0.2235		
+Brain-Anterior-cingulate-cortex-BA24	chr5_134900819	chr5_134971922_G_C_b38	71103	0.517504	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	147	25	0	0.595		
+Brain-Anterior-cingulate-cortex-BA24	chr5_134901040	chr5_134644243_A_G_b38	-256797	0.412072	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	147	3	0	0.5265		
+Brain-Anterior-cingulate-cortex-BA24	chr5_151271956	chr5_151271118_TTTG_T_b38	-838	-0.360877	intergenic					Y	+	intergenic	intergenic	1	147	16	0	0.449		
+Brain-Anterior-cingulate-cortex-BA24	chr5_151271996	chr5_151271118_TTTG_T_b38	-878	-0.649204	intergenic					Y	+	intergenic	intergenic	1	147	6	12	0.066		
+Brain-Anterior-cingulate-cortex-BA24	chr5_151272035	chr5_151271118_TTTG_T_b38	-917	-0.600756	intergenic					Y	+	intergenic	intergenic	1	147	3	35	0.02		
+Brain-Anterior-cingulate-cortex-BA24	chr5_1629425	chr5_1593941_A_G_b38	-35484	0.265024	host	ENSG00000188002	-1.23489	ENSG00000188002	-1.23489	Y	-	exonic	exon (non-coding transcript)	1	147	46	100	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_1629626	chr5_1593941_A_G_b38	-35685	0.231749	host	ENSG00000188002	-1.23489	ENSG00000188002	-1.23489	Y	-	exonic	exon (non-coding transcript)	1	147	49	98	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_175529259	chr5_175528171_G_A_b38	-1088	1.32889	host	ENSG00000164466		ENSG00000164466		Y	+	exonic	UTR (3')	1	147	3	57	0.014		
+Brain-Anterior-cingulate-cortex-BA24	chr5_175529484	chr5_175516261_T_C_b38	-13223	3.72133	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	2	91	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_177065890	chr5_177055804_A_G_b38	-10086	0.966585	host	ENSG00000113761		ENSG00000113761		Y	+	exonic	UTR (3')	1	147	32	39	0.042		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264144	chr5_181269089_C_G_b38	4945	0.49052	host	ENSG00000248275	-0.960511	ENSG00000248275	-0.960511	Y	+	exonic	exon (non-coding transcript)	1	147	22	123	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264153	chr5_181282588_T_C_b38	18435	0.52589	host	ENSG00000248275	-0.922556	ENSG00000248275	-0.922556	Y	+	exonic	exon (non-coding transcript)	1	147	21	70	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264166	chr5_181261472_T_C_b38	-2694	0.520173	host	ENSG00000248275	-0.938036	ENSG00000248275	-0.938036	Y	+	exonic	exon (non-coding transcript)	1	147	25	88	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264167	chr5_181290418_G_T_b38	26251	0.490196	host	ENSG00000248275	-0.950889			N	+	exonic	exon (non-coding transcript)	1	147	23	98	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264175	chr5_181271152_T_C_b38	6977	0.532366	host	ENSG00000248275	-0.901381			N	+	exonic	exon (non-coding transcript)	1	147	27	91	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264182	chr5_181262508_G_C_b38	-1674	0.305908	host	ENSG00000248275	-0.892049			N	+	exonic	exon (non-coding transcript)	1	147	30	107	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264260	chr5_181265320_T_A_b38	1060	0.39209	host	ENSG00000248275	-0.912571	ENSG00000248275	-0.912571	Y	+	intronic	intronic	1	147	41	80	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264262	chr5_181265320_T_A_b38	1058	0.410217	host	ENSG00000248275	-0.912571			N	+	intronic	intronic	1	147	33	96	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264383	chr5_181290649_C_T_b38	26266	0.360843	host	ENSG00000248275	-0.897511	ENSG00000248275	-0.897511	Y	+	intronic	intronic	1	147	37	96	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264386	chr5_181282588_T_C_b38	18202	0.398656	host	ENSG00000248275	-0.922556	ENSG00000248275	-0.922556	Y	+	intronic	intronic	1	147	33	102	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264388	chr5_181290418_G_T_b38	26030	0.533551	host	ENSG00000248275	-0.950889	ENSG00000248275	-0.950889	Y	+	intronic	intronic	1	147	32	101	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264390	chr5_181282588_T_C_b38	18198	0.40328	host	ENSG00000248275	-0.922556	ENSG00000248275	-0.922556	Y	+	intronic	intronic	1	147	31	109	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_181264433	chr5_181249180_T_A_b38	-15253	0.311066	host	ENSG00000248275	-0.856802	ENSG00000248275	-0.856802	Y	+	intronic	intronic	1	147	39	99	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_36872442	chr5_37483803_G_A_b38	611361	0.339943	intergenic					Y	-	intergenic	intergenic	1	147	62	77	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_36872466	chr5_37600256_A_G_b38	727790	0.307779	intergenic					Y	-	intergenic	intergenic	1	147	71	68	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_40825843	chr5_40806014_A_T_b38	-19829	-0.214759	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	147	0	0	0.252		
+Brain-Anterior-cingulate-cortex-BA24	chr5_40825844	chr5_40806014_A_T_b38	-19830	-0.28753	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	147	0	0	0.081		
+Brain-Anterior-cingulate-cortex-BA24	chr5_40825948	chr5_40811784_T_A_b38	-14164	1.18883	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	147	3	13	0.029		
+Brain-Anterior-cingulate-cortex-BA24	chr5_40829844	chr5_41717840_C_T_b38	887996	0.419457	host	ENSG00000145592		ENSG00000145592		N	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207949	chr5_72210702_C_T_b38	2753	-0.424433	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	1	142	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207951	chr5_72200592_A_G_b38	-7359	-0.429174	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	5	134	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207953	chr5_72210702_C_T_b38	2749	-0.400639	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	5	133	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207955	chr5_72228336_A_T_b38	20381	-0.39585	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	6	129	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207957	chr5_72228336_A_T_b38	20379	-0.434187	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	6	128	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207959	chr5_72228336_A_T_b38	20377	-0.452526	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	7	134	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207961	chr5_72228336_A_T_b38	20375	-0.414442	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	8	132	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207968	chr5_72210702_C_T_b38	2734	1.93532	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	2	69	0.006		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207970	chr5_72210702_C_T_b38	2732	1.99041	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	2	68	0.007		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207972	chr5_72210702_C_T_b38	2730	2.13695	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	2	69	0.009		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207973	chr5_72210702_C_T_b38	2729	1.02086	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	6	110	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_72207974	chr5_72210702_C_T_b38	2728	1.53987	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	2	75	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432756	chr5_77584041_C_A_b38	151285	-0.286402	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	42	104	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432760	chr5_77579866_G_T_b38	147106	-0.227807	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	44	103	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432761	chr5_77579866_G_T_b38	147105	-0.225799	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	46	101	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432762	chr5_77579866_G_T_b38	147104	-0.253659	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	45	100	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432774	chr5_77530150_G_T_b38	97376	-0.179543	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	69	78	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432777	chr5_77579866_G_T_b38	147089	-0.230326	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	67	79	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432794	chr5_77432611_A_C_b38	-183	-0.275684	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	69	77	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432797	chr5_77432611_A_C_b38	-186	-0.277012	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	70	76	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432806	chr5_77433713_C_G_b38	907	-0.285709	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	69	77	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_77432818	chr5_77433713_C_G_b38	895	-0.306481	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	147	56	90	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr5_80627542	chr5_80803247_T_C_b38	175705	0.401257	host	ENSG00000228716	0.669526	ENSG00000228716	0.669526	Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr5_80876635	chr5_80910526_G_T_b38	33891	1.85864	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr6_12829960	chr6_12822334_C_T_b38	-7626	1.60198	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	147	22	82	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr6_13787950	chr6_13776387_C_A_b38	-11563	-0.180893	host	ENSG00000050393	0.399822	ENSG00000050393	0.399822	N	-	exonic	UTR (3')	1	147	34	112	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr6_13788021	chr6_13773756_T_C_b38	-14265	0.43561	host	ENSG00000050393	0.374328	ENSG00000050393	0.374328	Y	-	exonic	UTR (3')	1	147	19	2	0.1135		
+Brain-Anterior-cingulate-cortex-BA24	chr6_158198682	chr6_158200370_A_G_b38	1688	-0.473156	host	ENSG00000272047		ENSG00000272047		N	+	exonic	UTR (3')	1	147	58	1	0.105		
+Brain-Anterior-cingulate-cortex-BA24	chr6_159680701	chr6_159687517_T_C_b38	6816	-0.314552	host	ENSG00000112096		ENSG00000112096		Y	-	exonic	UTR (3')	1	147	0	0	0.069		
+Brain-Anterior-cingulate-cortex-BA24	chr6_31268838	chr6_31268690_G_T_b38	-148	0.814366	host	ENSG00000204525		ENSG00000204525		Y	-	exonic	UTR (3')	1	147	14	132	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr6_31268839	chr6_31268690_G_T_b38	-149	0.91499	host	ENSG00000204525		ENSG00000204525		Y	-	exonic	UTR (3')	1	147	17	126	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr6_31354098	chr6_31268690_G_T_b38	-85408	0.734695	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	0	75	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr6_31354117	chr6_31268690_G_T_b38	-85427	1.24045	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	0	47	0.005		
+Brain-Anterior-cingulate-cortex-BA24	chr6_42888301	chr6_42886863_G_A_b38	-1438	0.788256	host	ENSG00000146223		ENSG00000146223		N	+	exonic	UTR (3')	1	147	3	6	0.0905		
+Brain-Anterior-cingulate-cortex-BA24	chr6_70589050	chr6_70600428_A_G_b38	11378	-0.293432	host	ENSG00000154079	-0.213665	ENSG00000154079	-0.213665	Y	+	exonic	UTR (3')	1	147	15	0	0.4585		
+Brain-Anterior-cingulate-cortex-BA24	chr6_70589283	chr6_70600428_A_G_b38	11145	-0.401255	host	ENSG00000154079	-0.213665	ENSG00000154079	-0.213665	Y	+	exonic	UTR (3')	1	147	10	0	0.182		
+Brain-Anterior-cingulate-cortex-BA24	chr6_7283247	chr6_7126201_T_C_b38	-157046	0.494061	host	ENSG00000124783		ENSG00000124783		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr6_73516361	chr6_73572665_T_C_b38	56304	-0.286702	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	147	60	83	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr6_73516362	chr6_73510197_G_T_b38	-6165	0.311552	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	147	61	78	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr6_87514140	chr6_87549507_C_T_b38	35367	-0.676283	intergenic					Y	-	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr6_89358241	chr6_89361482_T_C_b38	3241	0.534324	intergenic					N	-	intergenic	intergenic	1	147	82	0	0.5		
+Brain-Anterior-cingulate-cortex-BA24	chr6_89358247	chr6_89391293_A_G_b38	33046	-0.354722	intergenic					N	-	intergenic	intergenic	1	147	84	0	0.3		
+Brain-Anterior-cingulate-cortex-BA24	chr7_100039323	chr7_100045122_A_G_b38	5799	1.91699	host	ENSG00000106261		ENSG00000106261		Y	+	exonic	UTR (3')	1	147	7	75	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_100212727	chr7_100212802_A_G_b38	75	1.99973	host	ENSG00000239521		ENSG00000239521		Y	-	intronic	intronic	1	147	56	4	0.143		
+Brain-Anterior-cingulate-cortex-BA24	chr7_128503539	chr7_128508126_C_G_b38	4587	0.445572	host	ENSG00000165055		ENSG00000165055		N	+	exonic	UTR (3')	1	147	74	28	0.032		
+Brain-Anterior-cingulate-cortex-BA24	chr7_128503783	chr7_128510599_A_G_b38	6816	0.216211	host	ENSG00000165055		ENSG00000165055		Y	+	exonic	UTR (3')	1	147	41	106	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_128505029	chr7_128511630_A_G_b38	6601	-0.455554	host	ENSG00000165055		ENSG00000165055		N	+	exonic	UTR (3')	1	147	83	0	0.2715		
+Brain-Anterior-cingulate-cortex-BA24	chr7_128661170	chr7_128590431_C_T_b38	-70739	0.647626	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr7_129488024	chr7_129490723_A_C_b38	2699	1.11909	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	147	70	0	0.407		
+Brain-Anterior-cingulate-cortex-BA24	chr7_129488107	chr7_129456113_TG_T_b38	-31994	0.587829	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	147	36	71	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_129488121	chr7_129467675_T_C_b38	-20446	1.46488	host	ENSG00000128578		ENSG00000128578		Y	+	exonic	UTR (3')	1	147	35	4	0.155		
+Brain-Anterior-cingulate-cortex-BA24	chr7_129488131	chr7_129473067_A_G_b38	-15064	0.888562	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	147	40	63	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_129488148	chr7_129433626_A_G_b38	-54522	0.882373	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	147	32	35	0.05		
+Brain-Anterior-cingulate-cortex-BA24	chr7_129488149	chr7_129485373_A_G_b38	-2776	1.08516	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	147	32	8	0.08		
+Brain-Anterior-cingulate-cortex-BA24	chr7_129488151	chr7_129451271_C_G_b38	-36880	0.484039	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	147	33	75	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_25119562	chr7_25147507_C_G_b38	27945	-0.693355	intergenic					Y	-	intergenic	intergenic	1	147	48	0	0.524		
+Brain-Anterior-cingulate-cortex-BA24	chr7_2611980	chr7_2612005_A_G_b38	25	0.626039	host	ENSG00000106012		ENSG00000106012		N	+	exonic	UTR (3')	1	147	43	60	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_2722486	chr7_2721519_A_G_b38	-967	0.62079	none on edited strand			ENSG00000174945		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	21	69	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_2722543	chr7_2743672_T_C_b38	21129	1.14934	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	24	7	0.189		
+Brain-Anterior-cingulate-cortex-BA24	chr7_2722544	chr7_2719348_G_A_b38	-3196	1.19691	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	23	0	0.2395		
+Brain-Anterior-cingulate-cortex-BA24	chr7_30517362	chr7_30572831_T_C_b38	55469	0.389169	host	ENSG00000196295	-1.13462	ENSG00000196295	-1.13462	Y	-	exonic	exon (non-coding transcript)	1	147	46	89	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38723466	chr7_38721910_T_C_b38	-1556	-0.509113	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	147	8	0	0.711		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38724592	chr7_38711386_G_C_b38	-13206	0.449652	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	147	22	115	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38724601	chr7_38717360_G_T_b38	-7241	0.383409	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	147	21	119	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38724605	chr7_38717360_G_T_b38	-7245	0.662266	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	147	20	100	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38724606	chr7_38895467_C_CTAT_b38	170861	-0.720812	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	147	22	113	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38724631	chr7_38724986_T_C_b38	355	0.36036	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	147	36	102	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38724659	chr7_38693943_G_A_b38	-30716	-0.889141	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	147	31	3	0.177		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38724696	chr7_38711292_A_G_b38	-13404	1.24408	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	147	48	18	0.065		
+Brain-Anterior-cingulate-cortex-BA24	chr7_38724700	chr7_38742250_T_C_b38	17550	0.379391	host	ENSG00000006715		ENSG00000006715		N	-	exonic	UTR (3')	1	147	49	90	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_44802329	chr7_44813611_CCTT_C_b38	11282	-1.18617	host	ENSG00000196262		ENSG00000196262		Y	+	exonic	UTR (3')	1	147	9	1	0.583		
+Brain-Anterior-cingulate-cortex-BA24	chr7_44832820	chr7_44821164_C_A_b38	-11656	0.377982	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	147	44	0	0.68		
+Brain-Anterior-cingulate-cortex-BA24	chr7_44832822	chr7_44833378_G_A_b38	556	-1.59581	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	147	40	1	0.412		
+Brain-Anterior-cingulate-cortex-BA24	chr7_44832888	chr7_44833378_G_A_b38	490	0.368609	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	147	48	0	0.281		
+Brain-Anterior-cingulate-cortex-BA24	chr7_44833300	chr7_44833301_T_C_b38	1	-2.03551	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	147	33	1	0.4585		
+Brain-Anterior-cingulate-cortex-BA24	chr7_4897800	chr7_4898845_G_A_b38	1045	-0.619414	intergenic					N	-	intergenic	intergenic	1	147	12	2	0.127		
+Brain-Anterior-cingulate-cortex-BA24	chr7_4897803	chr7_4898845_G_A_b38	1042	-0.6569	intergenic					N	-	intergenic	intergenic	1	147	13	11	0.0745		
+Brain-Anterior-cingulate-cortex-BA24	chr7_56011371	chr7_56053611_G_A_b38	42240	-0.569727	host	ENSG00000146733		ENSG00000146733		Y	-	exonic	UTR (3')	1	147	44	34	0.037		
+Brain-Anterior-cingulate-cortex-BA24	chr7_56011380	chr7_56053188_G_A_b38	41808	-0.482536	host	ENSG00000146733		ENSG00000146733		N	-	exonic	UTR (3')	1	147	64	19	0.067		
+Brain-Anterior-cingulate-cortex-BA24	chr7_73698138	chr7_73654869_G_A_b38	-43269	2.60296	host	ENSG00000071462		ENSG00000071462		Y	+	exonic	UTR (3')	1	147	37	95	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_92457162	chr7_92439743_A_G_b38	-17419	2.73337	host	ENSG00000157259		ENSG00000157259		Y	+	exonic	UTR (3')	1	147	74	53	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr7_98846984	chr7_98846664_C_T_b38	-320	0.379722	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	147	0	0	0.029		
+Brain-Anterior-cingulate-cortex-BA24	chr7_98846988	chr7_98835248_G_A_b38	-11740	0.392119	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	147	0	0	0.03		
+Brain-Anterior-cingulate-cortex-BA24	chr7_98846994	chr7_98836659_G_A_b38	-10335	-0.309577	host	ENSG00000166448		ENSG00000166448		N	-	exonic	UTR (3')	1	147	0	0	0.052		
+Brain-Anterior-cingulate-cortex-BA24	chr7_98847020	chr7_98843463_G_A_b38	-3557	0.454582	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	147	0	3	0.02		
+Brain-Anterior-cingulate-cortex-BA24	chr7_98847025	chr7_98843463_G_A_b38	-3562	0.511646	host	ENSG00000166448		ENSG00000166448		N	-	exonic	UTR (3')	1	147	0	13	0.008		
+Brain-Anterior-cingulate-cortex-BA24	chr7_98847027	chr7_98850875_A_G_b38	3848	-0.438214	host	ENSG00000166448		ENSG00000166448		N	-	exonic	UTR (3')	1	147	0	11	0.008		
+Brain-Anterior-cingulate-cortex-BA24	chr7_98847129	chr7_98846664_C_T_b38	-465	0.394988	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	147	0	1	0.018		
+Brain-Anterior-cingulate-cortex-BA24	chr7_98847130	chr7_98846664_C_T_b38	-466	0.330272	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	147	0	3	0.016		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11786842	chr8_11785036_T_C_b38	-1806	0.550099	host	ENSG00000154328		ENSG00000154328		Y	+	exonic	UTR (3')	1	147	1	103	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11842864	chr8_11843821_G_A_b38	957	-1.47328	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	1	0.233		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11842887	chr8_11829650_G_A_b38	-13237	0.242057	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	0	0.073		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11842909	chr8_11850080_G_A_b38	7171	-0.191972	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	0	0.189		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11842910	chr8_11849072_T_G_b38	6162	-0.188298	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	0	0.297		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11842926	chr8_11841770_C_T_b38	-1156	0.672945	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	103	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11842937	chr8_11846143_A_G_b38	3206	1.05012	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	1	60	0.007		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11843176	chr8_11843821_G_A_b38	645	-1.39729	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	1	0.264		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11843219	chr8_11843218_A_C_b38	-1	-0.571215	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	0	0.053		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11843220	chr8_11854934_A_C_b38	11714	0.321528	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	0	0.08		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11843228	chr8_11846787_G_T_b38	3559	0.312634	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	0	0	0.139		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11843774	chr8_11840927_C_T_b38	-2847	-0.25147	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	2	0	0.429		
+Brain-Anterior-cingulate-cortex-BA24	chr8_11844025	chr8_11844695_G_A_b38	670	-1.51131	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	147	1	104	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_142771603	chr8_142771546_C_G_b38	-57	-0.551664	host	ENSG00000180155	0.326739	ENSG00000180155	0.326739	Y	-	exonic	UTR (3')	1	147	1	0	0.019		
+Brain-Anterior-cingulate-cortex-BA24	chr8_144973668	chr8_144987234_T_C_b38	13566	-0.292759	host	ENSG00000196922	0.976476	ENSG00000196922	0.976476	Y	-	exonic	exon (non-coding transcript)	1	147	43	104	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_17225048	chr8_17262521_G_A_b38	37473	-0.199732	none on edited strand			ENSG00000198791	0.193109	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	23	123	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_17225051	chr8_17262521_G_A_b38	37470	-0.194521	none on edited strand			ENSG00000198791	0.193109	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	23	122	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_17225052	chr8_17262521_G_A_b38	37469	-0.194319	none on edited strand			ENSG00000198791	0.193109	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	24	122	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_17225057	chr8_17262521_G_A_b38	37464	-0.208174	none on edited strand			ENSG00000198791	0.193109	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	23	122	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_17225058	chr8_17262521_G_A_b38	37463	-0.186791	none on edited strand			ENSG00000198791	0.193109	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	23	123	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_17225065	chr8_17262521_G_A_b38	37456	-0.196007	none on edited strand			ENSG00000198791	0.193109	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	21	124	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_17225067	chr8_17232055_T_C_b38	6988	0.190825	none on edited strand			ENSG00000198791	-0.222946	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	19	128	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_17225083	chr8_17232055_T_C_b38	6972	0.214232	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	13	132	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_1761520	chr8_1763992_AG_A_b38	2472	-0.292632	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	147	26	112	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_28753337	chr8_28688507_A_G_b38	-64830	2.35586	host	ENSG00000012232		ENSG00000012232		Y	+	exonic	UTR (3')	1	147	0	110	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_30189434	chr8_30194695_C_T_b38	5261	1.43645	intergenic					N	+	intergenic	intergenic	1	147	63	65	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_30189799	chr8_30194120_T_C_b38	4321	-0.912237	intergenic					N	+	intergenic	intergenic	1	147	59	1	0.286		
+Brain-Anterior-cingulate-cortex-BA24	chr8_30189835	chr8_30211067_C_T_b38	21232	0.607938	intergenic					N	+	intergenic	intergenic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr8_30678463	chr8_30679064_A_G_b38	601	1.47619	host	ENSG00000104687		ENSG00000104687		Y	-	exonic	UTR (3')	1	147	1	0	0.626		
+Brain-Anterior-cingulate-cortex-BA24	chr8_42533554	chr8_42505961_T_TTTTA_b38	-27593	0.274478	host	ENSG00000168575		ENSG00000168575		N	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr8_56065063	chr8_56077154_C_T_b38	12091	1.41162	intergenic					N	-	intergenic	intergenic	1	147	12	60	0.014		
+Brain-Anterior-cingulate-cortex-BA24	chr8_56069470	chr8_56023184_T_C_b38	-46286	0.299912	host	ENSG00000008988		ENSG00000008988		N	-	intronic	intronic	0						
+Brain-Anterior-cingulate-cortex-BA24	chr8_86474903	chr8_86326223_C_T_b38	-148680	-0.206359	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	147	4	141	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_86474906	chr8_86469185_G_GC_b38	-5721	-0.206635	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	147	7	140	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_86474923	chr8_86469185_G_GC_b38	-5738	-0.252176	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	147	7	137	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_86474926	chr8_86469185_G_GC_b38	-5741	-0.247915	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	147	7	138	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr8_91060032	chr8_91107260_G_A_b38	47228	-0.182283	none on edited strand			ENSG00000253738		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr8_91060033	chr8_91097445_T_A_b38	37412	-0.20333	none on edited strand			ENSG00000253738		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr8_91060034	chr8_91097445_T_A_b38	37411	-0.193439	none on edited strand			ENSG00000253738		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Anterior-cingulate-cortex-BA24	chr9_112684445	chr9_112685202_C_T_b38	757	0.539773	host	ENSG00000148153		ENSG00000148153		Y	-	exonic	UTR (3')	1	147	33	0	0.4735		
+Brain-Anterior-cingulate-cortex-BA24	chr9_113261086	chr9_113102185_A_G_b38	-158901	0.422758	host	ENSG00000136868				N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr9_123104003	chr9_122866556_C_A_b38	-237447	-1.02196	host	ENSG00000011454		ENSG00000011454		N	+	exonic	UTR (3')	1	147	5	47	0.0395		
+Brain-Anterior-cingulate-cortex-BA24	chr9_128809749	chr9_128809748_G_A_b38	-1	0.750479	host	ENSG00000107021		ENSG00000107021		Y	+	exonic	UTR (3')	1	147	0	20	0.02		
+Brain-Anterior-cingulate-cortex-BA24	chr9_129148523	chr9_129140742_T_C_b38	-7781	-0.400288	host	ENSG00000119383		ENSG00000119383		Y	+	exonic	UTR (3')	1	147	0	1	0.024		
+Brain-Anterior-cingulate-cortex-BA24	chr9_129148729	chr9_129118351_C_G_b38	-30378	0.354424	host	ENSG00000119383		ENSG00000119383		Y	+	exonic	UTR (3')	1	147	0	0	0.029		
+Brain-Anterior-cingulate-cortex-BA24	chr9_129827784	chr9_129833792_C_T_b38	6008	-0.402222	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	147	3	137	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr9_129827790	chr9_129827327_T_C_b38	-463	1.17375	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	147	3	73	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr9_132690448	chr9_132673352_T_C_b38	-17096	0.689845	host	ENSG00000125484		ENSG00000125484		N	+	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr9_136441103	chr9_136440754_T_C_b38	-349	-0.934939	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	147	0	6	0.13		
+Brain-Anterior-cingulate-cortex-BA24	chr9_136441145	chr9_136441147_A_G_b38	2	0.670384	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	147	0	1	0.179		
+Brain-Anterior-cingulate-cortex-BA24	chr9_136727964	chr9_136727975_G_GGCCCCCATCCCGCGGCTCGC_b38	11	0.516332	host	ENSG00000233016	-1.04978	ENSG00000233016	-1.04978	N	-	exonic	exon (non-coding transcript)	1	147	32	112	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr9_35766104	chr9_35767756_G_A_b38	1652	-0.788459	intergenic					N	+	intergenic	intergenic	1	147	76	0	0.381		
+Brain-Anterior-cingulate-cortex-BA24	chr9_36215250	chr9_36216429_G_A_b38	1179	-0.616243	host	ENSG00000159921		ENSG00000159921		Y	-	exonic	UTR (3')	0						
+Brain-Anterior-cingulate-cortex-BA24	chr9_37503420	chr9_37576103_G_A_b38	72683	0.349419	host	ENSG00000137054		ENSG00000137054		Y	+	exonic	UTR (3')	1	147	42	102	0.0		
+Brain-Anterior-cingulate-cortex-BA24	chr9_94295141	chr9_93632064_A_C_b38	-663077	0.523073	host	ENSG00000175787		ENSG00000175787		N	+	exonic	UTR (3')	0						

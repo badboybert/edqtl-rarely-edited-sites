@@ -1,0 +1,31 @@
+{
+ "outcome": "eGFR",
+ "path": "<EDQTL_EXTERNAL>/paper 6/analysis/data/outcomes/eGFR_GCST008059.txt.gz",
+ "bytes": 192603042,
+ "md5": "a995e47aa4205a17fb7140f9d5bad85a",
+ "header": [
+  "Chr",
+  "Pos_b37",
+  "RSID",
+  "Allele1",
+  "Allele2",
+  "Freq1",
+  "Effect",
+  "StdErr",
+  "P-value",
+  "n_total_sum"
+ ],
+ "separator": "whitespace",
+ "first_rows": [
+  "1 736289 rs79010578 a t 0.14 0.000315 0.0007081 0.6563 347599",
+  "1 752566 rs3094315 a g 0.82 -0.000106 0.0005520 0.8472 415046",
+  "1 752721 rs3131972 a g 0.18 0.000220 0.0005574 0.6931 407718",
+  "1 753405 rs3115860 a c 0.85 0.000129 0.0005859 0.8262 416685",
+  "1 753541 rs2073813 a g 0.15 0.000041 0.0005734 0.9432 426736"
+ ],
+ "data_rows": 8885712,
+ "n_column": "n_total_sum",
+ "n_min": 97999.0,
+ "n_max": 567460.0,
+ "seconds": 21.6
+}

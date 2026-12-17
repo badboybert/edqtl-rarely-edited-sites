@@ -1,0 +1,1681 @@
+{
+ "counts": {
+  "entering_pairs": 11942,
+  "rarely_edited": 7802,
+  "other": 4140,
+  "host_gene_by_tissue": 2760
+ },
+ "combo|clip_median_rank": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 1834,
+     "n": 2131,
+     "share": 0.8606288127639605,
+     "lo": 0.8445743794769283,
+     "hi": 0.8752772863775662
+    },
+    "pairs": {
+     "k": 6484,
+     "n": 7496,
+     "share": 0.8649946638207043,
+     "lo": 0.84465934500287,
+     "hi": 0.8842040191065278
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.8649946638207043,
+    "share_of_pairs_at_plus_one": 0.13500533617929564
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 6093,
+    "host_genes": {
+     "k": 1662,
+     "n": 2028,
+     "share": 0.8195266272189349,
+     "lo": 0.7981297352495507,
+     "hi": 0.8408097075577208
+    },
+    "ties_dropped": 103,
+    "median_observed_over_predicted": 0.49844061006639334,
+    "median_abs_r": 0.8135260431,
+    "share_r_negative": 0.8649946638207043,
+    "median_observed_over_predicted_among_agreeing": 0.619784563389879
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 1721,
+     "n": 1959,
+     "share": 0.8785094435936702,
+     "lo": 0.862755124568203,
+     "hi": 0.8935958330625501
+    },
+    "pairs": {
+     "k": 5955,
+     "n": 6752,
+     "share": 0.8819609004739336,
+     "lo": 0.8607805476988896,
+     "hi": 0.899975373948272
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.8819609004739336,
+    "share_of_pairs_at_plus_one": 0.11803909952606635
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.8310689566777749
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 346,
+     "n": 856,
+     "share": 0.40420560747663553,
+     "lo": 0.3635278986268067,
+     "hi": 0.44746657184302174
+    },
+    "pairs": {
+     "k": 1051,
+     "n": 2235,
+     "share": 0.4702460850111857,
+     "lo": 0.40435247768116384,
+     "hi": 0.5402053107457762
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.4702460850111857,
+    "share_of_pairs_at_plus_one": 0.5297539149888143
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 1740,
+    "host_genes": {
+     "k": 396,
+     "n": 1000,
+     "share": 0.396,
+     "lo": 0.35962777195323425,
+     "hi": 0.43500228194726165
+    },
+    "ties_dropped": 106,
+    "median_observed_over_predicted": -2.7420294374656518,
+    "median_abs_r": 0.14954203345,
+    "share_r_negative": 0.5550724637681159,
+    "median_observed_over_predicted_among_agreeing": 12.174071616568176
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 422,
+     "n": 964,
+     "share": 0.43775933609958506,
+     "lo": 0.3946496849240507,
+     "hi": 0.4817244178235557
+    },
+    "pairs": {
+     "k": 1837,
+     "n": 3479,
+     "share": 0.5280252946248922,
+     "lo": 0.45343941052896275,
+     "hi": 0.6017243478431971
+    },
+    "median_of_host_gene_values": 0.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.5280252946248922,
+    "share_of_pairs_at_plus_one": 0.4719747053751078
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.5463768115942029
+  },
+  "label_output1": "ZEROS REVERSE EXPRESSION",
+  "label_output2": "PREDICTS DIRECTION"
+ },
+ "combo|clip_median_z": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 1834,
+     "n": 2131,
+     "share": 0.8606288127639605,
+     "lo": 0.8445743794769283,
+     "hi": 0.8752772863775662
+    },
+    "pairs": {
+     "k": 6484,
+     "n": 7496,
+     "share": 0.8649946638207043,
+     "lo": 0.84465934500287,
+     "hi": 0.8842040191065278
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.8649946638207043,
+    "share_of_pairs_at_plus_one": 0.13500533617929564
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 3944,
+    "host_genes": {
+     "k": 990,
+     "n": 1915,
+     "share": 0.5169712793733682,
+     "lo": 0.49332562783029565,
+     "hi": 0.539960574601536
+    },
+    "ties_dropped": 216,
+    "median_observed_over_predicted": 23.268232345533804,
+    "median_abs_r": 0.0032774144595,
+    "share_r_negative": 0.5156083244397012,
+    "median_observed_over_predicted_among_agreeing": 161.57455642381376
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 1721,
+     "n": 1959,
+     "share": 0.8785094435936702,
+     "lo": 0.862755124568203,
+     "hi": 0.8935958330625501
+    },
+    "pairs": {
+     "k": 5955,
+     "n": 6752,
+     "share": 0.8819609004739336,
+     "lo": 0.8607805476988896,
+     "hi": 0.899975373948272
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.8819609004739336,
+    "share_of_pairs_at_plus_one": 0.11803909952606635
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.8310689566777749
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 346,
+     "n": 856,
+     "share": 0.40420560747663553,
+     "lo": 0.3635278986268067,
+     "hi": 0.44746657184302174
+    },
+    "pairs": {
+     "k": 1051,
+     "n": 2235,
+     "share": 0.4702460850111857,
+     "lo": 0.40435247768116384,
+     "hi": 0.5402053107457762
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.4702460850111857,
+    "share_of_pairs_at_plus_one": 0.5297539149888143
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 2385,
+    "host_genes": {
+     "k": 568,
+     "n": 995,
+     "share": 0.5708542713567839,
+     "lo": 0.5368242323606272,
+     "hi": 0.6036340691307324
+    },
+    "ties_dropped": 111,
+    "median_observed_over_predicted": 63.53243507652412,
+    "median_abs_r": 0.0048710524205,
+    "share_r_negative": 0.46594202898550724,
+    "median_observed_over_predicted_among_agreeing": 249.03825786615425
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 422,
+     "n": 964,
+     "share": 0.43775933609958506,
+     "lo": 0.3946496849240507,
+     "hi": 0.4817244178235557
+    },
+    "pairs": {
+     "k": 1837,
+     "n": 3479,
+     "share": 0.5280252946248922,
+     "lo": 0.45343941052896275,
+     "hi": 0.6017243478431971
+    },
+    "median_of_host_gene_values": 0.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.5280252946248922,
+    "share_of_pairs_at_plus_one": 0.4719747053751078
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.5463768115942029
+  },
+  "label_output1": "ZEROS REVERSE EXPRESSION",
+  "label_output2": "label not met"
+ },
+ "combo|clip_mean_rank": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 336,
+     "n": 2131,
+     "share": 0.15767245424683246,
+     "lo": 0.13878292998689054,
+     "hi": 0.1773716719785114
+    },
+    "pairs": {
+     "k": 1511,
+     "n": 7496,
+     "share": 0.2015741728922092,
+     "lo": 0.16987226583353338,
+     "hi": 0.23458427355013
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.2015741728922092,
+    "share_of_pairs_at_plus_one": 0.7984258271077909
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 1936,
+    "host_genes": {
+     "k": 491,
+     "n": 2024,
+     "share": 0.2425889328063241,
+     "lo": 0.22052861062932752,
+     "hi": 0.26509039575676135
+    },
+    "ties_dropped": 107,
+    "median_observed_over_predicted": -1.2682290847617712,
+    "median_abs_r": 0.3329918479,
+    "share_r_negative": 0.2322572038420491,
+    "median_observed_over_predicted_among_agreeing": 1.0954423677039355
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 217,
+     "n": 1959,
+     "share": 0.11077080142930067,
+     "lo": 0.09500206681074838,
+     "hi": 0.12698474413093386
+    },
+    "pairs": {
+     "k": 1025,
+     "n": 6752,
+     "share": 0.15180687203791468,
+     "lo": 0.12539290196663544,
+     "hi": 0.1796387712704337
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.15180687203791468,
+    "share_of_pairs_at_plus_one": 0.8481931279620853
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.19366829018200463
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 301,
+     "n": 856,
+     "share": 0.3516355140186916,
+     "lo": 0.3087487708581645,
+     "hi": 0.3950519429469901
+    },
+    "pairs": {
+     "k": 930,
+     "n": 2235,
+     "share": 0.4161073825503356,
+     "lo": 0.3441520636974217,
+     "hi": 0.4930413222429154
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.4161073825503356,
+    "share_of_pairs_at_plus_one": 0.5838926174496645
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 1735,
+    "host_genes": {
+     "k": 395,
+     "n": 999,
+     "share": 0.3953953953953954,
+     "lo": 0.3597187383445773,
+     "hi": 0.43384018579458267
+    },
+    "ties_dropped": 107,
+    "median_observed_over_predicted": -2.7487219626970365,
+    "median_abs_r": 0.1557913065,
+    "share_r_negative": 0.513768115942029,
+    "median_observed_over_predicted_among_agreeing": 11.464489686804733
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 365,
+     "n": 964,
+     "share": 0.37863070539419086,
+     "lo": 0.33400997914773256,
+     "hi": 0.42138121590639577
+    },
+    "pairs": {
+     "k": 1654,
+     "n": 3479,
+     "share": 0.47542397240586376,
+     "lo": 0.394764075177196,
+     "hi": 0.5515036195484073
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.47542397240586376,
+    "share_of_pairs_at_plus_one": 0.5245760275941362
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.5019323671497584
+  },
+  "label_output1": "label not met",
+  "label_output2": "label not met"
+ },
+ "combo|clip_mean_z": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 336,
+     "n": 2131,
+     "share": 0.15767245424683246,
+     "lo": 0.13878292998689054,
+     "hi": 0.1773716719785114
+    },
+    "pairs": {
+     "k": 1511,
+     "n": 7496,
+     "share": 0.2015741728922092,
+     "lo": 0.16987226583353338,
+     "hi": 0.23458427355013
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.2015741728922092,
+    "share_of_pairs_at_plus_one": 0.7984258271077909
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 3421,
+    "host_genes": {
+     "k": 957,
+     "n": 1960,
+     "share": 0.488265306122449,
+     "lo": 0.463683959052434,
+     "hi": 0.5135761599743676
+    },
+    "ties_dropped": 171,
+    "median_observed_over_predicted": -20.468826572630455,
+    "median_abs_r": 0.0043345351645,
+    "share_r_negative": 0.43836712913553894,
+    "median_observed_over_predicted_among_agreeing": 143.54187383084616
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 217,
+     "n": 1959,
+     "share": 0.11077080142930067,
+     "lo": 0.09500206681074838,
+     "hi": 0.12698474413093386
+    },
+    "pairs": {
+     "k": 1025,
+     "n": 6752,
+     "share": 0.15180687203791468,
+     "lo": 0.12539290196663544,
+     "hi": 0.1796387712704337
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.15180687203791468,
+    "share_of_pairs_at_plus_one": 0.8481931279620853
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.19366829018200463
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 301,
+     "n": 856,
+     "share": 0.3516355140186916,
+     "lo": 0.3087487708581645,
+     "hi": 0.3950519429469901
+    },
+    "pairs": {
+     "k": 930,
+     "n": 2235,
+     "share": 0.4161073825503356,
+     "lo": 0.3441520636974217,
+     "hi": 0.4930413222429154
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.4161073825503356,
+    "share_of_pairs_at_plus_one": 0.5838926174496645
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 2390,
+    "host_genes": {
+     "k": 573,
+     "n": 993,
+     "share": 0.5770392749244713,
+     "lo": 0.5425050445234022,
+     "hi": 0.6136137667838205
+    },
+    "ties_dropped": 113,
+    "median_observed_over_predicted": 63.93604242028428,
+    "median_abs_r": 0.0049594250755,
+    "share_r_negative": 0.4642512077294686,
+    "median_observed_over_predicted_among_agreeing": 246.64874992216946
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 365,
+     "n": 964,
+     "share": 0.37863070539419086,
+     "lo": 0.33400997914773256,
+     "hi": 0.42138121590639577
+    },
+    "pairs": {
+     "k": 1654,
+     "n": 3479,
+     "share": 0.47542397240586376,
+     "lo": 0.394764075177196,
+     "hi": 0.5515036195484073
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.47542397240586376,
+    "share_of_pairs_at_plus_one": 0.5245760275941362
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.5019323671497584
+  },
+  "label_output1": "label not met",
+  "label_output2": "label not met"
+ },
+ "combo|offset_median_rank": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 1775,
+     "n": 2131,
+     "share": 0.8329422806194275,
+     "lo": 0.8156748407269049,
+     "hi": 0.8485011197752007
+    },
+    "pairs": {
+     "k": 6291,
+     "n": 7496,
+     "share": 0.839247598719317,
+     "lo": 0.8174385126335403,
+     "hi": 0.8598028024201521
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.839247598719317,
+    "share_of_pairs_at_plus_one": 0.16075240128068302
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 5908,
+    "host_genes": {
+     "k": 1606,
+     "n": 2018,
+     "share": 0.7958374628344896,
+     "lo": 0.7741589181539198,
+     "hi": 0.8166924077136637
+    },
+    "ties_dropped": 113,
+    "median_observed_over_predicted": 0.4757867945154042,
+    "median_abs_r": 0.8126478243999999,
+    "share_r_negative": 0.839247598719317,
+    "median_observed_over_predicted_among_agreeing": 0.6155162449754785
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 1676,
+     "n": 1959,
+     "share": 0.855538540071465,
+     "lo": 0.8385552716739002,
+     "hi": 0.8714752677222477
+    },
+    "pairs": {
+     "k": 5808,
+     "n": 6752,
+     "share": 0.8601895734597157,
+     "lo": 0.8377753034126663,
+     "hi": 0.8798516016195626
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.8601895734597157,
+    "share_of_pairs_at_plus_one": 0.13981042654028436
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.8063317098179954
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 413,
+     "n": 856,
+     "share": 0.4824766355140187,
+     "lo": 0.4421867378489182,
+     "hi": 0.525493840876977
+    },
+    "pairs": {
+     "k": 1169,
+     "n": 2235,
+     "share": 0.5230425055928412,
+     "lo": 0.4603594470046083,
+     "hi": 0.5903794445726507
+    },
+    "median_of_host_gene_values": 0.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.5230425055928412,
+    "share_of_pairs_at_plus_one": 0.47695749440715884
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 1693,
+    "host_genes": {
+     "k": 390,
+     "n": 1004,
+     "share": 0.3884462151394422,
+     "lo": 0.3553524363942097,
+     "hi": 0.42360775803607753
+    },
+    "ties_dropped": 102,
+    "median_observed_over_predicted": -3.274205419847906,
+    "median_abs_r": 0.1057560405,
+    "share_r_negative": 0.5765700483091788,
+    "median_observed_over_predicted_among_agreeing": 17.847503094426894
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 492,
+     "n": 964,
+     "share": 0.5103734439834025,
+     "lo": 0.4688053703603327,
+     "hi": 0.5537686768914266
+    },
+    "pairs": {
+     "k": 2001,
+     "n": 3479,
+     "share": 0.575165277378557,
+     "lo": 0.5033901599401489,
+     "hi": 0.6469379326965656
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.575165277378557,
+    "share_of_pairs_at_plus_one": 0.42483472262144295
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.577536231884058
+  },
+  "label_output1": "ZEROS REVERSE EXPRESSION",
+  "label_output2": "label not met"
+ },
+ "combo|offset_median_z": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 1775,
+     "n": 2131,
+     "share": 0.8329422806194275,
+     "lo": 0.8156748407269049,
+     "hi": 0.8485011197752007
+    },
+    "pairs": {
+     "k": 6291,
+     "n": 7496,
+     "share": 0.839247598719317,
+     "lo": 0.8174385126335403,
+     "hi": 0.8598028024201521
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.839247598719317,
+    "share_of_pairs_at_plus_one": 0.16075240128068302
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 4024,
+    "host_genes": {
+     "k": 1022,
+     "n": 1928,
+     "share": 0.5300829875518672,
+     "lo": 0.506159758759941,
+     "hi": 0.5519212328310219
+    },
+    "ties_dropped": 203,
+    "median_observed_over_predicted": 29.150438248065374,
+    "median_abs_r": 0.0031824672264999998,
+    "share_r_negative": 0.5286819637139808,
+    "median_observed_over_predicted_among_agreeing": 159.31689501126334
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 1676,
+     "n": 1959,
+     "share": 0.855538540071465,
+     "lo": 0.8385552716739002,
+     "hi": 0.8714752677222477
+    },
+    "pairs": {
+     "k": 5808,
+     "n": 6752,
+     "share": 0.8601895734597157,
+     "lo": 0.8377753034126663,
+     "hi": 0.8798516016195626
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.8601895734597157,
+    "share_of_pairs_at_plus_one": 0.13981042654028436
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.8063317098179954
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 413,
+     "n": 856,
+     "share": 0.4824766355140187,
+     "lo": 0.4421867378489182,
+     "hi": 0.525493840876977
+    },
+    "pairs": {
+     "k": 1169,
+     "n": 2235,
+     "share": 0.5230425055928412,
+     "lo": 0.4603594470046083,
+     "hi": 0.5903794445726507
+    },
+    "median_of_host_gene_values": 0.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.5230425055928412,
+    "share_of_pairs_at_plus_one": 0.47695749440715884
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 2461,
+    "host_genes": {
+     "k": 595,
+     "n": 1003,
+     "share": 0.5932203389830508,
+     "lo": 0.5621963152819368,
+     "hi": 0.6258882285053622
+    },
+    "ties_dropped": 103,
+    "median_observed_over_predicted": 74.8702455456817,
+    "median_abs_r": 0.0048727710875,
+    "share_r_negative": 0.47753623188405797,
+    "median_observed_over_predicted_among_agreeing": 250.51133854706703
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 492,
+     "n": 964,
+     "share": 0.5103734439834025,
+     "lo": 0.4688053703603327,
+     "hi": 0.5537686768914266
+    },
+    "pairs": {
+     "k": 2001,
+     "n": 3479,
+     "share": 0.575165277378557,
+     "lo": 0.5033901599401489,
+     "hi": 0.6469379326965656
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.575165277378557,
+    "share_of_pairs_at_plus_one": 0.42483472262144295
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.577536231884058
+  },
+  "label_output1": "ZEROS REVERSE EXPRESSION",
+  "label_output2": "label not met"
+ },
+ "combo|offset_mean_rank": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 562,
+     "n": 2131,
+     "share": 0.2637259502580948,
+     "lo": 0.24042143485915493,
+     "hi": 0.28772027550573254
+    },
+    "pairs": {
+     "k": 2446,
+     "n": 7496,
+     "share": 0.326307363927428,
+     "lo": 0.2908919262474581,
+     "hi": 0.3620461994995091
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.326307363927428,
+    "share_of_pairs_at_plus_one": 0.673692636072572
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 2808,
+    "host_genes": {
+     "k": 702,
+     "n": 1974,
+     "share": 0.3556231003039514,
+     "lo": 0.33096659296621295,
+     "hi": 0.3802139580626778
+    },
+    "ties_dropped": 157,
+    "median_observed_over_predicted": -0.9239253112126711,
+    "median_abs_r": 0.36347857355,
+    "share_r_negative": 0.36459445037353255,
+    "median_observed_over_predicted_among_agreeing": 0.8736602938290525
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 457,
+     "n": 1959,
+     "share": 0.23328228688106176,
+     "lo": 0.21077438633745005,
+     "hi": 0.25593261271208584
+    },
+    "pairs": {
+     "k": 1991,
+     "n": 6752,
+     "share": 0.2948755924170616,
+     "lo": 0.26163483347555017,
+     "hi": 0.3278819872498507
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.2948755924170616,
+    "share_of_pairs_at_plus_one": 0.7051244075829384
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.3135093565752371
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 315,
+     "n": 856,
+     "share": 0.3679906542056075,
+     "lo": 0.3271878708822052,
+     "hi": 0.4115641074932386
+    },
+    "pairs": {
+     "k": 942,
+     "n": 2235,
+     "share": 0.4214765100671141,
+     "lo": 0.3528425364780081,
+     "hi": 0.49713599385693785
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.4214765100671141,
+    "share_of_pairs_at_plus_one": 0.5785234899328859
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 1685,
+    "host_genes": {
+     "k": 391,
+     "n": 1007,
+     "share": 0.38828202581926513,
+     "lo": 0.354428618397877,
+     "hi": 0.4247467145350943
+    },
+    "ties_dropped": 99,
+    "median_observed_over_predicted": -3.346003228236074,
+    "median_abs_r": 0.10905829140000001,
+    "share_r_negative": 0.5070048309178744,
+    "median_observed_over_predicted_among_agreeing": 17.516178931181692
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 392,
+     "n": 964,
+     "share": 0.4066390041493776,
+     "lo": 0.3614204390819197,
+     "hi": 0.44821022179363545
+    },
+    "pairs": {
+     "k": 1706,
+     "n": 3479,
+     "share": 0.49037079620580626,
+     "lo": 0.4109203505886604,
+     "hi": 0.5677686249874325
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.49037079620580626,
+    "share_of_pairs_at_plus_one": 0.5096292037941937
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.5055555555555555
+  },
+  "label_output1": "label not met",
+  "label_output2": "label not met"
+ },
+ "combo|offset_mean_z": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 562,
+     "n": 2131,
+     "share": 0.2637259502580948,
+     "lo": 0.24042143485915493,
+     "hi": 0.28772027550573254
+    },
+    "pairs": {
+     "k": 2446,
+     "n": 7496,
+     "share": 0.326307363927428,
+     "lo": 0.2908919262474581,
+     "hi": 0.3620461994995091
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.326307363927428,
+    "share_of_pairs_at_plus_one": 0.673692636072572
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 3764,
+    "host_genes": {
+     "k": 1007,
+     "n": 1917,
+     "share": 0.5252999478351591,
+     "lo": 0.5031645569620253,
+     "hi": 0.5493423252745904
+    },
+    "ties_dropped": 214,
+    "median_observed_over_predicted": 7.583387225115375,
+    "median_abs_r": 0.003137389991,
+    "share_r_negative": 0.48812700106723583,
+    "median_observed_over_predicted_among_agreeing": 181.44093245012283
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 457,
+     "n": 1959,
+     "share": 0.23328228688106176,
+     "lo": 0.21077438633745005,
+     "hi": 0.25593261271208584
+    },
+    "pairs": {
+     "k": 1991,
+     "n": 6752,
+     "share": 0.2948755924170616,
+     "lo": 0.26163483347555017,
+     "hi": 0.3278819872498507
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.2948755924170616,
+    "share_of_pairs_at_plus_one": 0.7051244075829384
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.3135093565752371
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 315,
+     "n": 856,
+     "share": 0.3679906542056075,
+     "lo": 0.3271878708822052,
+     "hi": 0.4115641074932386
+    },
+    "pairs": {
+     "k": 942,
+     "n": 2235,
+     "share": 0.4214765100671141,
+     "lo": 0.3528425364780081,
+     "hi": 0.49713599385693785
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.4214765100671141,
+    "share_of_pairs_at_plus_one": 0.5785234899328859
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 2433,
+    "host_genes": {
+     "k": 582,
+     "n": 1006,
+     "share": 0.5785288270377733,
+     "lo": 0.546890038869694,
+     "hi": 0.6108619544107124
+    },
+    "ties_dropped": 100,
+    "median_observed_over_predicted": 69.55124964020389,
+    "median_abs_r": 0.0049106254124999995,
+    "share_r_negative": 0.4707729468599034,
+    "median_observed_over_predicted_among_agreeing": 248.6855192255773
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 392,
+     "n": 964,
+     "share": 0.4066390041493776,
+     "lo": 0.3614204390819197,
+     "hi": 0.44821022179363545
+    },
+    "pairs": {
+     "k": 1706,
+     "n": 3479,
+     "share": 0.49037079620580626,
+     "lo": 0.4109203505886604,
+     "hi": 0.5677686249874325
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.49037079620580626,
+    "share_of_pairs_at_plus_one": 0.5096292037941937
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.5055555555555555
+  },
+  "label_output1": "label not met",
+  "label_output2": "label not met"
+ },
+ "primary": {
+  "rarely_edited": {
+   "output1": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 1834,
+     "n": 2131,
+     "share": 0.8606288127639605,
+     "lo": 0.8445743794769283,
+     "hi": 0.8752772863775662
+    },
+    "pairs": {
+     "k": 6484,
+     "n": 7496,
+     "share": 0.8649946638207043,
+     "lo": 0.84465934500287,
+     "hi": 0.8842040191065278
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.8649946638207043,
+    "share_of_pairs_at_plus_one": 0.13500533617929564
+   },
+   "output2": {
+    "pairs_total": 7802,
+    "pairs_in": 7496,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 6093,
+    "host_genes": {
+     "k": 1662,
+     "n": 2028,
+     "share": 0.8195266272189349,
+     "lo": 0.7981297352495507,
+     "hi": 0.8408097075577208
+    },
+    "ties_dropped": 103,
+    "median_observed_over_predicted": 0.49844061006639334,
+    "median_abs_r": 0.8135260431,
+    "share_r_negative": 0.8649946638207043,
+    "median_observed_over_predicted_among_agreeing": 0.619784563389879
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 7802,
+    "pairs_in": 6752,
+    "pairs_without_value": 1050,
+    "host_genes": {
+     "k": 1721,
+     "n": 1959,
+     "share": 0.8785094435936702,
+     "lo": 0.862755124568203,
+     "hi": 0.8935958330625501
+    },
+    "pairs": {
+     "k": 5955,
+     "n": 6752,
+     "share": 0.8819609004739336,
+     "lo": 0.8607805476988896,
+     "hi": 0.899975373948272
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.8819609004739336,
+    "share_of_pairs_at_plus_one": 0.11803909952606635
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.8310689566777749
+  },
+  "other": {
+   "output1": {
+    "pairs_total": 4140,
+    "pairs_in": 2235,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 346,
+     "n": 856,
+     "share": 0.40420560747663553,
+     "lo": 0.3635278986268067,
+     "hi": 0.44746657184302174
+    },
+    "pairs": {
+     "k": 1051,
+     "n": 2235,
+     "share": 0.4702460850111857,
+     "lo": 0.40435247768116384,
+     "hi": 0.5402053107457762
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.4702460850111857,
+    "share_of_pairs_at_plus_one": 0.5297539149888143
+   },
+   "output2": {
+    "pairs_total": 4140,
+    "pairs_in": 4140,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 1740,
+    "host_genes": {
+     "k": 396,
+     "n": 1000,
+     "share": 0.396,
+     "lo": 0.35962777195323425,
+     "hi": 0.43500228194726165
+    },
+    "ties_dropped": 106,
+    "median_observed_over_predicted": -2.7420294374656518,
+    "median_abs_r": 0.14954203345,
+    "share_r_negative": 0.5550724637681159,
+    "median_observed_over_predicted_among_agreeing": 12.174071616568176
+   },
+   "output1_below_20_reads": {
+    "pairs_total": 4140,
+    "pairs_in": 3479,
+    "pairs_without_value": 661,
+    "host_genes": {
+     "k": 422,
+     "n": 964,
+     "share": 0.43775933609958506,
+     "lo": 0.3946496849240507,
+     "hi": 0.4817244178235557
+    },
+    "pairs": {
+     "k": 1837,
+     "n": 3479,
+     "share": 0.5280252946248922,
+     "lo": 0.45343941052896275,
+     "hi": 0.6017243478431971
+    },
+    "median_of_host_gene_values": 0.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.5280252946248922,
+    "share_of_pairs_at_plus_one": 0.4719747053751078
+   },
+   "share_pairs_slope_of_level_on_expression_positive": 0.5463768115942029
+  },
+  "label_output1": "ZEROS REVERSE EXPRESSION",
+  "label_output2": "PREDICTS DIRECTION"
+ },
+ "by_band_primary": {
+  "Z1": {
+   "output1": {
+    "pairs_total": 4132,
+    "pairs_in": 2227,
+    "pairs_without_value": 1905,
+    "host_genes": {
+     "k": 346,
+     "n": 856,
+     "share": 0.40420560747663553,
+     "lo": 0.3635278986268067,
+     "hi": 0.44746657184302174
+    },
+    "pairs": {
+     "k": 1046,
+     "n": 2227,
+     "share": 0.469690166142793,
+     "lo": 0.4043667398910419,
+     "hi": 0.5405202189115232
+    },
+    "median_of_host_gene_values": 1.0,
+    "median_of_pair_values": 1.0,
+    "share_of_pairs_at_minus_one": 0.469690166142793,
+    "share_of_pairs_at_plus_one": 0.530309833857207
+   },
+   "output2": {
+    "pairs_total": 4132,
+    "pairs_in": 4132,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 1734,
+    "host_genes": {
+     "k": 396,
+     "n": 1000,
+     "share": 0.396,
+     "lo": 0.3598104125349689,
+     "hi": 0.4346600600301258
+    },
+    "ties_dropped": 106,
+    "median_observed_over_predicted": -2.7567740954494235,
+    "median_abs_r": 0.14934902885,
+    "share_r_negative": 0.5549370764762827,
+    "median_observed_over_predicted_among_agreeing": 12.221195929875112
+   },
+   "pairs": 4132
+  },
+  "Z2": {
+   "output1": {
+    "pairs_total": 1731,
+    "pairs_in": 1731,
+    "pairs_without_value": 0,
+    "host_genes": {
+     "k": 683,
+     "n": 746,
+     "share": 0.9155495978552279,
+     "lo": 0.8905605352172108,
+     "hi": 0.9389982540375381
+    },
+    "pairs": {
+     "k": 1611,
+     "n": 1731,
+     "share": 0.9306759098786829,
+     "lo": 0.904627754299845,
+     "hi": 0.9523524101823434
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.9306759098786829,
+    "share_of_pairs_at_plus_one": 0.06932409012131716
+   },
+   "output2": {
+    "pairs_total": 1731,
+    "pairs_in": 1731,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 1397,
+    "host_genes": {
+     "k": 578,
+     "n": 730,
+     "share": 0.7917808219178082,
+     "lo": 0.7517788065220306,
+     "hi": 0.83087620708041
+    },
+    "ties_dropped": 16,
+    "median_observed_over_predicted": 1.0239190157543374,
+    "median_abs_r": 0.4785846416,
+    "share_r_negative": 0.9306759098786829,
+    "median_observed_over_predicted_among_agreeing": 1.3168942640008605
+   },
+   "pairs": 1731
+  },
+  "Z3": {
+   "output1": {
+    "pairs_total": 2673,
+    "pairs_in": 2673,
+    "pairs_without_value": 0,
+    "host_genes": {
+     "k": 924,
+     "n": 1007,
+     "share": 0.9175769612711023,
+     "lo": 0.9000998511772264,
+     "hi": 0.9337893414766291
+    },
+    "pairs": {
+     "k": 2461,
+     "n": 2673,
+     "share": 0.9206883651328096,
+     "lo": 0.8996714810712754,
+     "hi": 0.9395859253388492
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.9206883651328096,
+    "share_of_pairs_at_plus_one": 0.07931163486719042
+   },
+   "output2": {
+    "pairs_total": 2673,
+    "pairs_in": 2673,
+    "pairs_dropped_r_zero_or_undefined": 0,
+    "pairs_agree": 2345,
+    "host_genes": {
+     "k": 859,
+     "n": 983,
+     "share": 0.873855544252289,
+     "lo": 0.8477578806271368,
+     "hi": 0.898570418348659
+    },
+    "ties_dropped": 24,
+    "median_observed_over_predicted": 0.5611977880992254,
+    "median_abs_r": 0.7492271692,
+    "share_r_negative": 0.9206883651328096,
+    "median_observed_over_predicted_among_agreeing": 0.6272278314664019
+   },
+   "pairs": 2673
+  },
+  "Z4": {
+   "output1": {
+    "pairs_total": 3406,
+    "pairs_in": 3100,
+    "pairs_without_value": 306,
+    "host_genes": {
+     "k": 1042,
+     "n": 1321,
+     "share": 0.7887963663890991,
+     "lo": 0.7684710550887022,
+     "hi": 0.8104284743641923
+    },
+    "pairs": {
+     "k": 2417,
+     "n": 3100,
+     "share": 0.7796774193548387,
+     "lo": 0.7545668013001565,
+     "hi": 0.8048523839606286
+    },
+    "median_of_host_gene_values": -1.0,
+    "median_of_pair_values": -1.0,
+    "share_of_pairs_at_minus_one": 0.7796774193548387,
+    "share_of_pairs_at_plus_one": 0.2203225806451613
+   },
+   "output2": {
+    "pairs_total": 3406,
+    "pairs_in": 3100,
+    "pairs_dropped_r_zero_or_undefined": 306,
+    "pairs_agree": 2357,
+    "host_genes": {
+     "k": 1006,
+     "n": 1242,
+     "share": 0.8099838969404187,
+     "lo": 0.7868712702472294,
+     "hi": 0.832299811860519
+    },
+    "ties_dropped": 79,
+    "median_observed_over_predicted": 0.3403842995550652,
+    "median_abs_r": 0.9412829002,
+    "share_r_negative": 0.7796774193548387,
+    "median_observed_over_predicted_among_agreeing": 0.43472019317682287
+   },
+   "pairs": 3406
+  }
+ },
+ "rarely_edited_primary_cross": {
+  "edQTL_opposite_to_eQTL": {
+   "r_negative": 6002,
+   "r_positive": 921,
+   "r_undefined": 292
+  },
+  "edQTL_same_as_eQTL": {
+   "r_negative": 482,
+   "r_positive": 91,
+   "r_undefined": 14
+  }
+ },
+ "other_primary_cross": {
+  "edQTL_opposite_to_eQTL": {
+   "r_negative": 982,
+   "r_positive": 1084
+  },
+  "edQTL_same_as_eQTL": {
+   "r_negative": 1316,
+   "r_positive": 758
+  }
+ },
+ "examples": [
+  {
+   "gene": "TNFRSF14",
+   "tissue": "Pancreas",
+   "site": "chr1_2561775",
+   "host": "ENSG00000157873",
+   "samples": 305,
+   "below_20_reads": 3,
+   "zero": 295,
+   "with_edited_read": 7,
+   "median": 0.0,
+   "rho_zeros_processed_vs_tpm": -1.0,
+   "rho_below20_processed_vs_tpm": NaN,
+   "slope_logit_level_on_log2tpm": 0.04131396895,
+   "r_processed_vs_expression": -0.8932099113,
+   "eqtl_slope": 0.429897,
+   "predicted_slope": -0.3839882612381361,
+   "observed_edqtl_slope": -0.149919,
+   "observed_over_predicted": 0.3904259977026367,
+   "directions_agree": true
+  },
+  {
+   "gene": "MYOZ1",
+   "tissue": "Heart-Atrial-Appendage",
+   "site": "chr10_73637911",
+   "host": "ENSG00000177791",
+   "samples": 372,
+   "below_20_reads": 48,
+   "zero": 320,
+   "with_edited_read": 4,
+   "median": 0.0,
+   "rho_zeros_processed_vs_tpm": -1.0,
+   "rho_below20_processed_vs_tpm": -1.0,
+   "slope_logit_level_on_log2tpm": 0.009336743158,
+   "r_processed_vs_expression": -0.9473663207,
+   "eqtl_slope": 1.08086,
+   "predicted_slope": -1.023970361391802,
+   "observed_edqtl_slope": -0.88419,
+   "observed_over_predicted": 0.863491789741053,
+   "directions_agree": true
+  },
+  {
+   "gene": "TRAP1",
+   "tissue": "Adipose-Subcutaneous",
+   "site": "chr16_3678761",
+   "host": "ENSG00000126602",
+   "samples": 581,
+   "below_20_reads": 99,
+   "zero": 359,
+   "with_edited_read": 123,
+   "median": 0.0,
+   "rho_zeros_processed_vs_tpm": -1.0,
+   "rho_below20_processed_vs_tpm": -1.0,
+   "slope_logit_level_on_log2tpm": 0.8517451996,
+   "r_processed_vs_expression": -0.4450867732,
+   "eqtl_slope": 0.93254,
+   "predicted_slope": -0.415061219479928,
+   "observed_edqtl_slope": -0.296339,
+   "observed_over_predicted": 0.7139645577375622,
+   "directions_agree": true
+  }
+ ],
+ "t11_overlap": {
+  "rarely_edited": {
+   "pairs": 7235,
+   "table": {
+    "A5_agrees": {
+     "T11_agrees": 4507,
+     "T11_disagrees": 1393
+    },
+    "A5_disagrees": {
+     "T11_agrees": 108,
+     "T11_disagrees": 1227
+    }
+   },
+   "t11_share": 0.6378714581893573,
+   "a5_share": 0.8154803040774016,
+   "predictions_same_direction": 0.7925362819626814
+  },
+  "other": {
+   "pairs": 4063,
+   "table": {
+    "A5_agrees": {
+     "T11_agrees": 1112,
+     "T11_disagrees": 586
+    },
+    "A5_disagrees": {
+     "T11_agrees": 409,
+     "T11_disagrees": 1956
+    }
+   },
+   "t11_share": 0.3743539256706867,
+   "a5_share": 0.4179177947329559,
+   "predictions_same_direction": 0.7551070637460005
+  }
+ },
+ "simulation_zero_share_98": {
+  "setting": "true editing level 0.0004; depth negative binomial mean 40 x TPM / median TPM, size 5; primary combination; 20,000 replicates per seed",
+  "seeds": [
+   {
+    "seed": 20261129,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19980,
+    "reached": 16720,
+    "opposite_among_reaching": 14735,
+    "yield_share": 0.8368368368368369,
+    "opposite_share": 0.88127990430622,
+    "note": "",
+    "zero_share_among_measured": 0.978565555639501,
+    "share_below_20_reads": 0.19910929277366177
+   },
+   {
+    "seed": 20261130,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19978,
+    "reached": 16744,
+    "opposite_among_reaching": 14763,
+    "yield_share": 0.8381219341275403,
+    "opposite_share": 0.8816889632107023,
+    "note": "",
+    "zero_share_among_measured": 0.9786666871585659,
+    "share_below_20_reads": 0.1990492308661568
+   },
+   {
+    "seed": 20261131,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19974,
+    "reached": 16784,
+    "opposite_among_reaching": 14795,
+    "yield_share": 0.8402923800941223,
+    "opposite_share": 0.8814942802669209,
+    "note": "",
+    "zero_share_among_measured": 0.9785743586807281,
+    "share_below_20_reads": 0.19908498155313153
+   },
+   {
+    "seed": 20261132,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19973,
+    "reached": 16834,
+    "opposite_among_reaching": 14791,
+    "yield_share": 0.8428378310719471,
+    "opposite_share": 0.8786384697635737,
+    "note": "",
+    "zero_share_among_measured": 0.9787370366382777,
+    "share_below_20_reads": 0.19893514522861805
+   },
+   {
+    "seed": 20261133,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19979,
+    "reached": 16696,
+    "opposite_among_reaching": 14752,
+    "yield_share": 0.8356774613344011,
+    "opposite_share": 0.883564925730714,
+    "note": "",
+    "zero_share_among_measured": 0.9786892667841751,
+    "share_below_20_reads": 0.19921953007717902
+   },
+   {
+    "seed": 20261134,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19979,
+    "reached": 16791,
+    "opposite_among_reaching": 14805,
+    "yield_share": 0.8404324540767806,
+    "opposite_share": 0.8817223512596034,
+    "note": "",
+    "zero_share_among_measured": 0.9786789201643247,
+    "share_below_20_reads": 0.19887722211900546
+   },
+   {
+    "seed": 20261135,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19978,
+    "reached": 16737,
+    "opposite_among_reaching": 14767,
+    "yield_share": 0.837771548703574,
+    "opposite_share": 0.8822967078926929,
+    "note": "",
+    "zero_share_among_measured": 0.9786082411163173,
+    "share_below_20_reads": 0.19890919710054988
+   },
+   {
+    "seed": 20261136,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19985,
+    "reached": 16747,
+    "opposite_among_reaching": 14759,
+    "yield_share": 0.8379784838628972,
+    "opposite_share": 0.8812921717322506,
+    "note": "",
+    "zero_share_among_measured": 0.9786700329096878,
+    "share_below_20_reads": 0.19913210494513853
+   },
+   {
+    "seed": 20261137,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19972,
+    "reached": 16790,
+    "opposite_among_reaching": 14757,
+    "yield_share": 0.8406769477268176,
+    "opposite_share": 0.8789160214413341,
+    "note": "",
+    "zero_share_among_measured": 0.9786633250041022,
+    "share_below_20_reads": 0.1991775171683619
+   },
+   {
+    "seed": 20261138,
+    "replicates_drawn": 20000,
+    "replicates_kept": 19980,
+    "reached": 16726,
+    "opposite_among_reaching": 14809,
+    "yield_share": 0.8371371371371371,
+    "opposite_share": 0.8853880186535932,
+    "note": "",
+    "zero_share_among_measured": 0.9785653525125539,
+    "share_below_20_reads": 0.19904648660903285
+   }
+  ],
+  "yield_mean": 0.8387763014972054,
+  "yield_min": 0.8356774613344011,
+  "yield_max": 0.8428378310719471,
+  "opposite_mean": 0.8816281814257605,
+  "opposite_min": 0.8786384697635737,
+  "opposite_max": 0.8853880186535932,
+  "pooled_reached": 167569,
+  "pooled_opposite": 147733,
+  "pooled_kept": 199778,
+  "mean_zero_share": 0.9786418776608234
+ }
+}

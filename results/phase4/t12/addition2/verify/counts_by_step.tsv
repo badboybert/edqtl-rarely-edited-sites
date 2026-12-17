@@ -1,0 +1,11 @@
+tissue	matrix_samples	sig_sites	sig_not_in_edsite	not_in_host_table	with_strand_aware_host	no_matrix_row	with_matrix_row	lead_not_sig_eqtl_of_host	entering	matrix_samples_without_tpm	hosts_without_tpm_row
+Adipose-Subcutaneous	581	7090	0	0	6282	89	6193	3434	2759	0	0
+Adipose-Visceral-Omentum	469	4154	0	0	3661	67	3594	2167	1427	0	0
+Artery-Aorta	387	3861	0	0	3440	127	3313	2033	1280	0	0
+Artery-Tibial	584	5467	0	0	4898	54	4844	2892	1952	0	0
+Heart-Atrial-Appendage	372	2807	0	0	2441	78	2363	1420	943	0	0
+Heart-Left-Ventricle	386	1997	0	0	1791	27	1764	1040	724	0	0
+Liver	208	1663	0	0	1420	125	1295	994	301	0	0
+Pancreas	305	2711	0	0	2425	204	2221	1234	987	0	0
+Whole-Blood	670	3859	0	0	3468	0	3468	1899	1569	0	0
+TOTAL	NA	33609	0	0	29826	771	29055	17113	11942	0	0

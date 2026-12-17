@@ -1,0 +1,17 @@
+{
+ "positive_control": {
+  "got": [
+   6998,
+   7567,
+   2029,
+   4066
+  ],
+  "expected": [
+   6998,
+   7567,
+   2029,
+   4066
+  ],
+  "dropped_zero_slope": 0
+ }
+}

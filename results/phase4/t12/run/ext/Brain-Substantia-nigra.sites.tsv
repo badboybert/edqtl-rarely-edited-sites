@@ -1,0 +1,348 @@
+tissue	site	lead	lead_dist	edqtl_slope	host_status	host_sa	host_sa_eqtl_slope	host_t11	host_t11_eqtl_slope	in_existing_table	edited_strand	region	region_detail	in_matrix	n_samples	n_missing	n_zero	median	n_nonzero_with_tpm	rho_nonzero_tpm
+Brain-Substantia-nigra	chr10_100274928	chr10_100236138_G_A_b38	-38790	0.740207	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	1	112	0.0		
+Brain-Substantia-nigra	chr10_101017703	chr10_101017704_T_C_b38	1	-0.497402	host	ENSG00000186862		ENSG00000186862		N	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr10_123694789	chr10_123688189_A_G_b38	-6600	1.55282	intergenic					N	+	intergenic	intergenic	1	114	26	24	0.0165		
+Brain-Substantia-nigra	chr10_123694792	chr10_123688189_A_G_b38	-6603	1.64949	intergenic					N	+	intergenic	intergenic	1	114	26	35	0.0085		
+Brain-Substantia-nigra	chr10_131966656	chr10_131975882_C_G_b38	9226	0.385394	host	ENSG00000176171		ENSG00000176171		N	-	exonic	UTR (3')	1	114	38	73	0.0		
+Brain-Substantia-nigra	chr10_15075708	chr10_15063581_A_T_b38	-12127	-0.454902	intergenic					N	-	intergenic	intergenic	1	114	0	0	0.0695		
+Brain-Substantia-nigra	chr10_15075711	chr10_15063581_A_T_b38	-12130	-1.09201	intergenic					N	-	intergenic	intergenic	1	114	0	0	0.557		
+Brain-Substantia-nigra	chr10_15075717	chr10_15057957_C_T_b38	-17760	-0.40759	intergenic					N	-	intergenic	intergenic	1	114	0	0	0.157		
+Brain-Substantia-nigra	chr10_15075867	chr10_15608586_T_G_b38	532719	-0.506519	intergenic					N	-	intergenic	intergenic	1	114	0	9	0.016		
+Brain-Substantia-nigra	chr10_22536652	chr10_22536661_AATC_A_b38	9	2.11513	host	ENSG00000150867		ENSG00000150867		N	-	exonic	UTR (3')	1	114	0	89	0.0		
+Brain-Substantia-nigra	chr10_72220281	chr10_71285640_A_AC_b38	-934641	0.679072	host	ENSG00000166295		ENSG00000166295		N	+	exonic	UTR (5')	1	114	14	83	0.0		
+Brain-Substantia-nigra	chr10_72234895	chr10_72569493_C_T_b38	334598	0.906567	host	ENSG00000166295		ENSG00000166295		N	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr10_73737461	chr10_73885274_G_A_b38	147813	-0.450816	intergenic					N	+	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr10_80432426	chr10_80437823_AC_A_b38	5397	0.649023	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	114	0	19	0.005		
+Brain-Substantia-nigra	chr10_80432482	chr10_80436537_T_C_b38	4055	0.827419	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	114	0	24	0.006		
+Brain-Substantia-nigra	chr10_80432520	chr10_80435570_A_ACTC_b38	3050	0.260996	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	114	0	0	0.0595		
+Brain-Substantia-nigra	chr10_80432547	chr10_80436305_A_G_b38	3758	0.486941	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	114	0	1	0.035500000000000004		
+Brain-Substantia-nigra	chr10_80435093	chr10_80503120_TG_T_b38	68027	0.543055	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr10_80435134	chr10_80436305_A_G_b38	1171	0.700501	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr10_80521622	chr10_80380913_C_G_b38	-140709	0.51127	host	ENSG00000108219		ENSG00000108219		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr10_89331265	chr10_89330794_T_C_b38	-471	-0.45825	host	ENSG00000107798				N	-	intronic	intronic	1	114	5	0	0.419		
+Brain-Substantia-nigra	chr10_89331335	chr10_89306318_A_G_b38	-25017	-0.545132	host	ENSG00000107798				N	-	intronic	intronic	1	114	13	0	0.312		
+Brain-Substantia-nigra	chr10_89331352	chr10_89330794_T_C_b38	-558	-0.689615	host	ENSG00000107798				N	-	intronic	intronic	1	114	15	0	0.323		
+Brain-Substantia-nigra	chr10_89331742	chr10_89373251_C_T_b38	41509	1.0489	host	ENSG00000107798				N	-	intronic	intronic	1	114	26	7	0.1015		
+Brain-Substantia-nigra	chr10_89331776	chr10_89363541_G_C_b38	31765	-0.583656	host	ENSG00000107798				N	-	intronic	intronic	1	114	46	0	0.4125		
+Brain-Substantia-nigra	chr10_89331783	chr10_89332801_T_A_b38	1018	-0.566506	host	ENSG00000107798				N	-	intronic	intronic	1	114	45	0	0.371		
+Brain-Substantia-nigra	chr11_108367153	chr11_108317984_T_G_b38	-49169	-0.72735	host	ENSG00000149311				N	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr11_16756918	chr11_16753169_G_A_b38	-3749	0.452157	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr11_16756920	chr11_16754315_A_G_b38	-2605	0.454333	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr11_767865	chr11_762441_A_C_b38	-5424	0.573143	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	114	1	2	0.053		
+Brain-Substantia-nigra	chr11_769112	chr11_729570_G_A_b38	-39542	-0.858572	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	114	10	4	0.104		
+Brain-Substantia-nigra	chr11_770002	chr11_770007_C_T_b38	5	-0.588535	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	114	5	60	0.0		
+Brain-Substantia-nigra	chr11_77023912	chr11_77012236_A_G_b38	-11676	-1.3549	host	ENSG00000078124		ENSG00000078124		N	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr11_9282256	chr11_8351886_G_A_b38	-930370	0.547533	host	ENSG00000166471		ENSG00000166471		N	-	exonic	UTR (3')	1	114	43	64	0.0		
+Brain-Substantia-nigra	chr12_102050193	chr12_102155671_C_G_b38	105478	-0.305482	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	23	91	0.0		
+Brain-Substantia-nigra	chr12_102050203	chr12_102014369_T_G_b38	-35834	-0.289754	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	29	85	0.0		
+Brain-Substantia-nigra	chr12_120461182	chr12_120457938_C_CCTCT_b38	-3244	-0.494645	host	ENSG00000257218	0.753099	ENSG00000257218	0.753099	N	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr12_120763885	chr12_120844856_C_T_b38	80971	-0.723358	host	ENSG00000157837		ENSG00000157837		Y	-	exonic	UTR (3')	1	114	2	43	0.016		
+Brain-Substantia-nigra	chr12_131922592	chr12_131922544_A_G_b38	-48	0.904375	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	114	7	1	0.193		
+Brain-Substantia-nigra	chr12_132721824	chr12_132717747_C_T_b38	-4077	0.877117	host	ENSG00000247077		ENSG00000247077		Y	+	exonic	UTR (3')	1	114	29	71	0.0		
+Brain-Substantia-nigra	chr12_53158235	chr12_54083954_C_T_b38	925719	0.920063	host	ENSG00000139631		ENSG00000139631		N	-	exonic	UTR (3')	1	114	2	90	0.0		
+Brain-Substantia-nigra	chr12_64715436	chr12_64492779_A_G_b38	-222657	0.348094	host	ENSG00000135677		ENSG00000135677		N	-	exonic	UTR (3')	1	114	33	72	0.0		
+Brain-Substantia-nigra	chr12_68843262	chr12_68831895_A_C_b38	-11367	-0.724584	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	114	3	12	0.054		
+Brain-Substantia-nigra	chr12_68843263	chr12_68830617_C_A_b38	-12646	-0.834361	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	114	3	0	0.412		
+Brain-Substantia-nigra	chr12_68843739	chr12_68796210_C_T_b38	-47529	-0.296485	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	114	1	0	0.243		
+Brain-Substantia-nigra	chr13_110895411	chr13_110870721_T_G_b38	-24690	-0.438458	host	ENSG00000088448		ENSG00000088448		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr13_36846114	chr13_36822081_A_G_b38	-24033	-1.55317	host	ENSG00000120693		ENSG00000120693		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr13_45334031	chr13_45352561_C_T_b38	18530	1.39337	host	ENSG00000133112		ENSG00000133112		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr14_100296407	chr14_100300327_G_A_b38	3920	-1.05289	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	114	49	1	0.226		
+Brain-Substantia-nigra	chr14_100846310	chr14_100846532_G_A_b38	222	0.489476	host	ENSG00000214548				N	+	exonic	exon (non-coding transcript)	1	114	11	0	0.572		
+Brain-Substantia-nigra	chr14_20449733	chr14_20445981_C_A_b38	-3752	0.877245	host	ENSG00000092094	0.679397	ENSG00000092094	0.679397	Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr14_21024150	chr14_21024151_C_T_b38	1	-0.742157	host	ENSG00000165795		ENSG00000165795		Y	-	exonic	UTR (5')	1	114	28	48	0.0		
+Brain-Substantia-nigra	chr14_21204973	chr14_21204968_CA_C_b38	-5	0.853413	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	54	48	0.0		
+Brain-Substantia-nigra	chr14_24125172	chr14_24391866_G_C_b38	266694	-0.731479	host	ENSG00000100897				N	+	exonic	UTR (3')	1	114	19	84	0.0		
+Brain-Substantia-nigra	chr14_50326622	chr14_50689265_A_G_b38	362643	0.546262	host	ENSG00000259071		ENSG00000259071		Y	-	exonic	exon (non-coding transcript)	1	114	3	106	0.0		
+Brain-Substantia-nigra	chr14_50327072	chr14_50259586_T_C_b38	-67486	-0.554483	host	ENSG00000125375		ENSG00000125375		Y	+	exonic	UTR (3')	1	114	33	34	0.029		
+Brain-Substantia-nigra	chr14_55367486	chr14_55282889_G_A_b38	-84597	0.556082	host	ENSG00000126775		ENSG00000126775		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr14_64482218	chr14_64519871_G_A_b38	37653	-1.01772	host	ENSG00000089775		ENSG00000089775		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr14_67385730	chr14_67609003_C_T_b38	223273	0.550728	host	ENSG00000134001		ENSG00000134001		N	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr14_73885027	chr14_73836779_T_C_b38	-48248	1.05174	host	ENSG00000140043				N	+	exonic	UTR (3')	1	114	4	48	0.0155		
+Brain-Substantia-nigra	chr14_74406649	chr14_74406656_G_C_b38	7	-1.00483	host	ENSG00000183379		ENSG00000183379		N	-	exonic	UTR (3')	1	114	34	26	0.028		
+Brain-Substantia-nigra	chr14_74406697	chr14_74404782_G_T_b38	-1915	-0.851097	host	ENSG00000183379		ENSG00000183379		N	-	exonic	UTR (3')	1	114	38	21	0.029		
+Brain-Substantia-nigra	chr15_44733505	chr15_44764990_T_C_b38	31485	-0.829866	host	ENSG00000185880		ENSG00000185880		Y	+	intronic	intronic	0						
+Brain-Substantia-nigra	chr15_50369666	chr15_50356142_T_C_b38	-13524	0.670215	host	ENSG00000244879	0.775055	ENSG00000244879	0.775055	Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Substantia-nigra	chr15_50370551	chr15_50300346_C_T_b38	-70205	-0.317958	host	ENSG00000244879	0.605441	ENSG00000244879	0.605441	Y	+	exonic	exon (non-coding transcript)	1	114	32	81	0.0		
+Brain-Substantia-nigra	chr15_50370586	chr15_50356142_T_C_b38	-14444	-0.44843	host	ENSG00000244879	0.775055	ENSG00000244879	0.775055	Y	+	exonic	exon (non-coding transcript)	1	114	25	75	0.0		
+Brain-Substantia-nigra	chr15_63070302	chr15_63062893_C_G_b38	-7409	1.11519	host	ENSG00000140416		ENSG00000140416		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr15_64154774	chr15_64154773_C_G_b38	-1	-1.05031	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	114	18	37	0.026		
+Brain-Substantia-nigra	chr15_64155237	chr15_64154766_G_A_b38	-471	-0.671368	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	114	11	0	0.32		
+Brain-Substantia-nigra	chr15_64155442	chr15_64153482_GC_G_b38	-1960	-0.470968	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	114	8	1	0.1785		
+Brain-Substantia-nigra	chr15_75353371	chr15_75343796_A_G_b38	-9575	0.830337	host	ENSG00000140398		ENSG00000140398		Y	+	intronic	intronic	0						
+Brain-Substantia-nigra	chr15_89899374	chr15_89867720_A_G_b38	-31654	0.683625	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr15_89901422	chr15_89867720_A_G_b38	-33702	-0.697988	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	114	54	2	0.201		
+Brain-Substantia-nigra	chr15_89901476	chr15_89867720_A_G_b38	-33756	-0.486266	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr15_90083360	chr15_90083359_C_A_b38	-1	-0.828965	host	ENSG00000182054		ENSG00000182054		Y	-	exonic	UTR (3')	1	114	2	9	0.07		
+Brain-Substantia-nigra	chr16_1361127	chr16_1361128_C_T_b38	1	-0.874247	host	ENSG00000090581		ENSG00000090581		Y	+	intronic	intronic	0						
+Brain-Substantia-nigra	chr16_15732866	chr16_15716354_G_A_b38	-16512	-0.461035	host	ENSG00000133392		ENSG00000133392		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr16_50317895	chr16_50353361_G_C_b38	35466	0.467856	host	ENSG00000121281		ENSG00000121281		Y	+	exonic	UTR (3')	1	114	2	111	0.0		
+Brain-Substantia-nigra	chr16_50317896	chr16_50353361_G_C_b38	35465	0.482797	host	ENSG00000121281				N	+	exonic	UTR (3')	1	114	2	112	0.0		
+Brain-Substantia-nigra	chr16_58513168	chr16_58551465_C_A_b38	38297	1.2107	host	ENSG00000103034		ENSG00000103034		Y	+	exonic	UTR (3')	1	114	0	9	0.023		
+Brain-Substantia-nigra	chr16_67005861	chr16_66266417_G_A_b38	-739444	-0.266516	host	ENSG00000172824		ENSG00000172824		N	+	intronic	intronic	0						
+Brain-Substantia-nigra	chr16_68566090	chr16_68777877_G_A_b38	211787	0.856596	host	ENSG00000184939		ENSG00000184939		N	+	exonic	UTR (3')	1	114	13	81	0.0		
+Brain-Substantia-nigra	chr16_69322876	chr16_69322791_C_T_b38	-85	0.883166	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr16_69976495	chr16_69983475_A_T_b38	6980	0.520735	host	ENSG00000226232	-1.13472	ENSG00000226232	-1.13472	Y	-	exonic	exon (non-coding transcript)	1	114	31	71	0.0		
+Brain-Substantia-nigra	chr16_80980779	chr16_80990140_C_T_b38	9361	0.296483	host	ENSG00000103121		ENSG00000103121		Y	-	exonic	UTR (3')	1	114	0	0	0.489		
+Brain-Substantia-nigra	chr16_89563498	chr16_89558166_A_T_b38	-5332	0.888739	host	ENSG00000167526	-0.332612	ENSG00000167526	-0.332612	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr16_9110918	chr16_9106381_A_G_b38	-4537	-0.577892	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	114	45	3	0.091		
+Brain-Substantia-nigra	chr17_1004014	chr17_999923_C_T_b38	-4091	-0.742405	host	ENSG00000159842		ENSG00000159842		Y	-	exonic	UTR (3')	1	114	0	7	0.013		
+Brain-Substantia-nigra	chr17_15977592	chr17_16038771_C_G_b38	61179	-0.430575	host	ENSG00000214941	-0.3167	ENSG00000214941	-0.3167	Y	-	exonic	UTR (3')	1	114	52	56	0.0		
+Brain-Substantia-nigra	chr17_30186159	chr17_29703249_G_C_b38	-482910	0.542989	host	ENSG00000126653		ENSG00000126653		Y	+	exonic	UTR (3')	1	114	0	20	0.033		
+Brain-Substantia-nigra	chr17_32380972	chr17_32318486_A_C_b38	-62486	1.30713	host	ENSG00000010244		ENSG00000010244		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr17_3501741	chr17_3500733_T_A_b38	-1008	-0.815616	host	ENSG00000108381		ENSG00000108381		Y	+	exonic	UTR (3')	1	114	5	5	0.077		
+Brain-Substantia-nigra	chr17_3661417	chr17_3661393_C_T_b38	-24	0.909936	host	ENSG00000040531		ENSG00000040531		Y	+	exonic	UTR (3')	1	114	34	63	0.0		
+Brain-Substantia-nigra	chr17_37477987	chr17_37477986_C_T_b38	-1	0.862483	host	ENSG00000276234		ENSG00000276234		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr17_40283107	chr17_40581901_A_G_b38	298794	0.808445	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr17_40283394	chr17_40206901_A_C_b38	-76493	1.24195	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	114	51	55	0.0		
+Brain-Substantia-nigra	chr17_4162318	chr17_4163611_T_C_b38	1293	-0.726738	host	ENSG00000167740		ENSG00000167740		N	+	intronic	intronic	0						
+Brain-Substantia-nigra	chr17_43139861	chr17_43308133_T_C_b38	168272	0.558998	host	ENSG00000198496	-1.01678	ENSG00000198496	-1.01678	Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Substantia-nigra	chr17_46548839	chr17_45589145_A_T_b38	-959694	-0.54996	host	ENSG00000238083	1.24082	ENSG00000238083	1.24082	Y	+	exonic	CDS	1	114	42	71	0.0		
+Brain-Substantia-nigra	chr17_46549288	chr17_46266812_T_G_b38	-282476	-0.488242	host	ENSG00000238083	1.24082			N	+	exonic	CDS	0						
+Brain-Substantia-nigra	chr17_64322726	chr17_64322512_C_T_b38	-214	1.4643	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	114	0	33	0.0685		
+Brain-Substantia-nigra	chr17_64322728	chr17_64325486_A_G_b38	2758	0.517213	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	114	0	59	0.0		
+Brain-Substantia-nigra	chr17_64322757	chr17_64304354_T_C_b38	-18403	-0.288385	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	114	3	106	0.0		
+Brain-Substantia-nigra	chr17_64322792	chr17_64332968_C_CA_b38	10176	-0.381489	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	114	3	97	0.0		
+Brain-Substantia-nigra	chr17_64322826	chr17_64314005_C_G_b38	-8821	-0.502499	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	114	1	59	0.0		
+Brain-Substantia-nigra	chr17_7419167	chr17_7419142_C_G_b38	-25	0.840705	host	ENSG00000169992		ENSG00000169992		Y	+	exonic	UTR (3')	1	114	0	17	0.0225		
+Brain-Substantia-nigra	chr17_74770671	chr17_74770652_G_A_b38	-19	1.40004	host	ENSG00000109065		ENSG00000109065		N	-	exonic	UTR (3')	1	114	3	63	0.0		
+Brain-Substantia-nigra	chr17_75889923	chr17_75890807_A_G_b38	884	1.41701	host	ENSG00000141569	0.477364	ENSG00000141569	0.477364	Y	-	exonic	UTR (3')	1	114	35	11	0.25		
+Brain-Substantia-nigra	chr17_78674672	chr17_78756029_C_T_b38	81357	0.692591	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	114	0	33	0.012		
+Brain-Substantia-nigra	chr18_13103541	chr18_13154355_A_G_b38	50814	0.295808	host	ENSG00000101639	-0.869089	ENSG00000101639	-0.869089	Y	+	exonic	CDS	1	114	41	73	0.0		
+Brain-Substantia-nigra	chr18_722925	chr18_721487_A_G_b38	-1438	0.468765	host	ENSG00000176105		ENSG00000176105		N	-	exonic	UTR (3')	1	114	16	94	0.0		
+Brain-Substantia-nigra	chr18_723084	chr18_719343_G_A_b38	-3741	0.3285	host	ENSG00000176105		ENSG00000176105		Y	-	exonic	UTR (3')	1	114	42	72	0.0		
+Brain-Substantia-nigra	chr19_10933113	chr19_10918638_T_C_b38	-14475	1.05602	host	ENSG00000142444		ENSG00000142444		Y	+	intronic	intronic	1	114	53	33	0.0		
+Brain-Substantia-nigra	chr19_13772565	chr19_13773910_G_C_b38	1345	0.73404	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr19_13773384	chr19_13773382_G_GT_b38	-2	-0.768959	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	114	17	0	0.455		
+Brain-Substantia-nigra	chr19_13773912	chr19_13780510_C_T_b38	6598	1.30381	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	114	3	42	0.025		
+Brain-Substantia-nigra	chr19_13773928	chr19_13780433_G_A_b38	6505	0.362867	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	114	2	0	0.512		
+Brain-Substantia-nigra	chr19_16551887	chr19_16633290_C_T_b38	81403	0.643146	host	ENSG00000127526				N	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr19_18365386	chr19_18388970_A_G_b38	23584	-0.56824	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	114	48	54	0.0		
+Brain-Substantia-nigra	chr19_18366731	chr19_19172371_T_G_b38	805640	0.527578	host	ENSG00000130517		ENSG00000130517		N	+	exonic	UTR (3')	1	114	42	53	0.0		
+Brain-Substantia-nigra	chr19_18367005	chr19_18367004_G_A_b38	-1	1.04952	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	114	34	31	0.041999999999999996		
+Brain-Substantia-nigra	chr19_18367006	chr19_18367004_G_A_b38	-2	0.744831	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	114	33	46	0.0		
+Brain-Substantia-nigra	chr19_18367105	chr19_18381768_A_G_b38	14663	-0.776503	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr19_18781924	chr19_18781918_C_A_b38	-6	-0.956693	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	114	15	0	0.286		
+Brain-Substantia-nigra	chr19_18781979	chr19_18781918_C_A_b38	-61	-0.603286	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	114	30	0	0.2985		
+Brain-Substantia-nigra	chr19_2248198	chr19_2248153_T_TGGAGTCCACCCTCCAGCCCCC_b38	-45	1.50649	host	ENSG00000104897		ENSG00000104897		N	+	exonic	CDS	1	114	1	60	0.0		
+Brain-Substantia-nigra	chr19_39400150	chr19_39396177_G_A_b38	-3973	-0.945072	host	ENSG00000063322		ENSG00000063322		N	+	exonic	UTR (3')	1	114	0	5	0.0405		
+Brain-Substantia-nigra	chr19_39493305	chr19_39425118_C_G_b38	-68187	0.711637	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	0						
+Brain-Substantia-nigra	chr19_46467481	chr19_46467482_C_T_b38	1	0.742393	host	ENSG00000182013		ENSG00000182013		Y	-	exonic	UTR (3')	1	114	14	29	0.032		
+Brain-Substantia-nigra	chr19_50488036	chr19_50474490_C_T_b38	-13546	0.714331	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Substantia-nigra	chr19_50488048	chr19_50474490_C_T_b38	-13558	0.705913	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Substantia-nigra	chr19_52617465	chr19_52618504_C_T_b38	1039	1.08962	host	ENSG00000167766	0.548828	ENSG00000167766	0.548828	Y	-	exonic	UTR (5')	1	114	54	8	0.16799999999999998		
+Brain-Substantia-nigra	chr19_52617468	chr19_52618483_C_T_b38	1015	1.10025	host	ENSG00000167766	0.5179	ENSG00000167766	0.5179	Y	-	exonic	UTR (5')	1	114	53	0	0.686		
+Brain-Substantia-nigra	chr19_52617474	chr19_52617918_A_G_b38	444	1.34938	host	ENSG00000167766	0.406424	ENSG00000167766	0.406424	Y	-	exonic	UTR (5')	0						
+Brain-Substantia-nigra	chr19_53874779	chr19_53874994_C_T_b38	215	1.83939	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	0						
+Brain-Substantia-nigra	chr19_55039472	chr19_55038390_G_A_b38	-1082	0.895363	host	ENSG00000160439				N	-	exonic	exon (non-coding transcript)	0						
+Brain-Substantia-nigra	chr19_57222528	chr19_57226296_G_A_b38	3768	1.22538	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr19_6441851	chr19_6436180_C_T_b38	-5671	1.30412	host	ENSG00000125648		ENSG00000125648		Y	-	exonic	UTR (3')	1	114	0	10	0.079		
+Brain-Substantia-nigra	chr1_10459853	chr1_9668839_G_A_b38	-791014	-1.14175	host	ENSG00000160049		ENSG00000160049		N	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr1_1429022	chr1_1430020_G_C_b38	998	0.503945	intergenic					N	+	intergenic	intergenic	1	114	0	0	0.209		
+Brain-Substantia-nigra	chr1_1429201	chr1_1430020_G_C_b38	819	0.491208	intergenic					N	+	intergenic	intergenic	1	114	0	0	0.133		
+Brain-Substantia-nigra	chr1_1430000	chr1_1430020_G_C_b38	20	-0.481107	intergenic					N	+	intergenic	intergenic	1	114	0	0	0.2705		
+Brain-Substantia-nigra	chr1_148102278	chr1_148141379_A_G_b38	39101	0.500506	host	ENSG00000263956		ENSG00000263956		N	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr1_148532143	chr1_148435334_G_T_b38	-96809	1.00533	host	ENSG00000270629		ENSG00000270629		N	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr1_150308645	chr1_150306477_C_G_b38	-2168	-0.557291	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	114	42	1	0.11599999999999999		
+Brain-Substantia-nigra	chr1_150308716	chr1_150542265_T_G_b38	233549	0.328342	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	114	13	0	0.308		
+Brain-Substantia-nigra	chr1_150308768	chr1_150306477_C_G_b38	-2291	0.620675	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	114	15	0	0.167		
+Brain-Substantia-nigra	chr1_151874397	chr1_152810523_G_GA_b38	936126	0.895278	host	ENSG00000159445		ENSG00000159445		Y	-	exonic	UTR (3')	1	114	8	104	0.0		
+Brain-Substantia-nigra	chr1_15807456	chr1_16757657_C_T_b38	950201	-0.433134	host	ENSG00000233954		ENSG00000233954		N	-	exonic	CDS	0						
+Brain-Substantia-nigra	chr1_1663501	chr1_1729539_C_A_b38	66038	0.855719	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	114	24	30	0.0375		
+Brain-Substantia-nigra	chr1_1663506	chr1_1740107_G_A_b38	76601	0.711463	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	114	24	32	0.029		
+Brain-Substantia-nigra	chr1_1663554	chr1_1665061_C_T_b38	1507	0.353039	host	ENSG00000189339	-1.11878	ENSG00000189339	-1.11878	Y	-	exonic	UTR (3')	1	114	40	73	0.0		
+Brain-Substantia-nigra	chr1_1728605	chr1_1665581_C_G_b38	-63024	-0.525158	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	114	27	86	0.0		
+Brain-Substantia-nigra	chr1_1729608	chr1_1665581_C_G_b38	-64027	-0.860156	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr1_1729613	chr1_1665581_C_G_b38	-64032	-0.90105	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr1_1729614	chr1_1665581_C_G_b38	-64033	-0.782151	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr1_1729660	chr1_1658830_C_G_b38	-70830	-0.825674	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr1_1729665	chr1_1658830_C_G_b38	-70835	-1.32458	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr1_176862399	chr1_176856152_A_G_b38	-6247	1.34944	host	ENSG00000152092		ENSG00000152092		N	-	exonic	UTR (3')	1	114	37	56	0.0		
+Brain-Substantia-nigra	chr1_19259059	chr1_19254363_G_C_b38	-4696	-0.599549	host	ENSG00000053372		ENSG00000053372		Y	+	exonic	UTR (3')	1	114	33	0	0.324		
+Brain-Substantia-nigra	chr1_19293671	chr1_19291501_G_A_b38	-2170	-1.57681	intergenic					N	-	intergenic	intergenic	1	114	46	6	0.099		
+Brain-Substantia-nigra	chr1_202585066	chr1_202600026_G_A_b38	14960	-0.535685	host	ENSG00000077157		ENSG00000077157		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr1_204556405	chr1_204536848_GA_G_b38	-19557	0.802857	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	114	20	22	0.04		
+Brain-Substantia-nigra	chr1_204556406	chr1_204630197_C_T_b38	73791	0.61267	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	114	19	39	0.027		
+Brain-Substantia-nigra	chr1_204557532	chr1_204487855_T_G_b38	-69677	0.340053	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	114	6	0	0.438		
+Brain-Substantia-nigra	chr1_225786970	chr1_225791335_G_A_b38	4365	1.40371	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	UTR (3')	1	114	1	22	0.041		
+Brain-Substantia-nigra	chr1_230799591	chr1_230796161_T_G_b38	-3430	-0.821687	none on edited strand			ENSG00000135773		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Substantia-nigra	chr1_230799592	chr1_230796161_T_G_b38	-3431	-0.662367	none on edited strand			ENSG00000135773		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Substantia-nigra	chr1_231565514	chr1_231174597_T_C_b38	-390917	0.721551	host	ENSG00000116918				N	+	exonic	UTR (3')	1	114	15	55	0.0		
+Brain-Substantia-nigra	chr1_234373130	chr1_234370195_G_A_b38	-2935	-0.482098	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	53	61	0.0		
+Brain-Substantia-nigra	chr1_234373134	chr1_234382252_G_A_b38	9118	-0.532426	host	ENSG00000231663	1.20275	ENSG00000231663	1.20275	Y	-	exonic	exon (non-coding transcript)	1	114	39	71	0.0		
+Brain-Substantia-nigra	chr1_245088364	chr1_245052823_C_T_b38	-35541	0.356876	host	ENSG00000203666	-0.768138	ENSG00000203666	-0.768138	N	+	intronic	intronic	1	114	12	100	0.0		
+Brain-Substantia-nigra	chr1_28498819	chr1_28470533_AC_A_b38	-28286	-1.22431	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr1_28499378	chr1_28430885_T_C_b38	-68493	1.10859	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr1_3780493	chr1_3776661_A_G_b38	-3832	1.20287	host	ENSG00000130764		ENSG00000130764		Y	-	exonic	UTR (3')	1	114	0	26	0.02		
+Brain-Substantia-nigra	chr1_3813086	chr1_3800799_A_T_b38	-12287	0.969727	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	1	114	42	21	0.038		
+Brain-Substantia-nigra	chr1_3813267	chr1_3860425_C_T_b38	47158	1.70832	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr1_78642508	chr1_78617527_C_G_b38	-24981	1.58952	host	ENSG00000137959		ENSG00000137959		Y	+	exonic	UTR (3')	1	114	21	65	0.0		
+Brain-Substantia-nigra	chr1_86747497	chr1_86747316_A_G_b38	-181	1.36838	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	1	76	0.0		
+Brain-Substantia-nigra	chr1_9270963	chr1_9271218_G_T_b38	255	0.355161	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	114	31	81	0.0		
+Brain-Substantia-nigra	chr1_9271023	chr1_9271433_G_A_b38	410	0.3031	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	114	3	109	0.0		
+Brain-Substantia-nigra	chr1_9271041	chr1_9270681_G_C_b38	-360	0.694721	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	114	6	35	0.03		
+Brain-Substantia-nigra	chr1_9927786	chr1_9920972_G_C_b38	-6814	-1.70443	host	ENSG00000162441		ENSG00000162441		N	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr21_37072529	chr21_37115261_G_T_b38	42732	0.326994	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	114	23	91	0.0		
+Brain-Substantia-nigra	chr21_37072530	chr21_37095316_C_A_b38	22786	0.356607	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	114	23	90	0.0		
+Brain-Substantia-nigra	chr21_37617347	chr21_37610525_G_A_b38	-6822	0.379285	host	ENSG00000157542		ENSG00000157542		N	-	exonic	UTR (3')	1	114	26	0	0.1465		
+Brain-Substantia-nigra	chr22_23391370	chr22_23391745_T_G_b38	375	1.14398	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	114	52	46	0.0		
+Brain-Substantia-nigra	chr22_24576472	chr22_24537101_C_T_b38	-39371	-0.906651	host	ENSG00000100028		ENSG00000100028		N	+	intronic	intronic	1	114	4	2	0.224		
+Brain-Substantia-nigra	chr22_25453341	chr22_25459662_G_A_b38	6321	-0.830669	host	ENSG00000100058	0.861229	ENSG00000100058	0.861229	Y	+	intronic	intronic	0						
+Brain-Substantia-nigra	chr22_41599627	chr22_41682662_A_G_b38	83035	-0.76574	host	ENSG00000100418		ENSG00000100418		Y	-	exonic	UTR (3')	1	114	43	18	0.034		
+Brain-Substantia-nigra	chr22_42511242	chr22_42506532_G_GC_b38	-4710	-0.479149	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	114	18	95	0.0		
+Brain-Substantia-nigra	chr22_42511249	chr22_42626826_AGGGC_A_b38	115577	-0.590602	host	ENSG00000189306	0.703554	ENSG00000189306	0.703554	Y	-	exonic	UTR (3')	1	114	17	78	0.0		
+Brain-Substantia-nigra	chr22_42511255	chr22_42506866_C_T_b38	-4389	-0.593243	host	ENSG00000189306				N	-	exonic	UTR (3')	1	114	19	46	0.009		
+Brain-Substantia-nigra	chr22_45340871	chr22_45335169_A_G_b38	-5702	0.658264	host	ENSG00000100376	-1.30652	ENSG00000100376	-1.30652	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_45340872	chr22_45402074_G_A_b38	61202	-0.676185	host	ENSG00000100376	1.35216	ENSG00000100376	1.35216	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_45340877	chr22_45307563_A_G_b38	-33314	0.77849	host	ENSG00000100376	-1.3598	ENSG00000100376	-1.3598	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_45340907	chr22_45335658_C_T_b38	-5249	0.671154	host	ENSG00000100376	-1.29301	ENSG00000100376	-1.29301	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_45340944	chr22_45382645_A_AG_b38	41701	0.804889	host	ENSG00000100376	-1.42733	ENSG00000100376	-1.42733	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_45340955	chr22_45309360_G_T_b38	-31595	0.538407	host	ENSG00000100376	-1.34681	ENSG00000100376	-1.34681	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_45340964	chr22_45327372_A_T_b38	-13592	0.564162	host	ENSG00000100376	-1.36289	ENSG00000100376	-1.36289	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_45340994	chr22_45317139_A_G_b38	-23855	0.712136	host	ENSG00000100376	-1.39633	ENSG00000100376	-1.39633	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_45341025	chr22_45368994_T_C_b38	27969	-0.572979	host	ENSG00000100376	1.37637	ENSG00000100376	1.37637	Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr22_46685158	chr22_46685155_CTCTT_C_b38	-3	0.877644	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	114	9	87	0.0		
+Brain-Substantia-nigra	chr22_46685159	chr22_46685155_CTCTT_C_b38	-4	0.926279	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	114	10	84	0.0		
+Brain-Substantia-nigra	chr22_46685170	chr22_46684568_T_C_b38	-602	0.380929	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	6	106	0.0		
+Brain-Substantia-nigra	chr22_46685171	chr22_46684568_T_C_b38	-603	0.378546	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	7	104	0.0		
+Brain-Substantia-nigra	chr22_50624210	chr22_50623794_G_C_b38	-416	-0.496319	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr2_100275580	chr2_100275514_C_T_b38	-66	0.639528	host	ENSG00000170500		ENSG00000170500		N	-	exonic	UTR (3')	1	114	35	21	0.048		
+Brain-Substantia-nigra	chr2_127843852	chr2_127831160_T_G_b38	-12692	0.700074	host	ENSG00000144231		ENSG00000144231		Y	-	exonic	UTR (3')	1	114	11	2	0.2		
+Brain-Substantia-nigra	chr2_127844009	chr2_127829743_C_T_b38	-14266	0.806528	host	ENSG00000144231		ENSG00000144231		Y	-	exonic	UTR (3')	1	114	30	9	0.0755		
+Brain-Substantia-nigra	chr2_131469955	chr2_131483879_T_C_b38	13924	-0.433933	host	ENSG00000173272	-0.532514	ENSG00000173272	-0.532514	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Substantia-nigra	chr2_131469983	chr2_131494217_C_T_b38	24234	-0.604142	host	ENSG00000173272	-0.470939	ENSG00000173272	-0.470939	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Substantia-nigra	chr2_206122843	chr2_205126175_A_T_b38	-996668	0.450849	host	ENSG00000023228		ENSG00000023228		N	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr2_20618525	chr2_20612444_G_C_b38	-6081	1.14148	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	114	18	68	0.0		
+Brain-Substantia-nigra	chr2_20618570	chr2_20618757_T_C_b38	187	0.839689	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	114	12	29	0.0345		
+Brain-Substantia-nigra	chr2_24099732	chr2_24344421_C_T_b38	244689	0.492145	host	ENSG00000219626		ENSG00000219626		N	+	intronic	intronic	0						
+Brain-Substantia-nigra	chr2_25158637	chr2_25158601_G_C_b38	-36	-0.78317	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	114	1	6	0.049		
+Brain-Substantia-nigra	chr2_25158660	chr2_25217841_C_A_b38	59181	0.485663	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	114	1	0	0.242		
+Brain-Substantia-nigra	chr2_37202530	chr2_37207237_C_T_b38	4707	0.707255	host	ENSG00000218739				N	+	exonic	UTR (3')	1	114	15	62	0.0		
+Brain-Substantia-nigra	chr2_37204331	chr2_37208003_C_G_b38	3672	0.581021	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	114	1	1	0.155		
+Brain-Substantia-nigra	chr2_46903202	chr2_46934732_CT_C_b38	31530	0.481441	host	ENSG00000180398				N	-	exonic	UTR (3')	1	114	3	102	0.0		
+Brain-Substantia-nigra	chr2_86499927	chr2_86541047_G_A_b38	41120	2.91242	intergenic					Y	-	intergenic	intergenic	1	114	3	73	0.0		
+Brain-Substantia-nigra	chr3_10151791	chr3_10157756_C_T_b38	5965	-0.450931	host	ENSG00000134086		ENSG00000134086		Y	+	exonic	UTR (3')	1	114	30	0	0.25		
+Brain-Substantia-nigra	chr3_10152941	chr3_10151078_T_C_b38	-1863	0.687369	intergenic					Y	+	intergenic	intergenic	1	114	1	5	0.07		
+Brain-Substantia-nigra	chr3_10152942	chr3_10158217_G_T_b38	5275	0.932326	intergenic					Y	+	intergenic	intergenic	1	114	1	5	0.098		
+Brain-Substantia-nigra	chr3_10153060	chr3_10146326_AC_A_b38	-6734	-1.24506	intergenic					Y	+	intergenic	intergenic	1	114	5	28	0.037		
+Brain-Substantia-nigra	chr3_10153299	chr3_10149535_C_G_b38	-3764	-0.792735	intergenic					Y	+	intergenic	intergenic	1	114	0	3	0.066		
+Brain-Substantia-nigra	chr3_10153300	chr3_10149535_C_G_b38	-3765	-0.729114	intergenic					Y	+	intergenic	intergenic	1	114	0	0	0.134		
+Brain-Substantia-nigra	chr3_10153301	chr3_10151999_T_G_b38	-1302	-0.871409	intergenic					Y	+	intergenic	intergenic	1	114	0	10	0.033		
+Brain-Substantia-nigra	chr3_10833062	chr3_10824958_C_T_b38	-8104	-0.606631	host	ENSG00000132164		ENSG00000132164		N	+	intronic	intronic	1	114	28	25	0.0375		
+Brain-Substantia-nigra	chr3_10833242	chr3_10826279_C_T_b38	-6963	0.797026	host	ENSG00000132164		ENSG00000132164		N	+	intronic	intronic	1	114	42	2	0.1605		
+Brain-Substantia-nigra	chr3_136331860	chr3_135557663_C_T_b38	-774197	0.751099	host	ENSG00000114054		ENSG00000114054		N	+	intronic	intronic	0						
+Brain-Substantia-nigra	chr3_14944630	chr3_14951705_C_T_b38	7075	0.375753	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	114	0	0	0.554		
+Brain-Substantia-nigra	chr3_14944946	chr3_14944928_T_C_b38	-18	0.564268	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	114	0	0	0.1905		
+Brain-Substantia-nigra	chr3_149517598	chr3_150303965_T_A_b38	786367	0.741495	none on edited strand			ENSG00000018408		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	0	102	0.0		
+Brain-Substantia-nigra	chr3_15410470	chr3_15412055_G_A_b38	1585	-0.595144	host	ENSG00000206562		ENSG00000206562		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr3_156540497	chr3_156538618_T_G_b38	-1879	2.29842	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	114	19	71	0.0		
+Brain-Substantia-nigra	chr3_156541440	chr3_156537298_T_G_b38	-4142	0.542403	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	114	2	1	0.115		
+Brain-Substantia-nigra	chr3_16228654	chr3_16223756_G_T_b38	-4898	0.690874	host	ENSG00000131386		ENSG00000131386		Y	+	exonic	UTR (3')	1	114	0	56	0.003		
+Brain-Substantia-nigra	chr3_179397623	chr3_179424049_C_T_b38	26426	-0.663679	host	ENSG00000114450		ENSG00000114450		Y	-	exonic	UTR (3')	1	114	25	1	0.197		
+Brain-Substantia-nigra	chr3_197613097	chr3_197617305_A_G_b38	4208	-0.897121	host	ENSG00000214135		ENSG00000214135		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr3_45680563	chr3_45637571_G_A_b38	-42992	-1.28479	host	ENSG00000144791		ENSG00000144791		Y	+	exonic	UTR (3')	1	114	50	0	0.5245		
+Brain-Substantia-nigra	chr4_107909384	chr4_107908187_T_C_b38	-1197	-0.913284	host	ENSG00000245293				N	-	intronic	intronic	1	114	4	12	0.076		
+Brain-Substantia-nigra	chr4_17801994	chr4_17817262_T_C_b38	15268	1.00156	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr4_56460851	chr4_56491656_A_G_b38	30805	-0.542097	host	ENSG00000128050		ENSG00000128050		Y	+	exonic	UTR (3')	1	114	0	0	0.269		
+Brain-Substantia-nigra	chr4_88089832	chr4_88085008_T_A_b38	-4824	-1.63162	intergenic					N	-	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr5_126542510	chr5_126538642_T_C_b38	-3868	-0.511916	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	114	24	2	0.155		
+Brain-Substantia-nigra	chr5_131202396	chr5_130958793_C_T_b38	-243603	0.683856	host	ENSG00000186687		ENSG00000186687		N	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr5_151268176	chr5_151274051_C_G_b38	5875	-0.752654	host	ENSG00000196743		ENSG00000196743		Y	+	exonic	UTR (3')	1	114	24	1	0.2255		
+Brain-Substantia-nigra	chr5_151271956	chr5_151271118_TTTG_T_b38	-838	-0.332446	intergenic					Y	+	intergenic	intergenic	1	114	2	0	0.477		
+Brain-Substantia-nigra	chr5_151271988	chr5_151271118_TTTG_T_b38	-870	0.667255	intergenic					N	+	intergenic	intergenic	1	114	0	1	0.1125		
+Brain-Substantia-nigra	chr5_151271996	chr5_151276987_T_C_b38	4991	-0.757614	intergenic					Y	+	intergenic	intergenic	1	114	0	6	0.075		
+Brain-Substantia-nigra	chr5_175529259	chr5_175528171_G_A_b38	-1088	1.44913	host	ENSG00000164466		ENSG00000164466		Y	+	exonic	UTR (3')	1	114	14	47	0.018		
+Brain-Substantia-nigra	chr5_175529484	chr5_175509699_A_G_b38	-19785	3.50589	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	4	66	0.0		
+Brain-Substantia-nigra	chr5_177065890	chr5_176975400_G_A_b38	-90490	0.742629	host	ENSG00000113761		ENSG00000113761		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr5_181264144	chr5_181278616_A_G_b38	14472	0.450024	host	ENSG00000248275	-0.980895	ENSG00000248275	-0.980895	Y	+	exonic	exon (non-coding transcript)	1	114	22	89	0.0		
+Brain-Substantia-nigra	chr5_181264167	chr5_181262508_G_C_b38	-1659	0.448231	host	ENSG00000248275	-0.933991			N	+	exonic	exon (non-coding transcript)	1	114	22	81	0.0		
+Brain-Substantia-nigra	chr5_181264175	chr5_181288809_C_T_b38	24634	0.525792	host	ENSG00000248275	-0.883028			N	+	exonic	exon (non-coding transcript)	1	114	26	71	0.0		
+Brain-Substantia-nigra	chr5_181264182	chr5_181278616_A_G_b38	14434	0.373475	host	ENSG00000248275	-0.980895			N	+	exonic	exon (non-coding transcript)	1	114	34	73	0.0		
+Brain-Substantia-nigra	chr5_36872442	chr5_36805027_T_C_b38	-67415	-0.244194	intergenic					Y	-	intergenic	intergenic	1	114	54	57	0.0		
+Brain-Substantia-nigra	chr5_40825843	chr5_40805877_G_A_b38	-19966	0.264367	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	114	0	0	0.402		
+Brain-Substantia-nigra	chr5_40825948	chr5_40808844_C_G_b38	-17104	1.71974	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	114	0	10	0.03		
+Brain-Substantia-nigra	chr5_72207968	chr5_72210702_C_T_b38	2734	2.01997	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	1	49	0.015		
+Brain-Substantia-nigra	chr5_72207970	chr5_72210702_C_T_b38	2732	2.04955	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	1	50	0.015		
+Brain-Substantia-nigra	chr5_72207972	chr5_72210702_C_T_b38	2730	2.19277	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	1	53	0.017		
+Brain-Substantia-nigra	chr5_72207973	chr5_72200592_A_G_b38	-7381	1.01238	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	2	89	0.0		
+Brain-Substantia-nigra	chr5_72207974	chr5_72210702_C_T_b38	2728	1.71888	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	1	57	0.0		
+Brain-Substantia-nigra	chr5_77432756	chr5_77432260_C_T_b38	-496	-0.415123	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	35	79	0.0		
+Brain-Substantia-nigra	chr5_77432760	chr5_77432260_C_T_b38	-500	-0.397749	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	35	79	0.0		
+Brain-Substantia-nigra	chr5_77432761	chr5_77432260_C_T_b38	-501	-0.379528	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	37	77	0.0		
+Brain-Substantia-nigra	chr5_77432762	chr5_77432260_C_T_b38	-502	-0.38925	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	39	75	0.0		
+Brain-Substantia-nigra	chr5_77432774	chr5_77432260_C_T_b38	-514	-0.351174	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	52	62	0.0		
+Brain-Substantia-nigra	chr5_77432794	chr5_77432260_C_T_b38	-534	-0.347355	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	49	65	0.0		
+Brain-Substantia-nigra	chr5_77432797	chr5_77432260_C_T_b38	-537	-0.341525	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	50	64	0.0		
+Brain-Substantia-nigra	chr5_77432806	chr5_77432260_C_T_b38	-546	-0.337152	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	48	66	0.0		
+Brain-Substantia-nigra	chr5_77432818	chr5_77432260_C_T_b38	-558	-0.441534	host	ENSG00000164253	0.559015	ENSG00000164253	0.559015	Y	-	exonic	UTR (3')	1	114	47	67	0.0		
+Brain-Substantia-nigra	chr5_80627542	chr5_80630608_C_T_b38	3066	-0.635585	host	ENSG00000228716	-0.56401	ENSG00000228716	-0.56401	Y	-	exonic	UTR (3')	1	114	51	0	0.269		
+Brain-Substantia-nigra	chr6_13788021	chr6_13760721_T_A_b38	-27300	0.589217	host	ENSG00000050393	0.391915	ENSG00000050393	0.391915	Y	-	exonic	UTR (3')	1	114	43	0	0.184		
+Brain-Substantia-nigra	chr6_149591171	chr6_149510738_G_A_b38	-80433	-0.261044	host	ENSG00000055211		ENSG00000055211		Y	+	exonic	UTR (3')	1	114	0	0	0.266		
+Brain-Substantia-nigra	chr6_31268838	chr6_31268690_G_T_b38	-148	0.931762	host	ENSG00000204525		ENSG00000204525		Y	-	exonic	UTR (3')	1	114	2	108	0.0		
+Brain-Substantia-nigra	chr6_31268839	chr6_31268690_G_T_b38	-149	1.07987	host	ENSG00000204525		ENSG00000204525		Y	-	exonic	UTR (3')	1	114	2	110	0.0		
+Brain-Substantia-nigra	chr6_31354117	chr6_31268690_G_T_b38	-85427	1.37244	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	0	23	0.005		
+Brain-Substantia-nigra	chr6_31355313	chr6_31358213_C_A_b38	2900	-0.471184	host	ENSG00000234745		ENSG00000234745		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr6_31355314	chr6_31358213_C_A_b38	2899	-0.446334	host	ENSG00000234745		ENSG00000234745		Y	-	intronic	intronic	0						
+Brain-Substantia-nigra	chr6_42888301	chr6_42862746_G_A_b38	-25555	0.702925	host	ENSG00000146223		ENSG00000146223		N	+	exonic	UTR (3')	1	114	7	6	0.092		
+Brain-Substantia-nigra	chr6_73516361	chr6_73513854_G_A_b38	-2507	0.263464	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	114	24	87	0.0		
+Brain-Substantia-nigra	chr6_73516362	chr6_73510197_G_T_b38	-6165	0.290578	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	114	23	87	0.0		
+Brain-Substantia-nigra	chr6_73516437	chr6_73445623_G_T_b38	-70814	0.430793	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	114	46	61	0.0		
+Brain-Substantia-nigra	chr6_73516444	chr6_73472716_C_CA_b38	-43728	0.416274	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	114	43	63	0.0		
+Brain-Substantia-nigra	chr6_73516539	chr6_73529092_G_A_b38	12553	0.242601	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	114	34	76	0.0		
+Brain-Substantia-nigra	chr6_73516552	chr6_73529092_G_A_b38	12540	0.290534	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	114	49	63	0.0		
+Brain-Substantia-nigra	chr6_87514140	chr6_87478591_G_A_b38	-35549	-0.654423	intergenic					Y	-	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr7_100039323	chr7_100045122_A_G_b38	5799	2.00042	host	ENSG00000106261		ENSG00000106261		Y	+	exonic	UTR (3')	1	114	3	56	0.0		
+Brain-Substantia-nigra	chr7_100212727	chr7_100212802_A_G_b38	75	1.98794	host	ENSG00000239521		ENSG00000239521		Y	-	intronic	intronic	1	114	16	16	0.078		
+Brain-Substantia-nigra	chr7_101091744	chr7_101092360_T_C_b38	616	1.35982	host	ENSG00000169871		ENSG00000169871		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr7_103100377	chr7_102510705_C_G_b38	-589672	0.553137	none on edited strand			ENSG00000161048		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	4	106	0.0		
+Brain-Substantia-nigra	chr7_107919874	chr7_107919746_C_T_b38	-128	-0.221496	host	ENSG00000091140		ENSG00000091140		Y	+	exonic	UTR (3')	1	114	4	109	0.0		
+Brain-Substantia-nigra	chr7_107919875	chr7_107924094_G_A_b38	4219	-0.205639	host	ENSG00000091140		ENSG00000091140		Y	+	exonic	UTR (3')	1	114	3	111	0.0		
+Brain-Substantia-nigra	chr7_107919877	chr7_107924094_G_A_b38	4217	-0.222507	host	ENSG00000091140		ENSG00000091140		Y	+	exonic	UTR (3')	1	114	3	111	0.0		
+Brain-Substantia-nigra	chr7_107919884	chr7_107924094_G_A_b38	4210	-0.249139	host	ENSG00000091140		ENSG00000091140		Y	+	exonic	UTR (3')	1	114	3	110	0.0		
+Brain-Substantia-nigra	chr7_107919888	chr7_107919746_C_T_b38	-142	-0.216725	host	ENSG00000091140		ENSG00000091140		Y	+	exonic	UTR (3')	1	114	3	111	0.0		
+Brain-Substantia-nigra	chr7_128503169	chr7_128510681_C_A_b38	7512	0.78888	host	ENSG00000165055		ENSG00000165055		Y	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr7_128653379	chr7_128656915_CCAGT_C_b38	3536	1.50422	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr7_128654076	chr7_128707530_C_G_b38	53454	-0.661696	host	ENSG00000243679		ENSG00000243679		Y	+	exonic	exon (non-coding transcript)	1	114	43	3	0.164		
+Brain-Substantia-nigra	chr7_129488024	chr7_129473067_A_G_b38	-14957	0.667617	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr7_129488107	chr7_129451126_C_T_b38	-36981	0.639282	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	114	53	31	0.0		
+Brain-Substantia-nigra	chr7_129488121	chr7_129461571_GA_G_b38	-26550	1.12226	host	ENSG00000128578		ENSG00000128578		Y	+	exonic	UTR (3')	1	114	51	0	0.185		
+Brain-Substantia-nigra	chr7_129488131	chr7_129453680_A_G_b38	-34451	0.866196	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	114	54	26	0.020999999999999998		
+Brain-Substantia-nigra	chr7_129488146	chr7_129443482_T_A_b38	-44664	0.688481	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	114	54	29	0.0155		
+Brain-Substantia-nigra	chr7_129488148	chr7_129443482_T_A_b38	-44666	0.816692	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	114	54	6	0.0725		
+Brain-Substantia-nigra	chr7_129488149	chr7_129443482_T_A_b38	-44667	0.88559	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	114	52	5	0.131		
+Brain-Substantia-nigra	chr7_129488151	chr7_129494959_T_A_b38	6808	0.559806	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	114	52	32	0.0		
+Brain-Substantia-nigra	chr7_25119562	chr7_25170535_C_A_b38	50973	-0.580826	intergenic					Y	-	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr7_2722279	chr7_3070457_G_C_b38	348178	0.644901	none on edited strand			ENSG00000174945		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	4	73	0.0		
+Brain-Substantia-nigra	chr7_2722543	chr7_2720161_C_T_b38	-2382	1.09997	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	16	0	0.217		
+Brain-Substantia-nigra	chr7_2722544	chr7_2718675_A_G_b38	-3869	1.15357	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	114	14	0	0.2535		
+Brain-Substantia-nigra	chr7_30517362	chr7_30572831_T_C_b38	55469	0.383538	host	ENSG00000196295	-1.16385	ENSG00000196295	-1.16385	Y	-	exonic	exon (non-coding transcript)	0						
+Brain-Substantia-nigra	chr7_38724659	chr7_38890998_CT_C_b38	166339	-1.19332	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	114	45	0	0.2		
+Brain-Substantia-nigra	chr7_38724696	chr7_38718136_G_A_b38	-6560	1.12932	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr7_44802329	chr7_44804374_C_T_b38	2045	-0.983977	host	ENSG00000196262		ENSG00000196262		Y	+	exonic	UTR (3')	1	114	28	0	0.538		
+Brain-Substantia-nigra	chr7_44832777	chr7_44892939_C_A_b38	60162	0.517264	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	114	37	8	0.114		
+Brain-Substantia-nigra	chr7_44832822	chr7_44833378_G_A_b38	556	-1.31432	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	114	42	0	0.493		
+Brain-Substantia-nigra	chr7_44832888	chr7_44833301_T_C_b38	413	0.475661	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	114	47	0	0.31		
+Brain-Substantia-nigra	chr7_44833300	chr7_44833301_T_C_b38	1	-1.95385	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	114	36	1	0.475		
+Brain-Substantia-nigra	chr7_4897798	chr7_4897762_C_CAG_b38	-36	-0.506782	intergenic					N	-	intergenic	intergenic	1	114	19	1	0.103		
+Brain-Substantia-nigra	chr7_4897803	chr7_4898845_G_A_b38	1042	-0.803497	intergenic					N	-	intergenic	intergenic	1	114	23	9	0.079		
+Brain-Substantia-nigra	chr7_73698138	chr7_73654869_G_A_b38	-43269	2.59292	host	ENSG00000071462		ENSG00000071462		Y	+	exonic	UTR (3')	1	114	18	86	0.0		
+Brain-Substantia-nigra	chr7_92457162	chr7_92544744_A_G_b38	87582	2.61888	host	ENSG00000157259		ENSG00000157259		Y	+	exonic	UTR (3')	1	114	54	40	0.0		
+Brain-Substantia-nigra	chr7_99546640	chr7_100036116_G_C_b38	489476	0.176508	host	ENSG00000221909		ENSG00000221909		N	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr8_11842864	chr8_11843821_G_A_b38	957	-1.4929	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	114	0	1	0.23099999999999998		
+Brain-Substantia-nigra	chr8_11842937	chr8_11842928_C_T_b38	-9	1.19669	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	114	1	59	0.0		
+Brain-Substantia-nigra	chr8_11843176	chr8_11843821_G_A_b38	645	-1.38603	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	114	0	0	0.336		
+Brain-Substantia-nigra	chr8_11843219	chr8_11843218_A_C_b38	-1	-0.538215	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	114	0	0	0.0895		
+Brain-Substantia-nigra	chr8_11843220	chr8_11851321_C_G_b38	8101	0.414427	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	114	0	0	0.148		
+Brain-Substantia-nigra	chr8_11843228	chr8_11827944_A_G_b38	-15284	0.306259	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	114	0	0	0.244		
+Brain-Substantia-nigra	chr8_28753337	chr8_28753176_A_C_b38	-161	2.01711	host	ENSG00000012232		ENSG00000012232		Y	+	exonic	UTR (3')	1	114	0	86	0.0		
+Brain-Substantia-nigra	chr8_30678463	chr8_30679064_A_G_b38	601	1.437	host	ENSG00000104687		ENSG00000104687		Y	-	exonic	UTR (3')	1	114	2	0	0.552		
+Brain-Substantia-nigra	chr8_30678658	chr8_29960035_G_A_b38	-718623	0.190958	host	ENSG00000104687		ENSG00000104687		N	-	exonic	UTR (3')	1	114	7	104	0.0		
+Brain-Substantia-nigra	chr8_38272533	chr8_38530959_A_T_b38	258426	0.349562	host	ENSG00000147548				N	-	exonic	UTR (3')	0						
+Brain-Substantia-nigra	chr9_123104003	chr9_123103999_G_GTA_b38	-4	1.27095	host	ENSG00000011454		ENSG00000011454		N	+	exonic	UTR (3')	1	114	1	34	0.042		
+Brain-Substantia-nigra	chr9_127410470	chr9_127412817_G_A_b38	2347	0.775782	intergenic					N	+	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr9_129148523	chr9_129084495_G_A_b38	-64028	-0.418529	host	ENSG00000119383		ENSG00000119383		Y	+	exonic	UTR (3')	1	114	0	1	0.0275		
+Brain-Substantia-nigra	chr9_129827790	chr9_129831703_T_C_b38	3913	1.2557	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	114	0	64	0.0		
+Brain-Substantia-nigra	chr9_136441103	chr9_136431852_G_A_b38	-9251	-1.19121	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	114	7	11	0.103		
+Brain-Substantia-nigra	chr9_136441145	chr9_136441147_A_G_b38	2	0.627673	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	114	4	3	0.1745		
+Brain-Substantia-nigra	chr9_35766104	chr9_35767756_G_A_b38	1652	-0.550954	intergenic					N	+	intergenic	intergenic	0						
+Brain-Substantia-nigra	chr9_36215250	chr9_36216429_G_A_b38	1179	-0.730814	host	ENSG00000159921		ENSG00000159921		Y	-	exonic	UTR (3')	0						

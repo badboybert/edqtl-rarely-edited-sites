@@ -1,0 +1,871 @@
+tissue	site	lead	lead_dist	edqtl_slope	host_status	host_sa	host_sa_eqtl_slope	host_t11	host_t11_eqtl_slope	in_existing_table	edited_strand	region	region_detail	in_matrix	n_samples	n_missing	n_zero	median	n_nonzero_with_tpm	rho_nonzero_tpm
+Brain-Hypothalamus	chr10_101017482	chr10_101017704_T_C_b38	222	-0.558193	host	ENSG00000186862		ENSG00000186862		N	-	exonic	UTR (3')	1	170	97	11	0.065		
+Brain-Hypothalamus	chr10_102476485	chr10_102582744_A_G_b38	106259	0.443284	host	ENSG00000138111	0.468894	ENSG00000138111	0.468894	Y	+	exonic	UTR (3')	1	170	45	82	0.0		
+Brain-Hypothalamus	chr10_102863348	chr10_102863821_C_T_b38	473	-0.568309	host	ENSG00000166275	-0.523865	ENSG00000166275	-0.523865	Y	+	exonic	UTR (3')	1	170	12	23	0.046		
+Brain-Hypothalamus	chr10_119572354	chr10_119565256_A_G_b38	-7098	-0.27267	host	ENSG00000151923		ENSG00000151923		N	-	exonic	UTR (3')	1	170	41	0	0.412		
+Brain-Hypothalamus	chr10_123694789	chr10_123691936_T_C_b38	-2853	1.07256	intergenic					N	+	intergenic	intergenic	1	170	83	53	0.0		
+Brain-Hypothalamus	chr10_123694792	chr10_123691936_T_C_b38	-2856	1.03068	intergenic					N	+	intergenic	intergenic	1	170	84	59	0.0		
+Brain-Hypothalamus	chr10_131966580	chr10_131975882_C_G_b38	9302	0.413365	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	55	109	0.0		
+Brain-Hypothalamus	chr10_131966637	chr10_131957692_G_A_b38	-8945	0.441286	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	43	123	0.0		
+Brain-Hypothalamus	chr10_131966656	chr10_131957692_G_A_b38	-8964	0.503563	host	ENSG00000176171		ENSG00000176171		N	-	exonic	UTR (3')	1	170	38	130	0.0		
+Brain-Hypothalamus	chr10_131966672	chr10_131967106_T_C_b38	434	0.358828	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	170	51	109	0.0		
+Brain-Hypothalamus	chr10_131966680	chr10_131916667_T_C_b38	-50013	0.350267	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	50	111	0.0		
+Brain-Hypothalamus	chr10_131966695	chr10_131956344_C_G_b38	-10351	0.427143	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	170	51	116	0.0		
+Brain-Hypothalamus	chr10_131966699	chr10_131974125_C_T_b38	7426	0.39492	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	170	54	112	0.0		
+Brain-Hypothalamus	chr10_131966715	chr10_131967945_C_T_b38	1230	0.44946	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	170	41	93	0.0		
+Brain-Hypothalamus	chr10_131966733	chr10_131921167_C_T_b38	-45566	0.513092	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	170	44	110	0.0		
+Brain-Hypothalamus	chr10_131966966	chr10_131967945_C_T_b38	979	0.358382	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	170	69	87	0.0		
+Brain-Hypothalamus	chr10_15075708	chr10_15064160_T_C_b38	-11548	-0.651081	intergenic					N	-	intergenic	intergenic	1	170	1	0	0.077		
+Brain-Hypothalamus	chr10_15075711	chr10_15064067_C_T_b38	-11644	-1.13382	intergenic					N	-	intergenic	intergenic	1	170	1	0	0.549		
+Brain-Hypothalamus	chr10_15075717	chr10_15064067_C_T_b38	-11650	-0.398937	intergenic					N	-	intergenic	intergenic	1	170	1	0	0.166		
+Brain-Hypothalamus	chr10_15076511	chr10_15073591_T_C_b38	-2920	0.385141	intergenic					N	-	intergenic	intergenic	1	170	6	15	0.033		
+Brain-Hypothalamus	chr10_15076570	chr10_15069594_C_T_b38	-6976	-0.278069	intergenic					N	-	intergenic	intergenic	1	170	16	0	0.4685		
+Brain-Hypothalamus	chr10_15077415	chr10_15070602_T_G_b38	-6813	-0.314676	intergenic					N	-	intergenic	intergenic	1	170	10	0	0.151		
+Brain-Hypothalamus	chr10_22536652	chr10_22536661_AATC_A_b38	9	1.61875	host	ENSG00000150867		ENSG00000150867		N	-	exonic	UTR (3')	1	170	13	133	0.0		
+Brain-Hypothalamus	chr10_28523033	chr10_28511241_C_T_b38	-11792	0.272512	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	170	11	147	0.0		
+Brain-Hypothalamus	chr10_28523048	chr10_28491444_T_C_b38	-31604	0.570166	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	170	15	84	0.0		
+Brain-Hypothalamus	chr10_28523223	chr10_28514790_A_G_b38	-8433	0.407827	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	170	11	1	0.089		
+Brain-Hypothalamus	chr10_28523253	chr10_28521449_T_C_b38	-1804	0.64026	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	170	8	59	0.02		
+Brain-Hypothalamus	chr10_28523689	chr10_28571289_C_T_b38	47600	0.528974	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	170	15	25	0.039		
+Brain-Hypothalamus	chr10_29460654	chr10_29191673_G_T_b38	-268981	0.498349	host	ENSG00000224597				N	+	intronic	intronic	0						
+Brain-Hypothalamus	chr10_63623753	chr10_63639849_C_G_b38	16096	0.500206	host	ENSG00000165476		ENSG00000165476		Y	+	exonic	UTR (3')	1	170	40	62	0.0165		
+Brain-Hypothalamus	chr10_68283156	chr10_68256921_G_C_b38	-26235	-0.397368	host	ENSG00000108187		ENSG00000108187		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr10_71299923	chr10_71301951_A_G_b38	2028	0.37795	host	ENSG00000107731		ENSG00000107731		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr10_72234997	chr10_72346996_A_G_b38	111999	0.55947	host	ENSG00000166295		ENSG00000166295		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr10_72235009	chr10_72558804_A_T_b38	323795	0.447759	host	ENSG00000166295		ENSG00000166295		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr10_73249034	chr10_73225457_A_T_b38	-23577	-0.678656	host	ENSG00000182180				N	-	exonic	UTR (3')	1	170	3	2	0.048		
+Brain-Hypothalamus	chr10_80432476	chr10_80437823_AC_A_b38	5347	0.532192	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	35	0.005		
+Brain-Hypothalamus	chr10_80432482	chr10_80436260_G_A_b38	3778	0.798655	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	23	0.006		
+Brain-Hypothalamus	chr10_80432547	chr10_80422572_G_A_b38	-9975	0.476966	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	0	0.033		
+Brain-Hypothalamus	chr10_80432601	chr10_80429722_C_T_b38	-2879	0.552471	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	20	0.014		
+Brain-Hypothalamus	chr10_80432633	chr10_80439507_T_A_b38	6874	0.304585	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	147	0.0		
+Brain-Hypothalamus	chr10_80435093	chr10_80411827_G_A_b38	-23266	0.438436	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr10_80435134	chr10_80436537_T_C_b38	1403	0.580928	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr10_80435139	chr10_80436305_A_G_b38	1166	0.419024	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	109	32	0.0		
+Brain-Hypothalamus	chr10_80435562	chr10_80411769_T_C_b38	-23793	0.534933	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	83	30	0.042		
+Brain-Hypothalamus	chr10_80435603	chr10_80435599_A_C_b38	-4	0.448751	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	94	0	0.286		
+Brain-Hypothalamus	chr10_80436227	chr10_80436260_G_A_b38	33	0.650412	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	46	0	0.5		
+Brain-Hypothalamus	chr10_80436232	chr10_80393439_G_A_b38	-42793	0.288565	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	38	0	0.358		
+Brain-Hypothalamus	chr10_80436326	chr10_80436473_C_T_b38	147	0.343442	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	23	0	0.282		
+Brain-Hypothalamus	chr10_80522277	chr10_80605320_A_G_b38	83043	0.376831	host	ENSG00000108219		ENSG00000108219		N	+	exonic	UTR (3')	1	170	71	69	0.0		
+Brain-Hypothalamus	chr10_87208315	chr10_87243107_G_A_b38	34792	0.378483	host	ENSG00000223482		ENSG00000223482		Y	-	intronic	intronic	1	170	42	0	0.6735		
+Brain-Hypothalamus	chr10_87208328	chr10_87323220_G_A_b38	114892	0.408619	host	ENSG00000223482		ENSG00000223482		N	-	intronic	intronic	1	170	45	0	0.725		
+Brain-Hypothalamus	chr10_89331265	chr10_89315749_C_T_b38	-15516	-0.384763	host	ENSG00000107798				N	-	intronic	intronic	1	170	22	0	0.405		
+Brain-Hypothalamus	chr10_89331335	chr10_89336360_C_A_b38	5025	-0.481122	host	ENSG00000107798				N	-	intronic	intronic	1	170	67	0	0.318		
+Brain-Hypothalamus	chr10_89331347	chr10_89331455_G_C_b38	108	-0.30201	host	ENSG00000107798				N	-	intronic	intronic	1	170	73	0	0.367		
+Brain-Hypothalamus	chr10_89331351	chr10_89334781_G_A_b38	3430	-0.542373	host	ENSG00000107798				N	-	intronic	intronic	1	170	74	4	0.1405		
+Brain-Hypothalamus	chr10_89331352	chr10_89330794_T_C_b38	-558	-0.432337	host	ENSG00000107798				N	-	intronic	intronic	1	170	78	0	0.3035		
+Brain-Hypothalamus	chr10_89331742	chr10_89334781_G_A_b38	3039	0.799363	host	ENSG00000107798				N	-	intronic	intronic	1	170	91	3	0.111		
+Brain-Hypothalamus	chr10_89331776	chr10_89376313_C_T_b38	44537	-0.43158	host	ENSG00000107798				N	-	intronic	intronic	0						
+Brain-Hypothalamus	chr10_89331777	chr10_89306318_A_G_b38	-25459	-0.426845	host	ENSG00000107798				N	-	intronic	intronic	1	170	109	1	0.161		
+Brain-Hypothalamus	chr10_89331783	chr10_89331455_G_C_b38	-328	-0.52373	host	ENSG00000107798				N	-	intronic	intronic	0						
+Brain-Hypothalamus	chr11_118748643	chr11_118757664_C_T_b38	9021	-0.435378	host	ENSG00000110367	-0.443555	ENSG00000110367	-0.443555	Y	-	exonic	UTR (3')	1	170	0	5	0.0375		
+Brain-Hypothalamus	chr11_119094649	chr11_119107201_A_G_b38	12552	0.483961	host	ENSG00000188486		ENSG00000188486		Y	-	exonic	UTR (3')	1	170	20	69	0.011		
+Brain-Hypothalamus	chr11_16756919	chr11_16754315_A_G_b38	-2604	0.393764	intergenic					Y	+	intergenic	intergenic	1	170	93	54	0.0		
+Brain-Hypothalamus	chr11_16756920	chr11_16661080_A_G_b38	-95840	-0.465654	intergenic					Y	+	intergenic	intergenic	1	170	89	56	0.0		
+Brain-Hypothalamus	chr11_43860792	chr11_43772023_CAT_C_b38	-88769	0.360108	none on edited strand			ENSG00000246250		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	49	0	0.286		
+Brain-Hypothalamus	chr11_43866168	chr11_43817104_A_G_b38	-49064	-0.454715	none on edited strand			ENSG00000246250		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	110	11	0.066		
+Brain-Hypothalamus	chr11_63571737	chr11_63455672_G_A_b38	-116065	-0.774588	intergenic					N	-	intergenic	intergenic	1	170	16	1	0.13		
+Brain-Hypothalamus	chr11_6492713	chr11_6512735_G_T_b38	20022	-0.499358	none on edited strand			ENSG00000283977		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr11_6492715	chr11_6593957_A_T_b38	101242	0.567732	none on edited strand			ENSG00000283977		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr11_68614763	chr11_68565732_C_T_b38	-49031	-0.521907	host	ENSG00000110075		ENSG00000110075		Y	+	exonic	UTR (3')	1	170	1	77	0.009		
+Brain-Hypothalamus	chr11_767855	chr11_762441_A_C_b38	-5414	0.41093	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	170	0	2	0.054		
+Brain-Hypothalamus	chr11_767865	chr11_750849_A_T_b38	-17016	0.446511	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	170	1	6	0.044		
+Brain-Hypothalamus	chr11_767867	chr11_771716_A_C_b38	3849	0.442729	host	ENSG00000177225		ENSG00000177225		N	-	exonic	UTR (3')	1	170	1	21	0.027		
+Brain-Hypothalamus	chr11_769112	chr11_751726_C_T_b38	-17386	0.58488	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	170	11	7	0.077		
+Brain-Hypothalamus	chr11_770002	chr11_762441_A_C_b38	-7561	-0.535967	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	170	6	84	0.0		
+Brain-Hypothalamus	chr11_77023912	chr11_76971704_A_G_b38	-52208	-0.668649	host	ENSG00000078124		ENSG00000078124		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr11_781096	chr11_780827_C_T_b38	-269	-0.353936	host	ENSG00000255284	0.62656	ENSG00000255284	0.62656	Y	+	intronic	intronic	1	170	71	95	0.0		
+Brain-Hypothalamus	chr11_781109	chr11_780827_C_T_b38	-282	-0.351154	host	ENSG00000255284	0.62656	ENSG00000255284	0.62656	Y	+	intronic	intronic	1	170	68	79	0.0		
+Brain-Hypothalamus	chr11_781185	chr11_780321_C_CTG_b38	-864	0.323518	host	ENSG00000255284	-0.639113	ENSG00000255284	-0.639113	N	+	intronic	intronic	1	170	74	93	0.0		
+Brain-Hypothalamus	chr11_93478754	chr11_93479609_G_A_b38	855	-0.789489	host	ENSG00000166002		ENSG00000166002		Y	-	exonic	UTR (3')	1	170	32	11	0.074		
+Brain-Hypothalamus	chr11_93734933	chr11_94599565_G_T_b38	864632	-0.506541	host	ENSG00000166012		ENSG00000166012		N	-	exonic	exon (non-coding transcript)	1	170	78	31	0.041		
+Brain-Hypothalamus	chr12_102050193	chr12_102155671_C_G_b38	105478	-0.317484	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	59	111	0.0		
+Brain-Hypothalamus	chr12_102050203	chr12_102145521_TA_T_b38	95318	-0.283802	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	68	101	0.0		
+Brain-Hypothalamus	chr12_102050278	chr12_102010341_A_T_b38	-39937	-0.259375	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	96	73	0.0		
+Brain-Hypothalamus	chr12_102050281	chr12_102010341_A_T_b38	-39940	-0.260291	host	ENSG00000120860		ENSG00000120860		Y	-	intronic	intronic	1	170	99	69	0.0		
+Brain-Hypothalamus	chr12_102050289	chr12_102010341_A_T_b38	-39948	-0.234533	host	ENSG00000120860		ENSG00000120860		Y	-	intronic	intronic	1	170	107	62	0.0		
+Brain-Hypothalamus	chr12_106252561	chr12_106253490_C_T_b38	929	0.699818	host	ENSG00000277715				N	+	exonic	exon (non-coding transcript)	1	170	54	16	0.065		
+Brain-Hypothalamus	chr12_108785196	chr12_108835645_TA_T_b38	50449	-0.507254	host	ENSG00000084112		ENSG00000084112		Y	-	exonic	UTR (3')	1	170	100	4	0.136		
+Brain-Hypothalamus	chr12_109851697	chr12_109865319_C_A_b38	13622	0.36925	host	ENSG00000139433	-0.172807	ENSG00000139433	-0.172807	N	-	exonic	UTR (3')	1	170	2	103	0.0		
+Brain-Hypothalamus	chr12_120461182	chr12_120467924_G_A_b38	6742	-0.657136	host	ENSG00000257218	0.768398	ENSG00000257218	0.768398	N	+	exonic	UTR (3')	1	170	86	8	0.096		
+Brain-Hypothalamus	chr12_120461288	chr12_120551993_A_G_b38	90705	-0.298069	none on edited strand			ENSG00000257218	1.03918	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	71	99	0.0		
+Brain-Hypothalamus	chr12_120763885	chr12_120756250_C_T_b38	-7635	0.80201	host	ENSG00000157837	-0.261855	ENSG00000157837	-0.261855	Y	-	exonic	UTR (3')	1	170	4	52	0.021		
+Brain-Hypothalamus	chr12_131846649	chr12_131847156_C_T_b38	507	-0.489502	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	0						
+Brain-Hypothalamus	chr12_131848360	chr12_131847156_C_T_b38	-1204	-0.621549	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	170	105	14	0.05		
+Brain-Hypothalamus	chr12_131848366	chr12_131666325_T_C_b38	-182041	0.317903	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	170	101	9	0.046		
+Brain-Hypothalamus	chr12_131922207	chr12_131930224_G_T_b38	8017	0.572943	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	170	7	45	0.022		
+Brain-Hypothalamus	chr12_131922592	chr12_131922544_A_G_b38	-48	1.12295	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	170	4	1	0.2675		
+Brain-Hypothalamus	chr12_132136852	chr12_132140560_G_A_b38	3708	-0.335849	host	ENSG00000185163	0.462954	ENSG00000185163	0.462954	Y	-	exonic	UTR (3')	1	170	50	117	0.0		
+Brain-Hypothalamus	chr12_132840806	chr12_132788599_C_T_b38	-52207	-0.547763	host	ENSG00000072609		ENSG00000072609		Y	-	exonic	UTR (3')	1	170	6	71	0.014		
+Brain-Hypothalamus	chr12_26972445	chr12_26971595_GATTT_G_b38	-850	0.350389	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	63	106	0.0		
+Brain-Hypothalamus	chr12_53158260	chr12_52232572_G_A_b38	-925688	0.420022	host	ENSG00000139631		ENSG00000139631		N	-	exonic	UTR (3')	1	170	8	73	0.011		
+Brain-Hypothalamus	chr12_55821789	chr12_56676557_C_T_b38	854768	0.748327	host	ENSG00000123353				N	+	exonic	UTR (3')	1	170	14	133	0.0		
+Brain-Hypothalamus	chr12_56229741	chr12_56220157_G_A_b38	-9584	1.61958	host	ENSG00000139579		ENSG00000139579		Y	+	exonic	UTR (3')	1	170	11	138	0.0		
+Brain-Hypothalamus	chr12_56314601	chr12_56295941_G_C_b38	-18660	-0.402122	host	ENSG00000257727		ENSG00000257727		Y	-	intronic	intronic	1	170	2	164	0.0		
+Brain-Hypothalamus	chr12_68843262	chr12_68830617_C_A_b38	-12645	-0.744809	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	170	7	20	0.056		
+Brain-Hypothalamus	chr12_68843263	chr12_68828577_C_A_b38	-14686	-0.76633	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	170	7	0	0.456		
+Brain-Hypothalamus	chr12_68843268	chr12_68809744_T_A_b38	-33524	-0.369481	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	170	8	62	0.016		
+Brain-Hypothalamus	chr12_68843729	chr12_68837854_A_AT_b38	-5875	-0.293789	host	ENSG00000135679				N	+	exonic	UTR (3')	1	170	2	0	0.222		
+Brain-Hypothalamus	chr12_68843749	chr12_68823018_A_G_b38	-20731	-0.191402	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	170	0	0	0.348		
+Brain-Hypothalamus	chr12_6976603	chr12_6953840_G_A_b38	-22763	0.523498	host	ENSG00000111684		ENSG00000111684		Y	-	exonic	UTR (3')	1	170	25	143	0.0		
+Brain-Hypothalamus	chr12_98604855	chr12_98605333_C_T_b38	478	-0.353681	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	170	51	0	0.429		
+Brain-Hypothalamus	chr12_98604856	chr12_98605333_C_T_b38	477	0.308609	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	170	53	0	0.432		
+Brain-Hypothalamus	chr12_98735045	chr12_98721890_C_G_b38	-13155	-0.589323	host	ENSG00000185046		ENSG00000185046		Y	-	exonic	UTR (3')	1	170	22	32	0.043		
+Brain-Hypothalamus	chr13_113821335	chr13_113821510_G_C_b38	175	-0.375047	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr13_113821343	chr13_113821510_G_C_b38	167	-0.401137	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr13_113821356	chr13_113819885_G_A_b38	-1471	-0.431631	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr13_113821360	chr13_113819885_G_A_b38	-1475	-0.406066	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr13_36846114	chr13_36846211_A_G_b38	97	1.60796	host	ENSG00000120693		ENSG00000120693		Y	-	exonic	UTR (3')	1	170	82	27	0.0505		
+Brain-Hypothalamus	chr13_45334031	chr13_45334032_C_T_b38	1	1.41413	host	ENSG00000133112		ENSG00000133112		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr13_45391631	chr13_45321005_C_G_b38	-70626	0.273675	host	ENSG00000170919		ENSG00000170919		Y	+	exonic	exon (non-coding transcript)	1	170	94	61	0.0		
+Brain-Hypothalamus	chr14_100294017	chr14_100301684_C_T_b38	7667	-0.456707	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	170	25	31	0.036		
+Brain-Hypothalamus	chr14_100296407	chr14_100296403_A_G_b38	-4	-0.906737	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	170	110	1	0.23249999999999998		
+Brain-Hypothalamus	chr14_100296636	chr14_100293401_A_C_b38	-3235	0.518777	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr14_100296637	chr14_100301684_C_T_b38	5047	-0.51675	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr14_100297085	chr14_100301684_C_T_b38	4599	-0.448473	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	1	170	97	0	0.37		
+Brain-Hypothalamus	chr14_100846310	chr14_100846532_G_A_b38	222	0.463414	host	ENSG00000214548				N	+	exonic	exon (non-coding transcript)	1	170	2	0	0.6705000000000001		
+Brain-Hypothalamus	chr14_100850615	chr14_100848826_A_G_b38	-1789	1.71665	host	ENSG00000214548				N	+	intronic	intronic	1	170	9	116	0.0		
+Brain-Hypothalamus	chr14_100850616	chr14_100849144_A_C_b38	-1472	0.635397	host	ENSG00000214548				N	+	intronic	intronic	1	170	9	108	0.0		
+Brain-Hypothalamus	chr14_100850618	chr14_100848826_A_G_b38	-1792	0.82054	host	ENSG00000214548				N	+	intronic	intronic	1	170	9	103	0.0		
+Brain-Hypothalamus	chr14_103684126	chr14_103137233_G_T_b38	-546893	-0.576645	host	ENSG00000126214				N	+	intronic	intronic	1	170	52	17	0.059		
+Brain-Hypothalamus	chr14_20449733	chr14_20449283_A_T_b38	-450	1.07081	host	ENSG00000092094	0.634599	ENSG00000092094	0.634599	Y	-	intronic	intronic	1	170	71	7	0.256		
+Brain-Hypothalamus	chr14_20449814	chr14_20452590_C_G_b38	2776	-0.466864	host	ENSG00000092094	0.62632	ENSG00000092094	0.62632	Y	-	intronic	intronic	1	170	76	26	0.04		
+Brain-Hypothalamus	chr14_20450182	chr14_20452590_C_G_b38	2408	0.419014	host	ENSG00000092094	0.62632	ENSG00000092094	0.62632	Y	-	intronic	intronic	1	170	95	0	0.306		
+Brain-Hypothalamus	chr14_21024150	chr14_21024151_C_T_b38	1	-0.624102	host	ENSG00000165795		ENSG00000165795		Y	-	exonic	UTR (5')	1	170	64	52	0.02		
+Brain-Hypothalamus	chr14_21204973	chr14_21204968_CA_C_b38	-5	0.923463	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	84	58	0.0		
+Brain-Hypothalamus	chr14_24418010	chr14_24410612_T_C_b38	-7398	-0.864953	host	ENSG00000205978		ENSG00000205978		Y	+	exonic	UTR (3')	1	170	95	60	0.0		
+Brain-Hypothalamus	chr14_31095935	chr14_31274507_GTT_G_b38	178572	-1.29984	host	ENSG00000100478		ENSG00000100478		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr14_49784405	chr14_50479412_TTTG_T_b38	695007	0.314798	host	ENSG00000165525				N	-	exonic	UTR (3')	1	170	11	159	0.0		
+Brain-Hypothalamus	chr14_49784406	chr14_50480132_G_T_b38	695726	0.260456	host	ENSG00000165525				N	-	exonic	UTR (3')	1	170	12	158	0.0		
+Brain-Hypothalamus	chr14_49784410	chr14_50482503_G_A_b38	698093	0.306171	host	ENSG00000165525				N	-	exonic	UTR (3')	1	170	10	159	0.0		
+Brain-Hypothalamus	chr14_50244348	chr14_49755931_C_T_b38	-488417	1.47012	host	ENSG00000087299		ENSG00000087299		N	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr14_52775850	chr14_53194170_C_A_b38	418320	-1.1064	host	ENSG00000100522				N	-	exonic	UTR (3')	1	170	72	10	0.08499999999999999		
+Brain-Hypothalamus	chr14_55367486	chr14_55295994_G_C_b38	-71492	0.645228	host	ENSG00000126775	0.239274	ENSG00000126775	0.239274	Y	-	exonic	UTR (3')	1	170	86	0	0.542		
+Brain-Hypothalamus	chr14_64482218	chr14_64155514_A_G_b38	-326704	-0.399555	host	ENSG00000089775		ENSG00000089775		Y	-	exonic	UTR (3')	1	170	82	0	0.2635		
+Brain-Hypothalamus	chr14_64934088	chr14_64919649_G_A_b38	-14439	-0.826729	host	ENSG00000258289	0.800446	ENSG00000258289	0.800446	Y	+	exonic	UTR (3')	1	170	7	86	0.0		
+Brain-Hypothalamus	chr14_64934109	chr14_64921271_G_T_b38	-12838	-0.564196	host	ENSG00000258289	0.808308	ENSG00000258289	0.808308	Y	+	exonic	UTR (3')	1	170	7	109	0.0		
+Brain-Hypothalamus	chr14_64934110	chr14_64921271_G_T_b38	-12839	-0.533456	host	ENSG00000258289	0.808308	ENSG00000258289	0.808308	Y	+	exonic	UTR (3')	1	170	8	118	0.0		
+Brain-Hypothalamus	chr14_64934111	chr14_64919649_G_A_b38	-14462	-0.658028	host	ENSG00000258289	0.800446			N	+	exonic	UTR (3')	1	170	8	37	0.023		
+Brain-Hypothalamus	chr14_64934114	chr14_64912565_A_G_b38	-21549	-0.702318	host	ENSG00000258289	0.800446	ENSG00000258289	0.800446	Y	+	exonic	UTR (3')	1	170	8	17	0.042		
+Brain-Hypothalamus	chr14_64934298	chr14_64904838_C_T_b38	-29460	0.558511	host	ENSG00000258289	-0.630048	ENSG00000258289	-0.630048	Y	+	exonic	UTR (3')	1	170	3	3	0.075		
+Brain-Hypothalamus	chr14_73885026	chr14_73927592_C_T_b38	42566	0.974968	host	ENSG00000140043		ENSG00000140043		Y	+	exonic	UTR (3')	1	170	9	68	0.017		
+Brain-Hypothalamus	chr14_73885027	chr14_73901628_A_G_b38	16601	0.869739	host	ENSG00000140043				N	+	exonic	UTR (3')	1	170	8	70	0.015		
+Brain-Hypothalamus	chr14_73885103	chr14_73918808_T_C_b38	33705	0.526599	host	ENSG00000140043		ENSG00000140043		Y	+	exonic	UTR (3')	1	170	35	85	0.0		
+Brain-Hypothalamus	chr14_73885213	chr14_74001910_C_T_b38	116697	0.438783	none on edited strand					N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	11	82	0.0		
+Brain-Hypothalamus	chr14_74058084	chr14_74033216_AT_A_b38	-24868	0.203084	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	170	0	0	0.484		
+Brain-Hypothalamus	chr14_74058138	chr14_74201663_G_A_b38	143525	-0.183332	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	170	0	0	0.3605		
+Brain-Hypothalamus	chr14_74058146	chr14_74201138_A_G_b38	142992	-0.373215	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	170	0	1	0.066		
+Brain-Hypothalamus	chr14_74058280	chr14_74462159_T_G_b38	403879	0.946711	host	ENSG00000119711				N	-	exonic	UTR (3')	1	170	1	86	0.0		
+Brain-Hypothalamus	chr14_74060242	chr14_74092189_C_G_b38	31947	-0.25247	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	170	6	0	0.3095		
+Brain-Hypothalamus	chr14_74406649	chr14_74406523_C_T_b38	-126	-0.585715	host	ENSG00000183379		ENSG00000183379		N	-	exonic	UTR (3')	1	170	59	66	0.0		
+Brain-Hypothalamus	chr14_74406697	chr14_74406479_T_C_b38	-218	-0.750052	host	ENSG00000183379		ENSG00000183379		N	-	exonic	UTR (3')	1	170	70	34	0.031		
+Brain-Hypothalamus	chr14_92118850	chr14_92173712_A_AATT_b38	54862	0.502033	host	ENSG00000183648		ENSG00000183648		Y	-	exonic	UTR (5')	1	170	37	117	0.0		
+Brain-Hypothalamus	chr14_92118874	chr14_92117677_C_CTTTT_b38	-1197	0.501456	host	ENSG00000183648		ENSG00000183648		Y	-	exonic	UTR (5')	1	170	43	1	0.129		
+Brain-Hypothalamus	chr15_20439394	chr15_20490507_G_A_b38	51113	-1.00386	host	ENSG00000180229		ENSG00000180229		N	-	intronic	intronic	1	170	20	12	0.041		
+Brain-Hypothalamus	chr15_22777996	chr15_22766619_A_C_b38	-11377	-0.285181	host	ENSG00000170113				N	+	intronic	intronic	1	170	23	0	0.467		
+Brain-Hypothalamus	chr15_40033664	chr15_40036091_A_G_b38	2427	-0.243781	host	ENSG00000128829		ENSG00000128829		Y	+	intronic	intronic	0						
+Brain-Hypothalamus	chr15_40419883	chr15_40425103_G_A_b38	5220	0.232487	host	ENSG00000128928		ENSG00000128928		Y	+	exonic	UTR (3')	1	170	3	150	0.0		
+Brain-Hypothalamus	chr15_40419886	chr15_40417902_G_T_b38	-1984	0.420299	host	ENSG00000128928		ENSG00000128928		N	+	exonic	UTR (3')	1	170	3	116	0.0		
+Brain-Hypothalamus	chr15_42532297	chr15_42523682_C_G_b38	-8615	-0.693002	host	ENSG00000092531		ENSG00000092531		Y	+	exonic	UTR (3')	1	170	9	14	0.062		
+Brain-Hypothalamus	chr15_50369666	chr15_50358726_C_T_b38	-10940	0.62274	host	ENSG00000244879	0.793087	ENSG00000244879	0.793087	Y	+	exonic	exon (non-coding transcript)	1	170	78	13	0.097		
+Brain-Hypothalamus	chr15_50369701	chr15_50358198_G_A_b38	-11503	-0.535036	host	ENSG00000244879	0.791264	ENSG00000244879	0.791264	Y	+	exonic	exon (non-coding transcript)	1	170	85	53	0.0		
+Brain-Hypothalamus	chr15_50369784	chr15_50317890_C_A_b38	-51894	-0.299064	host	ENSG00000244879	0.794772	ENSG00000244879	0.794772	Y	+	exonic	exon (non-coding transcript)	1	170	64	106	0.0		
+Brain-Hypothalamus	chr15_50369785	chr15_50317890_C_A_b38	-51895	-0.303978	host	ENSG00000244879	0.794772	ENSG00000244879	0.794772	Y	+	exonic	exon (non-coding transcript)	1	170	63	106	0.0		
+Brain-Hypothalamus	chr15_50369786	chr15_50317890_C_A_b38	-51896	-0.248206	host	ENSG00000244879	0.794772	ENSG00000244879	0.794772	Y	+	exonic	exon (non-coding transcript)	1	170	64	95	0.0		
+Brain-Hypothalamus	chr15_50369932	chr15_50358604_G_C_b38	-11328	0.302684	host	ENSG00000244879	-0.629509	ENSG00000244879	-0.629509	Y	+	exonic	exon (non-coding transcript)	1	170	71	82	0.0		
+Brain-Hypothalamus	chr15_50370352	chr15_50369685_T_C_b38	-667	0.302876	host	ENSG00000244879	-0.793087	ENSG00000244879	-0.793087	Y	+	exonic	exon (non-coding transcript)	1	170	40	111	0.0		
+Brain-Hypothalamus	chr15_50370418	chr15_50356142_T_C_b38	-14276	-0.295951	host	ENSG00000244879	0.814978	ENSG00000244879	0.814978	Y	+	exonic	exon (non-coding transcript)	1	170	37	122	0.0		
+Brain-Hypothalamus	chr15_50370551	chr15_50319839_A_AAAAT_b38	-50712	-0.288096	host	ENSG00000244879	0.80757	ENSG00000244879	0.80757	Y	+	exonic	exon (non-coding transcript)	1	170	23	138	0.0		
+Brain-Hypothalamus	chr15_50370586	chr15_50356142_T_C_b38	-14444	-0.335561	host	ENSG00000244879	0.814978	ENSG00000244879	0.814978	Y	+	exonic	exon (non-coding transcript)	1	170	22	119	0.0		
+Brain-Hypothalamus	chr15_50370931	chr15_50358726_C_T_b38	-12205	-0.430732	host	ENSG00000244879	0.793087	ENSG00000244879	0.793087	Y	+	exonic	exon (non-coding transcript)	1	170	4	107	0.0		
+Brain-Hypothalamus	chr15_51910344	chr15_51192208_G_A_b38	-718136	0.594115	host	ENSG00000138594		ENSG00000138594		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr15_52548483	chr15_52567472_C_A_b38	18989	0.30505	host	ENSG00000128989		ENSG00000128989		Y	-	exonic	UTR (3')	1	170	7	162	0.0		
+Brain-Hypothalamus	chr15_52634216	chr15_52548285_G_A_b38	-85931	-0.248089	host	ENSG00000047346		ENSG00000047346		N	-	intronic	intronic	1	170	98	71	0.0		
+Brain-Hypothalamus	chr15_55317492	chr15_55314665_C_T_b38	-2827	0.5899	host	ENSG00000225973		ENSG00000225973		Y	-	exonic	UTR (3')	1	170	45	86	0.0		
+Brain-Hypothalamus	chr15_55317493	chr15_55343139_T_C_b38	25646	0.495778	host	ENSG00000225973		ENSG00000225973		Y	-	exonic	UTR (3')	1	170	47	101	0.0		
+Brain-Hypothalamus	chr15_55317497	chr15_55273341_G_A_b38	-44156	0.661695	host	ENSG00000225973	-0.464163	ENSG00000225973	-0.464163	Y	-	exonic	UTR (3')	1	170	56	45	0.029		
+Brain-Hypothalamus	chr15_63070302	chr15_63062893_C_G_b38	-7409	1.20431	host	ENSG00000140416		ENSG00000140416		Y	+	exonic	UTR (3')	1	170	45	45	0.071		
+Brain-Hypothalamus	chr15_64154774	chr15_64154773_C_G_b38	-1	-0.75716	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	170	66	30	0.034		
+Brain-Hypothalamus	chr15_64155237	chr15_64154766_G_A_b38	-471	-0.49459	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	170	52	0	0.304		
+Brain-Hypothalamus	chr15_75353371	chr15_75342418_G_A_b38	-10953	0.988254	host	ENSG00000140398		ENSG00000140398		Y	+	intronic	intronic	1	170	78	4	0.281		
+Brain-Hypothalamus	chr15_75353746	chr15_75353624_CCT_C_b38	-122	-0.680332	host	ENSG00000140398		ENSG00000140398		Y	+	exonic	CDS	1	170	38	0	0.8394999999999999		
+Brain-Hypothalamus	chr15_77110230	chr15_77532304_CT_C_b38	422074	0.252403	host	ENSG00000173517	-0.291205	ENSG00000173517	-0.291205	N	-	exonic	UTR (3')	1	170	89	72	0.0		
+Brain-Hypothalamus	chr15_84643665	chr15_84643645_ACTTGGCTCCGTGTTCCAT_A_b38	-20	0.334572	host	ENSG00000177082				N	-	exonic	CDS	1	170	39	129	0.0		
+Brain-Hypothalamus	chr15_89899374	chr15_89871410_C_G_b38	-27964	0.752115	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr15_89901422	chr15_89896395_T_C_b38	-5027	-0.540356	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	170	72	1	0.191		
+Brain-Hypothalamus	chr15_89901453	chr15_89873508_T_C_b38	-27945	-0.511243	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	170	106	0	0.151		
+Brain-Hypothalamus	chr15_89901461	chr15_89873508_T_C_b38	-27953	-0.640192	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	170	85	14	0.08		
+Brain-Hypothalamus	chr15_90082853	chr15_90075850_C_G_b38	-7003	0.421845	intergenic					N	-	intergenic	intergenic	0						
+Brain-Hypothalamus	chr15_90083360	chr15_90083359_C_A_b38	-1	-0.794693	host	ENSG00000182054		ENSG00000182054		Y	-	exonic	UTR (3')	1	170	7	16	0.065		
+Brain-Hypothalamus	chr16_1361127	chr16_1361128_C_T_b38	1	-1.00324	host	ENSG00000090581		ENSG00000090581		Y	+	intronic	intronic	1	170	110	1	0.333		
+Brain-Hypothalamus	chr16_22288068	chr16_21733401_C_T_b38	-554667	0.870971	host	ENSG00000103319				N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr16_31040970	chr16_31037537_G_A_b38	-3433	-0.684837	host	ENSG00000103496		ENSG00000103496		Y	+	intronic	intronic	0						
+Brain-Hypothalamus	chr16_412223	chr16_407768_G_C_b38	-4455	-0.160498	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	12	157	0.0		
+Brain-Hypothalamus	chr16_50317895	chr16_50356858_C_T_b38	38963	-0.394585	host	ENSG00000121281		ENSG00000121281		Y	+	exonic	UTR (3')	1	170	9	160	0.0		
+Brain-Hypothalamus	chr16_50317896	chr16_50356858_C_T_b38	38962	-0.385621	host	ENSG00000121281				N	+	exonic	UTR (3')	1	170	9	157	0.0		
+Brain-Hypothalamus	chr16_58513168	chr16_58551465_C_A_b38	38297	1.17615	host	ENSG00000103034		ENSG00000103034		Y	+	exonic	UTR (3')	1	170	0	10	0.02		
+Brain-Hypothalamus	chr16_69322876	chr16_69322791_C_T_b38	-85	0.679377	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr16_69323322	chr16_69394049_A_G_b38	70727	0.930349	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	1	170	110	38	0.0		
+Brain-Hypothalamus	chr16_75444036	chr16_75402663_T_C_b38	-41373	-0.630989	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	1	170	27	23	0.057		
+Brain-Hypothalamus	chr16_75445424	chr16_75278494_C_T_b38	-166930	-0.387564	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	1	170	110	0	0.349		
+Brain-Hypothalamus	chr16_75445570	chr16_75428183_G_A_b38	-17387	0.312126	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr16_75445572	chr16_75404336_C_T_b38	-41236	0.390826	host	ENSG00000166822				N	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr16_80980773	chr16_81029544_C_T_b38	48771	0.384273	host	ENSG00000103121		ENSG00000103121		N	-	exonic	UTR (3')	1	170	1	2	0.082		
+Brain-Hypothalamus	chr16_80980779	chr16_80994699_G_T_b38	13920	0.243095	host	ENSG00000103121		ENSG00000103121		Y	-	exonic	UTR (3')	1	170	0	0	0.5185		
+Brain-Hypothalamus	chr16_80980783	chr16_80971836_T_A_b38	-8947	-0.266706	host	ENSG00000103121		ENSG00000103121		N	-	exonic	UTR (3')	1	170	0	0	0.0925		
+Brain-Hypothalamus	chr16_84173186	chr16_84037456_C_G_b38	-135730	0.344358	host	ENSG00000154099		ENSG00000154099		N	+	intronic	intronic	1	170	99	5	0.07		
+Brain-Hypothalamus	chr16_84174706	chr16_84172779_G_A_b38	-1927	-0.455443	host	ENSG00000154099		ENSG00000154099		N	+	exonic	CDS	1	170	37	29	0.033		
+Brain-Hypothalamus	chr16_89563498	chr16_89563903_G_A_b38	405	1.30256	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	170	58	12	0.1		
+Brain-Hypothalamus	chr16_89563499	chr16_89563328_C_T_b38	-171	0.917553	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	170	63	79	0.0		
+Brain-Hypothalamus	chr16_9110918	chr16_9106465_A_C_b38	-4453	-0.686336	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	170	48	15	0.082		
+Brain-Hypothalamus	chr16_9110958	chr16_9106375_GT_G_b38	-4583	-0.521832	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	170	36	47	0.029		
+Brain-Hypothalamus	chr16_9110959	chr16_9106375_GT_G_b38	-4584	-0.424437	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	170	38	37	0.031		
+Brain-Hypothalamus	chr17_1004014	chr17_1004075_C_T_b38	61	-0.796492	host	ENSG00000159842		ENSG00000159842		Y	-	exonic	UTR (3')	1	170	0	8	0.013		
+Brain-Hypothalamus	chr17_30186159	chr17_30159358_T_G_b38	-26801	0.39838	host	ENSG00000126653		ENSG00000126653		Y	+	exonic	UTR (3')	1	170	2	24	0.0295		
+Brain-Hypothalamus	chr17_30794622	chr17_30616552_C_T_b38	-178070	0.734544	none on edited strand			ENSG00000176390	-0.565187	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	105	13	0.043		
+Brain-Hypothalamus	chr17_30795813	chr17_30729320_G_A_b38	-66493	0.346037	none on edited strand			ENSG00000176390		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	47	0	0.392		
+Brain-Hypothalamus	chr17_30795912	chr17_30917005_C_T_b38	121093	0.461412	none on edited strand			ENSG00000176390	-0.635166	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr17_32328709	chr17_32436776_A_G_b38	108067	0.636752	host	ENSG00000108666				N	-	exonic	UTR (3')	1	170	66	1	0.2705		
+Brain-Hypothalamus	chr17_32380972	chr17_32318486_A_C_b38	-62486	1.80613	host	ENSG00000010244		ENSG00000010244		Y	+	exonic	UTR (3')	1	170	85	82	0.0		
+Brain-Hypothalamus	chr17_3501741	chr17_3502843_C_A_b38	1102	-0.755917	host	ENSG00000108381		ENSG00000108381		Y	+	exonic	UTR (3')	1	170	66	9	0.083		
+Brain-Hypothalamus	chr17_3661417	chr17_3661393_C_T_b38	-24	0.841177	host	ENSG00000040531	-0.446464	ENSG00000040531	-0.446464	Y	+	exonic	UTR (3')	1	170	79	77	0.0		
+Brain-Hypothalamus	chr17_37477606	chr17_37743574_A_G_b38	265968	0.289424	host	ENSG00000276234		ENSG00000276234		N	+	exonic	UTR (3')	1	170	87	69	0.0		
+Brain-Hypothalamus	chr17_37477987	chr17_37477986_C_T_b38	-1	1.11619	host	ENSG00000276234		ENSG00000276234		Y	+	exonic	UTR (3')	1	170	55	68	0.0		
+Brain-Hypothalamus	chr17_40283394	chr17_40226560_T_C_b38	-56834	1.31043	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	170	62	92	0.0		
+Brain-Hypothalamus	chr17_4160297	chr17_4160505_G_A_b38	208	1.4719	host	ENSG00000167740		ENSG00000167740		N	+	intronic	intronic	0						
+Brain-Hypothalamus	chr17_4162318	chr17_4132515_G_A_b38	-29803	-0.815949	host	ENSG00000167740		ENSG00000167740		N	+	intronic	intronic	1	170	68	1	0.24		
+Brain-Hypothalamus	chr17_43029741	chr17_43077369_T_C_b38	47628	0.361798	host	ENSG00000108830	-0.30159	ENSG00000108830	-0.30159	N	+	exonic	UTR (3')	1	170	9	141	0.0		
+Brain-Hypothalamus	chr17_43139828	chr17_43320130_A_G_b38	180302	-0.568678	host	ENSG00000198496	1.03759	ENSG00000198496	1.03759	Y	+	exonic	exon (non-coding transcript)	1	170	102	46	0.0		
+Brain-Hypothalamus	chr17_43139838	chr17_43320130_A_G_b38	180292	-0.616917	host	ENSG00000198496	1.03759	ENSG00000198496	1.03759	Y	+	exonic	exon (non-coding transcript)	1	170	95	41	0.0		
+Brain-Hypothalamus	chr17_43139861	chr17_43177155_T_C_b38	37294	0.608981	host	ENSG00000198496	-1.16066	ENSG00000198496	-1.16066	Y	+	exonic	exon (non-coding transcript)	1	170	87	50	0.0		
+Brain-Hypothalamus	chr17_43877233	chr17_43871066_T_C_b38	-6167	-1.06271	host	ENSG00000108852		ENSG00000108852		Y	-	exonic	UTR (3')	1	170	18	118	0.0		
+Brain-Hypothalamus	chr17_46548839	chr17_45776556_G_A_b38	-772283	-0.688548	host	ENSG00000238083	1.30903	ENSG00000238083	1.30903	Y	+	exonic	CDS	1	170	32	138	0.0		
+Brain-Hypothalamus	chr17_46549288	chr17_46268287_A_G_b38	-281001	-0.679351	host	ENSG00000238083	1.30353			N	+	exonic	CDS	1	170	71	98	0.0		
+Brain-Hypothalamus	chr17_4787323	chr17_4787322_A_G_b38	-1	0.730174	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	58	9	0.0925		
+Brain-Hypothalamus	chr17_4787551	chr17_4787322_A_G_b38	-229	-0.469301	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	65	15	0.069		
+Brain-Hypothalamus	chr17_4787552	chr17_4785701_A_C_b38	-1851	0.658351	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	63	22	0.088		
+Brain-Hypothalamus	chr17_4787575	chr17_4786277_T_C_b38	-1298	-0.573345	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	59	3	0.13		
+Brain-Hypothalamus	chr17_4787583	chr17_4789759_G_A_b38	2176	0.583906	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	67	8	0.135		
+Brain-Hypothalamus	chr17_47947681	chr17_48584210_C_T_b38	636529	0.374738	host	ENSG00000108439		ENSG00000108439		Y	+	exonic	UTR (3')	1	170	42	122	0.0		
+Brain-Hypothalamus	chr17_518140	chr17_518022_T_C_b38	-118	1.21958	host	ENSG00000141252		ENSG00000141252		Y	-	exonic	UTR (3')	1	170	45	109	0.0		
+Brain-Hypothalamus	chr17_56888499	chr17_56890043_T_C_b38	1544	0.635327	host	ENSG00000121060		ENSG00000121060		Y	-	exonic	UTR (3')	1	170	94	38	0.0105		
+Brain-Hypothalamus	chr17_56998222	chr17_56998960_A_C_b38	738	-0.407121	host	ENSG00000121064		ENSG00000121064		N	+	intronic	intronic	1	170	60	23	0.042		
+Brain-Hypothalamus	chr17_6121444	chr17_6121466_G_T_b38	22	0.469529	host	ENSG00000179314		ENSG00000179314		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr17_62450674	chr17_62570920_G_A_b38	120246	0.607634	host	ENSG00000087995		ENSG00000087995		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr17_64322726	chr17_64322640_G_A_b38	-86	1.22805	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	17	31	0.079		
+Brain-Hypothalamus	chr17_64322826	chr17_64301096_G_A_b38	-21730	-0.425821	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	18	91	0.0		
+Brain-Hypothalamus	chr17_64322886	chr17_64330722_T_C_b38	7836	-0.342806	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	16	2	0.111		
+Brain-Hypothalamus	chr17_64322939	chr17_64301096_G_A_b38	-21843	-0.387417	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	31	110	0.0		
+Brain-Hypothalamus	chr17_6453128	chr17_6453429_C_G_b38	301	2.37166	host	ENSG00000091622		ENSG00000091622		N	-	exonic	UTR (3')	1	170	22	82	0.0		
+Brain-Hypothalamus	chr17_7419167	chr17_7419509_TC_T_b38	342	1.00645	host	ENSG00000169992		ENSG00000169992		Y	+	exonic	UTR (3')	1	170	0	9	0.036		
+Brain-Hypothalamus	chr17_74770671	chr17_74770652_G_A_b38	-19	1.75529	host	ENSG00000109065		ENSG00000109065		N	-	exonic	UTR (3')	1	170	4	79	0.0085		
+Brain-Hypothalamus	chr17_75889274	chr17_75890807_A_G_b38	1533	-0.198977	host	ENSG00000141569	0.596265	ENSG00000141569	0.596265	N	-	exonic	UTR (3')	1	170	7	159	0.0		
+Brain-Hypothalamus	chr17_75889923	chr17_75890807_A_G_b38	884	1.4841	host	ENSG00000141569	0.596265	ENSG00000141569	0.596265	Y	-	exonic	UTR (3')	1	170	43	15	0.256		
+Brain-Hypothalamus	chr17_78422615	chr17_78422995_T_G_b38	380	-0.666942	host	ENSG00000087157		ENSG00000087157		Y	+	intronic	intronic	0						
+Brain-Hypothalamus	chr17_78674672	chr17_78793909_A_T_b38	119237	0.691067	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	170	2	24	0.021		
+Brain-Hypothalamus	chr17_78674793	chr17_78681399_A_G_b38	6606	0.695127	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	170	1	62	0.008		
+Brain-Hypothalamus	chr17_81388399	chr17_81408210_G_A_b38	19811	-0.531139	host	ENSG00000262877	0.828896	ENSG00000262877	0.828896	Y	-	exonic	exon (non-coding transcript)	1	170	10	138	0.0		
+Brain-Hypothalamus	chr17_81388971	chr17_81389928_C_T_b38	957	-0.482257	host	ENSG00000262877	0.977269	ENSG00000262877	0.977269	N	-	exonic	exon (non-coding transcript)	1	170	81	78	0.0		
+Brain-Hypothalamus	chr17_81681240	chr17_81670535_T_G_b38	-10705	0.187995	host	ENSG00000214087	-0.610553	ENSG00000214087	-0.610553	Y	-	exonic	UTR (3')	1	170	7	163	0.0		
+Brain-Hypothalamus	chr17_82277259	chr17_82910808_C_T_b38	633549	0.348496	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr17_82389652	chr17_82390132_A_C_b38	480	-0.772316	host	ENSG00000181396		ENSG00000181396		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr17_9914429	chr17_9912909_A_G_b38	-1520	-0.443375	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	170	12	71	0.0115		
+Brain-Hypothalamus	chr18_11883842	chr18_11884070_ATATT_A_b38	228	0.902515	host	ENSG00000154889		ENSG00000154889		Y	-	exonic	UTR (3')	1	170	27	33	0.038		
+Brain-Hypothalamus	chr18_13103541	chr18_13148000_G_GTTCT_b38	44459	0.210971	host	ENSG00000101639	-0.853929	ENSG00000101639	-0.853929	Y	+	exonic	CDS	1	170	58	112	0.0		
+Brain-Hypothalamus	chr18_212516	chr18_157275_C_T_b38	-55241	0.189186	host	ENSG00000101557		ENSG00000101557		Y	+	exonic	UTR (3')	1	170	17	147	0.0		
+Brain-Hypothalamus	chr18_723084	chr18_723024_A_G_b38	-60	0.292052	host	ENSG00000176105		ENSG00000176105		Y	-	exonic	UTR (3')	1	170	73	96	0.0		
+Brain-Hypothalamus	chr19_10304999	chr19_10304972_G_A_b38	-27	-0.883667	host	ENSG00000220201		ENSG00000220201		N	-	exonic	UTR (3')	1	170	49	4	0.211		
+Brain-Hypothalamus	chr19_10553581	chr19_10571147_C_T_b38	17566	-0.258122	host	ENSG00000129347	0.42549	ENSG00000129347	0.42549	Y	-	exonic	UTR (3')	1	170	48	122	0.0		
+Brain-Hypothalamus	chr19_10933113	chr19_10894945_G_A_b38	-38168	1.17626	host	ENSG00000142444		ENSG00000142444		Y	+	intronic	intronic	1	170	32	75	0.0		
+Brain-Hypothalamus	chr19_11449944	chr19_12449350_C_G_b38	999406	0.800233	host	ENSG00000130175		ENSG00000130175		Y	+	intronic	intronic	1	170	65	84	0.0		
+Brain-Hypothalamus	chr19_12244076	chr19_12257622_C_CTAAAAATATAAAAAT_b38	13546	0.490468	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	110	35	0.0		
+Brain-Hypothalamus	chr19_12875497	chr19_13575861_A_G_b38	700364	-0.475415	host	ENSG00000105612		ENSG00000105612		N	-	exonic	UTR (3')	1	170	24	125	0.0		
+Brain-Hypothalamus	chr19_13772565	chr19_13773655_G_GAACAA_b38	1090	0.772579	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	83	5	0.129		
+Brain-Hypothalamus	chr19_13773034	chr19_13773382_G_GT_b38	348	-0.653327	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	78	6	0.11649999999999999		
+Brain-Hypothalamus	chr19_13773384	chr19_13772821_C_A_b38	-563	-0.525346	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	16	0	0.4655		
+Brain-Hypothalamus	chr19_13773511	chr19_13780510_C_T_b38	6999	0.534436	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	16	5	0.092		
+Brain-Hypothalamus	chr19_13773911	chr19_13773630_TTA_T_b38	-281	-0.575133	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	7	13	0.051		
+Brain-Hypothalamus	chr19_13773912	chr19_13773841_G_A_b38	-71	1.26401	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	8	62	0.02		
+Brain-Hypothalamus	chr19_13773928	chr19_13782242_A_G_b38	8314	0.318674	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	5	0	0.571		
+Brain-Hypothalamus	chr19_13773934	chr19_13780510_C_T_b38	6576	0.460603	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	7	13	0.041		
+Brain-Hypothalamus	chr19_16552553	chr19_16746614_A_G_b38	194061	0.529172	host	ENSG00000127526		ENSG00000127526		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr19_16893477	chr19_16893238_T_C_b38	-239	0.579432	host	ENSG00000160111		ENSG00000160111		Y	-	intronic	intronic	1	170	26	75	0.0		
+Brain-Hypothalamus	chr19_18365386	chr19_18367130_C_T_b38	1744	-0.519588	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	170	104	48	0.0		
+Brain-Hypothalamus	chr19_18367005	chr19_18367004_G_A_b38	-1	0.929053	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	170	91	28	0.062		
+Brain-Hypothalamus	chr19_18367006	chr19_18367004_G_A_b38	-2	0.543618	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	170	91	38	0.029		
+Brain-Hypothalamus	chr19_18367105	chr19_18387998_T_G_b38	20893	-0.621623	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr19_18576820	chr19_18701975_A_G_b38	125155	-0.214168	host	ENSG00000221983				N	+	exonic	UTR (3')	1	170	10	158	0.0		
+Brain-Hypothalamus	chr19_18781924	chr19_18781918_C_A_b38	-6	-0.994832	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	170	6	1	0.3115		
+Brain-Hypothalamus	chr19_18781979	chr19_18781918_C_A_b38	-61	-0.496392	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	170	8	0	0.362		
+Brain-Hypothalamus	chr19_18782010	chr19_18781918_C_A_b38	-92	-0.59744	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	170	10	0	0.347		
+Brain-Hypothalamus	chr19_19177371	chr19_18246912_G_A_b38	-930459	0.765553	host	ENSG00000254901		ENSG00000254901		Y	-	exonic	CDS	0						
+Brain-Hypothalamus	chr19_19756584	chr19_19757814_C_T_b38	1230	0.549257	intergenic					N	-	intergenic	intergenic	0						
+Brain-Hypothalamus	chr19_19757337	chr19_19757814_C_T_b38	477	1.20547	intergenic					N	-	intergenic	intergenic	0						
+Brain-Hypothalamus	chr19_19786351	chr19_19768847_GACAGACGATGTTACAC_G_b38	-17504	-0.473538	host	ENSG00000081665	0.611658	ENSG00000081665	0.611658	Y	-	exonic	UTR (3')	1	170	39	3	0.167		
+Brain-Hypothalamus	chr19_2072261	chr19_2278756_C_T_b38	206495	0.305161	host	ENSG00000172081		ENSG00000172081		N	-	exonic	UTR (3')	1	170	46	117	0.0		
+Brain-Hypothalamus	chr19_2248198	chr19_2248153_T_TGGAGTCCACCCTCCAGCCCCC_b38	-45	1.91979	host	ENSG00000104897		ENSG00000104897		N	+	exonic	CDS	1	170	2	89	0.0		
+Brain-Hypothalamus	chr19_23338886	chr19_22510606_A_G_b38	-828280	0.467835	host	ENSG00000167232		ENSG00000167232		N	-	exonic	UTR (3')	1	170	69	82	0.0		
+Brain-Hypothalamus	chr19_2514048	chr19_2058829_TTTTG_T_b38	-455219	0.461104	host	ENSG00000176533		ENSG00000176533		N	-	exonic	UTR (3')	1	170	2	150	0.0		
+Brain-Hypothalamus	chr19_3540318	chr19_3507718_G_C_b38	-32600	-0.480897	host	ENSG00000161091		ENSG00000161091		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr19_39400150	chr19_39396177_G_A_b38	-3973	-0.770348	host	ENSG00000063322		ENSG00000063322		N	+	exonic	UTR (3')	1	170	0	8	0.044		
+Brain-Hypothalamus	chr19_39493305	chr19_39443925_C_T_b38	-49380	0.68301	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	0						
+Brain-Hypothalamus	chr19_43785915	chr19_43789204_T_C_b38	3289	-0.335666	intergenic					N	-	intergenic	intergenic	1	170	79	81	0.0		
+Brain-Hypothalamus	chr19_43785918	chr19_43782677_C_T_b38	-3241	-0.598588	intergenic					N	-	intergenic	intergenic	1	170	68	44	0.019		
+Brain-Hypothalamus	chr19_43785931	chr19_43786083_C_T_b38	152	-1.00361	intergenic					N	-	intergenic	intergenic	1	170	59	9	0.089		
+Brain-Hypothalamus	chr19_43785939	chr19_43796424_C_T_b38	10485	0.364532	intergenic					N	-	intergenic	intergenic	1	170	62	88	0.0		
+Brain-Hypothalamus	chr19_43785944	chr19_43795268_G_A_b38	9324	-0.395488	intergenic					N	-	intergenic	intergenic	1	170	64	83	0.0		
+Brain-Hypothalamus	chr19_43785951	chr19_43787834_T_C_b38	1883	-0.658201	intergenic					N	-	intergenic	intergenic	1	170	66	39	0.029		
+Brain-Hypothalamus	chr19_43785961	chr19_43787834_T_C_b38	1873	-0.858828	intergenic					N	-	intergenic	intergenic	1	170	58	29	0.0415		
+Brain-Hypothalamus	chr19_44665375	chr19_44681347_A_G_b38	15972	-1.13953	host	ENSG00000279095		ENSG00000279095		Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Hypothalamus	chr19_45549653	chr19_45549640_C_T_b38	-13	0.484892	host	ENSG00000125741		ENSG00000125741		Y	-	exonic	UTR (3')	1	170	93	38	0.017		
+Brain-Hypothalamus	chr19_46467481	chr19_46467482_C_T_b38	1	0.961441	host	ENSG00000182013	-0.155684	ENSG00000182013	-0.155684	Y	-	exonic	UTR (3')	1	170	5	17	0.031		
+Brain-Hypothalamus	chr19_52032533	chr19_52031919_A_G_b38	-614	0.552231	host	ENSG00000256087		ENSG00000256087		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr19_52169762	chr19_51712856_C_T_b38	-456906	0.519856	host	ENSG00000196267				N	-	exonic	UTR (5')	0						
+Brain-Hypothalamus	chr19_52386648	chr19_52388211_G_A_b38	1563	-0.25414	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr19_52393347	chr19_52381247_G_A_b38	-12100	-0.706892	none on edited strand			ENSG00000269834		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr19_52417998	chr19_52382606_C_T_b38	-35392	0.32978	host	ENSG00000167555		ENSG00000167555		Y	+	exonic	UTR (3')	1	170	28	119	0.0		
+Brain-Hypothalamus	chr19_52422299	chr19_52449339_G_A_b38	27040	0.75717	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr19_52617465	chr19_52618551_C_T_b38	1086	1.24092	host	ENSG00000167766	0.492801	ENSG00000167766	0.492801	Y	-	exonic	UTR (5')	1	170	75	6	0.256		
+Brain-Hypothalamus	chr19_52617468	chr19_52618551_C_T_b38	1083	1.04108	host	ENSG00000167766	0.492801	ENSG00000167766	0.492801	Y	-	exonic	UTR (5')	1	170	74	0	0.7415		
+Brain-Hypothalamus	chr19_52617474	chr19_52618551_C_T_b38	1077	1.06486	host	ENSG00000167766	0.492801	ENSG00000167766	0.492801	Y	-	exonic	UTR (5')	1	170	84	0	0.707		
+Brain-Hypothalamus	chr19_52618543	chr19_52618316_G_A_b38	-227	0.430153	host	ENSG00000167766	0.476448	ENSG00000167766	0.476448	Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr19_53105013	chr19_53105637_T_A_b38	624	-0.340785	intergenic					N	-	intergenic	intergenic	0						
+Brain-Hypothalamus	chr19_53105117	chr19_53106281_G_T_b38	1164	-0.296583	intergenic					N	-	intergenic	intergenic	0						
+Brain-Hypothalamus	chr19_53105366	chr19_53105773_G_A_b38	407	0.359713	intergenic					N	-	intergenic	intergenic	0						
+Brain-Hypothalamus	chr19_53874769	chr19_53874756_TTC_T_b38	-13	2.54088	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	170	59	87	0.0		
+Brain-Hypothalamus	chr19_53874774	chr19_53874756_TTC_T_b38	-18	1.8849	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	170	62	72	0.0		
+Brain-Hypothalamus	chr19_53874779	chr19_53874994_C_T_b38	215	2.02167	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	170	56	96	0.0		
+Brain-Hypothalamus	chr19_53874780	chr19_53874994_C_T_b38	214	0.913806	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	170	56	99	0.0		
+Brain-Hypothalamus	chr19_53875794	chr19_53874828_T_C_b38	-966	0.529977	host	ENSG00000179820		ENSG00000179820		Y	+	exonic	UTR (3')	1	170	11	7	0.071		
+Brain-Hypothalamus	chr19_53875799	chr19_53874845_G_A_b38	-954	-0.637395	host	ENSG00000179820		ENSG00000179820		Y	+	exonic	UTR (3')	1	170	8	21	0.039		
+Brain-Hypothalamus	chr19_53988404	chr19_53988455_A_C_b38	51	-0.381642	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	170	103	0	0.304		
+Brain-Hypothalamus	chr19_53988479	chr19_53989651_G_A_b38	1172	-0.443229	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	170	71	17	0.067		
+Brain-Hypothalamus	chr19_55039420	chr19_55041838_C_G_b38	2418	-0.381962	host	ENSG00000160439		ENSG00000160439		Y	-	exonic	UTR (3')	1	170	48	0	0.161		
+Brain-Hypothalamus	chr19_55039472	chr19_55037190_G_T_b38	-2282	1.012	host	ENSG00000160439				N	-	exonic	exon (non-coding transcript)	1	170	50	1	0.355		
+Brain-Hypothalamus	chr19_57221657	chr19_57207247_G_C_b38	-14410	0.372134	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	1	170	108	13	0.0465		
+Brain-Hypothalamus	chr19_57222528	chr19_57222138_C_G_b38	-390	1.22346	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	1	170	50	67	0.0		
+Brain-Hypothalamus	chr19_57222534	chr19_57210348_G_A_b38	-12186	0.658738	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	1	170	53	43	0.038		
+Brain-Hypothalamus	chr19_57453383	chr19_57487814_A_G_b38	34431	-0.432663	none on edited strand			ENSG00000268163		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr19_57453527	chr19_57464954_G_A_b38	11427	-0.424015	none on edited strand			ENSG00000268163		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr19_57454754	chr19_57457921_C_T_b38	3167	-0.377774	none on edited strand			ENSG00000268163		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr19_58263214	chr19_58262705_A_G_b38	-509	-0.409592	host	ENSG00000198131	-0.247132			N	+	exonic	UTR (3')	1	170	49	46	0.03		
+Brain-Hypothalamus	chr19_58263261	chr19_58268003_G_A_b38	4742	-0.491301	host	ENSG00000198131	-0.24242	ENSG00000198131	-0.24242	Y	+	exonic	UTR (3')	1	170	87	13	0.088		
+Brain-Hypothalamus	chr19_58263340	chr19_58266406_G_T_b38	3066	-0.390366	host	ENSG00000198131	-0.265465	ENSG00000198131	-0.265465	Y	+	exonic	UTR (3')	1	170	40	9	0.0885		
+Brain-Hypothalamus	chr19_58263376	chr19_58265114_G_A_b38	1738	-0.434488	host	ENSG00000198131	-0.26068			N	+	exonic	UTR (3')	1	170	51	23	0.043		
+Brain-Hypothalamus	chr19_58582450	chr19_58546716_G_T_b38	-35734	-0.34086	host	ENSG00000268784		ENSG00000268784		Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Hypothalamus	chr19_6379786	chr19_5399079_C_T_b38	-980707	-0.55285	host	ENSG00000125651		ENSG00000125651		N	-	exonic	UTR (3')	1	170	0	90	0.0		
+Brain-Hypothalamus	chr19_6441851	chr19_6436973_C_T_b38	-4878	-1.23406	host	ENSG00000125648	-0.225678	ENSG00000125648	-0.225678	Y	-	exonic	UTR (3')	1	170	0	5	0.0695		
+Brain-Hypothalamus	chr1_10377776	chr1_10803322_G_A_b38	425546	0.532468	host	ENSG00000054523		ENSG00000054523		N	+	exonic	UTR (3')	1	170	8	143	0.0		
+Brain-Hypothalamus	chr1_10380496	chr1_10340932_C_A_b38	-39564	0.583008	host	ENSG00000054523		ENSG00000054523		Y	+	exonic	UTR (3')	1	170	1	95	0.0		
+Brain-Hypothalamus	chr1_108932002	chr1_108930395_C_T_b38	-1607	-0.579766	host	ENSG00000121957				N	+	exonic	UTR (3')	1	170	18	7	0.1015		
+Brain-Hypothalamus	chr1_108932153	chr1_108914228_G_A_b38	-17925	-0.693786	host	ENSG00000121957				N	+	exonic	UTR (3')	1	170	12	23	0.0495		
+Brain-Hypothalamus	chr1_108932154	chr1_108914228_G_A_b38	-17926	-0.786986	host	ENSG00000121957		ENSG00000121957		Y	+	exonic	UTR (3')	1	170	11	7	0.108		
+Brain-Hypothalamus	chr1_108932163	chr1_108930395_C_T_b38	-1768	-0.737093	host	ENSG00000121957		ENSG00000121957		Y	+	exonic	UTR (3')	1	170	12	14	0.078		
+Brain-Hypothalamus	chr1_109063645	chr1_109061638_GCT_G_b38	-2007	-0.719182	host	ENSG00000197780		ENSG00000197780		Y	-	intronic	intronic	1	170	1	60	0.014		
+Brain-Hypothalamus	chr1_109063646	chr1_109063648_G_T_b38	2	-0.516724	host	ENSG00000197780		ENSG00000197780		Y	-	intronic	intronic	1	170	2	54	0.014		
+Brain-Hypothalamus	chr1_1429022	chr1_1430020_G_C_b38	998	0.577077	intergenic					N	+	intergenic	intergenic	1	170	20	0	0.245		
+Brain-Hypothalamus	chr1_1429201	chr1_1479704_G_A_b38	50503	0.358934	intergenic					N	+	intergenic	intergenic	1	170	10	0	0.142		
+Brain-Hypothalamus	chr1_1430000	chr1_1430020_G_C_b38	20	-0.527544	intergenic					N	+	intergenic	intergenic	1	170	6	0	0.3035		
+Brain-Hypothalamus	chr1_145934923	chr1_145465734_G_A_b38	-469189	0.661993	host	ENSG00000271601				N	-	exonic	UTR (3')	1	170	96	64	0.0		
+Brain-Hypothalamus	chr1_150308612	chr1_150317248_T_C_b38	8636	0.384664	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	170	40	89	0.0		
+Brain-Hypothalamus	chr1_150308645	chr1_150452780_C_T_b38	144135	0.548645	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	170	40	4	0.1205		
+Brain-Hypothalamus	chr1_150308768	chr1_150310543_T_C_b38	1775	0.715292	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	170	11	0	0.165		
+Brain-Hypothalamus	chr1_150308791	chr1_150404625_T_A_b38	95834	-0.517365	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	170	10	60	0.021		
+Brain-Hypothalamus	chr1_150309236	chr1_150460913_C_T_b38	151677	-0.399925	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr1_150309365	chr1_150440268_C_A_b38	130903	-0.546706	intergenic					Y	+	intergenic	intergenic	1	170	63	34	0.034		
+Brain-Hypothalamus	chr1_150309366	chr1_150436640_C_A_b38	127274	-0.687434	intergenic					Y	+	intergenic	intergenic	1	170	62	52	0.0175		
+Brain-Hypothalamus	chr1_150732705	chr1_151372901_C_CTTTA_b38	640196	0.780856	host	ENSG00000163131		ENSG00000163131		N	-	exonic	UTR (3')	1	170	59	98	0.0		
+Brain-Hypothalamus	chr1_160142627	chr1_160141022_C_T_b38	-1605	1.18741	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	170	0	10	0.007		
+Brain-Hypothalamus	chr1_160142628	chr1_160141022_C_T_b38	-1606	1.06941	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	170	0	3	0.011		
+Brain-Hypothalamus	chr1_160142658	chr1_160141022_C_T_b38	-1636	-0.329508	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	170	0	0	0.112		
+Brain-Hypothalamus	chr1_160142662	chr1_160141022_C_T_b38	-1640	-1.15213	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	170	0	0	0.0795		
+Brain-Hypothalamus	chr1_160142676	chr1_160141008_G_A_b38	-1668	-0.92808	host	ENSG00000018625		ENSG00000018625		N	+	exonic	UTR (3')	1	170	0	2	0.018		
+Brain-Hypothalamus	chr1_160142957	chr1_160148869_A_G_b38	5912	0.546896	host	ENSG00000018625		ENSG00000018625		N	+	exonic	UTR (3')	1	170	0	20	0.006		
+Brain-Hypothalamus	chr1_1663501	chr1_1736472_C_T_b38	72971	1.16198	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	170	27	36	0.037		
+Brain-Hypothalamus	chr1_16635055	chr1_16521337_T_C_b38	-113718	0.238184	host	ENSG00000215908	-0.494125	ENSG00000215908	-0.494125	Y	-	intronic	intronic	1	170	82	88	0.0		
+Brain-Hypothalamus	chr1_1663506	chr1_1736472_C_T_b38	72966	0.933468	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	170	28	35	0.036		
+Brain-Hypothalamus	chr1_1663554	chr1_1665581_C_G_b38	2027	0.316234	host	ENSG00000189339	-0.97112	ENSG00000189339	-0.97112	Y	-	exonic	UTR (3')	1	170	48	115	0.0		
+Brain-Hypothalamus	chr1_1663644	chr1_1639685_G_A_b38	-23959	0.351182	host	ENSG00000189339	-0.928798	ENSG00000189339	-0.928798	Y	-	exonic	UTR (3')	1	170	43	123	0.0		
+Brain-Hypothalamus	chr1_1664101	chr1_1749174_G_C_b38	85073	-0.799542	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	170	59	0	0.367		
+Brain-Hypothalamus	chr1_1664147	chr1_1738207_ACT_A_b38	74060	-0.522189	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr1_1728605	chr1_1658830_C_G_b38	-69775	-0.525668	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	20	148	0.0		
+Brain-Hypothalamus	chr1_1729246	chr1_1665581_C_G_b38	-63665	-0.242622	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr1_1729249	chr1_1665581_C_G_b38	-63668	-0.240136	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr1_1729250	chr1_1668542_C_T_b38	-60708	-0.270737	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	110	60	0.0		
+Brain-Hypothalamus	chr1_1729252	chr1_1668542_C_T_b38	-60710	-0.260808	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	110	60	0.0		
+Brain-Hypothalamus	chr1_1729411	chr1_1658830_C_G_b38	-70581	-0.924149	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	89	7	0.152		
+Brain-Hypothalamus	chr1_1729416	chr1_1665581_C_G_b38	-63835	-0.734606	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	91	2	0.157		
+Brain-Hypothalamus	chr1_1729551	chr1_1638879_C_T_b38	-90672	-0.596728	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr1_1729552	chr1_1665581_C_G_b38	-63971	-0.35266	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr1_1729574	chr1_1659060_G_A_b38	-70514	-0.615475	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	100	26	0.027		
+Brain-Hypothalamus	chr1_1729576	chr1_1668542_C_T_b38	-61034	-0.519475	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	101	33	0.01		
+Brain-Hypothalamus	chr1_1729579	chr1_1668717_C_G_b38	-60862	-0.612544	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	101	9	0.056		
+Brain-Hypothalamus	chr1_1729584	chr1_1665581_C_G_b38	-64003	-0.68468	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	102	1	0.1215		
+Brain-Hypothalamus	chr1_1729585	chr1_1665581_C_G_b38	-64004	-0.650359	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	104	5	0.083		
+Brain-Hypothalamus	chr1_1729594	chr1_1668717_C_G_b38	-60877	-0.737175	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	94	10	0.06		
+Brain-Hypothalamus	chr1_1729597	chr1_1665581_C_G_b38	-64016	-0.638403	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	95	5	0.088		
+Brain-Hypothalamus	chr1_1729599	chr1_1668542_C_T_b38	-61057	-0.839246	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	86	13	0.0735		
+Brain-Hypothalamus	chr1_1729608	chr1_1665581_C_G_b38	-64027	-0.714294	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	86	0	0.2165		
+Brain-Hypothalamus	chr1_1729613	chr1_1665581_C_G_b38	-64032	-0.781697	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	81	3	0.135		
+Brain-Hypothalamus	chr1_1729614	chr1_1665581_C_G_b38	-64033	-0.728058	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	83	0	0.2		
+Brain-Hypothalamus	chr1_1729660	chr1_1659060_G_A_b38	-70600	-0.819104	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	61	0	0.375		
+Brain-Hypothalamus	chr1_1729665	chr1_1665581_C_G_b38	-64084	-1.15389	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	62	0	0.6105		
+Brain-Hypothalamus	chr1_176862399	chr1_176856152_A_G_b38	-6247	2.05281	host	ENSG00000152092		ENSG00000152092		N	-	exonic	UTR (3')	1	170	19	101	0.0		
+Brain-Hypothalamus	chr1_179357866	chr1_179035047_G_C_b38	-322819	0.329657	host	ENSG00000057252		ENSG00000057252		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr1_179357873	chr1_179544629_G_A_b38	186756	-0.443158	host	ENSG00000057252		ENSG00000057252		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr1_19216793	chr1_19210953_T_C_b38	-5840	-0.57584	host	ENSG00000127463				N	-	exonic	UTR (3')	1	170	71	12	0.061		
+Brain-Hypothalamus	chr1_19216862	chr1_19229100_G_T_b38	12238	-0.890774	host	ENSG00000127463				N	-	exonic	UTR (3')	1	170	71	3	0.152		
+Brain-Hypothalamus	chr1_19259025	chr1_19254332_A_G_b38	-4693	-0.420101	host	ENSG00000053372	-0.285115	ENSG00000053372	-0.285115	Y	+	exonic	UTR (3')	1	170	25	2	0.139		
+Brain-Hypothalamus	chr1_19259059	chr1_19259409_G_A_b38	350	-0.516438	host	ENSG00000053372	-0.279983	ENSG00000053372	-0.279983	Y	+	exonic	UTR (3')	1	170	26	0	0.3975		
+Brain-Hypothalamus	chr1_19293671	chr1_19291501_G_A_b38	-2170	-1.60862	intergenic					N	-	intergenic	intergenic	1	170	63	6	0.1		
+Brain-Hypothalamus	chr1_19329136	chr1_19343124_A_G_b38	13988	-0.300575	host	ENSG00000040487		ENSG00000040487		Y	+	exonic	UTR (3')	1	170	17	0	0.348		
+Brain-Hypothalamus	chr1_202585066	chr1_202582810_G_A_b38	-2256	-0.499171	host	ENSG00000077157		ENSG00000077157		Y	+	exonic	UTR (3')	1	170	102	2	0.16		
+Brain-Hypothalamus	chr1_204556405	chr1_204502618_C_A_b38	-53787	0.720499	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	170	35	32	0.051		
+Brain-Hypothalamus	chr1_204556406	chr1_204502618_C_A_b38	-53788	0.495783	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	170	34	56	0.025		
+Brain-Hypothalamus	chr1_204556420	chr1_204480306_A_G_b38	-76114	-0.269147	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	170	39	0	0.371		
+Brain-Hypothalamus	chr1_204556443	chr1_204498787_C_CG_b38	-57656	-0.542221	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	170	38	29	0.044		
+Brain-Hypothalamus	chr1_212815653	chr1_212815647_C_A_b38	-6	-0.619619	host	ENSG00000203705		ENSG00000203705		N	+	exonic	UTR (3')	1	170	66	33	0.042499999999999996		
+Brain-Hypothalamus	chr1_212816223	chr1_212872175_C_T_b38	55952	-0.60486	host	ENSG00000203705		ENSG00000203705		N	+	exonic	UTR (3')	1	170	19	0	0.308		
+Brain-Hypothalamus	chr1_224192796	chr1_224192776_A_G_b38	-20	-0.292307	host	ENSG00000143753		ENSG00000143753		Y	+	exonic	UTR (3')	1	170	1	0	0.118		
+Brain-Hypothalamus	chr1_225786866	chr1_225791335_G_A_b38	4469	0.395423	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	CDS	1	170	5	29	0.032		
+Brain-Hypothalamus	chr1_225786970	chr1_225787420_T_C_b38	450	1.4123	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	UTR (3')	1	170	1	24	0.055		
+Brain-Hypothalamus	chr1_225786972	chr1_225781503_G_A_b38	-5469	0.225933	host	ENSG00000143742		ENSG00000143742		N	+	exonic	UTR (3')	1	170	1	0	0.137		
+Brain-Hypothalamus	chr1_24476142	chr1_24466127_T_A_b38	-10015	-0.316862	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr1_25817315	chr1_25844296_G_A_b38	26981	0.446983	host	ENSG00000162430		ENSG00000162430		Y	+	exonic	UTR (3')	1	170	0	109	0.0		
+Brain-Hypothalamus	chr1_28498819	chr1_28511429_C_CT_b38	12610	-0.858373	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr1_28498827	chr1_28490758_G_A_b38	-8069	1.0196	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr1_28498833	chr1_28394141_G_T_b38	-104692	1.25088	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr1_28499378	chr1_28482901_T_G_b38	-16477	0.676572	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr1_28499387	chr1_28270698_G_A_b38	-228689	-1.0544	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	1	170	102	2	0.09		
+Brain-Hypothalamus	chr1_35434090	chr1_35433237_G_A_b38	-853	0.577077	host	ENSG00000142687		ENSG00000142687		Y	-	exonic	UTR (3')	1	170	9	142	0.0		
+Brain-Hypothalamus	chr1_35602581	chr1_35350357_T_C_b38	-252224	-0.371992	host	ENSG00000126067		ENSG00000126067		Y	-	exonic	UTR (3')	1	170	46	114	0.0		
+Brain-Hypothalamus	chr1_35602604	chr1_35702578_C_A_b38	99974	-0.573655	host	ENSG00000126067		ENSG00000126067		Y	-	exonic	UTR (3')	1	170	47	87	0.0		
+Brain-Hypothalamus	chr1_3780493	chr1_3776661_A_G_b38	-3832	1.41206	host	ENSG00000130764		ENSG00000130764		Y	-	exonic	UTR (3')	1	170	0	14	0.021		
+Brain-Hypothalamus	chr1_3813086	chr1_3813073_T_C_b38	-13	0.930519	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	1	170	81	19	0.05		
+Brain-Hypothalamus	chr1_3813267	chr1_3844494_C_T_b38	31227	1.51099	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr1_39006982	chr1_39064910_G_A_b38	57928	-0.211612	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr1_39007011	chr1_39016016_G_A_b38	9005	-0.28377	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr1_39682184	chr1_39674099_C_G_b38	-8085	1.19448	host	ENSG00000116983		ENSG00000116983		N	-	exonic	UTR (3')	1	170	49	0	0.595		
+Brain-Hypothalamus	chr1_42781387	chr1_42788437_A_G_b38	7050	0.403108	none on edited strand			ENSG00000283580		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr1_46364584	chr1_46348680_G_A_b38	-15904	0.332583	host	ENSG00000117481		ENSG00000117481		Y	+	exonic	UTR (3')	1	170	87	62	0.0		
+Brain-Hypothalamus	chr1_52912401	chr1_52861944_C_G_b38	-50457	0.635305	host	ENSG00000121310		ENSG00000121310		N	-	intronic	intronic	0						
+Brain-Hypothalamus	chr1_78642508	chr1_78645509_C_T_b38	3001	0.972684	host	ENSG00000137959		ENSG00000137959		Y	+	exonic	UTR (3')	1	170	34	93	0.0		
+Brain-Hypothalamus	chr1_86747497	chr1_86747316_A_G_b38	-181	1.51224	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	1	105	0.0		
+Brain-Hypothalamus	chr1_9271041	chr1_9268027_G_A_b38	-3014	0.539038	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	170	14	38	0.037		
+Brain-Hypothalamus	chr1_9271168	chr1_9268027_G_A_b38	-3141	0.709741	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	170	48	35	0.032		
+Brain-Hypothalamus	chr1_9271194	chr1_9271218_G_T_b38	24	0.353519	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	170	36	131	0.0		
+Brain-Hypothalamus	chr20_18487893	chr20_18492398_T_C_b38	4505	-0.486822	host	ENSG00000089050		ENSG00000089050		Y	-	exonic	UTR (3')	1	170	69	41	0.03		
+Brain-Hypothalamus	chr20_34850670	chr20_34039705_C_G_b38	-810965	-1.11954	host	ENSG00000131067		ENSG00000131067		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr20_43548596	chr20_43501141_T_C_b38	-47455	0.478569	host	ENSG00000185513				N	+	exonic	UTR (3')	1	170	64	21	0.0685		
+Brain-Hypothalamus	chr20_6037736	chr20_6023247_C_G_b38	-14489	-0.15763	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	9	161	0.0		
+Brain-Hypothalamus	chr20_6037758	chr20_6023247_C_G_b38	-14511	-0.152784	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	5	164	0.0		
+Brain-Hypothalamus	chr20_6037782	chr20_6023247_C_G_b38	-14535	-0.179814	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	5	163	0.0		
+Brain-Hypothalamus	chr20_6037785	chr20_6023247_C_G_b38	-14538	-0.180575	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	5	164	0.0		
+Brain-Hypothalamus	chr20_6037786	chr20_6023247_C_G_b38	-14539	-0.183757	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	5	165	0.0		
+Brain-Hypothalamus	chr20_6037814	chr20_6023247_C_G_b38	-14567	-0.19524	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	3	163	0.0		
+Brain-Hypothalamus	chr20_6037818	chr20_6023247_C_G_b38	-14571	-0.198652	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	5	164	0.0		
+Brain-Hypothalamus	chr20_6037833	chr20_6023247_C_G_b38	-14586	-0.206767	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	7	159	0.0		
+Brain-Hypothalamus	chr20_6037841	chr20_6023247_C_G_b38	-14594	-0.184147	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	9	160	0.0		
+Brain-Hypothalamus	chr20_6037844	chr20_6023247_C_G_b38	-14597	-0.171758	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	9	159	0.0		
+Brain-Hypothalamus	chr20_6037858	chr20_6023247_C_G_b38	-14611	-0.183054	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	5	164	0.0		
+Brain-Hypothalamus	chr20_6037860	chr20_6023247_C_G_b38	-14613	-0.193356	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	7	162	0.0		
+Brain-Hypothalamus	chr20_6037872	chr20_6038065_G_A_b38	193	-0.169789	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	8	159	0.0		
+Brain-Hypothalamus	chr20_62180918	chr20_62142753_G_A_b38	-38165	1.07369	host	ENSG00000184402		ENSG00000184402		Y	+	exonic	UTR (3')	1	170	102	58	0.0		
+Brain-Hypothalamus	chr20_62852009	chr20_63478387_C_T_b38	626378	-0.513933	host	ENSG00000101190		ENSG00000101190		N	-	intronic	intronic	1	170	24	19	0.048		
+Brain-Hypothalamus	chr21_33361762	chr21_33353924_T_C_b38	-7838	0.716624	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr21_37072528	chr21_37094315_A_G_b38	21787	0.286302	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	170	36	133	0.0		
+Brain-Hypothalamus	chr21_37072529	chr21_37094315_A_G_b38	21786	0.297818	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	170	36	134	0.0		
+Brain-Hypothalamus	chr21_37072530	chr21_37094315_A_G_b38	21785	0.29847	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	170	36	134	0.0		
+Brain-Hypothalamus	chr21_42911616	chr21_42926901_C_A_b38	15285	0.571355	host	ENSG00000160194		ENSG00000160194		Y	+	exonic	UTR (3')	1	170	100	20	0.045		
+Brain-Hypothalamus	chr21_44769552	chr21_44770495_G_A_b38	943	0.4882	host	ENSG00000184787		ENSG00000184787		Y	-	exonic	UTR (3')	1	170	0	53	0.008		
+Brain-Hypothalamus	chr22_17179947	chr22_17204461_C_A_b38	24514	-0.306866	host	ENSG00000093072	0.877163	ENSG00000093072	0.877163	Y	-	exonic	UTR (3')	1	170	24	135	0.0		
+Brain-Hypothalamus	chr22_17179962	chr22_17204928_T_G_b38	24966	-0.32472	host	ENSG00000093072	0.715068	ENSG00000093072	0.715068	Y	-	exonic	UTR (3')	1	170	11	154	0.0		
+Brain-Hypothalamus	chr22_17179981	chr22_17199629_A_C_b38	19648	-0.29444	host	ENSG00000093072	0.89239	ENSG00000093072	0.89239	Y	-	exonic	UTR (3')	1	170	12	152	0.0		
+Brain-Hypothalamus	chr22_17179982	chr22_17204461_C_A_b38	24479	-0.313049	host	ENSG00000093072	0.877163	ENSG00000093072	0.877163	Y	-	exonic	UTR (3')	1	170	14	153	0.0		
+Brain-Hypothalamus	chr22_17180002	chr22_17196809_C_T_b38	16807	0.294085	host	ENSG00000093072	-0.735242	ENSG00000093072	-0.735242	Y	-	exonic	UTR (3')	1	170	13	141	0.0		
+Brain-Hypothalamus	chr22_17180880	chr22_17204461_C_A_b38	23581	-0.286523	host	ENSG00000093072	0.877163	ENSG00000093072	0.877163	Y	-	exonic	UTR (3')	1	170	46	114	0.0		
+Brain-Hypothalamus	chr22_17180981	chr22_17204461_C_A_b38	23480	-0.300705	host	ENSG00000093072	0.877163	ENSG00000093072	0.877163	Y	-	exonic	UTR (3')	1	170	58	109	0.0		
+Brain-Hypothalamus	chr22_20065600	chr22_20065259_C_T_b38	-341	0.511557	host	ENSG00000183597		ENSG00000183597		Y	+	exonic	UTR (3')	1	170	3	62	0.008		
+Brain-Hypothalamus	chr22_23163671	chr22_23161632_T_C_b38	-2039	-0.36354	host	ENSG00000100228		ENSG00000100228		N	+	exonic	UTR (3')	1	170	49	0	0.185		
+Brain-Hypothalamus	chr22_23390731	chr22_23402179_TG_T_b38	11448	0.594945	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	170	17	36	0.028		
+Brain-Hypothalamus	chr22_23391370	chr22_23389834_C_T_b38	-1536	3.13237	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	170	41	95	0.0		
+Brain-Hypothalamus	chr22_23391435	chr22_23389423_G_T_b38	-2012	0.818656	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	170	21	36	0.027		
+Brain-Hypothalamus	chr22_24576472	chr22_24572558_C_T_b38	-3914	-0.73947	host	ENSG00000100028		ENSG00000100028		N	+	intronic	intronic	1	170	5	0	0.224		
+Brain-Hypothalamus	chr22_25453341	chr22_25459662_G_A_b38	6321	-0.886715	host	ENSG00000100058	0.960276	ENSG00000100058	0.960276	Y	+	intronic	intronic	1	170	100	69	0.0		
+Brain-Hypothalamus	chr22_36488432	chr22_36488128_A_T_b38	-304	0.760308	host	ENSG00000100350		ENSG00000100350		N	-	exonic	UTR (3')	1	170	92	45	0.0		
+Brain-Hypothalamus	chr22_36759963	chr22_36312579_T_C_b38	-447384	-0.590119	host	ENSG00000100360		ENSG00000100360		N	-	intronic	intronic	1	170	94	34	0.017		
+Brain-Hypothalamus	chr22_37948464	chr22_38316897_G_T_b38	368433	0.478696	host	ENSG00000279010				N	+	exonic	exon (non-coding transcript)	1	170	43	112	0.0		
+Brain-Hypothalamus	chr22_39248269	chr22_39248268_G_A_b38	-1	0.467892	intergenic					N	+	intergenic	intergenic	1	170	101	23	0.042		
+Brain-Hypothalamus	chr22_42511242	chr22_42520209_C_G_b38	8967	-0.434507	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	170	12	157	0.0		
+Brain-Hypothalamus	chr22_42511249	chr22_42508774_T_G_b38	-2475	-0.431998	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	170	11	140	0.0		
+Brain-Hypothalamus	chr22_45133186	chr22_45133621_G_T_b38	435	-0.561058	host	ENSG00000226328		ENSG00000226328		N	-	exonic	exon (non-coding transcript)	1	170	107	17	0.051		
+Brain-Hypothalamus	chr22_45340857	chr22_45348973_A_G_b38	8116	0.646339	host	ENSG00000100376	-1.45647	ENSG00000100376	-1.45647	Y	+	exonic	UTR (3')	1	170	74	70	0.0		
+Brain-Hypothalamus	chr22_45340871	chr22_45335658_C_T_b38	-5213	0.575736	host	ENSG00000100376	-1.43053	ENSG00000100376	-1.43053	Y	+	exonic	UTR (3')	1	170	63	99	0.0		
+Brain-Hypothalamus	chr22_45340872	chr22_45335169_A_G_b38	-5703	0.608829	host	ENSG00000100376	-1.39437	ENSG00000100376	-1.39437	Y	+	exonic	UTR (3')	1	170	65	87	0.0		
+Brain-Hypothalamus	chr22_45340907	chr22_45309360_G_T_b38	-31547	0.519623	host	ENSG00000100376	-1.40772	ENSG00000100376	-1.40772	Y	+	exonic	UTR (3')	1	170	78	68	0.0		
+Brain-Hypothalamus	chr22_45340955	chr22_45335169_A_G_b38	-5786	0.5399	host	ENSG00000100376	-1.39437	ENSG00000100376	-1.39437	Y	+	exonic	UTR (3')	1	170	86	68	0.0		
+Brain-Hypothalamus	chr22_45340964	chr22_45335658_C_T_b38	-5306	0.58796	host	ENSG00000100376	-1.43053	ENSG00000100376	-1.43053	Y	+	exonic	UTR (3')	1	170	84	75	0.0		
+Brain-Hypothalamus	chr22_45340994	chr22_45335658_C_T_b38	-5336	0.679191	host	ENSG00000100376	-1.43053	ENSG00000100376	-1.43053	Y	+	exonic	UTR (3')	1	170	83	85	0.0		
+Brain-Hypothalamus	chr22_45341025	chr22_45457227_C_T_b38	116202	-0.604808	host	ENSG00000100376	1.10686	ENSG00000100376	1.10686	Y	+	exonic	UTR (3')	1	170	64	91	0.0		
+Brain-Hypothalamus	chr22_46685158	chr22_46685155_CTCTT_C_b38	-3	0.615444	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	170	13	143	0.0		
+Brain-Hypothalamus	chr22_46685159	chr22_46685155_CTCTT_C_b38	-4	0.681847	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	170	15	143	0.0		
+Brain-Hypothalamus	chr22_46685170	chr22_46685155_CTCTT_C_b38	-15	0.301271	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	9	153	0.0		
+Brain-Hypothalamus	chr22_46685171	chr22_46684711_A_AT_b38	-460	0.301602	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	9	151	0.0		
+Brain-Hypothalamus	chr22_47174680	chr22_47173962_G_C_b38	-718	0.794491	host	ENSG00000054611		ENSG00000054611		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr22_47174696	chr22_47173962_G_C_b38	-734	0.731362	host	ENSG00000054611		ENSG00000054611		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr22_50623777	chr22_50621912_G_C_b38	-1865	-1.13599	host	ENSG00000100299		ENSG00000100299		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr22_50624025	chr22_50624290_C_T_b38	265	0.586125	host	ENSG00000100299		ENSG00000100299		N	-	intronic	intronic	1	170	25	19	0.071		
+Brain-Hypothalamus	chr22_50624101	chr22_50628562_C_T_b38	4461	0.582213	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	170	44	40	0.039		
+Brain-Hypothalamus	chr22_50624106	chr22_50619474_T_C_b38	-4632	-0.514151	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	170	54	34	0.041		
+Brain-Hypothalamus	chr22_50624210	chr22_50623794_G_C_b38	-416	-0.436206	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr2_100275580	chr2_100275514_C_T_b38	-66	0.676512	host	ENSG00000170500		ENSG00000170500		N	-	exonic	UTR (3')	1	170	12	17	0.0575		
+Brain-Hypothalamus	chr2_107891235	chr2_108680528_C_A_b38	789293	-0.311139	intergenic					Y	+	intergenic	intergenic	1	170	87	83	0.0		
+Brain-Hypothalamus	chr2_113707666	chr2_113736306_G_A_b38	28640	0.518528	host	ENSG00000115084		ENSG00000115084		Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr2_127055425	chr2_127055489_CA_C_b38	64	0.853358	host	ENSG00000136717		ENSG00000136717		N	-	intronic	intronic	1	170	30	45	0.026		
+Brain-Hypothalamus	chr2_127843852	chr2_127858003_G_A_b38	14151	0.69747	host	ENSG00000144231		ENSG00000144231		Y	-	exonic	UTR (3')	1	170	13	0	0.227		
+Brain-Hypothalamus	chr2_127844009	chr2_127848488_A_G_b38	4479	0.713545	host	ENSG00000144231	-0.27737	ENSG00000144231	-0.27737	Y	-	exonic	UTR (3')	1	170	36	12	0.0825		
+Brain-Hypothalamus	chr2_130152066	chr2_130157224_T_C_b38	5158	0.521078	host	ENSG00000136699		ENSG00000136699		Y	-	exonic	UTR (3')	1	170	2	1	0.1955		
+Brain-Hypothalamus	chr2_131469842	chr2_131473805_G_C_b38	3963	-0.337556	host	ENSG00000173272	-0.742673	ENSG00000173272	-0.742673	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Hypothalamus	chr2_131469942	chr2_131491759_AGACC_A_b38	21817	-0.651773	host	ENSG00000173272	-0.742673	ENSG00000173272	-0.742673	N	-	exonic	exon (non-coding transcript)	1	170	70	72	0.0		
+Brain-Hypothalamus	chr2_131469960	chr2_131475220_G_A_b38	5260	-0.349662	host	ENSG00000173272	-0.742673	ENSG00000173272	-0.742673	Y	-	exonic	exon (non-coding transcript)	1	170	75	93	0.0		
+Brain-Hypothalamus	chr2_131513118	chr2_131534586_C_T_b38	21468	0.610249	host	ENSG00000152117	-0.563618	ENSG00000152117	-0.563618	Y	+	intronic	intronic	1	170	88	65	0.0		
+Brain-Hypothalamus	chr2_131515095	chr2_131487890_C_A_b38	-27205	0.412021	host	ENSG00000152117	-0.606833	ENSG00000152117	-0.606833	Y	+	intronic	intronic	0						
+Brain-Hypothalamus	chr2_190934854	chr2_190881757_C_T_b38	-53097	0.967742	host	ENSG00000115419		ENSG00000115419		Y	+	exonic	UTR (3')	1	170	28	86	0.0		
+Brain-Hypothalamus	chr2_201165460	chr2_201173526_A_G_b38	8066	0.512681	host	ENSG00000003402		ENSG00000003402		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr2_206122535	chr2_206088333_A_G_b38	-34202	0.188412	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	93	75	0.0		
+Brain-Hypothalamus	chr2_206122551	chr2_206134960_T_G_b38	12409	0.272685	host	ENSG00000023228	-0.207372	ENSG00000023228	-0.207372	Y	-	exonic	UTR (3')	1	170	91	71	0.0		
+Brain-Hypothalamus	chr2_206122771	chr2_206137835_A_T_b38	15064	0.3488	host	ENSG00000023228	-0.186607	ENSG00000023228	-0.186607	Y	-	exonic	UTR (3')	1	170	57	80	0.0		
+Brain-Hypothalamus	chr2_20618525	chr2_20621802_T_A_b38	3277	1.27543	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	170	38	91	0.0		
+Brain-Hypothalamus	chr2_20618570	chr2_20616006_G_A_b38	-2564	0.974249	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	170	36	47	0.04		
+Brain-Hypothalamus	chr2_216038719	chr2_216038027_GTGAGCC_G_b38	-692	0.40383	host	ENSG00000115425	-0.348833	ENSG00000115425	-0.348833	Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr2_216501715	chr2_216427264_G_A_b38	-74451	-0.306801	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	170	50	118	0.0		
+Brain-Hypothalamus	chr2_216501792	chr2_216502272_G_A_b38	480	0.42379	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	170	49	0	0.348		
+Brain-Hypothalamus	chr2_216501941	chr2_216521473_A_G_b38	19532	-0.267851	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	170	41	129	0.0		
+Brain-Hypothalamus	chr2_216502120	chr2_216514689_AAAAG_A_b38	12569	-0.355702	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	170	20	146	0.0		
+Brain-Hypothalamus	chr2_216502141	chr2_216427991_T_C_b38	-74150	-0.466844	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	170	17	114	0.0		
+Brain-Hypothalamus	chr2_216502233	chr2_216515050_G_A_b38	12817	-0.331276	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	170	12	146	0.0		
+Brain-Hypothalamus	chr2_216502238	chr2_216469229_G_A_b38	-33009	-0.467767	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	170	12	147	0.0		
+Brain-Hypothalamus	chr2_232878817	chr2_232871534_C_T_b38	-7283	-0.753154	host	ENSG00000066248		ENSG00000066248		N	-	exonic	UTR (3')	1	170	22	3	0.1035		
+Brain-Hypothalamus	chr2_237765127	chr2_237318087_A_AT_b38	-447040	0.337648	host	ENSG00000124831		ENSG00000124831		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr2_25158637	chr2_25223380_C_T_b38	64743	-0.761701	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	170	3	8	0.043		
+Brain-Hypothalamus	chr2_25158660	chr2_25164312_T_G_b38	5652	0.450145	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	170	4	0	0.217		
+Brain-Hypothalamus	chr2_3541981	chr2_3544860_T_C_b38	2879	-0.444367	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	6	34	0.029		
+Brain-Hypothalamus	chr2_37100559	chr2_37100541_A_C_b38	-18	-0.364952	host	ENSG00000055332		ENSG00000055332		Y	-	exonic	UTR (3')	1	170	34	0	0.5		
+Brain-Hypothalamus	chr2_37202483	chr2_37196344_G_C_b38	-6139	0.328362	host	ENSG00000218739	-0.40287			N	+	exonic	UTR (3')	1	170	23	0	0.125		
+Brain-Hypothalamus	chr2_37202530	chr2_37204360_C_CTCTGCCT_b38	1830	0.751716	host	ENSG00000218739				N	+	exonic	UTR (3')	1	170	19	100	0.0		
+Brain-Hypothalamus	chr2_37202534	chr2_37198285_A_G_b38	-4249	0.555707	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	170	19	2	0.135		
+Brain-Hypothalamus	chr2_37202541	chr2_37255312_AAAC_A_b38	52771	0.288225	host	ENSG00000218739	-0.410434	ENSG00000218739	-0.410434	Y	+	exonic	UTR (3')	1	170	18	137	0.0		
+Brain-Hypothalamus	chr2_37204246	chr2_37220801_G_A_b38	16555	0.364829	host	ENSG00000218739	-0.419356			N	+	exonic	UTR (3')	1	170	5	5	0.057		
+Brain-Hypothalamus	chr2_37204331	chr2_37210468_G_A_b38	6137	0.474308	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	170	3	0	0.118		
+Brain-Hypothalamus	chr2_37204461	chr2_37217630_C_T_b38	13169	0.303611	host	ENSG00000218739	-0.403296	ENSG00000218739	-0.403296	Y	+	exonic	UTR (3')	1	170	2	0	0.183		
+Brain-Hypothalamus	chr2_37204463	chr2_37226486_T_C_b38	22023	0.65695	host	ENSG00000218739	-0.412971	ENSG00000218739	-0.412971	Y	+	exonic	UTR (3')	1	170	2	48	0.012		
+Brain-Hypothalamus	chr2_37251146	chr2_37329123_C_G_b38	77977	0.167859	host	ENSG00000115825	-0.196761			N	-	exonic	UTR (3')	1	170	36	134	0.0		
+Brain-Hypothalamus	chr2_43899326	chr2_43926543_T_C_b38	27217	-0.170696	host	ENSG00000138095	0.281998	ENSG00000138095	0.281998	Y	-	exonic	CDS	1	170	6	158	0.0		
+Brain-Hypothalamus	chr2_44318158	chr2_44299197_C_T_b38	-18961	1.05632	host	ENSG00000138078		ENSG00000138078		Y	-	exonic	UTR (3')	1	170	33	20	0.051		
+Brain-Hypothalamus	chr2_61142040	chr2_61151165_C_A_b38	9125	-0.491804	host	ENSG00000212978				N	-	exonic	exon (non-coding transcript)	0						
+Brain-Hypothalamus	chr2_85549537	chr2_86318302_C_T_b38	768765	0.528507	host	ENSG00000115486		ENSG00000115486		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr2_86021148	chr2_86026385_A_T_b38	5237	0.558826	host	ENSG00000068654		ENSG00000068654		Y	-	exonic	UTR (3')	1	170	47	123	0.0		
+Brain-Hypothalamus	chr2_86021149	chr2_86026385_A_T_b38	5236	0.552112	host	ENSG00000068654		ENSG00000068654		Y	-	exonic	UTR (3')	1	170	45	122	0.0		
+Brain-Hypothalamus	chr2_86499927	chr2_86551745_G_C_b38	51818	2.78473	intergenic					Y	-	intergenic	intergenic	1	170	1	100	0.0		
+Brain-Hypothalamus	chr3_10151791	chr3_10150988_G_A_b38	-803	-0.505659	host	ENSG00000134086		ENSG00000134086		Y	+	exonic	UTR (3')	1	170	12	0	0.297		
+Brain-Hypothalamus	chr3_10151827	chr3_10158217_G_T_b38	6390	0.538221	host	ENSG00000134086		ENSG00000134086		Y	+	exonic	UTR (3')	1	170	10	8	0.07050000000000001		
+Brain-Hypothalamus	chr3_10152909	chr3_10151078_T_C_b38	-1831	-0.370984	intergenic					Y	+	intergenic	intergenic	1	170	5	0	0.2		
+Brain-Hypothalamus	chr3_10152942	chr3_10145693_A_G_b38	-7249	0.91966	intergenic					Y	+	intergenic	intergenic	1	170	4	2	0.0765		
+Brain-Hypothalamus	chr3_10153060	chr3_10160527_C_A_b38	7467	-1.28579	intergenic					Y	+	intergenic	intergenic	1	170	5	33	0.032		
+Brain-Hypothalamus	chr3_10153206	chr3_10150988_G_A_b38	-2218	-0.301363	intergenic					Y	+	intergenic	intergenic	1	170	0	0	0.109		
+Brain-Hypothalamus	chr3_10153299	chr3_10151999_T_G_b38	-1300	-0.665439	intergenic					Y	+	intergenic	intergenic	1	170	0	3	0.057		
+Brain-Hypothalamus	chr3_10153300	chr3_10149535_C_G_b38	-3765	-0.763906	intergenic					Y	+	intergenic	intergenic	1	170	0	1	0.1105		
+Brain-Hypothalamus	chr3_10153301	chr3_10150259_G_A_b38	-3042	-0.933837	intergenic					Y	+	intergenic	intergenic	1	170	0	9	0.032		
+Brain-Hypothalamus	chr3_10153304	chr3_10118575_T_C_b38	-34729	0.264516	intergenic					Y	+	intergenic	intergenic	1	170	0	0	0.216		
+Brain-Hypothalamus	chr3_10833179	chr3_10824020_T_A_b38	-9159	0.477714	host	ENSG00000132164		ENSG00000132164		N	+	intronic	intronic	1	170	59	13	0.057		
+Brain-Hypothalamus	chr3_10833242	chr3_10826279_C_T_b38	-6963	0.74613	host	ENSG00000132164		ENSG00000132164		N	+	intronic	intronic	1	170	69	3	0.179		
+Brain-Hypothalamus	chr3_10833305	chr3_10824020_T_A_b38	-9285	-0.584155	host	ENSG00000132164		ENSG00000132164		N	+	intronic	intronic	1	170	80	18	0.053500000000000006		
+Brain-Hypothalamus	chr3_125773051	chr3_125768758_A_G_b38	-4293	-0.425274	intergenic					N	+	intergenic	intergenic	1	170	93	0	0.4		
+Brain-Hypothalamus	chr3_125773052	chr3_125774357_C_A_b38	1305	-0.416491	intergenic					N	+	intergenic	intergenic	1	170	90	0	0.381		
+Brain-Hypothalamus	chr3_125773057	chr3_125774357_C_A_b38	1300	-0.584548	intergenic					N	+	intergenic	intergenic	1	170	88	6	0.164		
+Brain-Hypothalamus	chr3_125773122	chr3_125772615_A_G_b38	-507	-0.430798	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr3_125773134	chr3_125772615_A_G_b38	-519	-0.551194	intergenic					N	+	intergenic	intergenic	1	170	110	1	0.138		
+Brain-Hypothalamus	chr3_127035871	chr3_127025364_T_C_b38	-10507	0.629214	host	ENSG00000114554		ENSG00000114554		Y	+	exonic	UTR (3')	1	170	16	35	0.0275		
+Brain-Hypothalamus	chr3_132681432	chr3_132718123_A_G_b38	36691	0.226387	host	ENSG00000113971	-0.76096	ENSG00000113971	-0.76096	Y	-	exonic	exon (non-coding transcript)	1	170	41	127	0.0		
+Brain-Hypothalamus	chr3_139357079	chr3_139347146_C_T_b38	-9933	0.195844	host	ENSG00000175110				N	+	exonic	UTR (3')	1	170	27	141	0.0		
+Brain-Hypothalamus	chr3_14944591	chr3_14944928_T_C_b38	337	0.295294	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	170	0	0	0.327		
+Brain-Hypothalamus	chr3_14944630	chr3_14944928_T_C_b38	298	0.418775	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	170	0	0	0.5854999999999999		
+Brain-Hypothalamus	chr3_14944631	chr3_14944928_T_C_b38	297	0.270036	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	170	0	0	0.115		
+Brain-Hypothalamus	chr3_14944946	chr3_14939755_A_C_b38	-5191	0.483659	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	170	0	0	0.2115		
+Brain-Hypothalamus	chr3_15410470	chr3_15442762_G_A_b38	32292	-0.842042	host	ENSG00000206562		ENSG00000206562		Y	-	intronic	intronic	1	170	81	18	0.067		
+Brain-Hypothalamus	chr3_156540494	chr3_156541559_G_A_b38	1065	-0.563672	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	61	0	0.565		
+Brain-Hypothalamus	chr3_156540497	chr3_156538618_T_G_b38	-1879	2.23427	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	62	83	0.0		
+Brain-Hypothalamus	chr3_156541440	chr3_156537900_G_A_b38	-3540	0.425923	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	3	1	0.114		
+Brain-Hypothalamus	chr3_156541574	chr3_156546145_T_C_b38	4571	0.366659	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	8	0	0.25		
+Brain-Hypothalamus	chr3_156541578	chr3_156519977_G_A_b38	-21601	0.274345	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	7	0	0.19		
+Brain-Hypothalamus	chr3_156541617	chr3_156546145_T_C_b38	4528	0.312973	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	5	0	0.482		
+Brain-Hypothalamus	chr3_16228654	chr3_16223756_G_T_b38	-4898	0.633867	host	ENSG00000131386		ENSG00000131386		Y	+	exonic	UTR (3')	1	170	15	99	0.0		
+Brain-Hypothalamus	chr3_170089835	chr3_170199573_C_T_b38	109738	-0.401446	host	ENSG00000173889		ENSG00000173889		Y	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr3_179397623	chr3_179400609_A_C_b38	2986	-0.683953	host	ENSG00000114450		ENSG00000114450		Y	-	exonic	UTR (3')	1	170	43	3	0.231		
+Brain-Hypothalamus	chr3_184199007	chr3_183499056_C_T_b38	-699951	1.19829	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr3_190650854	chr3_191021811_A_C_b38	370957	0.822905	host	ENSG00000196083		ENSG00000196083		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr3_195700571	chr3_195608394_A_G_b38	-92177	-0.247133	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr3_195700591	chr3_195980845_G_C_b38	280254	0.869905	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	109	52	0.0		
+Brain-Hypothalamus	chr3_195701148	chr3_195608718_G_T_b38	-92430	-0.271141	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	45	111	0.0		
+Brain-Hypothalamus	chr3_196734315	chr3_196746518_T_C_b38	12203	-0.230673	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	24	144	0.0		
+Brain-Hypothalamus	chr3_196734362	chr3_196739291_C_T_b38	4929	-0.565285	host	ENSG00000163964		ENSG00000163964		Y	+	exonic	UTR (3')	1	170	20	89	0.0		
+Brain-Hypothalamus	chr3_197612785	chr3_197620663_A_G_b38	7878	-0.823297	host	ENSG00000214135	0.456288	ENSG00000214135	0.456288	Y	-	intronic	intronic	1	170	16	38	0.042499999999999996		
+Brain-Hypothalamus	chr3_197613017	chr3_197619356_C_T_b38	6339	0.493679	host	ENSG00000214135	0.456288	ENSG00000214135	0.456288	Y	-	intronic	intronic	1	170	47	0	0.5		
+Brain-Hypothalamus	chr3_197613097	chr3_197621915_C_A_b38	8818	-1.12122	host	ENSG00000214135	0.442895	ENSG00000214135	0.442895	Y	-	intronic	intronic	0						
+Brain-Hypothalamus	chr3_197672821	chr3_196971249_T_G_b38	-701572	0.531425	host	ENSG00000145016		ENSG00000145016		N	-	exonic	UTR (3')	1	170	6	155	0.0		
+Brain-Hypothalamus	chr3_40463057	chr3_40303655_A_G_b38	-159402	0.910333	host	ENSG00000188846		ENSG00000188846		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr3_45680550	chr3_45631598_C_T_b38	-48952	0.489414	host	ENSG00000144791		ENSG00000144791		Y	+	exonic	UTR (3')	1	170	98	0	0.475		
+Brain-Hypothalamus	chr3_45681021	chr3_46389098_T_C_b38	708077	0.740036	host	ENSG00000144791				N	+	exonic	UTR (3')	1	170	96	43	0.0		
+Brain-Hypothalamus	chr3_49423513	chr3_49235156_C_T_b38	-188357	0.265526	host	ENSG00000145029				N	-	exonic	UTR (3')	1	170	59	0	0.471		
+Brain-Hypothalamus	chr3_57090491	chr3_57090490_C_T_b38	-1	-0.46033	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr3_57090544	chr3_57067348_G_A_b38	-23196	-0.446144	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr3_57090570	chr3_57085849_G_C_b38	-4721	-0.353692	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr3_9384914	chr3_9460779_T_C_b38	75865	0.327623	host	ENSG00000134077		ENSG00000134077		Y	+	exonic	UTR (3')	1	170	65	99	0.0		
+Brain-Hypothalamus	chr3_9836107	chr3_9832672_A_T_b38	-3435	-0.537023	host	ENSG00000214021		ENSG00000214021		Y	+	exonic	UTR (3')	1	170	29	6	0.118		
+Brain-Hypothalamus	chr3_9841748	chr3_9835797_G_A_b38	-5951	0.518154	host	ENSG00000156990		ENSG00000156990		Y	-	intronic	intronic	1	170	12	29	0.04		
+Brain-Hypothalamus	chr4_107909384	chr4_107909320_A_G_b38	-64	-0.532033	host	ENSG00000245293				N	-	intronic	intronic	1	170	83	11	0.077		
+Brain-Hypothalamus	chr4_165075182	chr4_164330476_G_T_b38	-744706	0.503301	host	ENSG00000170088		ENSG00000170088		N	-	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr4_17632200	chr4_17651463_A_G_b38	19263	0.395101	host	ENSG00000118579	0.324471	ENSG00000118579	0.324471	Y	+	exonic	UTR (3')	1	170	52	0	0.238		
+Brain-Hypothalamus	chr4_17801993	chr4_17794602_G_A_b38	-7391	0.503218	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	170	61	0	0.289		
+Brain-Hypothalamus	chr4_17801994	chr4_17794602_G_A_b38	-7392	1.31205	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	170	63	27	0.13		
+Brain-Hypothalamus	chr4_39532289	chr4_39525021_G_A_b38	-7268	-0.395176	host	ENSG00000249348		ENSG00000249348		Y	+	intronic	intronic	0						
+Brain-Hypothalamus	chr4_39549411	chr4_39539792_A_G_b38	-9619	-0.701878	host	ENSG00000163683		ENSG00000163683		Y	-	exonic	UTR (3')	1	170	57	3	0.176		
+Brain-Hypothalamus	chr4_56460851	chr4_56491656_A_G_b38	30805	-0.376267	host	ENSG00000128050		ENSG00000128050		Y	+	exonic	UTR (3')	1	170	1	0	0.244		
+Brain-Hypothalamus	chr4_56460987	chr4_56506055_A_G_b38	45068	0.837968	host	ENSG00000128050		ENSG00000128050		Y	+	exonic	UTR (3')	1	170	0	97	0.0		
+Brain-Hypothalamus	chr5_112878016	chr5_112919522_C_T_b38	41506	-0.243162	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	170	9	152	0.0		
+Brain-Hypothalamus	chr5_112878018	chr5_112916369_C_T_b38	38351	-0.230113	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	170	8	157	0.0		
+Brain-Hypothalamus	chr5_126497275	chr5_126498188_A_G_b38	913	-0.415724	host	ENSG00000279118		ENSG00000279118		Y	+	exonic	exon (non-coding transcript)	1	170	56	5	0.107		
+Brain-Hypothalamus	chr5_126544160	chr5_126544158_G_C_b38	-2	0.601411	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	170	14	25	0.0435		
+Brain-Hypothalamus	chr5_126625390	chr5_126625389_A_G_b38	-1	-0.765001	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	170	67	53	0.0		
+Brain-Hypothalamus	chr5_126626527	chr5_126590622_C_T_b38	-35905	3.12821	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	170	18	131	0.0		
+Brain-Hypothalamus	chr5_134900498	chr5_134921829_G_A_b38	21331	0.425735	host	ENSG00000113621	0.417325	ENSG00000113621	0.417325	Y	+	exonic	UTR (3')	1	170	31	0	0.309		
+Brain-Hypothalamus	chr5_134900596	chr5_134887903_A_G_b38	-12693	0.460089	host	ENSG00000113621	0.437437	ENSG00000113621	0.437437	Y	+	exonic	UTR (3')	1	170	14	0	0.2595		
+Brain-Hypothalamus	chr5_134900819	chr5_134916178_T_C_b38	15359	0.584012	host	ENSG00000113621	0.463666	ENSG00000113621	0.463666	Y	+	exonic	UTR (3')	1	170	44	0	0.609		
+Brain-Hypothalamus	chr5_134901040	chr5_134916178_T_C_b38	15138	0.412942	host	ENSG00000113621	0.463666	ENSG00000113621	0.463666	Y	+	exonic	UTR (3')	1	170	7	0	0.573		
+Brain-Hypothalamus	chr5_146113337	chr5_146138151_T_C_b38	24814	-0.660508	host	ENSG00000133706	0.741649	ENSG00000133706	0.741649	Y	-	exonic	UTR (3')	1	170	9	59	0.022		
+Brain-Hypothalamus	chr5_14716378	chr5_14600110_G_A_b38	-116268	0.759424	none on edited strand			ENSG00000154122		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr5_151271956	chr5_151267086_T_C_b38	-4870	-0.300978	intergenic					Y	+	intergenic	intergenic	1	170	29	0	0.507		
+Brain-Hypothalamus	chr5_151271988	chr5_151271118_TTTG_T_b38	-870	0.39569	intergenic					N	+	intergenic	intergenic	1	170	14	1	0.1515		
+Brain-Hypothalamus	chr5_151271996	chr5_151271118_TTTG_T_b38	-878	-0.799484	intergenic					Y	+	intergenic	intergenic	1	170	13	11	0.083		
+Brain-Hypothalamus	chr5_151272035	chr5_151271118_TTTG_T_b38	-917	-0.608995	intergenic					Y	+	intergenic	intergenic	1	170	5	21	0.031		
+Brain-Hypothalamus	chr5_1629626	chr5_1635562_A_G_b38	5936	0.231034	host	ENSG00000188002	-0.907974	ENSG00000188002	-0.907974	Y	-	exonic	exon (non-coding transcript)	1	170	70	99	0.0		
+Brain-Hypothalamus	chr5_175529259	chr5_175528569_A_T_b38	-690	1.30338	host	ENSG00000164466		ENSG00000164466		Y	+	exonic	UTR (3')	1	170	7	71	0.012		
+Brain-Hypothalamus	chr5_175529484	chr5_175509699_A_G_b38	-19785	3.52911	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	103	0.0		
+Brain-Hypothalamus	chr5_177065890	chr5_176998280_G_A_b38	-67610	1.07657	host	ENSG00000113761		ENSG00000113761		Y	+	exonic	UTR (3')	1	170	41	51	0.029		
+Brain-Hypothalamus	chr5_181264144	chr5_181283260_T_C_b38	19116	0.399783	host	ENSG00000248275	-0.951756	ENSG00000248275	-0.951756	Y	+	exonic	exon (non-coding transcript)	1	170	25	144	0.0		
+Brain-Hypothalamus	chr5_181264166	chr5_181279204_A_T_b38	15038	0.553743	host	ENSG00000248275	-0.897859	ENSG00000248275	-0.897859	Y	+	exonic	exon (non-coding transcript)	1	170	25	79	0.0		
+Brain-Hypothalamus	chr5_181264167	chr5_181264409_G_A_b38	242	0.427357	host	ENSG00000248275	-0.907773			N	+	exonic	exon (non-coding transcript)	1	170	23	117	0.0		
+Brain-Hypothalamus	chr5_181264175	chr5_181278538_T_C_b38	14363	0.428452	host	ENSG00000248275	-0.857042			N	+	exonic	exon (non-coding transcript)	1	170	32	89	0.0		
+Brain-Hypothalamus	chr5_181264182	chr5_181280760_AT_A_b38	16578	0.333782	host	ENSG00000248275	-0.876028			N	+	exonic	exon (non-coding transcript)	1	170	39	115	0.0		
+Brain-Hypothalamus	chr5_181264262	chr5_181267404_T_C_b38	3142	0.408034	host	ENSG00000248275	-0.915916			N	+	intronic	intronic	1	170	45	111	0.0		
+Brain-Hypothalamus	chr5_181264315	chr5_181264875_T_A_b38	560	0.385931	host	ENSG00000248275	-0.903734			N	+	intronic	intronic	1	170	45	99	0.0		
+Brain-Hypothalamus	chr5_181264386	chr5_181280760_AT_A_b38	16374	0.41099	host	ENSG00000248275	-0.876028	ENSG00000248275	-0.876028	Y	+	intronic	intronic	1	170	36	115	0.0		
+Brain-Hypothalamus	chr5_181264388	chr5_181280061_T_C_b38	15673	0.47747	host	ENSG00000248275	-0.865554	ENSG00000248275	-0.865554	Y	+	intronic	intronic	1	170	34	110	0.0		
+Brain-Hypothalamus	chr5_181264390	chr5_181283260_T_C_b38	18870	0.49997	host	ENSG00000248275	-0.951756	ENSG00000248275	-0.951756	Y	+	intronic	intronic	1	170	32	123	0.0		
+Brain-Hypothalamus	chr5_181264401	chr5_181266020_C_T_b38	1619	0.449758	host	ENSG00000248275	-0.915916	ENSG00000248275	-0.915916	Y	+	intronic	intronic	1	170	31	79	0.0		
+Brain-Hypothalamus	chr5_181264433	chr5_181284084_T_C_b38	19651	0.307894	host	ENSG00000248275	-0.915916	ENSG00000248275	-0.915916	Y	+	intronic	intronic	1	170	44	109	0.0		
+Brain-Hypothalamus	chr5_181264465	chr5_181259957_C_T_b38	-4508	0.319605	host	ENSG00000248275	-0.879742			N	+	intronic	intronic	1	170	51	109	0.0		
+Brain-Hypothalamus	chr5_181264473	chr5_181279651_T_C_b38	15178	0.303852	host	ENSG00000248275	-0.889154	ENSG00000248275	-0.889154	Y	+	intronic	intronic	1	170	57	104	0.0		
+Brain-Hypothalamus	chr5_36872466	chr5_37025769_C_A_b38	153303	-0.203955	intergenic					Y	-	intergenic	intergenic	1	170	74	93	0.0		
+Brain-Hypothalamus	chr5_36872483	chr5_36882917_G_A_b38	10434	-0.334993	intergenic					N	-	intergenic	intergenic	1	170	68	90	0.0		
+Brain-Hypothalamus	chr5_40825834	chr5_40783315_C_T_b38	-42519	-0.150505	host	ENSG00000145592		ENSG00000145592		N	-	exonic	UTR (3')	1	170	0	0	0.2085		
+Brain-Hypothalamus	chr5_40825843	chr5_40819913_A_C_b38	-5930	-0.230833	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	170	0	0	0.333		
+Brain-Hypothalamus	chr5_40825844	chr5_40817723_T_C_b38	-8121	-0.206122	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	170	0	0	0.1215		
+Brain-Hypothalamus	chr5_40825948	chr5_40808844_C_G_b38	-17104	1.56903	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	170	1	27	0.029		
+Brain-Hypothalamus	chr5_72207949	chr5_72210702_C_T_b38	2753	-0.305751	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	159	0.0		
+Brain-Hypothalamus	chr5_72207951	chr5_72210702_C_T_b38	2751	-0.365009	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	3	159	0.0		
+Brain-Hypothalamus	chr5_72207953	chr5_72215065_T_C_b38	7112	-0.406215	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	4	149	0.0		
+Brain-Hypothalamus	chr5_72207955	chr5_72210702_C_T_b38	2747	-0.420779	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	4	156	0.0		
+Brain-Hypothalamus	chr5_72207957	chr5_72210702_C_T_b38	2745	-0.430769	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	5	155	0.0		
+Brain-Hypothalamus	chr5_72207959	chr5_72210702_C_T_b38	2743	-0.465118	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	5	150	0.0		
+Brain-Hypothalamus	chr5_72207961	chr5_72210702_C_T_b38	2741	-0.43972	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	5	152	0.0		
+Brain-Hypothalamus	chr5_72207968	chr5_72210702_C_T_b38	2734	1.87673	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	71	0.015		
+Brain-Hypothalamus	chr5_72207970	chr5_72210702_C_T_b38	2732	1.99857	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	77	0.0155		
+Brain-Hypothalamus	chr5_72207972	chr5_72210702_C_T_b38	2730	2.14443	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	80	0.0205		
+Brain-Hypothalamus	chr5_72207973	chr5_72210702_C_T_b38	2729	1.00961	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	6	125	0.0		
+Brain-Hypothalamus	chr5_72207974	chr5_72210702_C_T_b38	2728	1.76871	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	82	0.006500000000000001		
+Brain-Hypothalamus	chr5_77432756	chr5_77432260_C_T_b38	-496	-0.372468	host	ENSG00000164253	0.719311	ENSG00000164253	0.719311	Y	-	exonic	UTR (3')	1	170	51	119	0.0		
+Brain-Hypothalamus	chr5_77432760	chr5_77473582_A_T_b38	40822	-0.331682	host	ENSG00000164253	0.697636	ENSG00000164253	0.697636	Y	-	exonic	UTR (3')	1	170	57	112	0.0		
+Brain-Hypothalamus	chr5_77432761	chr5_77473582_A_T_b38	40821	-0.340719	host	ENSG00000164253	0.697636	ENSG00000164253	0.697636	Y	-	exonic	UTR (3')	1	170	60	110	0.0		
+Brain-Hypothalamus	chr5_77432762	chr5_77473582_A_T_b38	40820	-0.315182	host	ENSG00000164253	0.697636	ENSG00000164253	0.697636	Y	-	exonic	UTR (3')	1	170	57	112	0.0		
+Brain-Hypothalamus	chr5_77432797	chr5_77566662_G_A_b38	133865	-0.206346	host	ENSG00000164253	0.329608	ENSG00000164253	0.329608	Y	-	exonic	UTR (3')	1	170	73	97	0.0		
+Brain-Hypothalamus	chr5_77432818	chr5_77433713_C_G_b38	895	-0.300282	host	ENSG00000164253	0.712526	ENSG00000164253	0.712526	Y	-	exonic	UTR (3')	1	170	63	105	0.0		
+Brain-Hypothalamus	chr5_80627542	chr5_80632397_G_A_b38	4855	-0.389172	host	ENSG00000228716	-0.627916	ENSG00000228716	-0.627916	Y	-	exonic	UTR (3')	1	170	108	1	0.28300000000000003		
+Brain-Hypothalamus	chr5_80876635	chr5_80821703_A_G_b38	-54932	1.20718	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr6_13788021	chr6_13760721_T_A_b38	-27300	0.567285	host	ENSG00000050393	0.357839	ENSG00000050393	0.357839	Y	-	exonic	UTR (3')	1	170	43	6	0.121		
+Brain-Hypothalamus	chr6_149244678	chr6_149212532_C_A_b38	-32146	-0.512181	host	ENSG00000228408	0.714857			N	+	exonic	exon (non-coding transcript)	1	170	19	93	0.0		
+Brain-Hypothalamus	chr6_149244849	chr6_149211704_A_G_b38	-33145	-0.536147	host	ENSG00000228408	0.716742			N	+	exonic	exon (non-coding transcript)	1	170	17	149	0.0		
+Brain-Hypothalamus	chr6_149724689	chr6_149725501_A_G_b38	812	1.10517	host	ENSG00000120253		ENSG00000120253		Y	-	exonic	UTR (3')	1	170	110	18	0.045		
+Brain-Hypothalamus	chr6_158198682	chr6_158198681_C_G_b38	-1	-0.630356	host	ENSG00000272047		ENSG00000272047		N	+	exonic	UTR (3')	1	170	93	0	0.179		
+Brain-Hypothalamus	chr6_159679849	chr6_159691606_A_G_b38	11757	-0.300199	host	ENSG00000112096		ENSG00000112096		Y	-	exonic	UTR (3')	1	170	0	0	0.045		
+Brain-Hypothalamus	chr6_159679878	chr6_159691606_A_G_b38	11728	-0.267026	host	ENSG00000112096		ENSG00000112096		Y	-	exonic	UTR (3')	1	170	0	0	0.053		
+Brain-Hypothalamus	chr6_169708538	chr6_168846787_G_C_b38	-861751	0.529059	none on edited strand			ENSG00000130024		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	3	160	0.0		
+Brain-Hypothalamus	chr6_31268838	chr6_31268690_G_T_b38	-148	1.06943	host	ENSG00000204525	-0.450221	ENSG00000204525	-0.450221	Y	-	exonic	UTR (3')	1	170	8	158	0.0		
+Brain-Hypothalamus	chr6_31268839	chr6_31268690_G_T_b38	-149	1.09048	host	ENSG00000204525	-0.450221	ENSG00000204525	-0.450221	Y	-	exonic	UTR (3')	1	170	11	154	0.0		
+Brain-Hypothalamus	chr6_31354098	chr6_31268690_G_T_b38	-85408	0.993869	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	0	81	0.001		
+Brain-Hypothalamus	chr6_31354117	chr6_31268690_G_T_b38	-85427	1.43182	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	0	37	0.0055		
+Brain-Hypothalamus	chr6_31354806	chr6_31353774_A_G_b38	-1032	-0.283981	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr6_31672506	chr6_31788477_CGAGA_C_b38	115971	-0.92933	host	ENSG00000240053		ENSG00000240053		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr6_32659957	chr6_32659590_T_C_b38	-367	0.492368	host	ENSG00000223534	-0.876962	ENSG00000223534	-0.876962	Y	+	exonic	exon (non-coding transcript)	1	170	22	145	0.0		
+Brain-Hypothalamus	chr6_32659960	chr6_32619614_C_T_b38	-40346	0.381424	host	ENSG00000223534	-0.536865			N	+	exonic	exon (non-coding transcript)	1	170	23	140	0.0		
+Brain-Hypothalamus	chr6_32659979	chr6_32663518_G_A_b38	3539	0.39596	host	ENSG00000223534	-0.52625	ENSG00000223534	-0.52625	Y	+	exonic	exon (non-coding transcript)	1	170	18	149	0.0		
+Brain-Hypothalamus	chr6_32660001	chr6_32691538_A_G_b38	31537	0.525673	host	ENSG00000223534	-0.848512	ENSG00000223534	-0.848512	Y	+	exonic	exon (non-coding transcript)	1	170	16	138	0.0		
+Brain-Hypothalamus	chr6_32660022	chr6_32663518_G_A_b38	3496	0.503377	host	ENSG00000223534	-0.52625	ENSG00000223534	-0.52625	Y	+	exonic	exon (non-coding transcript)	1	170	20	147	0.0		
+Brain-Hypothalamus	chr6_32662023	chr6_32663518_G_A_b38	1495	0.415883	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	45	124	0.0		
+Brain-Hypothalamus	chr6_32662079	chr6_32636745_C_A_b38	-25334	0.383859	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	48	115	0.0		
+Brain-Hypothalamus	chr6_32662088	chr6_32636745_C_A_b38	-25343	0.407355	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	47	122	0.0		
+Brain-Hypothalamus	chr6_42888301	chr6_42889468_C_T_b38	1167	0.688267	host	ENSG00000146223	-0.277071	ENSG00000146223	-0.277071	N	+	exonic	UTR (3')	1	170	11	9	0.1		
+Brain-Hypothalamus	chr6_70588936	chr6_70589235_A_G_b38	299	0.587543	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	170	16	0	0.887		
+Brain-Hypothalamus	chr6_70589220	chr6_70589235_A_G_b38	15	-0.448925	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	170	11	11	0.064		
+Brain-Hypothalamus	chr6_70589226	chr6_70591545_A_G_b38	2319	-0.375676	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	170	11	0	0.811		
+Brain-Hypothalamus	chr6_70589283	chr6_70591545_A_G_b38	2262	-0.402054	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	170	15	0	0.2		
+Brain-Hypothalamus	chr6_70589346	chr6_70597759_G_A_b38	8413	-0.324079	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	170	13	0	0.143		
+Brain-Hypothalamus	chr6_73516358	chr6_73352540_A_G_b38	-163818	0.60289	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	35	123	0.0		
+Brain-Hypothalamus	chr6_73516361	chr6_73521136_C_T_b38	4775	0.337347	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	29	136	0.0		
+Brain-Hypothalamus	chr6_73516362	chr6_73518326_A_G_b38	1964	0.335053	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	32	127	0.0		
+Brain-Hypothalamus	chr6_73516427	chr6_73518326_A_G_b38	1899	0.255711	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	65	100	0.0		
+Brain-Hypothalamus	chr6_73516437	chr6_73518326_A_G_b38	1889	0.405479	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	59	90	0.0		
+Brain-Hypothalamus	chr6_73516447	chr6_73529092_G_A_b38	12645	0.387217	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	53	107	0.0		
+Brain-Hypothalamus	chr6_73516474	chr6_73518326_A_G_b38	1852	0.324765	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	43	119	0.0		
+Brain-Hypothalamus	chr6_73516484	chr6_73518326_A_G_b38	1842	0.346546	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	43	120	0.0		
+Brain-Hypothalamus	chr6_73516487	chr6_73518326_A_G_b38	1839	0.325441	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	44	113	0.0		
+Brain-Hypothalamus	chr6_73516496	chr6_73518326_A_G_b38	1830	0.421063	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	36	105	0.0		
+Brain-Hypothalamus	chr6_73516510	chr6_73513854_G_A_b38	-2656	0.367345	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	42	108	0.0		
+Brain-Hypothalamus	chr6_73516539	chr6_73521136_C_T_b38	4597	0.32384	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	54	116	0.0		
+Brain-Hypothalamus	chr6_73516546	chr6_73570055_G_GTATTAGGGTTAGAAGGAAACAAGACATGGTATTCAGACGTGACA_b38	53509	-0.341218	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	54	109	0.0		
+Brain-Hypothalamus	chr6_73516552	chr6_73521136_C_T_b38	4584	0.254009	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	73	94	0.0		
+Brain-Hypothalamus	chr6_73516557	chr6_73572665_T_C_b38	56108	-0.385194	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	81	78	0.0		
+Brain-Hypothalamus	chr6_75918958	chr6_76374900_C_T_b38	455942	0.449179	host	ENSG00000196586		ENSG00000196586		N	+	exonic	UTR (3')	1	170	28	137	0.0		
+Brain-Hypothalamus	chr6_83171149	chr6_83191662_T_C_b38	20513	0.45097	host	ENSG00000083097				N	+	exonic	exon (non-coding transcript)	1	170	21	10	0.077		
+Brain-Hypothalamus	chr6_87514140	chr6_87513494_C_T_b38	-646	-0.891314	intergenic					Y	-	intergenic	intergenic	1	170	106	5	0.1645		
+Brain-Hypothalamus	chr6_89358241	chr6_89393151_T_G_b38	34910	0.399045	intergenic					N	-	intergenic	intergenic	0						
+Brain-Hypothalamus	chr7_100039323	chr7_100059304_A_G_b38	19981	1.999	host	ENSG00000106261		ENSG00000106261		Y	+	exonic	UTR (3')	1	170	8	99	0.0		
+Brain-Hypothalamus	chr7_100212727	chr7_100212802_A_G_b38	75	1.95345	host	ENSG00000239521		ENSG00000239521		Y	-	intronic	intronic	1	170	35	8	0.125		
+Brain-Hypothalamus	chr7_102449531	chr7_103288563_A_T_b38	839032	-0.71423	host	ENSG00000160991		ENSG00000160991		Y	+	exonic	UTR (3')	1	170	8	135	0.0		
+Brain-Hypothalamus	chr7_102449545	chr7_102458572_AAATAAT_A_b38	9027	0.697474	host	ENSG00000160991		ENSG00000160991		N	+	exonic	UTR (3')	1	170	7	107	0.0		
+Brain-Hypothalamus	chr7_107919848	chr7_107923141_A_G_b38	3293	-0.209718	host	ENSG00000091140	0.276909	ENSG00000091140	0.276909	Y	+	exonic	UTR (3')	1	170	7	160	0.0		
+Brain-Hypothalamus	chr7_107919865	chr7_107919746_C_T_b38	-119	-0.239344	host	ENSG00000091140	0.301158	ENSG00000091140	0.301158	Y	+	exonic	UTR (3')	1	170	6	163	0.0		
+Brain-Hypothalamus	chr7_107919874	chr7_107919746_C_T_b38	-128	-0.224486	host	ENSG00000091140	0.301158	ENSG00000091140	0.301158	Y	+	exonic	UTR (3')	1	170	6	163	0.0		
+Brain-Hypothalamus	chr7_107919875	chr7_107919746_C_T_b38	-129	-0.22789	host	ENSG00000091140	0.301158	ENSG00000091140	0.301158	Y	+	exonic	UTR (3')	1	170	5	162	0.0		
+Brain-Hypothalamus	chr7_107919877	chr7_107919746_C_T_b38	-131	-0.223125	host	ENSG00000091140	0.301158	ENSG00000091140	0.301158	Y	+	exonic	UTR (3')	1	170	4	164	0.0		
+Brain-Hypothalamus	chr7_107919884	chr7_107919746_C_T_b38	-138	-0.200018	host	ENSG00000091140	0.301158	ENSG00000091140	0.301158	Y	+	exonic	UTR (3')	1	170	4	165	0.0		
+Brain-Hypothalamus	chr7_107919888	chr7_107919746_C_T_b38	-142	-0.220155	host	ENSG00000091140	0.301158	ENSG00000091140	0.301158	Y	+	exonic	UTR (3')	1	170	6	160	0.0		
+Brain-Hypothalamus	chr7_107919898	chr7_107919746_C_T_b38	-152	-0.212518	host	ENSG00000091140	0.301158	ENSG00000091140	0.301158	Y	+	exonic	UTR (3')	1	170	5	163	0.0		
+Brain-Hypothalamus	chr7_128502830	chr7_128731361_C_G_b38	228531	0.408988	host	ENSG00000165055		ENSG00000165055		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr7_128503169	chr7_128707459_G_A_b38	204290	0.532276	host	ENSG00000165055		ENSG00000165055		Y	+	exonic	UTR (3')	1	170	71	52	0.0		
+Brain-Hypothalamus	chr7_128503783	chr7_128503806_C_T_b38	23	0.260323	host	ENSG00000165055	-0.396979	ENSG00000165055	-0.396979	Y	+	exonic	UTR (3')	1	170	43	123	0.0		
+Brain-Hypothalamus	chr7_128504760	chr7_128553131_G_A_b38	48371	1.5694	host	ENSG00000165055		ENSG00000165055		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr7_128505029	chr7_128504438_C_T_b38	-591	-0.40244	host	ENSG00000165055	-0.577009	ENSG00000165055	-0.577009	N	+	exonic	UTR (3')	1	170	94	1	0.286		
+Brain-Hypothalamus	chr7_128526790	chr7_129320626_A_T_b38	793836	1.06668	host	ENSG00000273270		ENSG00000273270		N	-	exonic	exon (non-coding transcript)	0						
+Brain-Hypothalamus	chr7_128653379	chr7_128605563_C_T_b38	-47816	1.22758	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr7_128661173	chr7_128572396_G_A_b38	-88777	-0.36883	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr7_128770591	chr7_128757273_T_C_b38	-13318	0.445483	host	ENSG00000128595		ENSG00000128595		Y	+	exonic	UTR (3')	1	170	5	95	0.0		
+Brain-Hypothalamus	chr7_129488024	chr7_129485373_A_G_b38	-2651	0.983078	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	93	0	0.533		
+Brain-Hypothalamus	chr7_129488107	chr7_129451271_C_G_b38	-36836	0.664062	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	60	53	0.012		
+Brain-Hypothalamus	chr7_129488121	chr7_129490723_A_C_b38	2602	1.369	host	ENSG00000128578		ENSG00000128578		Y	+	exonic	UTR (3')	1	170	55	2	0.296		
+Brain-Hypothalamus	chr7_129488131	chr7_129451271_C_G_b38	-36860	0.767422	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	58	54	0.016		
+Brain-Hypothalamus	chr7_129488146	chr7_129443482_T_A_b38	-44664	0.574356	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	55	48	0.026		
+Brain-Hypothalamus	chr7_129488148	chr7_129490723_A_C_b38	2575	1.09343	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	49	11	0.097		
+Brain-Hypothalamus	chr7_129488149	chr7_129490723_A_C_b38	2574	1.11945	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	48	3	0.182		
+Brain-Hypothalamus	chr7_129488151	chr7_129451271_C_G_b38	-36880	0.456677	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	49	66	0.0		
+Brain-Hypothalamus	chr7_129488152	chr7_129494959_T_A_b38	6807	0.516289	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	48	5	0.091		
+Brain-Hypothalamus	chr7_25119562	chr7_25099390_C_T_b38	-20172	-0.566831	intergenic					Y	-	intergenic	intergenic	1	170	101	0	0.588		
+Brain-Hypothalamus	chr7_2611979	chr7_2612005_A_G_b38	26	0.429567	host	ENSG00000106012		ENSG00000106012		N	+	exonic	UTR (3')	1	170	47	85	0.0		
+Brain-Hypothalamus	chr7_2611980	chr7_2612005_A_G_b38	25	0.608617	host	ENSG00000106012		ENSG00000106012		N	+	exonic	UTR (3')	1	170	50	59	0.0195		
+Brain-Hypothalamus	chr7_2722486	chr7_2720374_G_C_b38	-2112	0.53412	none on edited strand			ENSG00000174945		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	22	67	0.0205		
+Brain-Hypothalamus	chr7_2722508	chr7_2797214_T_G_b38	74706	0.482142	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	24	57	0.0235		
+Brain-Hypothalamus	chr7_2722543	chr7_2719348_G_A_b38	-3195	1.01507	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	21	2	0.212		
+Brain-Hypothalamus	chr7_2722544	chr7_2719348_G_A_b38	-3196	1.05848	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	22	0	0.2565		
+Brain-Hypothalamus	chr7_2722715	chr7_2752379_G_A_b38	29664	0.445717	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	22	19	0.0555		
+Brain-Hypothalamus	chr7_38723466	chr7_38721910_T_C_b38	-1556	-0.344775	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	22	0	0.731		
+Brain-Hypothalamus	chr7_38724592	chr7_38724986_T_C_b38	394	0.415466	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	41	123	0.0		
+Brain-Hypothalamus	chr7_38724601	chr7_38723977_A_T_b38	-624	0.33843	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	45	117	0.0		
+Brain-Hypothalamus	chr7_38724605	chr7_38719934_C_T_b38	-4671	0.522877	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	44	88	0.0		
+Brain-Hypothalamus	chr7_38724606	chr7_38723977_A_T_b38	-629	0.607007	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	43	111	0.0		
+Brain-Hypothalamus	chr7_38724696	chr7_38733071_G_A_b38	8375	1.0244	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	65	16	0.051		
+Brain-Hypothalamus	chr7_38724765	chr7_38689446_T_C_b38	-35319	0.720084	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	80	79	0.0		
+Brain-Hypothalamus	chr7_44041310	chr7_44039646_G_A_b38	-1664	0.829687	host	ENSG00000235314		ENSG00000235314		Y	+	exonic	exon (non-coding transcript)	1	170	74	44	0.022		
+Brain-Hypothalamus	chr7_44042156	chr7_43331572_G_A_b38	-710584	1.02606	host	ENSG00000235314		ENSG00000235314		N	+	exonic	exon (non-coding transcript)	1	170	9	106	0.0		
+Brain-Hypothalamus	chr7_44802329	chr7_44801039_G_A_b38	-1290	-1.05276	host	ENSG00000196262		ENSG00000196262		Y	+	exonic	UTR (3')	1	170	39	0	0.578		
+Brain-Hypothalamus	chr7_44832701	chr7_44774629_CT_C_b38	-58072	0.31077	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	170	38	0	0.68		
+Brain-Hypothalamus	chr7_44832820	chr7_44833378_G_A_b38	558	0.303072	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	170	80	0	0.681		
+Brain-Hypothalamus	chr7_44832822	chr7_44833378_G_A_b38	556	-1.43763	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	170	79	3	0.39		
+Brain-Hypothalamus	chr7_44832888	chr7_44833301_T_C_b38	413	0.382034	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	170	83	0	0.3		
+Brain-Hypothalamus	chr7_44833300	chr7_44833301_T_C_b38	1	-1.86909	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	170	60	0	0.4565		
+Brain-Hypothalamus	chr7_44833397	chr7_44731598_C_T_b38	-101799	0.7824	host	ENSG00000105968		ENSG00000105968		N	-	intronic	intronic	1	170	109	0	0.667		
+Brain-Hypothalamus	chr7_4897800	chr7_4898852_T_C_b38	1052	-0.524723	intergenic					N	-	intergenic	intergenic	1	170	23	2	0.144		
+Brain-Hypothalamus	chr7_4897803	chr7_4898852_T_C_b38	1049	-0.708732	intergenic					N	-	intergenic	intergenic	1	170	23	9	0.09		
+Brain-Hypothalamus	chr7_4897814	chr7_4898852_T_C_b38	1038	0.456043	intergenic					N	-	intergenic	intergenic	1	170	19	4	0.091		
+Brain-Hypothalamus	chr7_56011417	chr7_56029572_C_G_b38	18155	0.546453	host	ENSG00000146733		ENSG00000146733		N	-	exonic	UTR (3')	1	170	79	14	0.05		
+Brain-Hypothalamus	chr7_64520730	chr7_64292783_T_C_b38	-227947	-0.186606	none on edited strand			ENSG00000173041	0.254063	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	86	83	0.0		
+Brain-Hypothalamus	chr7_66153262	chr7_65289546_CT_C_b38	-863716	-0.457988	host	ENSG00000241258				N	+	exonic	UTR (3')	1	170	26	28	0.037		
+Brain-Hypothalamus	chr7_66740232	chr7_65886905_A_G_b38	-853327	-1.06685	host	ENSG00000272831		ENSG00000272831		Y	-	exonic	exon (non-coding transcript)	1	170	1	30	0.022		
+Brain-Hypothalamus	chr7_73698138	chr7_73654869_G_A_b38	-43269	2.7642	host	ENSG00000071462		ENSG00000071462		Y	+	exonic	UTR (3')	1	170	32	116	0.0		
+Brain-Hypothalamus	chr7_92200431	chr7_92644916_C_T_b38	444485	0.68921	host	ENSG00000001631				N	-	exonic	UTR (3')	1	170	15	139	0.0		
+Brain-Hypothalamus	chr7_92457162	chr7_92438393_C_T_b38	-18769	2.38545	host	ENSG00000157259	-0.398816	ENSG00000157259	-0.398816	Y	+	exonic	UTR (3')	1	170	86	61	0.0		
+Brain-Hypothalamus	chr7_98846932	chr7_98825090_C_G_b38	-21842	0.506057	host	ENSG00000166448		ENSG00000166448		N	-	exonic	UTR (3')	1	170	1	18	0.008		
+Brain-Hypothalamus	chr7_98846984	chr7_98846664_C_T_b38	-320	0.335783	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	1	1	0.03		
+Brain-Hypothalamus	chr7_98846988	chr7_98846664_C_T_b38	-324	0.372387	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	1	1	0.035		
+Brain-Hypothalamus	chr7_98846994	chr7_98846664_C_T_b38	-330	0.34049	host	ENSG00000166448		ENSG00000166448		N	-	exonic	UTR (3')	1	170	1	0	0.059		
+Brain-Hypothalamus	chr7_98847020	chr7_98846664_C_T_b38	-356	0.426158	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	1	7	0.02		
+Brain-Hypothalamus	chr7_98847024	chr7_98825090_C_G_b38	-21934	0.450931	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	1	11	0.01		
+Brain-Hypothalamus	chr7_98847025	chr7_98843463_G_A_b38	-3562	0.369632	host	ENSG00000166448		ENSG00000166448		N	-	exonic	UTR (3')	1	170	1	12	0.01		
+Brain-Hypothalamus	chr7_98847129	chr7_98846664_C_T_b38	-465	0.433698	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	2	6	0.021		
+Brain-Hypothalamus	chr7_98847130	chr7_98846664_C_T_b38	-466	0.424364	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	2	3	0.02		
+Brain-Hypothalamus	chr8_103481837	chr8_103597790_A_T_b38	115953	-0.591823	intergenic					N	-	intergenic	intergenic	1	170	108	40	0.0		
+Brain-Hypothalamus	chr8_11786842	chr8_11754280_G_C_b38	-32562	0.645783	host	ENSG00000154328		ENSG00000154328		Y	+	exonic	UTR (3')	1	170	2	107	0.0		
+Brain-Hypothalamus	chr8_11842864	chr8_11843821_G_A_b38	957	-1.55771	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	1	0.231		
+Brain-Hypothalamus	chr8_11842904	chr8_11843689_G_A_b38	785	-0.264002	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	3	0	0.134		
+Brain-Hypothalamus	chr8_11842909	chr8_11847369_C_G_b38	4460	-0.209341	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	3	0	0.241		
+Brain-Hypothalamus	chr8_11842910	chr8_11843689_G_A_b38	779	-0.189498	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	3	0	0.394		
+Brain-Hypothalamus	chr8_11842937	chr8_11841770_C_T_b38	-1167	0.919508	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	5	80	0.004		
+Brain-Hypothalamus	chr8_11843176	chr8_11843821_G_A_b38	645	-1.44102	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.307		
+Brain-Hypothalamus	chr8_11843198	chr8_11841899_T_G_b38	-1299	-0.276174	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.0805		
+Brain-Hypothalamus	chr8_11843219	chr8_11843218_A_C_b38	-1	-0.512407	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.064		
+Brain-Hypothalamus	chr8_11843220	chr8_11836068_G_A_b38	-7152	0.381988	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.103		
+Brain-Hypothalamus	chr8_11843228	chr8_11836068_G_A_b38	-7160	0.35647	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.1875		
+Brain-Hypothalamus	chr8_11843774	chr8_11847939_G_A_b38	4165	-0.291026	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	12	0	0.5065		
+Brain-Hypothalamus	chr8_11844025	chr8_11844019_TCTCA_T_b38	-6	2.06493	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	3	122	0.0		
+Brain-Hypothalamus	chr8_140508591	chr8_140517991_C_T_b38	9400	0.458994	intergenic					N	-	intergenic	intergenic	0						
+Brain-Hypothalamus	chr8_142736086	chr8_142748081_T_G_b38	11995	-0.425147	host	ENSG00000130193		ENSG00000130193		Y	+	exonic	UTR (3')	1	170	21	86	0.0		
+Brain-Hypothalamus	chr8_142771603	chr8_142771546_C_G_b38	-57	-0.543114	host	ENSG00000180155		ENSG00000180155		Y	-	exonic	UTR (3')	1	170	0	18	0.013		
+Brain-Hypothalamus	chr8_143655810	chr8_143893954_G_A_b38	238144	0.897237	host	ENSG00000183309		ENSG00000183309		N	+	exonic	UTR (3')	1	170	61	69	0.0		
+Brain-Hypothalamus	chr8_144973668	chr8_144963445_A_G_b38	-10223	-0.32599	host	ENSG00000196922	0.931867	ENSG00000196922	0.931867	Y	-	exonic	exon (non-coding transcript)	1	170	49	121	0.0		
+Brain-Hypothalamus	chr8_1761489	chr8_1764357_C_CAGGCGG_b38	2868	-0.349838	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	40	116	0.0		
+Brain-Hypothalamus	chr8_1761494	chr8_1761427_C_G_b38	-67	-0.351213	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	38	130	0.0		
+Brain-Hypothalamus	chr8_1761495	chr8_1763752_G_C_b38	2257	-0.290574	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	38	120	0.0		
+Brain-Hypothalamus	chr8_1761520	chr8_1763752_G_C_b38	2232	-0.352169	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	28	137	0.0		
+Brain-Hypothalamus	chr8_1762256	chr8_1761054_C_G_b38	-1202	-0.266045	host	ENSG00000182372		ENSG00000182372		Y	+	intronic	intronic	1	170	51	112	0.0		
+Brain-Hypothalamus	chr8_1782164	chr8_1803300_C_T_b38	21136	-0.689772	host	ENSG00000182372		ENSG00000182372		Y	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr8_28753337	chr8_28753176_A_C_b38	-161	2.64099	host	ENSG00000012232		ENSG00000012232		Y	+	exonic	UTR (3')	1	170	1	136	0.0		
+Brain-Hypothalamus	chr8_30678463	chr8_30679064_A_G_b38	601	1.53598	host	ENSG00000104687		ENSG00000104687		Y	-	exonic	UTR (3')	1	170	2	0	0.6885		
+Brain-Hypothalamus	chr8_42534043	chr8_42600703_C_T_b38	66660	-0.401859	host	ENSG00000168575		ENSG00000168575		N	-	intronic	intronic	1	170	82	62	0.0		
+Brain-Hypothalamus	chr8_56065063	chr8_56085380_T_C_b38	20317	1.21992	intergenic					N	-	intergenic	intergenic	1	170	28	58	0.021		
+Brain-Hypothalamus	chr8_86474902	chr8_86373282_T_C_b38	-101620	0.223954	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	170	0	166	0.0		
+Brain-Hypothalamus	chr8_86474903	chr8_86503285_G_C_b38	28382	-0.260204	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	170	0	163	0.0		
+Brain-Hypothalamus	chr8_86474923	chr8_86469185_G_GC_b38	-5738	-0.238024	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	170	1	167	0.0		
+Brain-Hypothalamus	chr9_112684445	chr9_112685202_C_T_b38	757	0.646668	host	ENSG00000148153		ENSG00000148153		Y	-	exonic	UTR (3')	1	170	56	0	0.455		
+Brain-Hypothalamus	chr9_112685125	chr9_111941440_G_C_b38	-743685	0.543322	host	ENSG00000148153		ENSG00000148153		N	-	exonic	UTR (3')	1	170	66	94	0.0		
+Brain-Hypothalamus	chr9_113261245	chr9_112844449_G_A_b38	-416796	0.411704	host	ENSG00000136868				N	+	exonic	UTR (3')	1	170	88	74	0.0		
+Brain-Hypothalamus	chr9_120853718	chr9_120832525_T_C_b38	-21193	0.265296	host	ENSG00000226752	-1.14395	ENSG00000226752	-1.14395	Y	+	exonic	exon (non-coding transcript)	1	170	86	82	0.0		
+Brain-Hypothalamus	chr9_123104003	chr9_123103999_G_GTA_b38	-4	1.11758	host	ENSG00000011454		ENSG00000011454		N	+	exonic	UTR (3')	1	170	5	53	0.043		
+Brain-Hypothalamus	chr9_128309254	chr9_128308865_G_C_b38	-389	-0.309384	host	ENSG00000167112		ENSG00000167112		Y	-	exonic	UTR (3')	1	170	4	0	0.338		
+Brain-Hypothalamus	chr9_128331711	chr9_128334340_C_T_b38	2629	0.650663	host	ENSG00000167113		ENSG00000167113		N	+	intronic	intronic	1	170	93	55	0.0		
+Brain-Hypothalamus	chr9_128809749	chr9_128816903_C_T_b38	7154	0.858625	host	ENSG00000107021		ENSG00000107021		Y	+	exonic	UTR (3')	1	170	2	25	0.033		
+Brain-Hypothalamus	chr9_129148523	chr9_129119788_G_T_b38	-28735	-0.407713	host	ENSG00000119383		ENSG00000119383		Y	+	exonic	UTR (3')	1	170	0	0	0.027		
+Brain-Hypothalamus	chr9_129809747	chr9_130234992_T_C_b38	425245	-0.853501	host	ENSG00000136816		ENSG00000136816		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr9_129827784	chr9_129828581_A_G_b38	797	-0.421798	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	170	1	149	0.0		
+Brain-Hypothalamus	chr9_129827790	chr9_129825949_C_G_b38	-1841	1.42262	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	170	1	93	0.0		
+Brain-Hypothalamus	chr9_129827792	chr9_129806221_C_T_b38	-21571	0.50985	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	170	1	105	0.0		
+Brain-Hypothalamus	chr9_132690448	chr9_132686383_T_C_b38	-4065	0.672249	host	ENSG00000125484		ENSG00000125484		N	+	exonic	UTR (3')	0						
+Brain-Hypothalamus	chr9_133330696	chr9_133430112_C_T_b38	99416	-0.246514	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr9_136441103	chr9_136430288_C_T_b38	-10815	-1.11921	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	170	6	7	0.1485		
+Brain-Hypothalamus	chr9_136441145	chr9_136441147_A_G_b38	2	0.664563	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	170	7	0	0.226		
+Brain-Hypothalamus	chr9_136727964	chr9_136725881_C_T_b38	-2083	0.468592	host	ENSG00000233016	-1.03933	ENSG00000233016	-1.03933	N	-	exonic	exon (non-coding transcript)	1	170	36	130	0.0		
+Brain-Hypothalamus	chr9_137610836	chr9_137351598_T_G_b38	-259238	-0.643699	none on edited strand					N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Hypothalamus	chr9_35765622	chr9_36024199_G_A_b38	258577	1.0691	intergenic					N	+	intergenic	intergenic	0						
+Brain-Hypothalamus	chr9_35766104	chr9_35734959_C_T_b38	-31145	-0.829415	intergenic					N	+	intergenic	intergenic	1	170	102	1	0.377		
+Brain-Hypothalamus	chr9_36215249	chr9_36216429_G_A_b38	1180	0.472105	host	ENSG00000159921		ENSG00000159921		Y	-	exonic	UTR (3')	1	170	97	0	0.643		
+Brain-Hypothalamus	chr9_36215250	chr9_36217801_G_A_b38	2551	-0.660671	host	ENSG00000159921		ENSG00000159921		Y	-	exonic	UTR (3')	1	170	93	1	0.192		
+Brain-Hypothalamus	chr9_37503420	chr9_37540859_G_C_b38	37439	0.257873	host	ENSG00000137054		ENSG00000137054		Y	+	exonic	UTR (3')	1	170	41	123	0.0		

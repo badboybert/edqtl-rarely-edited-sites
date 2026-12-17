@@ -1,0 +1,5 @@
+rung	scope	target_editing_specific	target_assessable	target_pct	background_editing_specific	background_assessable	background_pct	expected_at_maf_mix	expected_maf_cells_missing	expected_at_tissue_maf_mix	expected_tissue_maf_cells_missing
+r1	host gene, index tissue	55	205	26.8	318	620	51.3	101.9	0	92.2	0
+r2	any gene, index tissue	19	218	8.7	188	658	28.6	58.5	0	42.4	0
+r3	host gene, nine tissues	21	205	10.2	158	627	25.2	46.3	0	50.7	0
+r4	any gene, nine tissues	1	218	0.5	27	665	4.1	3.8	0	3.7	0

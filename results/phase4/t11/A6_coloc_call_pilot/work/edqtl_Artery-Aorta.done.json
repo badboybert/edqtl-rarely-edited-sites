@@ -1,0 +1,10 @@
+{
+ "tissue": "Artery-Aorta",
+ "src": "<EDQTL_ROOT>/data/gtex_allpairs/Artery-Aorta/Artery-Aorta.nominal.allpairs.txt.gz",
+ "src_bytes": 2741612775,
+ "rows_scanned": 104159116,
+ "rows_kept": 164770,
+ "sites_wanted": 40,
+ "sites_found": 40,
+ "sites_missing": []
+}

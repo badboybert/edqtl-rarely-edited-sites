@@ -1,0 +1,522 @@
+{
+ "reproduction": {
+  "supported": 218,
+  "host_gene_and_levels": 205,
+  "lead_is_host_eqtl": 97,
+  "rarely_edited_inverse": 56
+ },
+ "a": [
+  {
+   "site_class": "rarely edited",
+   "direction": "inverse",
+   "tests": 56,
+   "tests_strong": 22,
+   "tests_moderate": 34,
+   "tests_holding_at_conservative_prior": 13,
+   "sites_within_tissue": 55,
+   "distinct_coordinates": 55,
+   "host_genes": 22
+  },
+  {
+   "site_class": "rarely edited",
+   "direction": "same",
+   "tests": 5,
+   "tests_strong": 5,
+   "tests_moderate": 0,
+   "tests_holding_at_conservative_prior": 0,
+   "sites_within_tissue": 5,
+   "distinct_coordinates": 5,
+   "host_genes": 1
+  },
+  {
+   "site_class": "other",
+   "direction": "inverse",
+   "tests": 27,
+   "tests_strong": 12,
+   "tests_moderate": 15,
+   "tests_holding_at_conservative_prior": 4,
+   "sites_within_tissue": 25,
+   "distinct_coordinates": 25,
+   "host_genes": 14
+  },
+  {
+   "site_class": "other",
+   "direction": "same",
+   "tests": 9,
+   "tests_strong": 1,
+   "tests_moderate": 8,
+   "tests_holding_at_conservative_prior": 1,
+   "sites_within_tissue": 9,
+   "distinct_coordinates": 9,
+   "host_genes": 8
+  }
+ ],
+ "a_host_genes_total": 35,
+ "a_host_genes_in_more_than_one_cell": 10,
+ "a_sites_total": 94,
+ "a_coordinates_total": 94,
+ "a_other_class_by_gene": {
+  "inverse": 14,
+  "same": 8
+ },
+ "pattern_tests_concentration": {
+  "by_gene_top3": {
+   "LARS": 12,
+   "WHAMM": 9,
+   "RAB29": 6
+  },
+  "by_tissue": {
+   "Adipose-Subcutaneous": 24,
+   "Whole-Blood": 8,
+   "Heart-Atrial-Appendage": 7,
+   "Artery-Tibial": 7,
+   "Heart-Left-Ventricle": 4,
+   "Liver": 2,
+   "Adipose-Visceral-Omentum": 2,
+   "Pancreas": 2
+  },
+  "by_outcome": {
+   "eGFR": 20,
+   "AF": 16,
+   "Stroke": 14,
+   "HF": 6
+  },
+  "by_support": {
+   "Moderate": 34,
+   "Strong": 22
+  },
+  "holding_at_conservative_prior": 13,
+  "H4_conservative_under_0_5": 43,
+  "sites_within_tissue": 55,
+  "coordinates": 55,
+  "host_genes": 22
+ },
+ "b_counts": [
+  {
+   "pattern": "ALL",
+   "best_support": "Strong",
+   "genes": 5,
+   "of_which_hold_at_conservative_prior": 3
+  },
+  {
+   "pattern": "ALL",
+   "best_support": "Moderate",
+   "genes": 10,
+   "of_which_hold_at_conservative_prior": 0
+  },
+  {
+   "pattern": "SOME",
+   "best_support": "Strong",
+   "genes": 5,
+   "of_which_hold_at_conservative_prior": 3
+  },
+  {
+   "pattern": "SOME",
+   "best_support": "Moderate",
+   "genes": 2,
+   "of_which_hold_at_conservative_prior": 0
+  },
+  {
+   "pattern": "NONE",
+   "best_support": "Strong",
+   "genes": 6,
+   "of_which_hold_at_conservative_prior": 1
+  },
+  {
+   "pattern": "NONE",
+   "best_support": "Moderate",
+   "genes": 7,
+   "of_which_hold_at_conservative_prior": 0
+  }
+ ],
+ "b_totals": {
+  "genes": 35,
+  "ALL": 15,
+  "SOME": 7,
+  "NONE": 13,
+  "hold_conservative": 7,
+  "ALL_by_outcome": {
+   "AF": 4,
+   "CKD": 0,
+   "HF": 5,
+   "Stroke": 2,
+   "eGFR": 5
+  }
+ },
+ "c_by_group": [
+  {
+   "group": "Anthropometric",
+   "published_pairs": 461,
+   "assessable_pairs": 115,
+   "pattern_at_every_assessable_site": 56,
+   "pattern_at_one_or_more_sites": 78
+  },
+  {
+   "group": "Immune-mediated",
+   "published_pairs": 165,
+   "assessable_pairs": 35,
+   "pattern_at_every_assessable_site": 17,
+   "pattern_at_one_or_more_sites": 25
+  },
+  {
+   "group": "Cardiometabolic",
+   "published_pairs": 141,
+   "assessable_pairs": 25,
+   "pattern_at_every_assessable_site": 11,
+   "pattern_at_one_or_more_sites": 17
+  },
+  {
+   "group": "Neurological and psychiatric",
+   "published_pairs": 64,
+   "assessable_pairs": 13,
+   "pattern_at_every_assessable_site": 5,
+   "pattern_at_one_or_more_sites": 7
+  }
+ ],
+ "c_by_trait": [
+  {
+   "group": "Anthropometric",
+   "trait": "BMI",
+   "published_pairs": 124,
+   "assessable_pairs": 39,
+   "pattern_at_every_assessable_site": 20,
+   "pattern_at_one_or_more_sites": 26
+  },
+  {
+   "group": "Anthropometric",
+   "trait": "Height",
+   "published_pairs": 337,
+   "assessable_pairs": 76,
+   "pattern_at_every_assessable_site": 36,
+   "pattern_at_one_or_more_sites": 52
+  },
+  {
+   "group": "Cardiometabolic",
+   "trait": "Coronary-Artery-Disease_Nelson_2017",
+   "published_pairs": 12,
+   "assessable_pairs": 1,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 1
+  },
+  {
+   "group": "Cardiometabolic",
+   "trait": "HDL cholesterol",
+   "published_pairs": 27,
+   "assessable_pairs": 8,
+   "pattern_at_every_assessable_site": 3,
+   "pattern_at_one_or_more_sites": 4
+  },
+  {
+   "group": "Cardiometabolic",
+   "trait": "LDL cholesterol",
+   "published_pairs": 43,
+   "assessable_pairs": 6,
+   "pattern_at_every_assessable_site": 4,
+   "pattern_at_one_or_more_sites": 5
+  },
+  {
+   "group": "Cardiometabolic",
+   "trait": "Total cholesterol",
+   "published_pairs": 44,
+   "assessable_pairs": 6,
+   "pattern_at_every_assessable_site": 4,
+   "pattern_at_one_or_more_sites": 5
+  },
+  {
+   "group": "Cardiometabolic",
+   "trait": "Triglycerides",
+   "published_pairs": 15,
+   "assessable_pairs": 4,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 2
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Asthma",
+   "published_pairs": 7,
+   "assessable_pairs": 2,
+   "pattern_at_every_assessable_site": 2,
+   "pattern_at_one_or_more_sites": 2
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Atopic-Dermatitis_EAGLE_2015",
+   "published_pairs": 6,
+   "assessable_pairs": 2,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 2
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Autoimmune-Thyroid-Disease_Cooper_2012",
+   "published_pairs": 1,
+   "assessable_pairs": 0,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 0
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Celiac-Disease_Trynka_2011",
+   "published_pairs": 10,
+   "assessable_pairs": 3,
+   "pattern_at_every_assessable_site": 1,
+   "pattern_at_one_or_more_sites": 1
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Crohns-Disease",
+   "published_pairs": 25,
+   "assessable_pairs": 3,
+   "pattern_at_every_assessable_site": 1,
+   "pattern_at_one_or_more_sites": 3
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Inflammatory-Bowel-Disease",
+   "published_pairs": 11,
+   "assessable_pairs": 3,
+   "pattern_at_every_assessable_site": 3,
+   "pattern_at_one_or_more_sites": 3
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Lupus_Bentham_2015",
+   "published_pairs": 1,
+   "assessable_pairs": 1,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 0
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Multiple-Sclerosis",
+   "published_pairs": 10,
+   "assessable_pairs": 4,
+   "pattern_at_every_assessable_site": 3,
+   "pattern_at_one_or_more_sites": 3
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Primary-Biliary-Cirrhosis_Cordell_2015",
+   "published_pairs": 12,
+   "assessable_pairs": 4,
+   "pattern_at_every_assessable_site": 1,
+   "pattern_at_one_or_more_sites": 2
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Primary-Sclerosing-Cholangitis_Ji_2017",
+   "published_pairs": 2,
+   "assessable_pairs": 0,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 0
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Psoriasis_Tsoi_2012",
+   "published_pairs": 31,
+   "assessable_pairs": 2,
+   "pattern_at_every_assessable_site": 1,
+   "pattern_at_one_or_more_sites": 1
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Rheumatoid arthritis",
+   "published_pairs": 9,
+   "assessable_pairs": 2,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 1
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Systemic-Sclerosis_Lopez-Isac_2019",
+   "published_pairs": 6,
+   "assessable_pairs": 4,
+   "pattern_at_every_assessable_site": 3,
+   "pattern_at_one_or_more_sites": 3
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Type 1 diabetes",
+   "published_pairs": 26,
+   "assessable_pairs": 4,
+   "pattern_at_every_assessable_site": 1,
+   "pattern_at_one_or_more_sites": 3
+  },
+  {
+   "group": "Immune-mediated",
+   "trait": "Ulcerative-Colitis",
+   "published_pairs": 8,
+   "assessable_pairs": 1,
+   "pattern_at_every_assessable_site": 1,
+   "pattern_at_one_or_more_sites": 1
+  },
+  {
+   "group": "Neurological and psychiatric",
+   "trait": "Alzheimers_Jansen_2018",
+   "published_pairs": 11,
+   "assessable_pairs": 1,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 0
+  },
+  {
+   "group": "Neurological and psychiatric",
+   "trait": "Amyotrophic lateral sclerosis",
+   "published_pairs": 1,
+   "assessable_pairs": 0,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 0
+  },
+  {
+   "group": "Neurological and psychiatric",
+   "trait": "Depression-Meta-Analysis",
+   "published_pairs": 5,
+   "assessable_pairs": 1,
+   "pattern_at_every_assessable_site": 1,
+   "pattern_at_one_or_more_sites": 1
+  },
+  {
+   "group": "Neurological and psychiatric",
+   "trait": "Neuroticism_Luciano_2017",
+   "published_pairs": 16,
+   "assessable_pairs": 4,
+   "pattern_at_every_assessable_site": 2,
+   "pattern_at_one_or_more_sites": 3
+  },
+  {
+   "group": "Neurological and psychiatric",
+   "trait": "Parkinsons_Pankratz_2012",
+   "published_pairs": 5,
+   "assessable_pairs": 3,
+   "pattern_at_every_assessable_site": 2,
+   "pattern_at_one_or_more_sites": 3
+  },
+  {
+   "group": "Neurological and psychiatric",
+   "trait": "Schizophrenia",
+   "published_pairs": 26,
+   "assessable_pairs": 4,
+   "pattern_at_every_assessable_site": 0,
+   "pattern_at_one_or_more_sites": 0
+  }
+ ],
+ "d": [
+  {
+   "lookup_call_r1_3way": "editing-specific",
+   "site_class": "other",
+   "coloc": "distinct",
+   "pairs": 4
+  },
+  {
+   "lookup_call_r1_3way": "editing-specific",
+   "site_class": "other",
+   "coloc": "undecided",
+   "pairs": 31
+  },
+  {
+   "lookup_call_r1_3way": "editing-specific",
+   "site_class": "rarely edited",
+   "coloc": "undecided",
+   "pairs": 24
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "site_class": "other",
+   "coloc": "distinct",
+   "pairs": 25
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "site_class": "other",
+   "coloc": "shared",
+   "pairs": 10
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "site_class": "other",
+   "coloc": "undecided",
+   "pairs": 29
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "site_class": "rarely edited",
+   "coloc": "distinct",
+   "pairs": 10
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "site_class": "rarely edited",
+   "coloc": "shared",
+   "pairs": 28
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "site_class": "rarely edited",
+   "coloc": "undecided",
+   "pairs": 25
+  },
+  {
+   "lookup_call_r1_3way": "lead is host sQTL only",
+   "site_class": "other",
+   "coloc": "distinct",
+   "pairs": 4
+  },
+  {
+   "lookup_call_r1_3way": "lead is host sQTL only",
+   "site_class": "other",
+   "coloc": "undecided",
+   "pairs": 13
+  },
+  {
+   "lookup_call_r1_3way": "lead is host sQTL only",
+   "site_class": "rarely edited",
+   "coloc": "undecided",
+   "pairs": 5
+  }
+ ],
+ "d_unsplit": [
+  {
+   "lookup_call_r1_3way": "editing-specific",
+   "call_1e5_rel": "DISTINCT",
+   "pairs": 4
+  },
+  {
+   "lookup_call_r1_3way": "editing-specific",
+   "call_1e5_rel": "NOT ASSESSABLE",
+   "pairs": 55
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "call_1e5_rel": "DISTINCT",
+   "pairs": 35
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "call_1e5_rel": "NOT ASSESSABLE",
+   "pairs": 54
+  },
+  {
+   "lookup_call_r1_3way": "lead is host eQTL",
+   "call_1e5_rel": "SHARED",
+   "pairs": 38
+  },
+  {
+   "lookup_call_r1_3way": "lead is host sQTL only",
+   "call_1e5_rel": "DISTINCT",
+   "pairs": 4
+  },
+  {
+   "lookup_call_r1_3way": "lead is host sQTL only",
+   "call_1e5_rel": "NOT ASSESSABLE",
+   "pairs": 18
+  }
+ ],
+ "d_pairs": 208,
+ "e_rows": {
+  "TRAP1": 5,
+  "TNFRSF14": 8
+ },
+ "e_named_sites_present": {
+  "TRAP1_better_edited_site_listed": true,
+  "TNFRSF14_spleen_site_listed": true
+ }
+}

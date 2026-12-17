@@ -1,0 +1,5 @@
+tissue	entering_pairs_addition2_verify	depth_site_list	entering_not_in_depth_list	depth_list_not_entering	matrix_samples	samples_with_depth	samples_with_depth_and_tpm	hosts_without_tpm_row	pairs_host_without_tpm	noninteger_depth_share	measured_cells	measured_cells_d_lt20	unmeasured_cells	unmeasured_cells_d_ge20	zero_cells	zero_cells_d_gt2000	zero_cells_d_gt1000
+Adipose-Subcutaneous	2759	2759	0	0	581	581	581	0	0	0	1055847	3567	547132	155745	647012	269	672
+Pancreas	987	987	0	0	305	305	305	0	0	0	204842	673	96193	22907	145312	2	37
+Heart-Atrial-Appendage	943	943	0	0	372	372	372	0	0	0	253988	719	96808	23395	187813	9	85
+Whole-Blood	1569	1569	0	0	670	670	670	0	0	0	733647	1204	317583	73718	435618	83	944

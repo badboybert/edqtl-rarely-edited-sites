@@ -1,0 +1,38 @@
+# Study meta-data
+gwas_id: GCST90728695
+author_notes: "Authorship & Acknowledgements\nJournal publications using shared GWAS
+  summary statistics must not precede publication of the main\nresults manuscript.
+  Please include ‘HERMES consortiumʼ banner authorship in future publication using
+  the\nshared GWAS summary statistics. Please consider including named HERMES authors
+  at the discretion of\nthe study team."
+gwas_catalog_api: https://www.ebi.ac.uk/gwas/rest/api/studies/GCST90728695
+date_metadata_last_modified: 2026-02-24
+
+# Trait Information
+trait_description:
+  - Heart failure
+ontology_mapping:
+  - ''
+
+# Genotyping Information
+genome_assembly: GRCh37
+coordinate_system: 1-based
+genotyping_technology:
+  - Genome-wide genotyping array
+
+# Sample Information
+samples:
+  - sample_ancestry_category:
+      - European
+    sample_size: 1708342
+    case_control_study: true
+sex: combined
+
+# Summary Statistic information
+data_file_name: GCST90728695.tsv.gz
+file_type: GWAS-SSF v1.0
+data_file_md5sum: 62a6f0b1d9bc5a8edb6f3616c3d207e5
+
+# Harmonization status
+is_harmonised: false
+is_sorted: false

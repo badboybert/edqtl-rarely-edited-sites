@@ -1,0 +1,27 @@
+{
+ "tissue": "Pancreas",
+ "n_edsite": 49846,
+ "n_significant_sites": 2711,
+ "n_sig_lead_in_signif_pairs": 2711,
+ "sig_by_host_source": {
+  "host_v3_allsites": 2388,
+  "gtf_unique_span": 193,
+  "registry": 130
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 2126,
+  "gtf_unique_span": 121,
+  "registry": 118
+ },
+ "n_sig_lead_is_host_eqtl": 1000,
+ "matrix_rows": 43479,
+ "matrix_rows_matching_plus1": 39093,
+ "matrix_rows_matching_0": 6656,
+ "n_matrix_samples": 305,
+ "n_tpm_samples": 328,
+ "n_common": 305,
+ "n_signif_TRAP1_eqtl_variants": 118,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.192447,
+ "tpm_file": "results/phase4/t9_measurement/downloads/gene_tpm_2017-06-05_v8_pancreas.gct.gz",
+ "kept_rows": 1067
+}

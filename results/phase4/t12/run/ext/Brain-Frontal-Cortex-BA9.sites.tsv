@@ -1,0 +1,1180 @@
+tissue	site	lead	lead_dist	edqtl_slope	host_status	host_sa	host_sa_eqtl_slope	host_t11	host_t11_eqtl_slope	in_existing_table	edited_strand	region	region_detail	in_matrix	n_samples	n_missing	n_zero	median	n_nonzero_with_tpm	rho_nonzero_tpm
+Brain-Frontal-Cortex-BA9	chr10_101017482	chr10_101018011_C_G_b38	529	-0.518724	host	ENSG00000186862		ENSG00000186862		N	-	exonic	UTR (3')	1	175	61	21	0.0595		
+Brain-Frontal-Cortex-BA9	chr10_102476485	chr10_102476199_G_C_b38	-286	0.612277	host	ENSG00000138111		ENSG00000138111		Y	+	exonic	UTR (3')	1	175	8	101	0.0		
+Brain-Frontal-Cortex-BA9	chr10_102863348	chr10_102863296_C_G_b38	-52	-0.667052	host	ENSG00000166275	-0.735208	ENSG00000166275	-0.735208	Y	+	exonic	UTR (3')	1	175	11	31	0.042		
+Brain-Frontal-Cortex-BA9	chr10_117485572	chr10_117487525_T_C_b38	1953	0.340139	host	ENSG00000229847	0.13856	ENSG00000229847	0.13856	Y	-	exonic	exon (non-coding transcript)	1	175	27	0	0.311		
+Brain-Frontal-Cortex-BA9	chr10_123694789	chr10_123688189_A_G_b38	-6600	1.14226	intergenic					N	+	intergenic	intergenic	1	175	52	60	0.011		
+Brain-Frontal-Cortex-BA9	chr10_123694792	chr10_123688189_A_G_b38	-6603	1.1227	intergenic					N	+	intergenic	intergenic	1	175	54	63	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131966580	chr10_131957692_G_A_b38	-8888	0.424569	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	28	137	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131966637	chr10_131957692_G_A_b38	-8945	0.465856	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	20	148	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131966656	chr10_131957692_G_A_b38	-8964	0.411843	host	ENSG00000176171		ENSG00000176171		N	-	exonic	UTR (3')	1	175	13	149	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131966662	chr10_131958081_G_A_b38	-8581	0.562545	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	19	78	0.005		
+Brain-Frontal-Cortex-BA9	chr10_131966672	chr10_131917025_G_A_b38	-49647	0.460303	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	22	132	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131966680	chr10_131957692_G_A_b38	-8988	0.41355	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	24	142	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131966695	chr10_131917025_G_A_b38	-49670	0.497722	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	21	149	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131966699	chr10_131917025_G_A_b38	-49674	0.424898	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	20	146	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131966733	chr10_131967106_T_C_b38	373	0.387382	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	19	138	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131967029	chr10_131957692_G_A_b38	-9337	0.335181	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	44	118	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131967048	chr10_131958081_G_A_b38	-8967	0.412703	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	50	122	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131967049	chr10_131958081_G_A_b38	-8968	0.441623	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	49	124	0.0		
+Brain-Frontal-Cortex-BA9	chr10_131967139	chr10_131957692_G_A_b38	-9447	0.334675	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	175	63	109	0.0		
+Brain-Frontal-Cortex-BA9	chr10_15075708	chr10_15073580_A_T_b38	-2128	-0.738076	intergenic					N	-	intergenic	intergenic	1	175	0	0	0.052		
+Brain-Frontal-Cortex-BA9	chr10_15075711	chr10_15072092_C_A_b38	-3619	-1.02651	intergenic					N	-	intergenic	intergenic	1	175	0	0	0.476		
+Brain-Frontal-Cortex-BA9	chr10_15075862	chr10_14567342_G_C_b38	-508520	-0.284585	intergenic					N	-	intergenic	intergenic	1	175	1	0	0.07		
+Brain-Frontal-Cortex-BA9	chr10_15076570	chr10_15078039_T_C_b38	1469	-0.299235	intergenic					N	-	intergenic	intergenic	1	175	5	0	0.446		
+Brain-Frontal-Cortex-BA9	chr10_15076571	chr10_15077091_T_A_b38	520	-0.368616	intergenic					N	-	intergenic	intergenic	1	175	6	0	0.842		
+Brain-Frontal-Cortex-BA9	chr10_15077415	chr10_15077091_T_A_b38	-324	-0.312016	intergenic					N	-	intergenic	intergenic	1	175	2	0	0.12		
+Brain-Frontal-Cortex-BA9	chr10_15103022	chr10_15629052_T_G_b38	526030	1.60181	host	ENSG00000152465				N	-	exonic	exon (non-coding transcript)	1	175	114	35	0.0		
+Brain-Frontal-Cortex-BA9	chr10_22536652	chr10_22536661_AATC_A_b38	9	1.19733	host	ENSG00000150867		ENSG00000150867		N	-	exonic	UTR (3')	1	175	10	140	0.0		
+Brain-Frontal-Cortex-BA9	chr10_28523033	chr10_28633131_G_A_b38	110098	0.196901	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	175	1	167	0.0		
+Brain-Frontal-Cortex-BA9	chr10_28523105	chr10_28511094_C_T_b38	-12011	0.44938	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	175	3	1	0.09		
+Brain-Frontal-Cortex-BA9	chr10_28523221	chr10_28500895_T_C_b38	-22326	0.160644	host	ENSG00000254635	-0.185608	ENSG00000254635	-0.185608	Y	-	exonic	exon (non-coding transcript)	1	175	3	166	0.0		
+Brain-Frontal-Cortex-BA9	chr10_28523223	chr10_28514790_A_G_b38	-8433	0.574581	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	175	3	3	0.096		
+Brain-Frontal-Cortex-BA9	chr10_28523689	chr10_28525442_CGTT_C_b38	1753	0.517312	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	175	5	33	0.031		
+Brain-Frontal-Cortex-BA9	chr10_28524890	chr10_28502655_T_C_b38	-22235	-0.293633	host	ENSG00000254635		ENSG00000254635		Y	-	intronic	intronic	1	175	51	123	0.0		
+Brain-Frontal-Cortex-BA9	chr10_3125913	chr10_3123678_A_G_b38	-2235	-0.549503	host	ENSG00000067057		ENSG00000067057		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr10_42515991	chr10_42528993_C_T_b38	13002	1.15677	host	ENSG00000234420		ENSG00000234420		Y	-	exonic	exon (non-coding transcript)	1	175	70	78	0.0		
+Brain-Frontal-Cortex-BA9	chr10_49737050	chr10_49736934_T_A_b38	-116	0.412753	host	ENSG00000197444		ENSG00000197444		N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr10_49973115	chr10_49988961_C_T_b38	15846	-0.252976	host	ENSG00000204152	0.683761			N	+	exonic	UTR (3')	1	175	67	108	0.0		
+Brain-Frontal-Cortex-BA9	chr10_5861908	chr10_5854662_G_T_b38	-7246	1.14195	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862026	chr10_5852127_T_C_b38	-9899	-0.389814	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862030	chr10_5872340_A_G_b38	10310	-0.308828	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862034	chr10_5933835_A_G_b38	71801	-0.447489	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862040	chr10_5859404_C_T_b38	-2636	-0.333594	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862099	chr10_5859404_C_T_b38	-2695	-0.380254	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862100	chr10_5897096_A_G_b38	34996	-0.488931	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862108	chr10_5843181_C_T_b38	-18927	-0.390517	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862175	chr10_5856242_G_A_b38	-5933	-0.479303	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_5862176	chr10_5856242_G_A_b38	-5934	-0.526713	host	ENSG00000134461				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_68479563	chr10_68535295_A_G_b38	55732	0.959255	host	ENSG00000122912		ENSG00000122912		Y	-	exonic	UTR (3')	1	175	87	59	0.0		
+Brain-Frontal-Cortex-BA9	chr10_70426460	chr10_71279683_C_T_b38	853223	0.28462	host	ENSG00000148730		ENSG00000148730		N	+	exonic	UTR (3')	1	175	9	158	0.0		
+Brain-Frontal-Cortex-BA9	chr10_71299923	chr10_71311326_A_G_b38	11403	0.464204	host	ENSG00000107731		ENSG00000107731		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_72234992	chr10_72958251_GTAATAA_G_b38	723259	0.792624	host	ENSG00000166295		ENSG00000166295		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr10_73778929	chr10_74750136_T_C_b38	971207	0.954883	host	ENSG00000196968		ENSG00000196968		N	+	exonic	exon (non-coding transcript)	1	175	103	38	0.0		
+Brain-Frontal-Cortex-BA9	chr10_74120623	chr10_74110180_A_G_b38	-10443	-0.345788	host	ENSG00000185009		ENSG00000185009		Y	-	exonic	UTR (3')	1	175	82	65	0.0		
+Brain-Frontal-Cortex-BA9	chr10_80142896	chr10_80543646_G_A_b38	400750	0.892992	none on edited strand			ENSG00000189129		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	95	45	0.0		
+Brain-Frontal-Cortex-BA9	chr10_80142901	chr10_80141966_C_T_b38	-935	0.682109	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	97	18	0.087		
+Brain-Frontal-Cortex-BA9	chr10_80432482	chr10_80436537_T_C_b38	4055	1.08745	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	0	25	0.006		
+Brain-Frontal-Cortex-BA9	chr10_80432520	chr10_80435599_A_C_b38	3079	0.180613	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	0	0	0.054		
+Brain-Frontal-Cortex-BA9	chr10_80432547	chr10_80426505_A_G_b38	-6042	0.460191	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	0	0	0.039		
+Brain-Frontal-Cortex-BA9	chr10_80432601	chr10_80429722_C_T_b38	-2879	0.365285	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	0	6	0.016		
+Brain-Frontal-Cortex-BA9	chr10_80434012	chr10_80435599_A_C_b38	1587	0.463901	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	91	1	0.2		
+Brain-Frontal-Cortex-BA9	chr10_80435093	chr10_80411827_G_A_b38	-23266	0.368015	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	27	2	0.13		
+Brain-Frontal-Cortex-BA9	chr10_80435134	chr10_80435570_A_ACTC_b38	436	0.735356	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	31	51	0.0395		
+Brain-Frontal-Cortex-BA9	chr10_80435139	chr10_80435570_A_ACTC_b38	431	0.524589	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	33	58	0.0215		
+Brain-Frontal-Cortex-BA9	chr10_80435557	chr10_80455532_T_C_b38	19975	0.385889	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	14	34	0.031		
+Brain-Frontal-Cortex-BA9	chr10_80435562	chr10_80434508_G_A_b38	-1054	0.722285	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	13	41	0.0335		
+Brain-Frontal-Cortex-BA9	chr10_80435580	chr10_80435570_A_ACTC_b38	-10	-0.50978	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	17	24	0.0495		
+Brain-Frontal-Cortex-BA9	chr10_80435602	chr10_80435570_A_ACTC_b38	-32	-0.394708	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	24	0	0.489		
+Brain-Frontal-Cortex-BA9	chr10_80435603	chr10_80435599_A_C_b38	-4	0.375199	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	24	1	0.226		
+Brain-Frontal-Cortex-BA9	chr10_80435607	chr10_80435570_A_ACTC_b38	-37	-0.252843	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	30	0	0.5		
+Brain-Frontal-Cortex-BA9	chr10_80435616	chr10_80435599_A_C_b38	-17	0.334669	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	30	2	0.123		
+Brain-Frontal-Cortex-BA9	chr10_80436164	chr10_80445437_C_T_b38	9273	0.383414	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	39	66	0.016		
+Brain-Frontal-Cortex-BA9	chr10_80436173	chr10_80426505_A_G_b38	-9668	0.286531	host	ENSG00000122378		ENSG00000122378		N	+	exonic	UTR (3')	1	175	23	0	0.2025		
+Brain-Frontal-Cortex-BA9	chr10_80436227	chr10_80437823_AC_A_b38	1596	0.622149	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	4	0	0.489		
+Brain-Frontal-Cortex-BA9	chr10_80436232	chr10_80426505_A_G_b38	-9727	0.24733	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	4	0	0.33		
+Brain-Frontal-Cortex-BA9	chr10_80436287	chr10_80437823_AC_A_b38	1536	0.408603	host	ENSG00000122378		ENSG00000122378		N	+	exonic	UTR (3')	1	175	3	1	0.154		
+Brain-Frontal-Cortex-BA9	chr10_80436326	chr10_80436260_G_A_b38	-66	0.374186	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	175	3	0	0.229		
+Brain-Frontal-Cortex-BA9	chr10_80522372	chr10_79550909_G_A_b38	-971463	0.780679	host	ENSG00000108219		ENSG00000108219		N	+	exonic	UTR (3')	1	175	8	21	0.041		
+Brain-Frontal-Cortex-BA9	chr10_87208315	chr10_87265858_C_G_b38	57543	0.490659	host	ENSG00000223482		ENSG00000223482		Y	-	intronic	intronic	1	175	44	0	0.714		
+Brain-Frontal-Cortex-BA9	chr10_87246156	chr10_87304929_A_G_b38	58773	0.777191	host	ENSG00000223482		ENSG00000223482		Y	-	exonic	exon (non-coding transcript)	1	175	67	23	0.042		
+Brain-Frontal-Cortex-BA9	chr10_89331742	chr10_89306318_A_G_b38	-25424	0.606522	host	ENSG00000107798				N	-	intronic	intronic	1	175	101	6	0.107		
+Brain-Frontal-Cortex-BA9	chr10_89331777	chr10_89381112_G_A_b38	49335	-0.440916	host	ENSG00000107798				N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr11_119094649	chr11_119109329_C_T_b38	14680	0.485787	host	ENSG00000188486		ENSG00000188486		Y	-	exonic	UTR (3')	1	175	16	83	0.0		
+Brain-Frontal-Cortex-BA9	chr11_16756919	chr11_16682074_T_A_b38	-74845	0.47341	intergenic					Y	+	intergenic	intergenic	1	175	88	72	0.0		
+Brain-Frontal-Cortex-BA9	chr11_16756920	chr11_16677598_C_T_b38	-79322	0.454504	intergenic					Y	+	intergenic	intergenic	1	175	85	70	0.0		
+Brain-Frontal-Cortex-BA9	chr11_31431651	chr11_31683817_TAA_T_b38	252166	0.722818	host	ENSG00000170946		ENSG00000170946		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr11_33074728	chr11_33049980_G_A_b38	-24748	-0.41446	host	ENSG00000176148		ENSG00000176148		Y	+	intronic	intronic	1	175	102	0	0.279		
+Brain-Frontal-Cortex-BA9	chr11_43866168	chr11_43781704_G_A_b38	-84464	-0.493109	none on edited strand			ENSG00000246250		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr11_61802029	chr11_61800281_C_A_b38	-1748	0.222695	host	ENSG00000149485	-0.287316			N	-	exonic	UTR (3')	1	175	4	168	0.0		
+Brain-Frontal-Cortex-BA9	chr11_62739748	chr11_62745051_G_GA_b38	5303	-0.531333	host	ENSG00000162222		ENSG00000162222		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr11_63570877	chr11_63703749_AG_A_b38	132872	0.692696	intergenic					N	-	intergenic	intergenic	1	175	3	140	0.0		
+Brain-Frontal-Cortex-BA9	chr11_63626214	chr11_63147237_T_G_b38	-478977	-0.276064	host	ENSG00000184743		ENSG00000184743		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr11_6492713	chr11_6512030_C_T_b38	19317	-0.732899	none on edited strand			ENSG00000283977		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr11_68614763	chr11_68506158_C_T_b38	-108605	-0.449079	host	ENSG00000110075		ENSG00000110075		Y	+	exonic	UTR (3')	1	175	0	74	0.01		
+Brain-Frontal-Cortex-BA9	chr11_74842009	chr11_74858894_G_A_b38	16885	-0.180662	host	ENSG00000166435	1.24499	ENSG00000166435	1.24499	Y	-	exonic	UTR (3')	1	175	60	115	0.0		
+Brain-Frontal-Cortex-BA9	chr11_767865	chr11_772490_G_A_b38	4625	0.452192	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	175	0	15	0.025		
+Brain-Frontal-Cortex-BA9	chr11_769112	chr11_752059_A_C_b38	-17053	0.818509	host	ENSG00000177225	0.220577	ENSG00000177225	0.220577	Y	-	exonic	UTR (3')	1	175	3	12	0.071		
+Brain-Frontal-Cortex-BA9	chr11_770002	chr11_775275_A_G_b38	5273	-0.586141	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	175	3	90	0.0		
+Brain-Frontal-Cortex-BA9	chr11_77023912	chr11_76974904_A_G_b38	-49008	-0.755476	host	ENSG00000078124		ENSG00000078124		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr11_778217	chr11_771716_A_C_b38	-6501	-0.372718	host	ENSG00000255284	0.617826	ENSG00000255284	0.617826	N	+	exonic	exon (non-coding transcript)	1	175	87	68	0.0		
+Brain-Frontal-Cortex-BA9	chr11_78069037	chr11_78719400_T_TATATA_b38	650363	0.376661	host	ENSG00000151366				N	-	exonic	UTR (3')	1	175	3	15	0.0265		
+Brain-Frontal-Cortex-BA9	chr11_780964	chr11_779671_C_T_b38	-1293	0.325239	host	ENSG00000255284	-0.381369	ENSG00000255284	-0.381369	N	+	intronic	intronic	1	175	86	78	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781013	chr11_780827_C_T_b38	-186	-0.356916	host	ENSG00000255284	0.679994	ENSG00000255284	0.679994	N	+	intronic	intronic	1	175	69	92	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781026	chr11_780827_C_T_b38	-199	-0.366877	host	ENSG00000255284	0.679994	ENSG00000255284	0.679994	N	+	intronic	intronic	1	175	64	104	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781028	chr11_791462_G_A_b38	10434	-0.354215	host	ENSG00000255284	0.686551	ENSG00000255284	0.686551	N	+	intronic	intronic	1	175	63	103	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781063	chr11_807149_G_A_b38	26086	-0.341934	host	ENSG00000255284	0.602617	ENSG00000255284	0.602617	N	+	intronic	intronic	1	175	52	81	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781096	chr11_780321_C_CTG_b38	-775	0.434865	host	ENSG00000255284	-0.709688	ENSG00000255284	-0.709688	Y	+	intronic	intronic	1	175	49	119	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781099	chr11_774568_C_T_b38	-6531	-0.380326	host	ENSG00000255284	0.673534	ENSG00000255284	0.673534	Y	+	intronic	intronic	1	175	50	85	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781185	chr11_780827_C_T_b38	-358	-0.49031	host	ENSG00000255284	0.679994	ENSG00000255284	0.679994	N	+	intronic	intronic	1	175	58	116	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781193	chr11_774982_C_A_b38	-6211	-0.348901	host	ENSG00000255284	0.543683	ENSG00000255284	0.543683	N	+	intronic	intronic	1	175	59	87	0.0		
+Brain-Frontal-Cortex-BA9	chr11_781308	chr11_780827_C_T_b38	-481	-0.380734	host	ENSG00000255284	0.679994	ENSG00000255284	0.679994	N	+	intronic	intronic	1	175	59	92	0.0		
+Brain-Frontal-Cortex-BA9	chr11_820746	chr11_820754_T_C_b38	8	-0.516753	host	ENSG00000177666	-0.611033	ENSG00000177666	-0.611033	Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr11_93478754	chr11_93480553_C_A_b38	1799	-0.424517	host	ENSG00000166002		ENSG00000166002		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr11_93733750	chr11_93661217_G_T_b38	-72533	1.0248	host	ENSG00000284458				N	-	exonic	exon (non-coding transcript)	1	175	87	5	0.1075		
+Brain-Frontal-Cortex-BA9	chr12_101745833	chr12_101833722_G_T_b38	87889	0.42201	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	1	101	0.0		
+Brain-Frontal-Cortex-BA9	chr12_101745838	chr12_101892202_A_G_b38	146364	0.346547	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	1	127	0.0		
+Brain-Frontal-Cortex-BA9	chr12_101745879	chr12_101825699_C_CGTTAT_b38	79820	0.463403	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	0	113	0.0		
+Brain-Frontal-Cortex-BA9	chr12_102050193	chr12_102005601_A_C_b38	-44592	-0.280492	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	62	111	0.0		
+Brain-Frontal-Cortex-BA9	chr12_102050203	chr12_102014369_T_G_b38	-35834	-0.279413	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	71	104	0.0		
+Brain-Frontal-Cortex-BA9	chr12_102050258	chr12_102155671_C_G_b38	105413	-0.289055	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	107	66	0.0		
+Brain-Frontal-Cortex-BA9	chr12_102050278	chr12_102155671_C_G_b38	105393	-0.240743	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	99	73	0.0		
+Brain-Frontal-Cortex-BA9	chr12_102050281	chr12_102022534_G_A_b38	-27747	-0.441605	host	ENSG00000120860		ENSG00000120860		Y	-	intronic	intronic	1	175	97	71	0.0		
+Brain-Frontal-Cortex-BA9	chr12_102050289	chr12_102155671_C_G_b38	105382	-0.255589	host	ENSG00000120860		ENSG00000120860		Y	-	intronic	intronic	1	175	110	64	0.0		
+Brain-Frontal-Cortex-BA9	chr12_106252561	chr12_106252575_G_A_b38	14	0.616677	host	ENSG00000277715				N	+	exonic	exon (non-coding transcript)	1	175	53	11	0.0745		
+Brain-Frontal-Cortex-BA9	chr12_108785196	chr12_108801248_A_G_b38	16052	-0.402481	host	ENSG00000084112		ENSG00000084112		Y	-	exonic	UTR (3')	1	175	80	9	0.094		
+Brain-Frontal-Cortex-BA9	chr12_108909343	chr12_109218263_G_A_b38	308920	0.854422	host	ENSG00000166111		ENSG00000166111		N	-	exonic	UTR (3')	1	175	77	0	0.652		
+Brain-Frontal-Cortex-BA9	chr12_108911790	chr12_108911745_T_C_b38	-45	-0.646467	host	ENSG00000166111		ENSG00000166111		N	-	exonic	UTR (3')	1	175	15	48	0.008		
+Brain-Frontal-Cortex-BA9	chr12_109851849	chr12_109863687_T_A_b38	11838	0.413969	host	ENSG00000139433	-0.178338	ENSG00000139433	-0.178338	Y	-	exonic	UTR (3')	1	175	109	35	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120457164	chr12_120557016_C_T_b38	99852	0.201522	none on edited strand					N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	68	107	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120457165	chr12_120557016_C_T_b38	99851	0.198708	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	71	104	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120460819	chr12_120494263_A_G_b38	33444	0.15472	none on edited strand			ENSG00000257218	-0.973578	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	94	80	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461110	chr12_120550657_C_T_b38	89547	0.392344	host	ENSG00000257218	-0.973578	ENSG00000257218	-0.973578	Y	+	exonic	UTR (3')	1	175	77	65	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461182	chr12_120468231_C_G_b38	7049	-0.649271	host	ENSG00000257218	0.988752	ENSG00000257218	0.988752	N	+	exonic	UTR (3')	1	175	57	2	0.2		
+Brain-Frontal-Cortex-BA9	chr12_120461211	chr12_120494263_A_G_b38	33052	0.210425	none on edited strand			ENSG00000257218	-0.973578	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	59	113	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461264	chr12_120500160_T_A_b38	38896	0.228089	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	35	130	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461288	chr12_120500160_T_A_b38	38872	0.185662	none on edited strand			ENSG00000257218	-0.973578	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	43	131	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461290	chr12_120500160_T_A_b38	38870	0.21718	none on edited strand			ENSG00000257218	-0.973578	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	38	128	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461293	chr12_120467924_G_A_b38	6631	-0.187991	none on edited strand			ENSG00000257218	0.991525	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	38	135	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461297	chr12_120555262_A_G_b38	93965	0.204584	none on edited strand			ENSG00000257218	-0.973578	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	39	135	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461325	chr12_120506668_A_AT_b38	45343	0.200198	none on edited strand			ENSG00000257218	-0.976746	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	30	141	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461684	chr12_120437987_C_T_b38	-23697	-0.15736	host	ENSG00000111786		ENSG00000111786		Y	-	exonic	UTR (3')	1	175	37	137	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461691	chr12_120437987_C_T_b38	-23704	-0.146559	host	ENSG00000111786		ENSG00000111786		Y	-	exonic	UTR (3')	1	175	28	147	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120461704	chr12_120430128_C_CAGG_b38	-31576	-0.151668	host	ENSG00000257218	0.778199			N	+	exonic	UTR (3')	1	175	9	165	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120653575	chr12_120630450_C_T_b38	-23125	1.61884	host	ENSG00000157782		ENSG00000157782		N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr12_120654632	chr12_120978847_A_C_b38	324215	0.414838	host	ENSG00000157782		ENSG00000157782		N	+	intronic	intronic	1	175	100	23	0.042		
+Brain-Frontal-Cortex-BA9	chr12_120659553	chr12_120656447_A_AATG_b38	-3106	0.278351	host	ENSG00000157782		ENSG00000157782		N	+	intronic	intronic	1	175	17	0	0.4935		
+Brain-Frontal-Cortex-BA9	chr12_120659561	chr12_120656752_A_G_b38	-2809	0.202471	host	ENSG00000157782		ENSG00000157782		N	+	intronic	intronic	1	175	17	0	0.579		
+Brain-Frontal-Cortex-BA9	chr12_120762865	chr12_120895070_A_G_b38	132205	-0.192317	host	ENSG00000157837		ENSG00000157837		N	-	exonic	UTR (3')	1	175	42	130	0.0		
+Brain-Frontal-Cortex-BA9	chr12_120763885	chr12_120847621_A_G_b38	83736	-0.822783	host	ENSG00000157837	0.236491	ENSG00000157837	0.236491	Y	-	exonic	UTR (3')	1	175	0	60	0.019		
+Brain-Frontal-Cortex-BA9	chr12_123622854	chr12_123615876_A_G_b38	-6978	0.371064	host	ENSG00000111361		ENSG00000111361		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr12_131846649	chr12_131847156_C_T_b38	507	-0.633718	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	175	98	0	0.486		
+Brain-Frontal-Cortex-BA9	chr12_131846989	chr12_131846987_A_T_b38	-2	0.581291	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	175	99	13	0.0685		
+Brain-Frontal-Cortex-BA9	chr12_131848235	chr12_131847282_G_A_b38	-953	0.97582	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	175	107	2	0.127		
+Brain-Frontal-Cortex-BA9	chr12_131848251	chr12_131847228_C_T_b38	-1023	0.374751	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	175	115	17	0.043		
+Brain-Frontal-Cortex-BA9	chr12_131848276	chr12_131848292_G_A_b38	16	0.630757	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	175	115	0	0.62		
+Brain-Frontal-Cortex-BA9	chr12_131848360	chr12_131847156_C_T_b38	-1204	-0.687681	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	175	81	21	0.0495		
+Brain-Frontal-Cortex-BA9	chr12_131849453	chr12_131849391_T_G_b38	-62	0.599501	host	ENSG00000198598		ENSG00000198598		N	+	intronic	intronic	1	175	51	26	0.042499999999999996		
+Brain-Frontal-Cortex-BA9	chr12_131922207	chr12_131922544_A_G_b38	337	0.617584	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	175	1	34	0.017		
+Brain-Frontal-Cortex-BA9	chr12_131922336	chr12_131930224_G_T_b38	7888	0.460313	host	ENSG00000177169		ENSG00000177169		N	+	exonic	UTR (3')	1	175	1	11	0.0265		
+Brain-Frontal-Cortex-BA9	chr12_131922592	chr12_131922544_A_G_b38	-48	1.20965	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	175	0	2	0.189		
+Brain-Frontal-Cortex-BA9	chr12_132136852	chr12_132154371_C_T_b38	17519	-0.23456	host	ENSG00000185163		ENSG00000185163		Y	-	exonic	UTR (3')	1	175	8	159	0.0		
+Brain-Frontal-Cortex-BA9	chr12_132721316	chr12_132302917_G_A_b38	-418399	-0.788363	host	ENSG00000247077		ENSG00000247077		N	+	exonic	UTR (3')	1	175	21	75	0.0125		
+Brain-Frontal-Cortex-BA9	chr12_132721559	chr12_132721629_C_A_b38	70	-0.631733	host	ENSG00000247077		ENSG00000247077		N	+	exonic	UTR (3')	1	175	15	53	0.02		
+Brain-Frontal-Cortex-BA9	chr12_132721669	chr12_132721629_C_A_b38	-40	-0.313087	host	ENSG00000247077		ENSG00000247077		N	+	exonic	UTR (3')	1	175	20	0	0.563		
+Brain-Frontal-Cortex-BA9	chr12_132721824	chr12_132717747_C_T_b38	-4077	0.915352	host	ENSG00000247077		ENSG00000247077		Y	+	exonic	UTR (3')	1	175	6	130	0.0		
+Brain-Frontal-Cortex-BA9	chr12_26972445	chr12_26971595_GATTT_G_b38	-850	0.432754	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	23	151	0.0		
+Brain-Frontal-Cortex-BA9	chr12_26972483	chr12_26962462_C_T_b38	-10021	-0.377609	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	38	134	0.0		
+Brain-Frontal-Cortex-BA9	chr12_27800923	chr12_27699147_G_C_b38	-101776	0.171228	host	ENSG00000087448		ENSG00000087448		Y	+	exonic	UTR (3')	1	175	26	149	0.0		
+Brain-Frontal-Cortex-BA9	chr12_48937442	chr12_48906442_C_T_b38	-31000	-0.844209	host	ENSG00000134287		ENSG00000134287		Y	-	exonic	UTR (3')	1	175	0	5	0.02		
+Brain-Frontal-Cortex-BA9	chr12_48938005	chr12_48872467_G_A_b38	-65538	-0.645061	host	ENSG00000134287		ENSG00000134287		Y	-	exonic	UTR (3')	1	175	1	5	0.018		
+Brain-Frontal-Cortex-BA9	chr12_55821789	chr12_55497343_A_G_b38	-324446	0.417187	host	ENSG00000123353				N	+	exonic	UTR (3')	1	175	4	146	0.0		
+Brain-Frontal-Cortex-BA9	chr12_56229741	chr12_56220157_G_A_b38	-9584	1.45861	host	ENSG00000139579		ENSG00000139579		Y	+	exonic	UTR (3')	1	175	1	152	0.0		
+Brain-Frontal-Cortex-BA9	chr12_56308250	chr12_56229563_C_T_b38	-78687	-0.60211	none on edited strand					N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr12_56314601	chr12_56259857_T_TGAG_b38	-54744	0.336356	host	ENSG00000257727		ENSG00000257727		Y	-	intronic	intronic	1	175	1	167	0.0		
+Brain-Frontal-Cortex-BA9	chr12_64715436	chr12_64695644_A_G_b38	-19792	0.498066	host	ENSG00000135677		ENSG00000135677		N	-	exonic	UTR (3')	1	175	27	141	0.0		
+Brain-Frontal-Cortex-BA9	chr12_67318066	chr12_68240469_T_C_b38	922403	0.644038	host	ENSG00000111530		ENSG00000111530		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr12_68843262	chr12_68828577_C_A_b38	-14685	-0.596717	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	175	4	23	0.048		
+Brain-Frontal-Cortex-BA9	chr12_68843263	chr12_68828577_C_A_b38	-14686	-0.6776	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	175	4	0	0.468		
+Brain-Frontal-Cortex-BA9	chr12_68843729	chr12_68828577_C_A_b38	-15152	-0.244438	host	ENSG00000135679				N	+	exonic	UTR (3')	1	175	1	0	0.201		
+Brain-Frontal-Cortex-BA9	chr12_68843739	chr12_68804332_G_A_b38	-39407	0.241556	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	175	1	0	0.1955		
+Brain-Frontal-Cortex-BA9	chr12_68843749	chr12_68789721_C_T_b38	-54028	-0.173752	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	175	1	0	0.417		
+Brain-Frontal-Cortex-BA9	chr12_7095343	chr12_7723612_A_G_b38	628269	-0.532635	host	ENSG00000139178		ENSG00000139178		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr12_71702610	chr12_72591418_A_C_b38	888808	0.832369	host	ENSG00000139291		ENSG00000139291		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr12_71702796	chr12_71538522_T_C_b38	-164274	0.475804	host	ENSG00000139291		ENSG00000139291		N	+	exonic	UTR (3')	1	175	79	76	0.0		
+Brain-Frontal-Cortex-BA9	chr12_71703088	chr12_70993666_A_G_b38	-709422	0.51186	host	ENSG00000139291		ENSG00000139291		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr12_75496317	chr12_75491096_T_C_b38	-5221	-0.620573	host	ENSG00000111615	0.554346			N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr12_98604855	chr12_98605333_C_T_b38	478	-0.508384	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	175	17	0	0.37		
+Brain-Frontal-Cortex-BA9	chr12_98604856	chr12_98617513_G_A_b38	12657	0.365236	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	175	17	0	0.3825		
+Brain-Frontal-Cortex-BA9	chr12_98605622	chr12_98596140_A_T_b38	-9482	0.726998	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	175	4	147	0.0		
+Brain-Frontal-Cortex-BA9	chr12_98735045	chr12_98649429_A_G_b38	-85616	-0.655805	host	ENSG00000185046		ENSG00000185046		Y	-	exonic	UTR (3')	1	175	12	23	0.067		
+Brain-Frontal-Cortex-BA9	chr13_113821335	chr13_113819885_G_A_b38	-1450	-0.29502	host	ENSG00000183087		ENSG00000183087		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr13_114287430	chr13_114287463_T_C_b38	33	0.508689	host	ENSG00000169062		ENSG00000169062		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr13_21178322	chr13_22009838_G_A_b38	831516	0.516395	host	ENSG00000173141		ENSG00000173141		N	+	exonic	UTR (3')	1	175	39	122	0.0		
+Brain-Frontal-Cortex-BA9	chr13_26756312	chr13_27034714_C_CAGGCCGGCAGCAGAT_b38	278402	0.715433	host	ENSG00000132975		ENSG00000132975		N	-	exonic	UTR (3')	1	175	100	59	0.0		
+Brain-Frontal-Cortex-BA9	chr13_36846114	chr13_36846211_A_G_b38	97	1.17841	host	ENSG00000120693		ENSG00000120693		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr13_52168799	chr13_51403005_G_A_b38	-765794	0.62759	host	ENSG00000243406				N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr13_52643131	chr13_52605666_G_A_b38	-37465	0.147068	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	27	148	0.0		
+Brain-Frontal-Cortex-BA9	chr13_52643139	chr13_52659059_A_T_b38	15920	0.14979	none on edited strand			ENSG00000139675	-0.58219	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	23	152	0.0		
+Brain-Frontal-Cortex-BA9	chr14_100296402	chr14_100296403_A_G_b38	1	-0.524632	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	175	112	10	0.067		
+Brain-Frontal-Cortex-BA9	chr14_100296407	chr14_100296403_A_G_b38	-4	-1.02465	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	175	107	0	0.28049999999999997		
+Brain-Frontal-Cortex-BA9	chr14_100296636	chr14_100301732_G_T_b38	5096	-0.461394	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr14_100296637	chr14_100296403_A_G_b38	-234	-0.583689	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr14_100297085	chr14_100300327_G_A_b38	3242	-0.381658	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	1	175	96	0	0.444		
+Brain-Frontal-Cortex-BA9	chr14_100846310	chr14_100846532_G_A_b38	222	0.460012	host	ENSG00000214548				N	+	exonic	exon (non-coding transcript)	1	175	2	0	0.7		
+Brain-Frontal-Cortex-BA9	chr14_100850615	chr14_100848826_A_G_b38	-1789	1.84609	host	ENSG00000214548				N	+	intronic	intronic	1	175	4	123	0.0		
+Brain-Frontal-Cortex-BA9	chr14_100850616	chr14_100855451_G_A_b38	4835	0.764131	host	ENSG00000214548				N	+	intronic	intronic	1	175	4	104	0.0		
+Brain-Frontal-Cortex-BA9	chr14_100850618	chr14_100851974_C_G_b38	1356	0.810709	host	ENSG00000214548				N	+	intronic	intronic	1	175	4	102	0.0		
+Brain-Frontal-Cortex-BA9	chr14_103684039	chr14_104295535_T_C_b38	611496	-0.763989	host	ENSG00000126214				N	+	intronic	intronic	1	175	62	18	0.056		
+Brain-Frontal-Cortex-BA9	chr14_20449733	chr14_20450086_T_C_b38	353	1.18642	host	ENSG00000092094	0.704644	ENSG00000092094	0.704644	Y	-	intronic	intronic	1	175	64	10	0.258		
+Brain-Frontal-Cortex-BA9	chr14_20451336	chr14_21027974_G_A_b38	576638	0.385208	host	ENSG00000092094		ENSG00000092094		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr14_21024150	chr14_21024151_C_T_b38	1	-1.10401	host	ENSG00000165795		ENSG00000165795		Y	-	exonic	UTR (5')	1	175	30	49	0.044		
+Brain-Frontal-Cortex-BA9	chr14_21204973	chr14_21204968_CA_C_b38	-5	0.964953	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	63	74	0.0		
+Brain-Frontal-Cortex-BA9	chr14_23296596	chr14_23294734_C_T_b38	-1862	-0.335825	host	ENSG00000235194		ENSG00000235194		Y	-	exonic	UTR (3')	1	175	4	8	0.056		
+Brain-Frontal-Cortex-BA9	chr14_24125104	chr14_25063661_C_T_b38	938557	-0.60295	host	ENSG00000100897				N	+	exonic	UTR (3')	1	175	0	19	0.021		
+Brain-Frontal-Cortex-BA9	chr14_31095047	chr14_30877805_CT_C_b38	-217242	-0.584536	host	ENSG00000100478		ENSG00000100478		N	+	exonic	UTR (3')	1	175	94	12	0.05		
+Brain-Frontal-Cortex-BA9	chr14_31095662	chr14_31950519_C_T_b38	854857	0.323421	host	ENSG00000100478		ENSG00000100478		N	+	exonic	UTR (3')	1	175	35	117	0.0		
+Brain-Frontal-Cortex-BA9	chr14_50326444	chr14_49887429_C_A_b38	-439015	0.412923	none on edited strand			ENSG00000125375		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	165	0.0		
+Brain-Frontal-Cortex-BA9	chr14_50326473	chr14_49887429_C_A_b38	-439044	0.512545	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	2	164	0.0		
+Brain-Frontal-Cortex-BA9	chr14_50327604	chr14_49713196_C_T_b38	-614408	-1.53416	host	ENSG00000125375				N	+	exonic	UTR (3')	1	175	66	0	0.348		
+Brain-Frontal-Cortex-BA9	chr14_50327895	chr14_50035172_A_G_b38	-292723	0.546482	host	ENSG00000259071				N	-	exonic	exon (non-coding transcript)	1	175	61	108	0.0		
+Brain-Frontal-Cortex-BA9	chr14_50634487	chr14_51005147_C_T_b38	370660	0.485757	host	ENSG00000151748		ENSG00000151748		N	-	exonic	UTR (3')	1	175	29	133	0.0		
+Brain-Frontal-Cortex-BA9	chr14_50634533	chr14_50453093_A_ATG_b38	-181440	0.261627	host	ENSG00000151748		ENSG00000151748		Y	-	exonic	UTR (3')	1	175	50	120	0.0		
+Brain-Frontal-Cortex-BA9	chr14_50634546	chr14_50647491_G_A_b38	12945	0.171144	host	ENSG00000151748		ENSG00000151748		Y	-	exonic	UTR (3')	1	175	46	128	0.0		
+Brain-Frontal-Cortex-BA9	chr14_52776844	chr14_53691466_C_T_b38	914622	0.342856	host	ENSG00000100522				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr14_55367486	chr14_55314538_AT_A_b38	-52948	0.415413	host	ENSG00000126775	0.305184	ENSG00000126775	0.305184	Y	-	exonic	UTR (3')	1	175	54	0	0.464		
+Brain-Frontal-Cortex-BA9	chr14_55368247	chr14_55115976_T_A_b38	-252271	0.399172	host	ENSG00000126775		ENSG00000126775		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr14_55368348	chr14_55275395_C_T_b38	-92953	0.769557	host	ENSG00000126775	0.315485	ENSG00000126775	0.315485	Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr14_64482218	chr14_64484255_C_T_b38	2037	-0.471204	host	ENSG00000089775		ENSG00000089775		Y	-	exonic	UTR (3')	1	175	109	0	0.271		
+Brain-Frontal-Cortex-BA9	chr14_64482259	chr14_64534491_G_A_b38	52232	-0.473929	host	ENSG00000089775		ENSG00000089775		Y	-	exonic	UTR (3')	1	175	115	4	0.10550000000000001		
+Brain-Frontal-Cortex-BA9	chr14_64934088	chr14_64922532_T_C_b38	-11556	-0.577235	host	ENSG00000258289	0.986113	ENSG00000258289	0.986113	Y	+	exonic	UTR (3')	1	175	3	97	0.0		
+Brain-Frontal-Cortex-BA9	chr14_64934109	chr14_64908726_T_G_b38	-25383	-0.666166	host	ENSG00000258289	1.0078	ENSG00000258289	1.0078	Y	+	exonic	UTR (3')	1	175	4	110	0.0		
+Brain-Frontal-Cortex-BA9	chr14_64934110	chr14_64908145_G_A_b38	-25965	0.489465	host	ENSG00000258289	-0.830546	ENSG00000258289	-0.830546	Y	+	exonic	UTR (3')	1	175	4	128	0.0		
+Brain-Frontal-Cortex-BA9	chr14_64934111	chr14_64921750_A_G_b38	-12361	-0.611864	host	ENSG00000258289	0.986113			N	+	exonic	UTR (3')	1	175	4	57	0.016		
+Brain-Frontal-Cortex-BA9	chr14_64934114	chr14_64921271_G_T_b38	-12843	-0.676423	host	ENSG00000258289	0.995313	ENSG00000258289	0.995313	Y	+	exonic	UTR (3')	1	175	3	16	0.045		
+Brain-Frontal-Cortex-BA9	chr14_64934157	chr14_64892981_A_G_b38	-41176	0.433553	host	ENSG00000258289	-0.814335	ENSG00000258289	-0.814335	Y	+	exonic	UTR (3')	1	175	5	122	0.0		
+Brain-Frontal-Cortex-BA9	chr14_64934298	chr14_64888228_A_G_b38	-46070	-0.458934	host	ENSG00000258289	0.964374	ENSG00000258289	0.964374	Y	+	exonic	UTR (3')	1	175	1	1	0.072		
+Brain-Frontal-Cortex-BA9	chr14_73700142	chr14_73662415_C_A_b38	-37727	-0.331029	host	ENSG00000119661				N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr14_73885027	chr14_73913686_G_A_b38	28659	0.82209	host	ENSG00000140043				N	+	exonic	UTR (3')	1	175	6	80	0.017		
+Brain-Frontal-Cortex-BA9	chr14_73885103	chr14_73875293_C_T_b38	-9810	0.513928	host	ENSG00000140043		ENSG00000140043		Y	+	exonic	UTR (3')	1	175	54	78	0.0		
+Brain-Frontal-Cortex-BA9	chr14_73885135	chr14_73839311_A_G_b38	-45824	0.219447	host	ENSG00000140043	-0.223266	ENSG00000140043	-0.223266	Y	+	exonic	UTR (3')	1	175	26	138	0.0		
+Brain-Frontal-Cortex-BA9	chr14_74058146	chr14_74166583_A_C_b38	108437	-0.287109	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	175	0	1	0.066		
+Brain-Frontal-Cortex-BA9	chr14_74059451	chr14_74091758_G_A_b38	32307	0.251174	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	175	1	0	0.1965		
+Brain-Frontal-Cortex-BA9	chr14_74059613	chr14_73253506_G_C_b38	-806107	-0.517124	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	175	1	46	0.008		
+Brain-Frontal-Cortex-BA9	chr14_92118874	chr14_92120933_G_T_b38	2059	0.469099	host	ENSG00000183648		ENSG00000183648		Y	-	exonic	UTR (5')	1	175	27	1	0.152		
+Brain-Frontal-Cortex-BA9	chr14_96533683	chr14_96537430_A_G_b38	3747	0.186441	none on edited strand			ENSG00000090060		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	78	97	0.0		
+Brain-Frontal-Cortex-BA9	chr15_20439394	chr15_20514454_C_T_b38	75060	-0.824484	host	ENSG00000180229		ENSG00000180229		N	-	intronic	intronic	1	175	21	9	0.04		
+Brain-Frontal-Cortex-BA9	chr15_22777996	chr15_22778746_T_C_b38	750	-0.3186	host	ENSG00000170113				N	+	intronic	intronic	1	175	15	0	0.4315		
+Brain-Frontal-Cortex-BA9	chr15_40033664	chr15_40036091_A_G_b38	2427	-0.305793	host	ENSG00000128829		ENSG00000128829		Y	+	intronic	intronic	1	175	94	78	0.0		
+Brain-Frontal-Cortex-BA9	chr15_40419432	chr15_40337872_G_A_b38	-81560	0.567907	host	ENSG00000128928	-0.466247	ENSG00000128928	-0.466247	Y	+	exonic	UTR (3')	1	175	4	107	0.0		
+Brain-Frontal-Cortex-BA9	chr15_40419883	chr15_40400861_G_A_b38	-19022	0.267319	host	ENSG00000128928		ENSG00000128928		Y	+	exonic	UTR (3')	1	175	3	161	0.0		
+Brain-Frontal-Cortex-BA9	chr15_41305449	chr15_41324478_A_C_b38	19029	-0.287967	host	ENSG00000247556		ENSG00000247556		Y	+	exonic	exon (non-coding transcript)	1	175	0	0	0.669		
+Brain-Frontal-Cortex-BA9	chr15_41305459	chr15_41324478_A_C_b38	19019	-0.507961	host	ENSG00000247556		ENSG00000247556		Y	+	exonic	exon (non-coding transcript)	1	175	0	0	0.055		
+Brain-Frontal-Cortex-BA9	chr15_41305471	chr15_41357682_G_A_b38	52211	-0.370401	host	ENSG00000247556		ENSG00000247556		Y	+	exonic	exon (non-coding transcript)	1	175	0	0	0.098		
+Brain-Frontal-Cortex-BA9	chr15_41839640	chr15_41854434_G_C_b38	14794	-0.539918	host	ENSG00000243708		ENSG00000243708		Y	+	intronic	intronic	1	175	96	3	0.216		
+Brain-Frontal-Cortex-BA9	chr15_50369666	chr15_50358198_G_A_b38	-11468	0.497366	host	ENSG00000244879	0.88376	ENSG00000244879	0.88376	Y	+	exonic	exon (non-coding transcript)	1	175	97	10	0.096		
+Brain-Frontal-Cortex-BA9	chr15_50369701	chr15_50380658_G_A_b38	10957	-0.458852	host	ENSG00000244879	0.822349	ENSG00000244879	0.822349	Y	+	exonic	exon (non-coding transcript)	1	175	100	47	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50369784	chr15_50369685_T_C_b38	-99	0.216894	host	ENSG00000244879	-0.892637	ENSG00000244879	-0.892637	Y	+	exonic	exon (non-coding transcript)	1	175	83	91	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50369785	chr15_50317890_C_A_b38	-51895	-0.229158	host	ENSG00000244879	0.866104	ENSG00000244879	0.866104	Y	+	exonic	exon (non-coding transcript)	1	175	84	91	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50370347	chr15_50368791_G_A_b38	-1556	-0.38686	host	ENSG00000244879	0.853262	ENSG00000244879	0.853262	Y	+	exonic	exon (non-coding transcript)	1	175	56	91	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50370352	chr15_50317890_C_A_b38	-52462	-0.335807	host	ENSG00000244879	0.866104	ENSG00000244879	0.866104	Y	+	exonic	exon (non-coding transcript)	1	175	50	110	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50370418	chr15_50354053_GAC_G_b38	-16365	-0.353589	host	ENSG00000244879	0.875012	ENSG00000244879	0.875012	Y	+	exonic	exon (non-coding transcript)	1	175	39	126	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50370441	chr15_50399982_C_T_b38	29541	-0.331262	host	ENSG00000244879	0.796951	ENSG00000244879	0.796951	Y	+	exonic	exon (non-coding transcript)	1	175	38	107	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50370551	chr15_50358726_C_T_b38	-11825	-0.321944	host	ENSG00000244879	0.892637	ENSG00000244879	0.892637	Y	+	exonic	exon (non-coding transcript)	1	175	34	130	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50370586	chr15_50297235_T_C_b38	-73351	-0.331406	host	ENSG00000244879	0.863481	ENSG00000244879	0.863481	Y	+	exonic	exon (non-coding transcript)	1	175	29	125	0.0		
+Brain-Frontal-Cortex-BA9	chr15_50703163	chr15_50766432_A_C_b38	63269	-0.423818	host	ENSG00000138600		ENSG00000138600		Y	-	exonic	UTR (3')	1	175	87	12	0.065		
+Brain-Frontal-Cortex-BA9	chr15_55317492	chr15_55299843_T_C_b38	-17649	0.49418	host	ENSG00000225973	-0.313752	ENSG00000225973	-0.313752	Y	-	exonic	UTR (3')	1	175	54	96	0.0		
+Brain-Frontal-Cortex-BA9	chr15_55317493	chr15_55303984_A_G_b38	-13509	0.326584	host	ENSG00000225973		ENSG00000225973		Y	-	exonic	UTR (3')	1	175	55	99	0.0		
+Brain-Frontal-Cortex-BA9	chr15_63070302	chr15_63062893_C_G_b38	-7409	1.54787	host	ENSG00000140416		ENSG00000140416		Y	+	exonic	UTR (3')	1	175	13	43	0.077		
+Brain-Frontal-Cortex-BA9	chr15_64140658	chr15_63178929_T_A_b38	-961729	0.590474	host	ENSG00000028528		ENSG00000028528		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr15_64154774	chr15_64154773_C_G_b38	-1	-0.649058	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	175	98	31	0.03		
+Brain-Frontal-Cortex-BA9	chr15_64155225	chr15_64126022_C_G_b38	-29203	-0.47103	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	175	89	6	0.1095		
+Brain-Frontal-Cortex-BA9	chr15_64155237	chr15_64280460_C_T_b38	125223	-0.602115	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	175	92	1	0.304		
+Brain-Frontal-Cortex-BA9	chr15_75353371	chr15_75342258_G_A_b38	-11113	1.50066	host	ENSG00000140398		ENSG00000140398		Y	+	intronic	intronic	1	175	46	3	0.382		
+Brain-Frontal-Cortex-BA9	chr15_75353746	chr15_75353624_CCT_C_b38	-122	-0.866382	host	ENSG00000140398		ENSG00000140398		Y	+	exonic	CDS	1	175	15	0	0.9045000000000001		
+Brain-Frontal-Cortex-BA9	chr15_84643665	chr15_84643645_ACTTGGCTCCGTGTTCCAT_A_b38	-20	0.409756	host	ENSG00000177082				N	-	exonic	CDS	1	175	29	146	0.0		
+Brain-Frontal-Cortex-BA9	chr15_89200680	chr15_88370249_C_T_b38	-830431	0.417065	host	ENSG00000140526		ENSG00000140526		N	+	exonic	UTR (3')	1	175	2	161	0.0		
+Brain-Frontal-Cortex-BA9	chr15_89897297	chr15_89895625_CTG_C_b38	-1672	-0.534793	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	175	55	13	0.08499999999999999		
+Brain-Frontal-Cortex-BA9	chr15_89897317	chr15_89510836_T_C_b38	-386481	0.3088	host	ENSG00000242498				N	-	exonic	UTR (3')	1	175	66	106	0.0		
+Brain-Frontal-Cortex-BA9	chr15_89899374	chr15_89896365_A_C_b38	-3009	0.628713	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr15_89901422	chr15_89828870_T_C_b38	-72552	-0.556706	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	175	72	1	0.233		
+Brain-Frontal-Cortex-BA9	chr15_89901453	chr15_89828870_T_C_b38	-72583	-0.562371	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr15_90082853	chr15_90077480_A_G_b38	-5373	0.654318	intergenic					N	-	intergenic	intergenic	1	175	62	32	0.045		
+Brain-Frontal-Cortex-BA9	chr15_90083360	chr15_90083359_C_A_b38	-1	-0.908105	host	ENSG00000182054		ENSG00000182054		Y	-	exonic	UTR (3')	1	175	5	12	0.0665		
+Brain-Frontal-Cortex-BA9	chr16_1360956	chr16_363215_A_G_b38	-997741	-0.980517	host	ENSG00000090581				N	+	intronic	intronic	1	175	69	0	0.11649999999999999		
+Brain-Frontal-Cortex-BA9	chr16_1361127	chr16_1361125_A_T_b38	-2	0.809281	host	ENSG00000090581		ENSG00000090581		Y	+	intronic	intronic	1	175	93	1	0.32		
+Brain-Frontal-Cortex-BA9	chr16_14330676	chr16_14331273_C_G_b38	597	-0.570317	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr16_23388715	chr16_22932183_G_A_b38	-456532	0.804782	host	ENSG00000168434		ENSG00000168434		Y	-	exonic	UTR (3')	1	175	1	139	0.0		
+Brain-Frontal-Cortex-BA9	chr16_23463739	chr16_24087033_A_G_b38	623294	0.413054	host	ENSG00000103365		ENSG00000103365		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr16_23465719	chr16_24298668_T_C_b38	832949	0.219363	host	ENSG00000103365		ENSG00000103365		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr16_28966003	chr16_28623572_T_A_b38	-342431	0.670841	host	ENSG00000176953		ENSG00000176953		Y	+	exonic	UTR (3')	1	175	9	152	0.0		
+Brain-Frontal-Cortex-BA9	chr16_31122025	chr16_31260224_G_A_b38	138199	-0.396948	host	ENSG00000103510		ENSG00000103510		N	+	intronic	intronic	1	175	93	24	0.036		
+Brain-Frontal-Cortex-BA9	chr16_5018409	chr16_5014018_G_A_b38	-4391	-0.512733	host	ENSG00000103184				N	+	exonic	UTR (3')	1	175	4	79	0.007		
+Brain-Frontal-Cortex-BA9	chr16_50317895	chr16_50367672_A_G_b38	49777	0.437811	host	ENSG00000121281		ENSG00000121281		Y	+	exonic	UTR (3')	1	175	17	156	0.0		
+Brain-Frontal-Cortex-BA9	chr16_50317896	chr16_50367672_A_G_b38	49776	0.457858	host	ENSG00000121281				N	+	exonic	UTR (3')	1	175	17	156	0.0		
+Brain-Frontal-Cortex-BA9	chr16_54113963	chr16_54948402_C_T_b38	834439	0.930379	host	ENSG00000140718		ENSG00000140718		N	+	exonic	UTR (3')	1	175	0	100	0.0		
+Brain-Frontal-Cortex-BA9	chr16_58513168	chr16_58551465_C_A_b38	38297	1.1853	host	ENSG00000103034		ENSG00000103034		Y	+	exonic	UTR (3')	1	175	0	11	0.022		
+Brain-Frontal-Cortex-BA9	chr16_66944643	chr16_66411617_G_A_b38	-533026	-0.391578	host	ENSG00000172831				N	+	exonic	UTR (3')	1	175	0	60	0.01		
+Brain-Frontal-Cortex-BA9	chr16_67005583	chr16_66350824_G_A_b38	-654759	-1.00287	host	ENSG00000172824		ENSG00000172824		N	+	intronic	intronic	1	175	43	30	0.0285		
+Brain-Frontal-Cortex-BA9	chr16_67681987	chr16_67438352_G_C_b38	-243635	0.539072	host	ENSG00000141098		ENSG00000141098		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr16_69322876	chr16_69322791_C_T_b38	-85	1.13199	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	1	175	112	48	0.0		
+Brain-Frontal-Cortex-BA9	chr16_69702644	chr16_69673020_TTC_T_b38	-29624	-0.503045	host	ENSG00000102908		ENSG00000102908		Y	+	exonic	UTR (3')	1	175	12	6	0.083		
+Brain-Frontal-Cortex-BA9	chr16_75444036	chr16_75428173_C_T_b38	-15863	-0.595645	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	1	175	35	35	0.0495		
+Brain-Frontal-Cortex-BA9	chr16_75445424	chr16_75385849_T_G_b38	-59575	-0.339121	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr16_80980779	chr16_81022506_C_A_b38	41727	-0.235421	host	ENSG00000103121		ENSG00000103121		Y	-	exonic	UTR (3')	1	175	0	0	0.551		
+Brain-Frontal-Cortex-BA9	chr16_80980783	chr16_81006950_G_T_b38	26167	-0.22102	host	ENSG00000103121		ENSG00000103121		N	-	exonic	UTR (3')	1	175	0	0	0.119		
+Brain-Frontal-Cortex-BA9	chr16_84667070	chr16_84667014_G_A_b38	-56	0.311155	host	ENSG00000135686	-0.240128	ENSG00000135686	-0.240128	Y	+	exonic	exon (non-coding transcript)	1	175	66	104	0.0		
+Brain-Frontal-Cortex-BA9	chr16_89563498	chr16_89562662_C_G_b38	-836	1.01143	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	175	68	19	0.067		
+Brain-Frontal-Cortex-BA9	chr16_89563499	chr16_89566015_G_T_b38	2516	0.582248	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	175	70	81	0.0		
+Brain-Frontal-Cortex-BA9	chr16_9106409	chr16_9106381_A_G_b38	-28	-0.46928	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr16_9110918	chr16_9106465_A_C_b38	-4453	-0.729607	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	175	18	12	0.061		
+Brain-Frontal-Cortex-BA9	chr16_9110958	chr16_9108113_G_T_b38	-2845	-0.468246	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	175	15	47	0.0225		
+Brain-Frontal-Cortex-BA9	chr16_9110959	chr16_9128554_A_G_b38	17595	0.69982	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	175	15	32	0.032		
+Brain-Frontal-Cortex-BA9	chr16_9111026	chr16_9113672_A_T_b38	2646	-0.518912	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	175	9	10	0.0535		
+Brain-Frontal-Cortex-BA9	chr17_1004014	chr17_1004075_C_T_b38	61	-0.79012	host	ENSG00000159842		ENSG00000159842		Y	-	exonic	UTR (3')	1	175	0	1	0.008		
+Brain-Frontal-Cortex-BA9	chr17_10673180	chr17_10209713_T_C_b38	-463467	1.04546	host	ENSG00000133028		ENSG00000133028		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr17_1422368	chr17_2372550_T_C_b38	950182	0.596312	host	ENSG00000167193		ENSG00000167193		N	-	exonic	UTR (3')	1	175	2	125	0.0		
+Brain-Frontal-Cortex-BA9	chr17_18272082	chr17_18267805_ACACTTGGCTGAGGTCCATTCCAAT_A_b38	-4277	-0.448696	host	ENSG00000177302		ENSG00000177302		N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr17_2039559	chr17_2037419_T_C_b38	-2140	0.470708	host	ENSG00000108963		ENSG00000108963		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr17_29925481	chr17_29959738_C_T_b38	34257	0.804849	host	ENSG00000141298		ENSG00000141298		N	-	exonic	CDS	0						
+Brain-Frontal-Cortex-BA9	chr17_30186159	chr17_30207513_G_C_b38	21354	0.491943	host	ENSG00000126653		ENSG00000126653		Y	+	exonic	UTR (3')	1	175	3	41	0.029		
+Brain-Frontal-Cortex-BA9	chr17_30783374	chr17_30744565_A_G_b38	-38809	0.404351	host	ENSG00000176390	-0.831142	ENSG00000176390	-0.831142	Y	-	exonic	UTR (3')	1	175	80	94	0.0		
+Brain-Frontal-Cortex-BA9	chr17_30783413	chr17_30815796_G_A_b38	32383	0.25488	host	ENSG00000176390	-0.831142	ENSG00000176390	-0.831142	Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr17_30784820	chr17_30735385_C_G_b38	-49435	-0.694932	host	ENSG00000264538	-0.754452			N	+	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_30792115	chr17_30718007_T_C_b38	-74108	-0.241269	host	ENSG00000176390		ENSG00000176390		N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr17_30794622	chr17_30735307_G_GTT_b38	-59315	0.672016	none on edited strand			ENSG00000176390	-0.798153	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	91	9	0.0615		
+Brain-Frontal-Cortex-BA9	chr17_32328709	chr17_32436776_A_G_b38	108067	0.683989	host	ENSG00000108666				N	-	exonic	UTR (3')	1	175	67	0	0.26		
+Brain-Frontal-Cortex-BA9	chr17_32330038	chr17_32330039_C_T_b38	1	0.607482	host	ENSG00000108666				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr17_3661417	chr17_3661417_A_AG_b38	0	0.689743	host	ENSG00000040531	-0.462832	ENSG00000040531	-0.462832	Y	+	exonic	UTR (3')	1	175	105	61	0.0		
+Brain-Frontal-Cortex-BA9	chr17_37477987	chr17_37477986_C_T_b38	-1	0.831477	host	ENSG00000276234	-0.329045	ENSG00000276234	-0.329045	Y	+	exonic	UTR (3')	1	175	59	74	0.0		
+Brain-Frontal-Cortex-BA9	chr17_37478070	chr17_37273928_G_C_b38	-204142	1.20946	host	ENSG00000276234		ENSG00000276234		N	+	exonic	UTR (3')	1	175	58	52	0.029		
+Brain-Frontal-Cortex-BA9	chr17_39255681	chr17_39197788_C_T_b38	-57893	0.591396	host	ENSG00000108306		ENSG00000108306		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr17_40283040	chr17_40283055_G_A_b38	15	0.858441	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	175	23	12	0.0695		
+Brain-Frontal-Cortex-BA9	chr17_40283394	chr17_40283055_G_A_b38	-339	1.80406	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	175	10	130	0.0		
+Brain-Frontal-Cortex-BA9	chr17_4160297	chr17_4159043_CGGCTCACTGCAACCTCGGTGGCACAATCTT_C_b38	-1254	2.02987	host	ENSG00000167740		ENSG00000167740		N	+	intronic	intronic	1	175	99	50	0.0		
+Brain-Frontal-Cortex-BA9	chr17_4162318	chr17_4153105_C_A_b38	-9213	-0.836115	host	ENSG00000167740		ENSG00000167740		N	+	intronic	intronic	1	175	47	1	0.214		
+Brain-Frontal-Cortex-BA9	chr17_43028783	chr17_43334882_A_C_b38	306099	-0.402514	host	ENSG00000108830		ENSG00000108830		N	+	exonic	UTR (3')	1	175	0	14	0.034		
+Brain-Frontal-Cortex-BA9	chr17_43139838	chr17_43320130_A_G_b38	180292	-0.498162	host	ENSG00000198496	1.08728	ENSG00000198496	1.08728	Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_43139861	chr17_43320130_A_G_b38	180269	-0.430034	host	ENSG00000198496	1.08728	ENSG00000198496	1.08728	Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_43877233	chr17_43877790_A_G_b38	557	-1.1743	host	ENSG00000108852		ENSG00000108852		Y	-	exonic	UTR (3')	1	175	19	123	0.0		
+Brain-Frontal-Cortex-BA9	chr17_46548839	chr17_45777862_G_T_b38	-770977	-0.785099	host	ENSG00000238083	1.21659	ENSG00000238083	1.21659	Y	+	exonic	CDS	1	175	35	139	0.0		
+Brain-Frontal-Cortex-BA9	chr17_46549288	chr17_45941122_T_C_b38	-608166	-0.644975	host	ENSG00000238083	1.24022			N	+	exonic	CDS	1	175	69	105	0.0		
+Brain-Frontal-Cortex-BA9	chr17_46941806	chr17_46991692_C_T_b38	49886	0.478507	host	ENSG00000108433		ENSG00000108433		Y	+	exonic	UTR (3')	1	175	46	76	0.0		
+Brain-Frontal-Cortex-BA9	chr17_47082101	chr17_47068293_G_T_b38	-13808	-0.702367	host	ENSG00000262879	1.57307	ENSG00000262879	1.57307	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_47082136	chr17_47031450_T_G_b38	-50686	-0.720102	host	ENSG00000262879	1.63374	ENSG00000262879	1.63374	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_47082141	chr17_47020714_A_G_b38	-61427	-0.675336	host	ENSG00000262879	1.51953	ENSG00000262879	1.51953	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_47082146	chr17_47020714_A_G_b38	-61432	-0.971679	host	ENSG00000262879	1.51953	ENSG00000262879	1.51953	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_47082147	chr17_47031627_C_G_b38	-50520	-0.783623	host	ENSG00000262879	1.57307	ENSG00000262879	1.57307	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_47082233	chr17_47020714_A_G_b38	-61519	-0.830861	host	ENSG00000262879	1.51953	ENSG00000262879	1.51953	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_47082235	chr17_47102554_G_A_b38	20319	-0.731488	host	ENSG00000262879	1.5199	ENSG00000262879	1.5199	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_47082257	chr17_47031450_T_G_b38	-50807	-0.600034	host	ENSG00000262879	1.63374	ENSG00000262879	1.63374	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr17_4787323	chr17_4773113_T_C_b38	-14210	0.491623	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	85	12	0.08499999999999999		
+Brain-Frontal-Cortex-BA9	chr17_4787552	chr17_4786277_T_C_b38	-1275	-0.571295	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	69	26	0.048		
+Brain-Frontal-Cortex-BA9	chr17_4787575	chr17_4789759_G_A_b38	2184	0.525572	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	70	8	0.107		
+Brain-Frontal-Cortex-BA9	chr17_518025	chr17_891777_CAGAACCCAACAGGGAACCTAAACTAACCCCACCATGCACAACCCAACAAGGAACTAAGGTAACCCCACCATGT_C_b38	373752	0.428293	host	ENSG00000141252		ENSG00000141252		Y	-	exonic	UTR (3')	1	175	14	145	0.0		
+Brain-Frontal-Cortex-BA9	chr17_518140	chr17_518022_T_C_b38	-118	1.38602	host	ENSG00000141252		ENSG00000141252		Y	-	exonic	UTR (3')	1	175	20	128	0.0		
+Brain-Frontal-Cortex-BA9	chr17_5384210	chr17_5372623_G_A_b38	-11587	-0.13759	host	ENSG00000029725		ENSG00000029725		Y	+	exonic	UTR (3')	1	175	1	173	0.0		
+Brain-Frontal-Cortex-BA9	chr17_5384219	chr17_5378694_T_C_b38	-5525	-0.12888	host	ENSG00000029725		ENSG00000029725		Y	+	exonic	UTR (3')	1	175	1	173	0.0		
+Brain-Frontal-Cortex-BA9	chr17_5431277	chr17_5072247_G_T_b38	-359030	0.428644	host	ENSG00000129197				N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr17_56867816	chr17_56854069_C_CAGAG_b38	-13747	0.311318	host	ENSG00000153933	0.230704	ENSG00000153933	0.230704	N	+	exonic	UTR (3')	1	175	74	101	0.0		
+Brain-Frontal-Cortex-BA9	chr17_56888499	chr17_56890043_T_C_b38	1544	0.424379	host	ENSG00000121060		ENSG00000121060		Y	-	exonic	UTR (3')	1	175	105	39	0.0		
+Brain-Frontal-Cortex-BA9	chr17_63433129	chr17_63456961_T_C_b38	23832	0.300054	host	ENSG00000008283	-0.60025	ENSG00000008283	-0.60025	N	-	exonic	UTR (3')	1	175	11	139	0.0		
+Brain-Frontal-Cortex-BA9	chr17_63433246	chr17_63142594_G_A_b38	-290652	0.241598	host	ENSG00000008283	-0.623755	ENSG00000008283	-0.623755	N	-	exonic	UTR (3')	1	175	10	156	0.0		
+Brain-Frontal-Cortex-BA9	chr17_63433258	chr17_63410947_G_T_b38	-22311	0.294566	host	ENSG00000008283	-0.63944	ENSG00000008283	-0.63944	N	-	exonic	UTR (3')	1	175	12	140	0.0		
+Brain-Frontal-Cortex-BA9	chr17_64322726	chr17_64322640_G_A_b38	-86	1.07445	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	175	26	37	0.073		
+Brain-Frontal-Cortex-BA9	chr17_64322880	chr17_64330722_T_C_b38	7842	-0.349985	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	175	36	0	0.188		
+Brain-Frontal-Cortex-BA9	chr17_64322887	chr17_64338492_T_C_b38	15605	-0.441281	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	175	41	19	0.048		
+Brain-Frontal-Cortex-BA9	chr17_64322895	chr17_64286469_C_G_b38	-36426	-0.388482	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	175	46	60	0.009		
+Brain-Frontal-Cortex-BA9	chr17_6453128	chr17_6451213_C_G_b38	-1915	1.50779	host	ENSG00000091622		ENSG00000091622		N	-	exonic	UTR (3')	1	175	1	49	0.009		
+Brain-Frontal-Cortex-BA9	chr17_67338712	chr17_67358465_G_A_b38	19753	-0.250287	host	ENSG00000197170		ENSG00000197170		Y	-	exonic	UTR (3')	1	175	25	0	0.237		
+Brain-Frontal-Cortex-BA9	chr17_67339293	chr17_66412027_A_C_b38	-927266	1.01157	host	ENSG00000197170		ENSG00000197170		N	-	exonic	UTR (3')	1	175	68	79	0.0		
+Brain-Frontal-Cortex-BA9	chr17_73171849	chr17_72582250_G_A_b38	-589599	0.617748	host	ENSG00000180616				N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr17_7419167	chr17_7419142_C_G_b38	-25	0.983584	host	ENSG00000169992		ENSG00000169992		Y	+	exonic	UTR (3')	1	175	0	5	0.033		
+Brain-Frontal-Cortex-BA9	chr17_74770671	chr17_74770652_G_A_b38	-19	1.55997	host	ENSG00000109065		ENSG00000109065		N	-	exonic	UTR (3')	1	175	1	94	0.0		
+Brain-Frontal-Cortex-BA9	chr17_74771372	chr17_74775498_C_T_b38	4126	0.57112	host	ENSG00000109065		ENSG00000109065		Y	-	exonic	UTR (3')	1	175	3	48	0.027		
+Brain-Frontal-Cortex-BA9	chr17_75889923	chr17_75890807_A_G_b38	884	1.55002	host	ENSG00000141569	0.507035	ENSG00000141569	0.507035	Y	-	exonic	UTR (3')	1	175	48	16	0.214		
+Brain-Frontal-Cortex-BA9	chr17_75943388	chr17_75816786_C_T_b38	-126602	0.487724	host	ENSG00000161533		ENSG00000161533		N	-	exonic	UTR (3')	1	175	23	129	0.0		
+Brain-Frontal-Cortex-BA9	chr17_76779092	chr17_76167166_C_T_b38	-611926	0.573327	host	ENSG00000092931		ENSG00000092931		N	+	exonic	UTR (3')	1	175	99	66	0.0		
+Brain-Frontal-Cortex-BA9	chr17_77568231	chr17_77569070_A_G_b38	839	-1.05027	none on edited strand			ENSG00000267466		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	68	2	0.245		
+Brain-Frontal-Cortex-BA9	chr17_78422522	chr17_78423398_A_G_b38	876	-0.6208	host	ENSG00000087157		ENSG00000087157		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr17_78423063	chr17_78223510_G_A_b38	-199553	-0.445435	host	ENSG00000087157		ENSG00000087157		N	+	intronic	intronic	1	175	107	57	0.0		
+Brain-Frontal-Cortex-BA9	chr17_78423593	chr17_78412288_G_A_b38	-11305	0.582422	host	ENSG00000087157		ENSG00000087157		Y	+	intronic	intronic	1	175	109	40	0.0		
+Brain-Frontal-Cortex-BA9	chr17_78674672	chr17_78665187_A_C_b38	-9485	0.92772	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	175	0	25	0.037		
+Brain-Frontal-Cortex-BA9	chr17_78674793	chr17_78681399_A_G_b38	6606	0.683764	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	175	0	69	0.008		
+Brain-Frontal-Cortex-BA9	chr17_81388399	chr17_81389928_C_T_b38	1529	-0.541176	host	ENSG00000262877	0.87135	ENSG00000262877	0.87135	Y	-	exonic	exon (non-coding transcript)	1	175	47	120	0.0		
+Brain-Frontal-Cortex-BA9	chr17_81388764	chr17_81389928_C_T_b38	1164	-0.556574	host	ENSG00000262877	0.87135	ENSG00000262877	0.87135	Y	-	exonic	exon (non-coding transcript)	1	175	55	97	0.0		
+Brain-Frontal-Cortex-BA9	chr17_81681366	chr17_81658379_T_C_b38	-22987	-0.298011	host	ENSG00000214087	-0.397415	ENSG00000214087	-0.397415	Y	-	exonic	UTR (3')	1	175	0	0	0.09		
+Brain-Frontal-Cortex-BA9	chr17_82294378	chr17_82298007_G_A_b38	3629	-0.863963	host	ENSG00000260563		ENSG00000260563		Y	+	exonic	exon (non-coding transcript)	1	175	35	0	0.318		
+Brain-Frontal-Cortex-BA9	chr17_82389652	chr17_82389890_G_A_b38	238	-0.713838	host	ENSG00000181396		ENSG00000181396		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr17_82656831	chr17_82660153_G_A_b38	3322	0.271444	host	ENSG00000141542		ENSG00000141542		N	-	exonic	UTR (3')	1	175	110	58	0.0		
+Brain-Frontal-Cortex-BA9	chr17_82656851	chr17_82667303_A_G_b38	10452	-0.41921	host	ENSG00000141542		ENSG00000141542		N	-	exonic	UTR (3')	1	175	107	49	0.0		
+Brain-Frontal-Cortex-BA9	chr17_82656920	chr17_82653129_G_A_b38	-3791	-0.26194	none on edited strand			ENSG00000141542		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	91	80	0.0		
+Brain-Frontal-Cortex-BA9	chr17_9914257	chr17_9916961_T_C_b38	2704	-0.515039	host	ENSG00000007237		ENSG00000007237		N	-	exonic	UTR (3')	1	175	0	43	0.009		
+Brain-Frontal-Cortex-BA9	chr17_9914294	chr17_9916961_T_C_b38	2667	-0.422484	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	175	0	90	0.0		
+Brain-Frontal-Cortex-BA9	chr17_9914324	chr17_9914873_A_C_b38	549	-0.510161	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	175	0	37	0.009		
+Brain-Frontal-Cortex-BA9	chr17_9914332	chr17_9916824_C_A_b38	2492	-0.559449	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	175	1	34	0.0095		
+Brain-Frontal-Cortex-BA9	chr17_9914365	chr17_9916961_T_C_b38	2596	-0.502662	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	175	1	54	0.006		
+Brain-Frontal-Cortex-BA9	chr17_9914401	chr17_9909245_G_A_b38	-5156	-0.433369	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	175	3	75	0.0035		
+Brain-Frontal-Cortex-BA9	chr17_9914407	chr17_9913314_G_C_b38	-1093	-0.441565	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	175	2	88	0.0		
+Brain-Frontal-Cortex-BA9	chr17_9914421	chr17_9914557_G_A_b38	136	-0.711245	host	ENSG00000007237		ENSG00000007237		N	-	exonic	UTR (3')	1	175	3	42	0.01		
+Brain-Frontal-Cortex-BA9	chr17_9914429	chr17_9915809_T_C_b38	1380	-0.795985	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	175	3	36	0.015		
+Brain-Frontal-Cortex-BA9	chr17_9914460	chr17_9915809_T_C_b38	1349	-0.520163	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	175	2	64	0.006		
+Brain-Frontal-Cortex-BA9	chr18_13073045	chr18_13091662_T_C_b38	18617	0.203233	host	ENSG00000101639	-0.823213	ENSG00000101639	-0.823213	Y	+	exonic	CDS	1	175	115	60	0.0		
+Brain-Frontal-Cortex-BA9	chr18_13087630	chr18_13036035_T_G_b38	-51595	0.213337	host	ENSG00000101639	-0.787389	ENSG00000101639	-0.787389	Y	+	exonic	CDS	1	175	112	63	0.0		
+Brain-Frontal-Cortex-BA9	chr18_13103541	chr18_13116433_G_T_b38	12892	0.257384	host	ENSG00000101639	-0.821275	ENSG00000101639	-0.821275	Y	+	exonic	CDS	1	175	43	129	0.0		
+Brain-Frontal-Cortex-BA9	chr18_46266597	chr18_46353244_T_G_b38	86647	1.15655	host	ENSG00000152242		ENSG00000152242		Y	+	exonic	UTR (3')	1	175	2	170	0.0		
+Brain-Frontal-Cortex-BA9	chr19_10304999	chr19_10304972_G_A_b38	-27	-0.8516	host	ENSG00000220201		ENSG00000220201		N	-	exonic	UTR (3')	1	175	25	1	0.219		
+Brain-Frontal-Cortex-BA9	chr19_10553581	chr19_10558356_T_C_b38	4775	0.188169	host	ENSG00000129347	-0.327345	ENSG00000129347	-0.327345	Y	-	exonic	UTR (3')	1	175	76	99	0.0		
+Brain-Frontal-Cortex-BA9	chr19_10553590	chr19_10558356_T_C_b38	4766	0.196463	host	ENSG00000129347	-0.327345	ENSG00000129347	-0.327345	Y	-	exonic	UTR (3')	1	175	68	107	0.0		
+Brain-Frontal-Cortex-BA9	chr19_10933028	chr19_10989040_C_T_b38	56012	0.479994	host	ENSG00000142444		ENSG00000142444		N	+	intronic	intronic	1	175	12	144	0.0		
+Brain-Frontal-Cortex-BA9	chr19_10933113	chr19_10914756_G_A_b38	-18357	0.975548	host	ENSG00000142444		ENSG00000142444		Y	+	intronic	intronic	1	175	20	93	0.0		
+Brain-Frontal-Cortex-BA9	chr19_10933127	chr19_10257429_C_A_b38	-675698	0.665505	host	ENSG00000142444		ENSG00000142444		N	+	intronic	intronic	1	175	18	127	0.0		
+Brain-Frontal-Cortex-BA9	chr19_12632731	chr19_12009581_C_T_b38	-623150	-0.603036	host	ENSG00000173875				N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr19_1376182	chr19_1354196_C_G_b38	-21986	-0.336973	host	ENSG00000160953		ENSG00000160953		N	+	intronic	intronic	1	175	89	0	0.484		
+Brain-Frontal-Cortex-BA9	chr19_13772565	chr19_13773841_G_A_b38	1276	0.852011	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	83	5	0.118		
+Brain-Frontal-Cortex-BA9	chr19_13773034	chr19_13773382_G_GT_b38	348	-0.752675	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	79	7	0.087		
+Brain-Frontal-Cortex-BA9	chr19_13773310	chr19_13761044_C_T_b38	-12266	0.183633	host	ENSG00000037757	-0.653326			N	+	exonic	UTR (3')	1	175	17	157	0.0		
+Brain-Frontal-Cortex-BA9	chr19_13773315	chr19_13761044_C_T_b38	-12271	0.170248	host	ENSG00000037757	-0.653326			N	+	exonic	UTR (3')	1	175	21	154	0.0		
+Brain-Frontal-Cortex-BA9	chr19_13773384	chr19_13772821_C_A_b38	-563	-0.651608	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	7	0	0.458		
+Brain-Frontal-Cortex-BA9	chr19_13773511	chr19_13773498_A_G_b38	-13	0.580175	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	8	8	0.106		
+Brain-Frontal-Cortex-BA9	chr19_13773911	chr19_13773986_T_C_b38	75	-0.486518	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	4	15	0.045		
+Brain-Frontal-Cortex-BA9	chr19_13773912	chr19_13773910_G_C_b38	-2	1.17964	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	3	69	0.019		
+Brain-Frontal-Cortex-BA9	chr19_13773913	chr19_13773655_G_GAACAA_b38	-258	0.325856	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	3	0	0.2085		
+Brain-Frontal-Cortex-BA9	chr19_13773928	chr19_13773910_G_C_b38	-18	0.226899	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	2	0	0.556		
+Brain-Frontal-Cortex-BA9	chr19_13773934	chr19_13787582_C_T_b38	13648	0.556327	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	175	3	23	0.035500000000000004		
+Brain-Frontal-Cortex-BA9	chr19_14568048	chr19_14560396_G_T_b38	-7652	-0.39968	host	ENSG00000099795		ENSG00000099795		N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr19_16635105	chr19_16546651_G_GAACT_b38	-88454	0.484228	host	ENSG00000269044		ENSG00000269044		Y	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr19_16635306	chr19_17620907_G_C_b38	985601	-0.790693	host	ENSG00000214046				N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr19_18365386	chr19_18366207_A_G_b38	821	-0.422005	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr19_18367005	chr19_18367004_G_A_b38	-1	0.584215	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr19_18367105	chr19_18367130_C_T_b38	25	-0.536037	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr19_18781924	chr19_18781918_C_A_b38	-6	-1.06078	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	175	0	0	0.199		
+Brain-Frontal-Cortex-BA9	chr19_18781979	chr19_18781918_C_A_b38	-61	-0.430168	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	175	0	0	0.187		
+Brain-Frontal-Cortex-BA9	chr19_18782010	chr19_18781918_C_A_b38	-92	-0.525036	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	175	1	0	0.161		
+Brain-Frontal-Cortex-BA9	chr19_1925223	chr19_1926028_G_A_b38	805	0.455742	host	ENSG00000227500		ENSG00000227500		Y	+	exonic	UTR (3')	1	175	3	18	0.025		
+Brain-Frontal-Cortex-BA9	chr19_19786348	chr19_19808600_C_CT_b38	22252	-0.601414	host	ENSG00000081665	0.501436	ENSG00000081665	0.501436	Y	-	exonic	UTR (3')	1	175	27	5	0.129		
+Brain-Frontal-Cortex-BA9	chr19_19786351	chr19_19815751_A_G_b38	29400	-0.659056	host	ENSG00000081665	0.502098	ENSG00000081665	0.502098	Y	-	exonic	UTR (3')	1	175	29	5	0.155		
+Brain-Frontal-Cortex-BA9	chr19_2072395	chr19_2284075_G_A_b38	211680	0.60907	host	ENSG00000172081		ENSG00000172081		N	-	exonic	UTR (3')	1	175	83	77	0.0		
+Brain-Frontal-Cortex-BA9	chr19_2248198	chr19_2248153_T_TGGAGTCCACCCTCCAGCCCCC_b38	-45	1.7724	host	ENSG00000104897		ENSG00000104897		N	+	exonic	CDS	1	175	0	87	0.006		
+Brain-Frontal-Cortex-BA9	chr19_2835068	chr19_2851680_A_T_b38	16612	0.317555	host	ENSG00000172006	-0.26872	ENSG00000172006	-0.26872	N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr19_2835116	chr19_2832934_A_C_b38	-2182	-0.613126	host	ENSG00000172006		ENSG00000172006		N	+	exonic	UTR (3')	1	175	106	1	0.133		
+Brain-Frontal-Cortex-BA9	chr19_3540318	chr19_3548315_T_C_b38	7997	-0.421718	host	ENSG00000161091		ENSG00000161091		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr19_36321311	chr19_36317211_A_G_b38	-4100	0.210436	host	ENSG00000232677	-0.558565	ENSG00000232677	-0.558565	N	-	exonic	exon (non-coding transcript)	1	175	40	133	0.0		
+Brain-Frontal-Cortex-BA9	chr19_39400150	chr19_39400895_C_T_b38	745	-0.607836	host	ENSG00000063322		ENSG00000063322		N	+	exonic	UTR (3')	1	175	0	0	0.047		
+Brain-Frontal-Cortex-BA9	chr19_39493305	chr19_39431548_C_T_b38	-61757	0.667779	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	1	175	92	0	0.179		
+Brain-Frontal-Cortex-BA9	chr19_39493314	chr19_39425470_GGGA_G_b38	-67844	-0.426077	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	1	175	80	1	0.154		
+Brain-Frontal-Cortex-BA9	chr19_39531361	chr19_38821445_T_C_b38	-709916	0.31497	host	ENSG00000176401		ENSG00000176401		N	-	exonic	UTR (3')	1	175	104	62	0.0		
+Brain-Frontal-Cortex-BA9	chr19_43588148	chr19_44047785_C_T_b38	459637	0.649479	host	ENSG00000167378				N	-	exonic	UTR (3')	1	175	60	108	0.0		
+Brain-Frontal-Cortex-BA9	chr19_43785915	chr19_43786083_C_T_b38	168	-0.463906	intergenic					N	-	intergenic	intergenic	1	175	36	113	0.0		
+Brain-Frontal-Cortex-BA9	chr19_43785918	chr19_43787249_T_C_b38	1331	-0.841861	intergenic					N	-	intergenic	intergenic	1	175	35	60	0.0215		
+Brain-Frontal-Cortex-BA9	chr19_43785928	chr19_43778566_T_G_b38	-7362	-0.440777	intergenic					N	-	intergenic	intergenic	1	175	25	126	0.0		
+Brain-Frontal-Cortex-BA9	chr19_43785931	chr19_43794104_C_T_b38	8173	-1.32953	intergenic					N	-	intergenic	intergenic	1	175	25	9	0.118		
+Brain-Frontal-Cortex-BA9	chr19_43785939	chr19_43792107_C_T_b38	6168	-0.691252	intergenic					N	-	intergenic	intergenic	1	175	23	101	0.0		
+Brain-Frontal-Cortex-BA9	chr19_43785944	chr19_43787834_T_C_b38	1890	-0.624853	intergenic					N	-	intergenic	intergenic	1	175	30	100	0.0		
+Brain-Frontal-Cortex-BA9	chr19_43785951	chr19_43794104_C_T_b38	8153	-0.887736	intergenic					N	-	intergenic	intergenic	1	175	27	49	0.0295		
+Brain-Frontal-Cortex-BA9	chr19_43785961	chr19_43795268_G_A_b38	9307	-1.08213	intergenic					N	-	intergenic	intergenic	1	175	27	25	0.0485		
+Brain-Frontal-Cortex-BA9	chr19_43785967	chr19_43787834_T_C_b38	1867	-0.654072	intergenic					N	-	intergenic	intergenic	1	175	22	93	0.0		
+Brain-Frontal-Cortex-BA9	chr19_44665375	chr19_44642317_C_T_b38	-23058	-0.990281	host	ENSG00000279095		ENSG00000279095		Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr19_45549653	chr19_45549640_C_T_b38	-13	0.449639	host	ENSG00000125741		ENSG00000125741		Y	-	exonic	UTR (3')	1	175	77	56	0.0		
+Brain-Frontal-Cortex-BA9	chr19_45549676	chr19_44710785_CT_C_b38	-838891	-0.802378	host	ENSG00000125741		ENSG00000125741		N	-	exonic	UTR (3')	1	175	67	24	0.049		
+Brain-Frontal-Cortex-BA9	chr19_46467481	chr19_46467482_C_T_b38	1	1.08122	host	ENSG00000182013	-0.141104	ENSG00000182013	-0.141104	Y	-	exonic	UTR (3')	1	175	3	7	0.057		
+Brain-Frontal-Cortex-BA9	chr19_4653360	chr19_4653358_C_G_b38	-2	0.480727	host	ENSG00000185361				N	+	exonic	UTR (3')	1	175	68	68	0.0		
+Brain-Frontal-Cortex-BA9	chr19_46647132	chr19_46650948_C_T_b38	3816	-0.291952	intergenic					Y	-	intergenic	intergenic	1	175	89	78	0.0		
+Brain-Frontal-Cortex-BA9	chr19_47405841	chr19_47403234_C_A_b38	-2607	-0.731971	host	ENSG00000105419		ENSG00000105419		N	-	intronic	intronic	1	175	21	13	0.076		
+Brain-Frontal-Cortex-BA9	chr19_49907635	chr19_49566637_A_G_b38	-340998	0.274785	host	ENSG00000213024				N	-	exonic	UTR (3')	1	175	5	152	0.0		
+Brain-Frontal-Cortex-BA9	chr19_52032533	chr19_52009027_C_G_b38	-23506	0.667107	host	ENSG00000256087		ENSG00000256087		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr19_52617465	chr19_52615776_T_C_b38	-1689	1.04587	host	ENSG00000167766	0.433018	ENSG00000167766	0.433018	Y	-	exonic	UTR (5')	1	175	113	8	0.1845		
+Brain-Frontal-Cortex-BA9	chr19_52617468	chr19_52618316_G_A_b38	848	1.1483	host	ENSG00000167766	0.422047	ENSG00000167766	0.422047	Y	-	exonic	UTR (5')	1	175	115	0	0.702		
+Brain-Frontal-Cortex-BA9	chr19_52617474	chr19_52618316_G_A_b38	842	1.15448	host	ENSG00000167766	0.422047	ENSG00000167766	0.422047	Y	-	exonic	UTR (5')	0						
+Brain-Frontal-Cortex-BA9	chr19_52617488	chr19_52615913_G_A_b38	-1575	-0.448639	host	ENSG00000167766	0.440011	ENSG00000167766	0.440011	Y	-	exonic	UTR (5')	0						
+Brain-Frontal-Cortex-BA9	chr19_53105009	chr19_53106714_C_G_b38	1705	-0.430537	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr19_53105013	chr19_53105087_G_A_b38	74	-0.544242	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr19_53105192	chr19_53106110_C_T_b38	918	0.552906	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr19_53105202	chr19_53114466_T_G_b38	9264	0.316789	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr19_53874769	chr19_53874756_TTC_T_b38	-13	2.41121	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	175	47	101	0.0		
+Brain-Frontal-Cortex-BA9	chr19_53874774	chr19_53874988_G_A_b38	214	1.42885	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	175	49	95	0.0		
+Brain-Frontal-Cortex-BA9	chr19_53874779	chr19_53874994_C_T_b38	215	1.55653	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	175	48	110	0.0		
+Brain-Frontal-Cortex-BA9	chr19_53875799	chr19_53874845_G_A_b38	-954	-0.662255	host	ENSG00000179820		ENSG00000179820		Y	+	exonic	UTR (3')	1	175	7	19	0.0455		
+Brain-Frontal-Cortex-BA9	chr19_53985713	chr19_53987207_A_G_b38	1494	-1.00915	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	46	0	0.708		
+Brain-Frontal-Cortex-BA9	chr19_53986617	chr19_53987207_A_G_b38	590	-0.795211	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	47	0	0.531		
+Brain-Frontal-Cortex-BA9	chr19_53988368	chr19_53988455_A_C_b38	87	-0.186136	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	23	0	0.4035		
+Brain-Frontal-Cortex-BA9	chr19_53988404	chr19_53988455_A_C_b38	51	-0.381668	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	29	0	0.341		
+Brain-Frontal-Cortex-BA9	chr19_53988423	chr19_53978847_C_T_b38	-9576	-0.411123	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	22	56	0.013		
+Brain-Frontal-Cortex-BA9	chr19_53988424	chr19_53988455_A_C_b38	31	-0.432302	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	22	32	0.025		
+Brain-Frontal-Cortex-BA9	chr19_53988457	chr19_53988455_A_C_b38	-2	0.781914	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	21	76	0.0075		
+Brain-Frontal-Cortex-BA9	chr19_53988473	chr19_53988054_CAAG_C_b38	-419	-0.31749	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	22	0	0.232		
+Brain-Frontal-Cortex-BA9	chr19_53988479	chr19_53987207_A_G_b38	-1272	-1.22958	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	19	7	0.0755		
+Brain-Frontal-Cortex-BA9	chr19_53988480	chr19_53988455_A_C_b38	-25	-0.515871	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	20	5	0.059		
+Brain-Frontal-Cortex-BA9	chr19_53988503	chr19_53976736_A_G_b38	-11767	-0.370163	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	21	2	0.094		
+Brain-Frontal-Cortex-BA9	chr19_53988612	chr19_53986716_C_T_b38	-1896	0.70057	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	12	22	0.034		
+Brain-Frontal-Cortex-BA9	chr19_53989146	chr19_53987207_A_G_b38	-1939	-0.660294	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	175	6	1	0.073		
+Brain-Frontal-Cortex-BA9	chr19_55039472	chr19_55037190_G_T_b38	-2282	1.12308	host	ENSG00000160439				N	-	exonic	exon (non-coding transcript)	1	175	59	5	0.286		
+Brain-Frontal-Cortex-BA9	chr19_57222312	chr19_58182885_C_T_b38	960573	0.602858	host	ENSG00000083844		ENSG00000083844		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr19_57222528	chr19_57226296_G_A_b38	3768	1.14683	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	1	175	88	45	0.0		
+Brain-Frontal-Cortex-BA9	chr19_57222534	chr19_57226296_G_A_b38	3762	0.616006	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	1	175	92	27	0.04		
+Brain-Frontal-Cortex-BA9	chr19_57453370	chr19_57454712_C_A_b38	1342	-0.527857	none on edited strand			ENSG00000268163		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr19_57863856	chr19_57863854_C_A_b38	-2	-0.542568	host	ENSG00000198466		ENSG00000198466		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr19_57866536	chr19_56913447_A_G_b38	-953089	-0.442106	none on edited strand			ENSG00000204514		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr19_57866969	chr19_57867803_A_G_b38	834	-0.279596	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	91	0	0.5		
+Brain-Frontal-Cortex-BA9	chr19_58263261	chr19_58255044_C_T_b38	-8217	-0.503241	host	ENSG00000198131		ENSG00000198131		Y	+	exonic	UTR (3')	1	175	80	11	0.1		
+Brain-Frontal-Cortex-BA9	chr19_58263322	chr19_58255802_T_C_b38	-7520	-0.373925	host	ENSG00000198131		ENSG00000198131		Y	+	exonic	UTR (3')	1	175	45	76	0.0		
+Brain-Frontal-Cortex-BA9	chr19_58263340	chr19_58265971_G_A_b38	2631	-0.368599	host	ENSG00000198131		ENSG00000198131		Y	+	exonic	UTR (3')	1	175	39	6	0.0865		
+Brain-Frontal-Cortex-BA9	chr19_58582450	chr19_58591492_T_TCTC_b38	9042	-0.599614	host	ENSG00000268784		ENSG00000268784		Y	+	exonic	exon (non-coding transcript)	1	175	50	65	0.0		
+Brain-Frontal-Cortex-BA9	chr19_6441851	chr19_6436180_C_T_b38	-5671	1.3052	host	ENSG00000125648		ENSG00000125648		Y	-	exonic	UTR (3')	1	175	0	3	0.055		
+Brain-Frontal-Cortex-BA9	chr19_9561760	chr19_9561451_A_T_b38	-309	0.640773	host	ENSG00000197961		ENSG00000197961		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr1_10380496	chr1_10233507_G_A_b38	-146989	0.545797	host	ENSG00000054523		ENSG00000054523		Y	+	exonic	UTR (3')	1	175	0	86	0.002		
+Brain-Frontal-Cortex-BA9	chr1_10391984	chr1_10391983_G_T_b38	-1	0.483874	intergenic					N	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr1_10396213	chr1_10396292_T_C_b38	79	2.08375	intergenic					N	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr1_10460704	chr1_11032496_G_A_b38	571792	0.80424	host	ENSG00000160049		ENSG00000160049		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr1_108930759	chr1_108490275_G_C_b38	-440484	0.612228	host	ENSG00000121940				N	-	exonic	UTR (3')	1	175	51	112	0.0		
+Brain-Frontal-Cortex-BA9	chr1_109063645	chr1_109062130_C_T_b38	-1515	-0.475384	host	ENSG00000197780		ENSG00000197780		Y	-	intronic	intronic	1	175	0	55	0.011		
+Brain-Frontal-Cortex-BA9	chr1_109063646	chr1_109063648_G_T_b38	2	-0.651202	host	ENSG00000197780		ENSG00000197780		Y	-	intronic	intronic	1	175	0	41	0.017		
+Brain-Frontal-Cortex-BA9	chr1_109735291	chr1_109724132_A_C_b38	-11159	-0.323132	host	ENSG00000134202	0.786126	ENSG00000134202	0.786126	Y	-	exonic	UTR (3')	1	175	10	162	0.0		
+Brain-Frontal-Cortex-BA9	chr1_109735300	chr1_109724132_A_C_b38	-11168	-0.322975	host	ENSG00000134202	0.786126	ENSG00000134202	0.786126	Y	-	exonic	UTR (3')	1	175	8	149	0.0		
+Brain-Frontal-Cortex-BA9	chr1_109735304	chr1_109741163_C_T_b38	5859	-0.265135	host	ENSG00000134202	0.77263	ENSG00000134202	0.77263	Y	-	exonic	UTR (3')	1	175	8	161	0.0		
+Brain-Frontal-Cortex-BA9	chr1_109735353	chr1_109731286_G_T_b38	-4067	-0.320622	host	ENSG00000134202	0.800823	ENSG00000134202	0.800823	Y	-	exonic	UTR (3')	1	175	9	166	0.0		
+Brain-Frontal-Cortex-BA9	chr1_11029382	chr1_11020666_T_TG_b38	-8716	-0.685907	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	95	6	0.091		
+Brain-Frontal-Cortex-BA9	chr1_145745511	chr1_145556741_G_A_b38	-188770	0.48188	host	ENSG00000265491		ENSG00000265491		N	-	exonic	UTR (3')	1	175	96	70	0.0		
+Brain-Frontal-Cortex-BA9	chr1_150308645	chr1_150299581_T_C_b38	-9064	-0.648859	host	ENSG00000266472	-0.187563	ENSG00000266472	-0.187563	Y	+	exonic	UTR (3')	1	175	28	8	0.109		
+Brain-Frontal-Cortex-BA9	chr1_150308716	chr1_150408304_G_A_b38	99588	0.301882	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	175	5	0	0.3025		
+Brain-Frontal-Cortex-BA9	chr1_150308756	chr1_150297785_A_G_b38	-10971	-0.253487	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	175	4	0	0.272		
+Brain-Frontal-Cortex-BA9	chr1_150308768	chr1_150308767_A_C_b38	-1	0.675006	host	ENSG00000266472	-0.186372	ENSG00000266472	-0.186372	Y	+	exonic	UTR (3')	1	175	6	1	0.207		
+Brain-Frontal-Cortex-BA9	chr1_150309236	chr1_150480436_T_A_b38	171200	-0.535381	intergenic					N	+	intergenic	intergenic	1	175	115	34	0.0		
+Brain-Frontal-Cortex-BA9	chr1_150993320	chr1_150997516_T_C_b38	4196	-0.564313	none on edited strand			ENSG00000143412		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	91	63	0.0		
+Brain-Frontal-Cortex-BA9	chr1_160140987	chr1_160141022_C_T_b38	35	0.825687	host	ENSG00000018625		ENSG00000018625		N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr1_160142627	chr1_160141022_C_T_b38	-1605	1.26015	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	175	0	8	0.006		
+Brain-Frontal-Cortex-BA9	chr1_160142628	chr1_160141022_C_T_b38	-1606	0.978592	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	175	0	0	0.011		
+Brain-Frontal-Cortex-BA9	chr1_160142658	chr1_160141022_C_T_b38	-1636	-0.30595	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	175	0	0	0.11		
+Brain-Frontal-Cortex-BA9	chr1_160142662	chr1_160141022_C_T_b38	-1640	-0.869869	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	175	0	0	0.081		
+Brain-Frontal-Cortex-BA9	chr1_160142676	chr1_160141022_C_T_b38	-1654	-0.84581	host	ENSG00000018625		ENSG00000018625		N	+	exonic	UTR (3')	1	175	0	1	0.02		
+Brain-Frontal-Cortex-BA9	chr1_161287368	chr1_161440267_C_G_b38	152899	0.359695	intergenic					N	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr1_161366977	chr1_161399804_T_A_b38	32827	-0.708291	host	ENSG00000143252	-0.398312	ENSG00000143252	-0.398312	Y	+	exonic	UTR (3')	1	175	41	2	0.182		
+Brain-Frontal-Cortex-BA9	chr1_161369139	chr1_161325341_CAATA_C_b38	-43798	0.232434	host	ENSG00000143252	-0.209279	ENSG00000143252	-0.209279	N	+	exonic	UTR (3')	1	175	22	145	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1663501	chr1_1733576_G_A_b38	70075	1.30685	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	175	15	33	0.03		
+Brain-Frontal-Cortex-BA9	chr1_1663506	chr1_1733576_G_A_b38	70070	1.0219	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	175	15	26	0.0295		
+Brain-Frontal-Cortex-BA9	chr1_1663539	chr1_1740160_G_A_b38	76621	0.405791	host	ENSG00000189339		ENSG00000189339		N	-	exonic	UTR (3')	1	175	18	8	0.057		
+Brain-Frontal-Cortex-BA9	chr1_1663554	chr1_1660683_C_T_b38	-2871	0.40965	host	ENSG00000189339	-0.779086	ENSG00000189339	-0.779086	Y	-	exonic	UTR (3')	1	175	24	133	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1663624	chr1_1668542_C_T_b38	4918	0.427012	host	ENSG00000189339	-0.927803	ENSG00000189339	-0.927803	Y	-	exonic	UTR (3')	1	175	25	127	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1663644	chr1_1668542_C_T_b38	4898	0.365974	host	ENSG00000189339	-0.927803	ENSG00000189339	-0.927803	Y	-	exonic	UTR (3')	1	175	26	142	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1664061	chr1_1736472_C_T_b38	72411	0.401809	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	175	42	3	0.1		
+Brain-Frontal-Cortex-BA9	chr1_1664147	chr1_1734263_T_C_b38	70116	-0.498831	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	175	79	0	0.8975		
+Brain-Frontal-Cortex-BA9	chr1_1728605	chr1_1639685_G_A_b38	-88920	-0.527091	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	10	163	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1729246	chr1_1659060_G_A_b38	-70186	-0.301348	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	69	102	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1729249	chr1_1659060_G_A_b38	-70189	-0.292112	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	63	111	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1729250	chr1_1659060_G_A_b38	-70190	-0.272266	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	65	109	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1729252	chr1_1659060_G_A_b38	-70192	-0.2867	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	64	111	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1729411	chr1_1658830_C_G_b38	-70581	-1.33219	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	53	5	0.2085		
+Brain-Frontal-Cortex-BA9	chr1_1729416	chr1_1665581_C_G_b38	-63835	-1.00321	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	56	1	0.203		
+Brain-Frontal-Cortex-BA9	chr1_1729418	chr1_1660545_G_A_b38	-68873	-1.12275	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	55	25	0.0365		
+Brain-Frontal-Cortex-BA9	chr1_1729419	chr1_1660545_G_A_b38	-68874	-1.03828	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	59	12	0.0615		
+Brain-Frontal-Cortex-BA9	chr1_1729433	chr1_1730067_TGACA_T_b38	634	0.882637	host	ENSG00000215790				N	-	intronic	intronic	1	175	69	7	0.095		
+Brain-Frontal-Cortex-BA9	chr1_1729446	chr1_1730067_TGACA_T_b38	621	-0.664649	host	ENSG00000215790				N	-	intronic	intronic	1	175	80	14	0.047		
+Brain-Frontal-Cortex-BA9	chr1_1729449	chr1_1658830_C_G_b38	-70619	-0.732294	host	ENSG00000215790				N	-	intronic	intronic	1	175	89	0	0.2025		
+Brain-Frontal-Cortex-BA9	chr1_1729477	chr1_1665581_C_G_b38	-63896	-0.387574	host	ENSG00000215790				N	-	intronic	intronic	1	175	106	0	0.25		
+Brain-Frontal-Cortex-BA9	chr1_1729478	chr1_1668542_C_T_b38	-60936	-0.864304	host	ENSG00000215790				N	-	intronic	intronic	1	175	106	4	0.087		
+Brain-Frontal-Cortex-BA9	chr1_1729492	chr1_1658830_C_G_b38	-70662	-0.697363	host	ENSG00000215790				N	-	intronic	intronic	1	175	106	12	0.05		
+Brain-Frontal-Cortex-BA9	chr1_1729496	chr1_1665061_C_T_b38	-64435	-0.456654	host	ENSG00000215790				N	-	intronic	intronic	1	175	105	43	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1729505	chr1_1658830_C_G_b38	-70675	-1.4131	host	ENSG00000215790				N	-	intronic	intronic	1	175	100	0	0.231		
+Brain-Frontal-Cortex-BA9	chr1_1729509	chr1_1658830_C_G_b38	-70679	-1.30297	host	ENSG00000215790				N	-	intronic	intronic	1	175	97	3	0.1195		
+Brain-Frontal-Cortex-BA9	chr1_1729545	chr1_1658830_C_G_b38	-70715	-0.697227	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	84	16	0.04		
+Brain-Frontal-Cortex-BA9	chr1_1729551	chr1_1638879_C_T_b38	-90672	-0.986179	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	77	14	0.0455		
+Brain-Frontal-Cortex-BA9	chr1_1729552	chr1_1659060_G_A_b38	-70492	-0.633481	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	79	78	0.0		
+Brain-Frontal-Cortex-BA9	chr1_1729554	chr1_1665581_C_G_b38	-63973	-1.04909	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	83	11	0.065		
+Brain-Frontal-Cortex-BA9	chr1_1729556	chr1_1638879_C_T_b38	-90677	-0.961172	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	85	34	0.029		
+Brain-Frontal-Cortex-BA9	chr1_1729557	chr1_1639685_G_A_b38	-89872	-0.87924	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	81	25	0.04		
+Brain-Frontal-Cortex-BA9	chr1_1729558	chr1_1668717_C_G_b38	-60841	-0.684708	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	80	32	0.026		
+Brain-Frontal-Cortex-BA9	chr1_1729559	chr1_1659060_G_A_b38	-70499	-0.734157	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	82	41	0.017		
+Brain-Frontal-Cortex-BA9	chr1_1729560	chr1_1665581_C_G_b38	-63979	-0.677135	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	82	33	0.026		
+Brain-Frontal-Cortex-BA9	chr1_1729563	chr1_1639685_G_A_b38	-89878	-0.998421	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	84	39	0.017		
+Brain-Frontal-Cortex-BA9	chr1_1729574	chr1_1658830_C_G_b38	-70744	-0.841065	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	68	12	0.055		
+Brain-Frontal-Cortex-BA9	chr1_1729576	chr1_1639685_G_A_b38	-89891	-0.751932	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	61	45	0.020999999999999998		
+Brain-Frontal-Cortex-BA9	chr1_1729579	chr1_1658830_C_G_b38	-70749	-1.02183	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	65	6	0.0765		
+Brain-Frontal-Cortex-BA9	chr1_1729584	chr1_1658830_C_G_b38	-70754	-1.13877	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	67	1	0.1775		
+Brain-Frontal-Cortex-BA9	chr1_1729585	chr1_1658830_C_G_b38	-70755	-1.07312	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	65	1	0.1455		
+Brain-Frontal-Cortex-BA9	chr1_1729594	chr1_1658830_C_G_b38	-70764	-1.09458	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	50	2	0.167		
+Brain-Frontal-Cortex-BA9	chr1_1729597	chr1_1665581_C_G_b38	-64016	-0.811383	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	48	6	0.091		
+Brain-Frontal-Cortex-BA9	chr1_1729599	chr1_1639685_G_A_b38	-89914	-0.894811	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	45	3	0.1045		
+Brain-Frontal-Cortex-BA9	chr1_1729608	chr1_1668717_C_G_b38	-60891	-1.05771	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	45	1	0.2655		
+Brain-Frontal-Cortex-BA9	chr1_1729613	chr1_1658830_C_G_b38	-70783	-0.942624	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	43	0	0.164		
+Brain-Frontal-Cortex-BA9	chr1_1729614	chr1_1665581_C_G_b38	-64033	-0.960812	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	43	0	0.2515		
+Brain-Frontal-Cortex-BA9	chr1_1729616	chr1_1639685_G_A_b38	-89931	-0.549774	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	43	4	0.065		
+Brain-Frontal-Cortex-BA9	chr1_1729660	chr1_1658830_C_G_b38	-70830	-0.979908	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	33	0	0.4075		
+Brain-Frontal-Cortex-BA9	chr1_1729665	chr1_1658830_C_G_b38	-70835	-1.47366	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	32	0	0.662		
+Brain-Frontal-Cortex-BA9	chr1_1729971	chr1_1668542_C_T_b38	-61429	0.609517	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	175	97	0	0.752		
+Brain-Frontal-Cortex-BA9	chr1_1730053	chr1_1638879_C_T_b38	-91174	0.513938	host	ENSG00000215790				N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr1_173865182	chr1_173991500_T_C_b38	126318	0.60557	host	ENSG00000234741		ENSG00000234741		N	-	intronic	intronic	1	175	103	59	0.0		
+Brain-Frontal-Cortex-BA9	chr1_176862399	chr1_176856152_A_G_b38	-6247	2.46366	host	ENSG00000152092	-0.28315	ENSG00000152092	-0.28315	N	-	exonic	UTR (3')	1	175	3	112	0.0		
+Brain-Frontal-Cortex-BA9	chr1_179073566	chr1_179003078_G_C_b38	-70488	0.305813	host	ENSG00000116199	0.138927	ENSG00000116199	0.138927	Y	+	exonic	UTR (3')	1	175	72	0	0.375		
+Brain-Frontal-Cortex-BA9	chr1_179074965	chr1_179052611_T_C_b38	-22354	0.245639	host	ENSG00000116199	0.177807	ENSG00000116199	0.177807	Y	+	exonic	UTR (3')	1	175	23	0	0.428		
+Brain-Frontal-Cortex-BA9	chr1_179075045	chr1_179016523_T_C_b38	-58522	0.234652	host	ENSG00000116199	0.205292	ENSG00000116199	0.205292	Y	+	exonic	UTR (3')	1	175	27	0	0.466		
+Brain-Frontal-Cortex-BA9	chr1_179075137	chr1_179073389_T_C_b38	-1748	0.465047	host	ENSG00000116199	0.228693	ENSG00000116199	0.228693	Y	+	exonic	UTR (3')	1	175	38	63	0.016		
+Brain-Frontal-Cortex-BA9	chr1_179919270	chr1_180258709_C_T_b38	339439	0.220924	host	ENSG00000143337		ENSG00000143337		Y	+	exonic	UTR (3')	1	175	1	171	0.0		
+Brain-Frontal-Cortex-BA9	chr1_19216793	chr1_18752978_A_T_b38	-463815	-0.709091	host	ENSG00000127463				N	-	exonic	UTR (3')	1	175	35	15	0.0605		
+Brain-Frontal-Cortex-BA9	chr1_19259059	chr1_19254973_C_T_b38	-4086	-0.484998	host	ENSG00000053372	-0.337342	ENSG00000053372	-0.337342	Y	+	exonic	UTR (3')	1	175	12	0	0.414		
+Brain-Frontal-Cortex-BA9	chr1_19293671	chr1_19285755_G_A_b38	-7916	-1.48321	intergenic					N	-	intergenic	intergenic	1	175	88	3	0.115		
+Brain-Frontal-Cortex-BA9	chr1_19329136	chr1_19323726_G_A_b38	-5410	-0.267198	host	ENSG00000040487		ENSG00000040487		Y	+	exonic	UTR (3')	1	175	11	0	0.3515		
+Brain-Frontal-Cortex-BA9	chr1_202585066	chr1_202582810_G_A_b38	-2256	-0.481133	host	ENSG00000077157		ENSG00000077157		Y	+	exonic	UTR (3')	1	175	80	3	0.167		
+Brain-Frontal-Cortex-BA9	chr1_204556405	chr1_204544274_G_A_b38	-12131	0.844095	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	175	46	36	0.043		
+Brain-Frontal-Cortex-BA9	chr1_204556406	chr1_204582279_G_A_b38	25873	0.568621	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	175	44	49	0.033		
+Brain-Frontal-Cortex-BA9	chr1_204556420	chr1_204536848_GA_G_b38	-19572	-0.314738	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	175	57	0	0.373		
+Brain-Frontal-Cortex-BA9	chr1_204556443	chr1_204498787_C_CG_b38	-57656	-0.478853	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	175	61	27	0.042499999999999996		
+Brain-Frontal-Cortex-BA9	chr1_20651902	chr1_20646648_A_AAATT_b38	-5254	0.248201	host	ENSG00000244038		ENSG00000244038		Y	-	exonic	UTR (3')	1	175	2	161	0.0		
+Brain-Frontal-Cortex-BA9	chr1_212816294	chr1_212810175_G_A_b38	-6119	0.443052	host	ENSG00000203705		ENSG00000203705		N	+	exonic	UTR (3')	1	175	9	11	0.067		
+Brain-Frontal-Cortex-BA9	chr1_214350975	chr1_214449954_G_A_b38	98979	-0.523028	host	ENSG00000152104		ENSG00000152104		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr1_225786866	chr1_225787276_G_T_b38	410	0.411742	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	CDS	1	175	2	26	0.027		
+Brain-Frontal-Cortex-BA9	chr1_225786970	chr1_225787420_T_C_b38	450	1.28702	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	UTR (3')	1	175	1	13	0.0755		
+Brain-Frontal-Cortex-BA9	chr1_229264925	chr1_229264900_C_T_b38	-25	0.407022	host	ENSG00000177788		ENSG00000177788		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr1_28498819	chr1_28490758_G_A_b38	-8061	-0.823711	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr1_29193226	chr1_29899294_C_T_b38	706068	-0.666177	host	ENSG00000116353		ENSG00000116353		N	-	exonic	UTR (3')	1	175	92	15	0.071		
+Brain-Frontal-Cortex-BA9	chr1_35434090	chr1_35433237_G_A_b38	-853	0.752047	host	ENSG00000142687		ENSG00000142687		Y	-	exonic	UTR (3')	1	175	2	151	0.0		
+Brain-Frontal-Cortex-BA9	chr1_3780493	chr1_3780199_C_CAG_b38	-294	1.26041	host	ENSG00000130764		ENSG00000130764		Y	-	exonic	UTR (3')	1	175	0	13	0.022		
+Brain-Frontal-Cortex-BA9	chr1_37861785	chr1_37898417_T_C_b38	36632	0.379423	host	ENSG00000204084		ENSG00000204084		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr1_3813086	chr1_3813073_T_C_b38	-13	0.984773	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	1	175	107	24	0.042		
+Brain-Frontal-Cortex-BA9	chr1_3813267	chr1_3813073_T_C_b38	-194	1.21911	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr1_39682184	chr1_39674099_C_G_b38	-8085	1.2387	host	ENSG00000116983	0.202727	ENSG00000116983	0.202727	N	-	exonic	UTR (3')	1	175	18	0	0.469		
+Brain-Frontal-Cortex-BA9	chr1_42781403	chr1_43069968_C_T_b38	288565	0.65556	none on edited strand			ENSG00000283580		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr1_45494857	chr1_45526788_C_T_b38	31931	0.211053	host	ENSG00000280670	-0.933597	ENSG00000280670	-0.933597	Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr1_45494861	chr1_45477484_T_C_b38	-17377	-0.184175	host	ENSG00000280670	0.924728	ENSG00000280670	0.924728	Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr1_52912784	chr1_52917144_A_C_b38	4360	0.494972	host	ENSG00000121310		ENSG00000121310		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr1_6222195	chr1_5692280_C_G_b38	-529915	0.495199	host	ENSG00000116237		ENSG00000116237		N	-	exonic	UTR (3')	1	175	88	69	0.0		
+Brain-Frontal-Cortex-BA9	chr1_6222336	chr1_5704819_A_G_b38	-517517	0.302138	host	ENSG00000116237		ENSG00000116237		N	-	exonic	UTR (3')	1	175	89	79	0.0		
+Brain-Frontal-Cortex-BA9	chr1_629093	chr1_1544705_G_T_b38	915612	1.62999	host	ENSG00000225972				N	+	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr1_6464041	chr1_6476920_A_AT_b38	12879	-0.926021	host	ENSG00000215788		ENSG00000215788		N	-	intronic	intronic	1	175	53	11	0.078		
+Brain-Frontal-Cortex-BA9	chr1_78642508	chr1_78617527_C_G_b38	-24981	0.836392	host	ENSG00000137959		ENSG00000137959		Y	+	exonic	UTR (3')	1	175	108	52	0.0		
+Brain-Frontal-Cortex-BA9	chr1_86747497	chr1_86747316_A_G_b38	-181	1.36148	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	1	110	0.0		
+Brain-Frontal-Cortex-BA9	chr1_92022543	chr1_91959165_A_T_b38	-63378	-0.489779	intergenic					N	-	intergenic	intergenic	1	175	63	0	0.3		
+Brain-Frontal-Cortex-BA9	chr1_9270963	chr1_9276527_C_T_b38	5564	0.306443	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	175	87	88	0.0		
+Brain-Frontal-Cortex-BA9	chr1_9271041	chr1_9265617_C_T_b38	-5424	0.443535	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	175	36	41	0.032		
+Brain-Frontal-Cortex-BA9	chr1_9271194	chr1_9271185_T_C_b38	-9	0.168544	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	175	83	92	0.0		
+Brain-Frontal-Cortex-BA9	chr1_9927404	chr1_9920972_G_C_b38	-6432	-0.659231	host	ENSG00000162441		ENSG00000162441		Y	-	intronic	intronic	1	175	8	34	0.038		
+Brain-Frontal-Cortex-BA9	chr1_9927946	chr1_9156575_C_G_b38	-771371	0.537644	host	ENSG00000162441		ENSG00000162441		N	-	intronic	intronic	1	175	56	56	0.024		
+Brain-Frontal-Cortex-BA9	chr20_1443364	chr20_1447922_C_T_b38	4558	0.141744	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	31	144	0.0		
+Brain-Frontal-Cortex-BA9	chr20_18487893	chr20_18484357_C_A_b38	-3536	-0.598231	host	ENSG00000089050		ENSG00000089050		Y	-	exonic	UTR (3')	1	175	69	47	0.031		
+Brain-Frontal-Cortex-BA9	chr20_32238271	chr20_33185042_G_A_b38	946771	0.6528	host	ENSG00000101346		ENSG00000101346		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr20_32333553	chr20_32348944_A_T_b38	15391	0.426526	host	ENSG00000101350		ENSG00000101350		N	+	exonic	UTR (3')	1	175	1	15	0.031		
+Brain-Frontal-Cortex-BA9	chr20_43548596	chr20_43517629_A_G_b38	-30967	0.427236	host	ENSG00000185513				N	+	exonic	UTR (3')	1	175	73	25	0.05		
+Brain-Frontal-Cortex-BA9	chr20_45077422	chr20_44609712_G_A_b38	-467710	0.503456	host	ENSG00000101109		ENSG00000101109		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr20_45895478	chr20_45895658_A_G_b38	180	1.19962	host	ENSG00000064601		ENSG00000064601		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr20_45896572	chr20_45839342_C_T_b38	-57230	-0.360175	host	ENSG00000064601		ENSG00000064601		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr20_50882127	chr20_50885630_T_C_b38	3503	0.259698	host	ENSG00000124243	0.212657	ENSG00000124243	0.212657	N	+	exonic	UTR (3')	1	175	46	0	0.321		
+Brain-Frontal-Cortex-BA9	chr20_53944316	chr20_53944253_A_G_b38	-63	0.560709	host	ENSG00000064787		ENSG00000064787		N	-	exonic	UTR (3')	1	175	0	114	0.0		
+Brain-Frontal-Cortex-BA9	chr20_6037841	chr20_6038835_A_G_b38	994	-0.178967	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	175	4	169	0.0		
+Brain-Frontal-Cortex-BA9	chr20_6037844	chr20_6038835_A_G_b38	991	-0.189582	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	175	4	170	0.0		
+Brain-Frontal-Cortex-BA9	chr20_62888128	chr20_62150930_A_G_b38	-737198	1.20298	host	ENSG00000101191		ENSG00000101191		N	-	exonic	UTR (3')	1	175	109	24	0.036		
+Brain-Frontal-Cortex-BA9	chr21_26217221	chr21_26224474_G_A_b38	7253	-0.485472	host	ENSG00000273492	1.13308	ENSG00000273492	1.13308	N	+	exonic	exon (non-coding transcript)	1	175	108	54	0.0		
+Brain-Frontal-Cortex-BA9	chr21_33296868	chr21_33268483_A_G_b38	-28385	-0.19286	host	ENSG00000243646	0.628929	ENSG00000243646	0.628929	Y	+	exonic	UTR (3')	1	175	43	132	0.0		
+Brain-Frontal-Cortex-BA9	chr21_33296895	chr21_33268483_A_G_b38	-28412	-0.203891	host	ENSG00000243646	0.628929	ENSG00000243646	0.628929	Y	+	exonic	UTR (3')	1	175	71	104	0.0		
+Brain-Frontal-Cortex-BA9	chr21_33296899	chr21_33268483_A_G_b38	-28416	-0.231838	host	ENSG00000243646	0.628929	ENSG00000243646	0.628929	N	+	exonic	UTR (3')	1	175	76	95	0.0		
+Brain-Frontal-Cortex-BA9	chr21_33361762	chr21_33353924_T_C_b38	-7838	0.774137	intergenic					N	+	intergenic	intergenic	1	175	85	8	0.1		
+Brain-Frontal-Cortex-BA9	chr21_33448812	chr21_33446385_T_C_b38	-2427	-0.464482	host	ENSG00000142188	-0.291684	ENSG00000142188	-0.291684	Y	-	exonic	UTR (3')	1	175	10	19	0.054		
+Brain-Frontal-Cortex-BA9	chr21_37072505	chr21_37072590_A_G_b38	85	0.164265	host	ENSG00000185808	-0.34187	ENSG00000185808	-0.34187	Y	-	exonic	CDS	1	175	13	162	0.0		
+Brain-Frontal-Cortex-BA9	chr21_37072528	chr21_37072590_A_G_b38	62	0.354285	host	ENSG00000185808	-0.34187	ENSG00000185808	-0.34187	Y	-	exonic	CDS	1	175	51	124	0.0		
+Brain-Frontal-Cortex-BA9	chr21_37072529	chr21_37072590_A_G_b38	61	0.353012	host	ENSG00000185808	-0.34187	ENSG00000185808	-0.34187	Y	-	exonic	CDS	1	175	50	125	0.0		
+Brain-Frontal-Cortex-BA9	chr21_37072530	chr21_37072590_A_G_b38	60	0.355232	host	ENSG00000185808	-0.34187	ENSG00000185808	-0.34187	Y	-	exonic	CDS	1	175	51	124	0.0		
+Brain-Frontal-Cortex-BA9	chr21_37617322	chr21_37610525_G_A_b38	-6797	-0.359538	host	ENSG00000157542		ENSG00000157542		N	-	exonic	UTR (3')	1	175	31	4	0.091		
+Brain-Frontal-Cortex-BA9	chr21_42843854	chr21_42593834_G_C_b38	-250020	-1.02889	host	ENSG00000160193		ENSG00000160193		N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr21_42911616	chr21_42884674_C_G_b38	-26942	0.467018	host	ENSG00000160194		ENSG00000160194		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr21_44769419	chr21_44844967_T_C_b38	75548	1.5351	host	ENSG00000184787		ENSG00000184787		Y	-	exonic	UTR (3')	1	175	0	156	0.0		
+Brain-Frontal-Cortex-BA9	chr21_44769548	chr21_44803510_T_C_b38	33962	1.31437	host	ENSG00000184787		ENSG00000184787		Y	-	exonic	UTR (3')	1	175	0	98	0.0		
+Brain-Frontal-Cortex-BA9	chr21_44769552	chr21_44766783_G_A_b38	-2769	0.617758	host	ENSG00000184787		ENSG00000184787		Y	-	exonic	UTR (3')	1	175	0	20	0.019		
+Brain-Frontal-Cortex-BA9	chr21_45295098	chr21_45291559_T_A_b38	-3539	0.294509	host	ENSG00000223768	-0.998449	ENSG00000223768	-0.998449	N	+	intronic	intronic	1	175	44	122	0.0		
+Brain-Frontal-Cortex-BA9	chr22_17180981	chr22_17195524_G_A_b38	14543	0.173332	host	ENSG00000093072	-0.347304	ENSG00000093072	-0.347304	Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr22_18089838	chr22_17860425_C_T_b38	-229413	0.88098	host	ENSG00000215193		ENSG00000215193		N	+	exonic	UTR (3')	1	175	20	138	0.0		
+Brain-Frontal-Cortex-BA9	chr22_18100247	chr22_18100248_T_C_b38	1	-0.826026	host	ENSG00000215193		ENSG00000215193		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr22_20065600	chr22_20062878_T_C_b38	-2722	0.613788	host	ENSG00000183597		ENSG00000183597		Y	+	exonic	UTR (3')	1	175	1	60	0.008		
+Brain-Frontal-Cortex-BA9	chr22_20067746	chr22_20041737_T_C_b38	-26009	0.190151	none on edited strand			ENSG00000236540		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	17	156	0.0		
+Brain-Frontal-Cortex-BA9	chr22_20890569	chr22_20711262_C_T_b38	-179307	0.477959	host	ENSG00000099940	-0.807534	ENSG00000099940	-0.807534	Y	+	exonic	UTR (3')	1	175	42	129	0.0		
+Brain-Frontal-Cortex-BA9	chr22_20890594	chr22_20932655_CAG_C_b38	42061	0.474578	host	ENSG00000099940	-0.838373	ENSG00000099940	-0.838373	Y	+	exonic	UTR (3')	1	175	29	142	0.0		
+Brain-Frontal-Cortex-BA9	chr22_20890609	chr22_20693494_A_G_b38	-197115	0.525173	host	ENSG00000099940	-0.896779	ENSG00000099940	-0.896779	Y	+	exonic	UTR (3')	1	175	42	125	0.0		
+Brain-Frontal-Cortex-BA9	chr22_22320308	chr22_22311444_G_A_b38	-8864	-0.218683	intergenic					Y	+	intergenic	intergenic	1	175	24	151	0.0		
+Brain-Frontal-Cortex-BA9	chr22_23163502	chr22_23122270_A_G_b38	-41232	-0.422054	host	ENSG00000100228		ENSG00000100228		N	+	exonic	UTR (3')	1	175	44	61	0.024		
+Brain-Frontal-Cortex-BA9	chr22_23163671	chr22_23161464_C_T_b38	-2207	-0.342418	host	ENSG00000100228		ENSG00000100228		N	+	exonic	UTR (3')	1	175	41	0	0.2405		
+Brain-Frontal-Cortex-BA9	chr22_23390731	chr22_23390698_C_A_b38	-33	0.584589	host	ENSG00000133519	-0.385411	ENSG00000133519	-0.385411	N	-	exonic	exon (non-coding transcript)	1	175	12	58	0.024		
+Brain-Frontal-Cortex-BA9	chr22_23391370	chr22_23390087_A_T_b38	-1283	3.03425	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	175	22	114	0.0		
+Brain-Frontal-Cortex-BA9	chr22_23391435	chr22_23391436_C_T_b38	1	0.941217	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	175	6	39	0.025		
+Brain-Frontal-Cortex-BA9	chr22_24573100	chr22_25067857_C_T_b38	494757	0.768591	host	ENSG00000100028		ENSG00000100028		N	+	intronic	intronic	1	175	73	76	0.0		
+Brain-Frontal-Cortex-BA9	chr22_24576472	chr22_24572558_C_T_b38	-3914	-0.91002	host	ENSG00000100028		ENSG00000100028		N	+	intronic	intronic	1	175	2	0	0.165		
+Brain-Frontal-Cortex-BA9	chr22_25453341	chr22_25459662_G_A_b38	6321	-0.767782	host	ENSG00000100058	0.850096	ENSG00000100058	0.850096	Y	+	intronic	intronic	1	175	54	120	0.0		
+Brain-Frontal-Cortex-BA9	chr22_26488254	chr22_27418476_C_G_b38	930222	0.486354	none on edited strand			ENSG00000100104		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	44	129	0.0		
+Brain-Frontal-Cortex-BA9	chr22_29439524	chr22_29448325_G_T_b38	8801	-0.436906	host	ENSG00000225465				N	-	exonic	exon (non-coding transcript)	1	175	71	0	0.227		
+Brain-Frontal-Cortex-BA9	chr22_29439525	chr22_29437650_C_G_b38	-1875	0.568268	host	ENSG00000225465				N	-	exonic	exon (non-coding transcript)	1	175	70	0	0.417		
+Brain-Frontal-Cortex-BA9	chr22_32499085	chr22_32502810_C_T_b38	3725	0.552277	intergenic					N	-	intergenic	intergenic	1	175	87	14	0.069		
+Brain-Frontal-Cortex-BA9	chr22_32500811	chr22_32478462_G_A_b38	-22349	0.61004	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr22_32500828	chr22_32503058_T_C_b38	2230	-0.329663	intergenic					N	-	intergenic	intergenic	1	175	110	0	0.553		
+Brain-Frontal-Cortex-BA9	chr22_32500834	chr22_32497918_C_T_b38	-2916	-0.456987	intergenic					N	-	intergenic	intergenic	1	175	94	20	0.042		
+Brain-Frontal-Cortex-BA9	chr22_32501240	chr22_32477140_G_C_b38	-24100	-0.574381	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr22_36467688	chr22_36467113_C_T_b38	-575	1.44995	host	ENSG00000100348		ENSG00000100348		Y	-	exonic	UTR (3')	1	175	0	151	0.0		
+Brain-Frontal-Cortex-BA9	chr22_36488432	chr22_36488425_AT_A_b38	-7	0.882294	host	ENSG00000100350		ENSG00000100350		N	-	exonic	UTR (3')	1	175	27	79	0.0		
+Brain-Frontal-Cortex-BA9	chr22_36488461	chr22_36397147_A_T_b38	-91314	-0.477987	host	ENSG00000100350		ENSG00000100350		N	-	exonic	UTR (3')	1	175	26	0	0.372		
+Brain-Frontal-Cortex-BA9	chr22_39248270	chr22_39234282_A_G_b38	-13988	0.471259	intergenic					N	+	intergenic	intergenic	1	175	100	32	0.034		
+Brain-Frontal-Cortex-BA9	chr22_41575466	chr22_41544520_A_G_b38	-30946	-0.457621	host	ENSG00000172346	0.874119	ENSG00000172346	0.874119	N	+	exonic	UTR (3')	1	175	13	135	0.0		
+Brain-Frontal-Cortex-BA9	chr22_41599302	chr22_41599217_CAAG_C_b38	-85	0.422027	host	ENSG00000100418		ENSG00000100418		Y	-	exonic	UTR (3')	1	175	1	57	0.012		
+Brain-Frontal-Cortex-BA9	chr22_42511242	chr22_42506532_G_GC_b38	-4710	-0.4786	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	175	12	157	0.0		
+Brain-Frontal-Cortex-BA9	chr22_42511249	chr22_42520209_C_G_b38	8960	-0.476884	host	ENSG00000189306	0.461358	ENSG00000189306	0.461358	Y	-	exonic	UTR (3')	1	175	9	143	0.0		
+Brain-Frontal-Cortex-BA9	chr22_42511255	chr22_42520209_C_G_b38	8954	-0.477897	host	ENSG00000189306	0.461358			N	-	exonic	UTR (3')	1	175	9	63	0.015		
+Brain-Frontal-Cortex-BA9	chr22_45133186	chr22_45144182_AAGAC_A_b38	10996	-0.571537	host	ENSG00000226328		ENSG00000226328		N	-	exonic	exon (non-coding transcript)	1	175	72	31	0.04		
+Brain-Frontal-Cortex-BA9	chr22_45340857	chr22_45315973_G_A_b38	-24884	0.612638	host	ENSG00000100376	-1.57774	ENSG00000100376	-1.57774	Y	+	exonic	UTR (3')	1	175	103	63	0.0		
+Brain-Frontal-Cortex-BA9	chr22_45340871	chr22_45335169_A_G_b38	-5702	0.645828	host	ENSG00000100376	-1.53986	ENSG00000100376	-1.53986	Y	+	exonic	UTR (3')	1	175	92	81	0.0		
+Brain-Frontal-Cortex-BA9	chr22_45340872	chr22_45335849_T_C_b38	-5023	0.45272	host	ENSG00000100376	-1.49096	ENSG00000100376	-1.49096	Y	+	exonic	UTR (3')	1	175	92	72	0.0		
+Brain-Frontal-Cortex-BA9	chr22_45340877	chr22_45335169_A_G_b38	-5708	0.629343	host	ENSG00000100376	-1.53986	ENSG00000100376	-1.53986	Y	+	exonic	UTR (3')	1	175	93	69	0.0		
+Brain-Frontal-Cortex-BA9	chr22_45340907	chr22_45315973_G_A_b38	-24934	0.503134	host	ENSG00000100376	-1.57774	ENSG00000100376	-1.57774	Y	+	exonic	UTR (3')	1	175	103	62	0.0		
+Brain-Frontal-Cortex-BA9	chr22_45340955	chr22_45315973_G_A_b38	-24982	0.526965	host	ENSG00000100376	-1.57774	ENSG00000100376	-1.57774	Y	+	exonic	UTR (3')	1	175	102	64	0.0		
+Brain-Frontal-Cortex-BA9	chr22_45340964	chr22_45318608_T_C_b38	-22356	0.483818	host	ENSG00000100376	-1.5571	ENSG00000100376	-1.5571	Y	+	exonic	UTR (3')	1	175	110	53	0.0		
+Brain-Frontal-Cortex-BA9	chr22_45340994	chr22_45411657_G_C_b38	70663	-0.635917	host	ENSG00000100376	1.63379	ENSG00000100376	1.63379	Y	+	exonic	UTR (3')	1	175	113	57	0.0		
+Brain-Frontal-Cortex-BA9	chr22_45341025	chr22_45315973_G_A_b38	-25052	0.58384	host	ENSG00000100376	-1.57774	ENSG00000100376	-1.57774	Y	+	exonic	UTR (3')	1	175	95	68	0.0		
+Brain-Frontal-Cortex-BA9	chr22_46685158	chr22_46685155_CTCTT_C_b38	-3	0.837449	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	175	8	148	0.0		
+Brain-Frontal-Cortex-BA9	chr22_46685159	chr22_46685155_CTCTT_C_b38	-4	0.922046	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	175	10	152	0.0		
+Brain-Frontal-Cortex-BA9	chr22_46685170	chr22_46685155_CTCTT_C_b38	-15	0.266318	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	2	162	0.0		
+Brain-Frontal-Cortex-BA9	chr22_47174680	chr22_47173962_G_C_b38	-718	0.997192	host	ENSG00000054611	-0.385537	ENSG00000054611	-0.385537	N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr22_47174696	chr22_47173962_G_C_b38	-734	0.755965	host	ENSG00000054611	-0.385537	ENSG00000054611	-0.385537	N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr22_50196300	chr22_50219624_A_G_b38	23324	0.544928	host	ENSG00000170638		ENSG00000170638		N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr22_50208350	chr22_50209537_A_G_b38	1187	0.35109	host	ENSG00000073169		ENSG00000073169		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr22_50208351	chr22_50211131_C_G_b38	2780	-0.461051	host	ENSG00000073169		ENSG00000073169		Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr22_50623777	chr22_50621912_G_C_b38	-1865	-0.640783	host	ENSG00000100299		ENSG00000100299		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr22_50623970	chr22_50625559_G_C_b38	1589	-0.568658	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	175	43	6	0.111		
+Brain-Frontal-Cortex-BA9	chr22_50624025	chr22_50623794_G_C_b38	-231	0.696277	host	ENSG00000100299	0.278507	ENSG00000100299	0.278507	N	-	intronic	intronic	1	175	12	8	0.108		
+Brain-Frontal-Cortex-BA9	chr22_50624104	chr22_50625713_G_A_b38	1609	-0.483106	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	175	31	89	0.0		
+Brain-Frontal-Cortex-BA9	chr22_50624210	chr22_50621912_G_C_b38	-2298	-0.97409	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	175	105	0	0.523		
+Brain-Frontal-Cortex-BA9	chr2_100275580	chr2_100275514_C_T_b38	-66	0.718264	host	ENSG00000170500		ENSG00000170500		N	-	exonic	UTR (3')	1	175	9	13	0.0375		
+Brain-Frontal-Cortex-BA9	chr2_107891211	chr2_108556838_A_G_b38	665627	-0.295647	intergenic					Y	+	intergenic	intergenic	1	175	91	84	0.0		
+Brain-Frontal-Cortex-BA9	chr2_107891235	chr2_108556838_A_G_b38	665603	-0.318503	intergenic					Y	+	intergenic	intergenic	1	175	71	104	0.0		
+Brain-Frontal-Cortex-BA9	chr2_113707666	chr2_113759408_C_T_b38	51742	0.355059	host	ENSG00000115084		ENSG00000115084		Y	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr2_127055425	chr2_127055489_CA_C_b38	64	0.687705	host	ENSG00000136717		ENSG00000136717		N	-	intronic	intronic	1	175	21	65	0.015		
+Brain-Frontal-Cortex-BA9	chr2_127843852	chr2_127844943_C_T_b38	1091	0.503079	host	ENSG00000144231		ENSG00000144231		Y	-	exonic	UTR (3')	1	175	6	0	0.255		
+Brain-Frontal-Cortex-BA9	chr2_127844009	chr2_127842940_A_G_b38	-1069	0.854622	host	ENSG00000144231	-0.445896	ENSG00000144231	-0.445896	Y	-	exonic	UTR (3')	1	175	23	10	0.08549999999999999		
+Brain-Frontal-Cortex-BA9	chr2_127844765	chr2_127848488_A_G_b38	3723	0.407711	host	ENSG00000144231	-0.445896	ENSG00000144231	-0.445896	N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr2_128194346	chr2_127608339_G_A_b38	-586007	0.6276	host	ENSG00000136731		ENSG00000136731		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr2_130152066	chr2_130148705_G_T_b38	-3361	0.604204	host	ENSG00000136699		ENSG00000136699		Y	-	exonic	UTR (3')	1	175	2	3	0.125		
+Brain-Frontal-Cortex-BA9	chr2_131469842	chr2_131474226_T_C_b38	4384	-0.60815	host	ENSG00000173272	-0.672129	ENSG00000173272	-0.672129	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr2_131469941	chr2_131479483_A_C_b38	9542	-0.548149	host	ENSG00000173272	-0.66761	ENSG00000173272	-0.66761	N	-	exonic	exon (non-coding transcript)	1	175	63	90	0.0		
+Brain-Frontal-Cortex-BA9	chr2_131469942	chr2_131475220_G_A_b38	5278	-0.513557	host	ENSG00000173272	-0.66761	ENSG00000173272	-0.66761	N	-	exonic	exon (non-coding transcript)	1	175	65	86	0.0		
+Brain-Frontal-Cortex-BA9	chr2_131469955	chr2_131481478_C_T_b38	11523	-0.567768	host	ENSG00000173272	-0.672129	ENSG00000173272	-0.672129	N	-	exonic	exon (non-coding transcript)	1	175	70	83	0.0		
+Brain-Frontal-Cortex-BA9	chr2_131469960	chr2_131477211_G_A_b38	7251	-0.536983	host	ENSG00000173272	-0.661586	ENSG00000173272	-0.661586	Y	-	exonic	exon (non-coding transcript)	1	175	67	101	0.0		
+Brain-Frontal-Cortex-BA9	chr2_131469981	chr2_131544232_C_T_b38	74251	-0.493903	host	ENSG00000173272	-0.545055	ENSG00000173272	-0.545055	N	-	exonic	exon (non-coding transcript)	1	175	51	101	0.0		
+Brain-Frontal-Cortex-BA9	chr2_131469982	chr2_131492343_AC_A_b38	22361	-0.736403	host	ENSG00000173272	-0.587903	ENSG00000173272	-0.587903	N	-	exonic	exon (non-coding transcript)	1	175	54	92	0.0		
+Brain-Frontal-Cortex-BA9	chr2_131470017	chr2_131474226_T_C_b38	4209	-0.583961	host	ENSG00000173272	-0.672129	ENSG00000173272	-0.672129	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr2_131515095	chr2_131437787_T_C_b38	-77308	0.534028	host	ENSG00000152117	-0.702121	ENSG00000152117	-0.702121	Y	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr2_132645829	chr2_131865352_C_T_b38	-780477	0.546908	host	ENSG00000150551				N	-	exonic	UTR (3')	1	175	8	158	0.0		
+Brain-Frontal-Cortex-BA9	chr2_154857905	chr2_154842971_C_T_b38	-14934	0.70643	host	ENSG00000162989		ENSG00000162989		N	+	exonic	UTR (3')	1	175	110	53	0.0		
+Brain-Frontal-Cortex-BA9	chr2_174073060	chr2_174095142_C_T_b38	22082	-0.319167	host	ENSG00000138430	0.100496	ENSG00000138430	0.100496	N	-	exonic	UTR (3')	1	175	51	97	0.0		
+Brain-Frontal-Cortex-BA9	chr2_190934854	chr2_190881757_C_T_b38	-53097	0.905807	host	ENSG00000115419		ENSG00000115419		Y	+	exonic	UTR (3')	1	175	50	54	0.028		
+Brain-Frontal-Cortex-BA9	chr2_200826817	chr2_200826627_ACCTTGAATCAGAACCTCAGTTGTTAAAGGCTTAACTGCTTGTGGCAACTACTATAGTGCTCTAGTGGGGACAGTGGTTAAAATCTGCAGAATC_A_b38	-190	-0.35899	host	ENSG00000082153		ENSG00000082153		N	+	exonic	UTR (3')	1	175	87	52	0.0		
+Brain-Frontal-Cortex-BA9	chr2_202875549	chr2_202880604_T_C_b38	5055	0.650112	host	ENSG00000138442		ENSG00000138442		N	-	exonic	UTR (3')	1	175	110	42	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206118486	chr2_206119572_G_C_b38	1086	0.628299	host	ENSG00000023228	-0.293274	ENSG00000023228	-0.293274	Y	-	exonic	UTR (3')	1	175	80	6	0.097		
+Brain-Frontal-Cortex-BA9	chr2_206122486	chr2_206088333_A_G_b38	-34153	0.225064	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	74	90	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122509	chr2_206134960_T_G_b38	12451	0.302716	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	56	118	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122514	chr2_206011535_A_G_b38	-110979	-0.308436	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	43	116	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122518	chr2_206134960_T_G_b38	12442	0.290454	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	54	120	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122535	chr2_206141211_C_T_b38	18676	0.298984	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	39	135	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122546	chr2_206086791_TA_T_b38	-35755	0.297089	host	ENSG00000023228	-0.323571	ENSG00000023228	-0.323571	N	-	exonic	UTR (3')	1	175	41	0	0.704		
+Brain-Frontal-Cortex-BA9	chr2_206122551	chr2_206128713_T_A_b38	6162	0.303259	host	ENSG00000023228	-0.355372	ENSG00000023228	-0.355372	Y	-	exonic	UTR (3')	1	175	32	121	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122582	chr2_206132080_A_G_b38	9498	0.370984	host	ENSG00000023228	-0.335533	ENSG00000023228	-0.335533	Y	-	exonic	UTR (3')	1	175	55	113	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122603	chr2_206119572_G_C_b38	-3031	0.356536	host	ENSG00000023228	-0.293274	ENSG00000023228	-0.293274	Y	-	exonic	UTR (3')	1	175	77	65	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122773	chr2_206115750_G_A_b38	-7023	0.384891	host	ENSG00000023228	-0.292306	ENSG00000023228	-0.292306	Y	-	exonic	UTR (3')	1	175	24	9	0.073		
+Brain-Frontal-Cortex-BA9	chr2_206122832	chr2_206143951_C_CT_b38	21119	0.223391	host	ENSG00000023228	-0.339761	ENSG00000023228	-0.339761	N	-	exonic	UTR (3')	1	175	30	132	0.0		
+Brain-Frontal-Cortex-BA9	chr2_206122976	chr2_206182079_G_A_b38	59103	0.15586	host	ENSG00000023228	-0.32868	ENSG00000023228	-0.32868	Y	-	exonic	UTR (3')	1	175	52	123	0.0		
+Brain-Frontal-Cortex-BA9	chr2_20618525	chr2_20618433_G_A_b38	-92	-0.982464	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	175	54	77	0.0		
+Brain-Frontal-Cortex-BA9	chr2_20618570	chr2_20614611_C_A_b38	-3959	0.973958	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	175	44	33	0.057		
+Brain-Frontal-Cortex-BA9	chr2_216501691	chr2_216500515_A_G_b38	-1176	-0.348197	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	175	23	147	0.0		
+Brain-Frontal-Cortex-BA9	chr2_216501715	chr2_216443772_C_G_b38	-57943	-0.418028	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	175	16	154	0.0		
+Brain-Frontal-Cortex-BA9	chr2_216501792	chr2_216508977_G_A_b38	7185	0.370081	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	175	12	0	0.297		
+Brain-Frontal-Cortex-BA9	chr2_216501941	chr2_216505426_G_A_b38	3485	-0.491284	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	175	12	157	0.0		
+Brain-Frontal-Cortex-BA9	chr2_216502120	chr2_216514734_CG_C_b38	12614	-0.362735	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	175	3	161	0.0		
+Brain-Frontal-Cortex-BA9	chr2_232878817	chr2_232871534_C_T_b38	-7283	-0.955592	host	ENSG00000066248		ENSG00000066248		N	-	exonic	UTR (3')	1	175	0	1	0.076		
+Brain-Frontal-Cortex-BA9	chr2_238098587	chr2_238080194_CTT_C_b38	-18393	0.544214	host	ENSG00000132330		ENSG00000132330		Y	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr2_25158637	chr2_25158601_G_C_b38	-36	-0.625781	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	175	1	7	0.0285		
+Brain-Frontal-Cortex-BA9	chr2_25158660	chr2_25158601_G_C_b38	-59	0.469519	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	175	1	0	0.169		
+Brain-Frontal-Cortex-BA9	chr2_32011976	chr2_32833494_G_A_b38	821518	-0.655918	none on edited strand			ENSG00000162961		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	93	8	0.091		
+Brain-Frontal-Cortex-BA9	chr2_32012077	chr2_31223565_G_A_b38	-788512	0.543947	none on edited strand			ENSG00000162961		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr2_3478456	chr2_3393806_G_A_b38	-84650	0.988331	host	ENSG00000171853		ENSG00000171853		N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr2_37100542	chr2_37100541_A_C_b38	-1	0.720603	host	ENSG00000055332		ENSG00000055332		Y	-	exonic	UTR (3')	1	175	33	22	0.0625		
+Brain-Frontal-Cortex-BA9	chr2_37100555	chr2_37100101_A_G_b38	-454	-0.507775	host	ENSG00000055332		ENSG00000055332		Y	-	exonic	UTR (3')	1	175	26	33	0.04		
+Brain-Frontal-Cortex-BA9	chr2_37100559	chr2_37100541_A_C_b38	-18	-0.344746	host	ENSG00000055332		ENSG00000055332		Y	-	exonic	UTR (3')	1	175	25	0	0.412		
+Brain-Frontal-Cortex-BA9	chr2_37100873	chr2_37100541_A_C_b38	-332	-0.433132	host	ENSG00000055332		ENSG00000055332		Y	-	exonic	UTR (3')	1	175	25	3	0.19		
+Brain-Frontal-Cortex-BA9	chr2_37202469	chr2_37233557_G_A_b38	31088	0.462407	host	ENSG00000218739	-0.296222	ENSG00000218739	-0.296222	Y	+	exonic	UTR (3')	1	175	9	43	0.028		
+Brain-Frontal-Cortex-BA9	chr2_37202491	chr2_37188353_G_C_b38	-14138	0.302343	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	175	12	145	0.0		
+Brain-Frontal-Cortex-BA9	chr2_37202530	chr2_37204360_C_CTCTGCCT_b38	1830	0.654527	host	ENSG00000218739				N	+	exonic	UTR (3')	1	175	5	120	0.0		
+Brain-Frontal-Cortex-BA9	chr2_37202534	chr2_37220484_C_CA_b38	17950	0.67933	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	175	6	10	0.075		
+Brain-Frontal-Cortex-BA9	chr2_37204395	chr2_37217630_C_T_b38	13235	0.23874	host	ENSG00000218739	-0.302043	ENSG00000218739	-0.302043	Y	+	exonic	UTR (3')	1	175	1	0	0.102		
+Brain-Frontal-Cortex-BA9	chr2_37204461	chr2_37204497_TG_T_b38	36	0.34687	host	ENSG00000218739	-0.305115	ENSG00000218739	-0.305115	Y	+	exonic	UTR (3')	1	175	1	0	0.1335		
+Brain-Frontal-Cortex-BA9	chr2_37204463	chr2_37220801_G_A_b38	16338	0.530134	host	ENSG00000218739	-0.292397	ENSG00000218739	-0.292397	Y	+	exonic	UTR (3')	1	175	1	42	0.009		
+Brain-Frontal-Cortex-BA9	chr2_37204487	chr2_37327959_C_T_b38	123472	-0.418603	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	175	1	72	0.007		
+Brain-Frontal-Cortex-BA9	chr2_44318158	chr2_44302945_T_A_b38	-15213	0.834547	host	ENSG00000138078		ENSG00000138078		Y	-	exonic	UTR (3')	1	175	22	15	0.055		
+Brain-Frontal-Cortex-BA9	chr2_44318193	chr2_44335395_C_T_b38	17202	-0.680962	host	ENSG00000138078				N	-	exonic	UTR (3')	1	175	25	19	0.047		
+Brain-Frontal-Cortex-BA9	chr2_46903359	chr2_46923487_A_G_b38	20128	0.203787	host	ENSG00000180398	-0.64473	ENSG00000180398	-0.64473	Y	-	exonic	UTR (3')	1	175	1	174	0.0		
+Brain-Frontal-Cortex-BA9	chr2_46903554	chr2_46923487_A_G_b38	19933	0.172345	host	ENSG00000180398	-0.64473			N	-	exonic	UTR (3')	1	175	1	172	0.0		
+Brain-Frontal-Cortex-BA9	chr2_46903591	chr2_47284939_T_C_b38	381348	0.282084	host	ENSG00000180398				N	-	exonic	UTR (3')	1	175	1	162	0.0		
+Brain-Frontal-Cortex-BA9	chr2_46904593	chr2_46923487_A_G_b38	18894	0.240404	host	ENSG00000180398	-0.64473			N	-	exonic	UTR (3')	1	175	7	168	0.0		
+Brain-Frontal-Cortex-BA9	chr2_46905069	chr2_46948130_A_G_b38	43061	0.232478	host	ENSG00000180398	-0.602666	ENSG00000180398	-0.602666	Y	-	exonic	UTR (3')	1	175	15	160	0.0		
+Brain-Frontal-Cortex-BA9	chr2_46905070	chr2_46948130_A_G_b38	43060	0.25587	host	ENSG00000180398	-0.602666	ENSG00000180398	-0.602666	Y	-	exonic	UTR (3')	1	175	15	159	0.0		
+Brain-Frontal-Cortex-BA9	chr2_46905071	chr2_46948130_A_G_b38	43059	0.230757	host	ENSG00000180398	-0.602666	ENSG00000180398	-0.602666	Y	-	exonic	UTR (3')	1	175	15	160	0.0		
+Brain-Frontal-Cortex-BA9	chr2_61123967	chr2_61615617_C_T_b38	491650	0.666394	host	ENSG00000162929				N	+	exonic	UTR (3')	1	175	13	113	0.0		
+Brain-Frontal-Cortex-BA9	chr2_61178391	chr2_61249323_C_T_b38	70932	-0.317869	host	ENSG00000173209	0.677686	ENSG00000173209	0.677686	Y	+	exonic	UTR (5')	1	175	12	144	0.0		
+Brain-Frontal-Cortex-BA9	chr2_61189542	chr2_61186588_A_G_b38	-2954	-0.260046	host	ENSG00000115464		ENSG00000115464		Y	-	intronic	intronic	1	175	68	99	0.0		
+Brain-Frontal-Cortex-BA9	chr2_68130301	chr2_67284196_C_T_b38	-846105	0.463962	host	ENSG00000243667		ENSG00000243667		N	-	exonic	UTR (3')	1	175	115	58	0.0		
+Brain-Frontal-Cortex-BA9	chr2_74154079	chr2_73969764_T_A_b38	-184315	0.261495	host	ENSG00000114978		ENSG00000114978		N	-	exonic	UTR (3')	1	175	65	99	0.0		
+Brain-Frontal-Cortex-BA9	chr2_86024672	chr2_85160370_A_G_b38	-864302	0.323832	host	ENSG00000068654		ENSG00000068654		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr2_86024878	chr2_86024025_A_G_b38	-853	0.68857	host	ENSG00000068654		ENSG00000068654		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr2_86499927	chr2_86485608_G_C_b38	-14319	3.19647	intergenic					Y	-	intergenic	intergenic	1	175	0	103	0.0		
+Brain-Frontal-Cortex-BA9	chr2_98597636	chr2_98210412_C_T_b38	-387224	0.44194	intergenic					N	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr2_98598330	chr2_98408937_C_T_b38	-189393	0.429415	intergenic					N	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr3_10150974	chr3_10164461_A_G_b38	13487	-0.528579	host	ENSG00000134086		ENSG00000134086		Y	+	exonic	UTR (3')	1	175	29	40	0.037		
+Brain-Frontal-Cortex-BA9	chr3_10151791	chr3_10151999_T_G_b38	208	-0.481692	host	ENSG00000134086		ENSG00000134086		Y	+	exonic	UTR (3')	1	175	7	0	0.25		
+Brain-Frontal-Cortex-BA9	chr3_10152909	chr3_10141590_C_T_b38	-11319	-0.34597	intergenic					Y	+	intergenic	intergenic	1	175	1	0	0.1345		
+Brain-Frontal-Cortex-BA9	chr3_10152942	chr3_10151078_T_C_b38	-1864	0.757332	intergenic					Y	+	intergenic	intergenic	1	175	1	12	0.05		
+Brain-Frontal-Cortex-BA9	chr3_10153060	chr3_10151078_T_C_b38	-1982	-1.05301	intergenic					Y	+	intergenic	intergenic	1	175	1	60	0.021		
+Brain-Frontal-Cortex-BA9	chr3_10153206	chr3_10148783_C_T_b38	-4423	-0.347715	intergenic					Y	+	intergenic	intergenic	1	175	0	0	0.081		
+Brain-Frontal-Cortex-BA9	chr3_10153299	chr3_10149535_C_G_b38	-3764	-0.772134	intergenic					Y	+	intergenic	intergenic	1	175	0	0	0.046		
+Brain-Frontal-Cortex-BA9	chr3_10153300	chr3_10149535_C_G_b38	-3765	-0.79698	intergenic					Y	+	intergenic	intergenic	1	175	0	0	0.092		
+Brain-Frontal-Cortex-BA9	chr3_10153301	chr3_10149535_C_G_b38	-3766	-0.955232	intergenic					Y	+	intergenic	intergenic	1	175	0	12	0.027		
+Brain-Frontal-Cortex-BA9	chr3_10153304	chr3_10131808_G_T_b38	-21496	0.332785	intergenic					Y	+	intergenic	intergenic	1	175	0	0	0.204		
+Brain-Frontal-Cortex-BA9	chr3_123448949	chr3_123448949_T_C_b38	0	1.68656	host	ENSG00000173175		ENSG00000173175		Y	-	exonic	UTR (5')	0						
+Brain-Frontal-Cortex-BA9	chr3_125773051	chr3_125764526_T_C_b38	-8525	-0.516023	intergenic					N	+	intergenic	intergenic	1	175	44	0	0.475		
+Brain-Frontal-Cortex-BA9	chr3_125773052	chr3_125775251_G_A_b38	2199	-0.535494	intergenic					N	+	intergenic	intergenic	1	175	44	0	0.448		
+Brain-Frontal-Cortex-BA9	chr3_125773057	chr3_125767858_CT_C_b38	-5199	-0.52785	intergenic					N	+	intergenic	intergenic	1	175	41	0	0.25		
+Brain-Frontal-Cortex-BA9	chr3_125773104	chr3_125735829_T_G_b38	-37275	0.369522	intergenic					N	+	intergenic	intergenic	1	175	47	0	0.223		
+Brain-Frontal-Cortex-BA9	chr3_125773111	chr3_125764453_C_T_b38	-8658	-0.365776	intergenic					N	+	intergenic	intergenic	1	175	54	0	0.205		
+Brain-Frontal-Cortex-BA9	chr3_125773118	chr3_125773748_A_G_b38	630	-0.422557	intergenic					N	+	intergenic	intergenic	1	175	63	0	0.391		
+Brain-Frontal-Cortex-BA9	chr3_125773122	chr3_125774357_C_A_b38	1235	-0.443907	intergenic					N	+	intergenic	intergenic	1	175	62	0	0.261		
+Brain-Frontal-Cortex-BA9	chr3_125773129	chr3_125776986_A_G_b38	3857	-0.563308	intergenic					N	+	intergenic	intergenic	1	175	65	19	0.0505		
+Brain-Frontal-Cortex-BA9	chr3_125773134	chr3_125773748_A_G_b38	614	-0.515391	intergenic					N	+	intergenic	intergenic	1	175	70	1	0.179		
+Brain-Frontal-Cortex-BA9	chr3_127035871	chr3_126970658_G_C_b38	-65213	-0.666905	host	ENSG00000114554		ENSG00000114554		Y	+	exonic	UTR (3')	1	175	2	61	0.014		
+Brain-Frontal-Cortex-BA9	chr3_129361347	chr3_129366161_G_A_b38	4814	0.344358	intergenic					N	-	intergenic	intergenic	1	175	91	84	0.0		
+Brain-Frontal-Cortex-BA9	chr3_129361372	chr3_129365890_T_C_b38	4518	0.2849	intergenic					N	-	intergenic	intergenic	1	175	98	77	0.0		
+Brain-Frontal-Cortex-BA9	chr3_14944591	chr3_14944928_T_C_b38	337	0.194594	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	175	1	0	0.281		
+Brain-Frontal-Cortex-BA9	chr3_14944626	chr3_14975665_A_G_b38	31039	0.48557	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	175	1	52	0.01		
+Brain-Frontal-Cortex-BA9	chr3_14944630	chr3_14944928_T_C_b38	298	0.407255	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	175	1	0	0.568		
+Brain-Frontal-Cortex-BA9	chr3_14944631	chr3_14939755_A_C_b38	-4876	0.311723	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	175	1	0	0.1025		
+Brain-Frontal-Cortex-BA9	chr3_14944946	chr3_14939755_A_C_b38	-5191	0.444341	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	175	1	0	0.143		
+Brain-Frontal-Cortex-BA9	chr3_15072846	chr3_15071010_C_G_b38	-1836	-0.916704	host	ENSG00000131381		ENSG00000131381		Y	-	exonic	UTR (3')	1	175	68	1	0.185		
+Brain-Frontal-Cortex-BA9	chr3_15410470	chr3_15409514_C_A_b38	-956	-0.664998	host	ENSG00000206562		ENSG00000206562		Y	-	intronic	intronic	1	175	101	19	0.048		
+Brain-Frontal-Cortex-BA9	chr3_154119736	chr3_153979871_C_T_b38	-139865	0.617394	host	ENSG00000243069		ENSG00000243069		N	-	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr3_156540494	chr3_156541559_G_A_b38	1065	-0.43179	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	175	57	0	0.5		
+Brain-Frontal-Cortex-BA9	chr3_156540497	chr3_156538618_T_G_b38	-1879	2.06946	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	175	52	93	0.0		
+Brain-Frontal-Cortex-BA9	chr3_156541440	chr3_156530338_C_T_b38	-11102	0.403008	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	175	2	1	0.132		
+Brain-Frontal-Cortex-BA9	chr3_156541574	chr3_156541559_G_A_b38	-15	-0.419801	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	175	6	0	0.275		
+Brain-Frontal-Cortex-BA9	chr3_156541617	chr3_156542413_C_T_b38	796	0.32992	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	175	1	0	0.511		
+Brain-Frontal-Cortex-BA9	chr3_16228596	chr3_16369028_T_C_b38	140432	0.804956	host	ENSG00000131386		ENSG00000131386		N	+	exonic	UTR (3')	1	175	73	91	0.0		
+Brain-Frontal-Cortex-BA9	chr3_16228654	chr3_16223756_G_T_b38	-4898	0.514997	host	ENSG00000131386		ENSG00000131386		Y	+	exonic	UTR (3')	1	175	50	91	0.0		
+Brain-Frontal-Cortex-BA9	chr3_167735990	chr3_167148609_G_A_b38	-587381	1.30538	host	ENSG00000163536		ENSG00000163536		N	+	exonic	UTR (5')	1	175	26	145	0.0		
+Brain-Frontal-Cortex-BA9	chr3_170089055	chr3_170072109_T_C_b38	-16946	-0.510505	host	ENSG00000173889		ENSG00000173889		Y	-	exonic	UTR (3')	1	175	48	29	0.048		
+Brain-Frontal-Cortex-BA9	chr3_170089835	chr3_170082613_C_T_b38	-7222	-0.463303	host	ENSG00000173889		ENSG00000173889		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr3_184183772	chr3_184182044_C_T_b38	-1728	0.217674	host	ENSG00000161203		ENSG00000161203		Y	+	exonic	UTR (3')	1	175	0	0	0.048		
+Brain-Frontal-Cortex-BA9	chr3_195701032	chr3_195982791_G_A_b38	281759	-0.253881	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	99	68	0.0		
+Brain-Frontal-Cortex-BA9	chr3_195701134	chr3_195982791_G_A_b38	281657	-0.362512	none on edited strand			ENSG00000242086		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	57	107	0.0		
+Brain-Frontal-Cortex-BA9	chr3_195701148	chr3_195960880_G_A_b38	259732	-0.362007	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	52	106	0.0		
+Brain-Frontal-Cortex-BA9	chr3_196734315	chr3_196734603_A_C_b38	288	0.182574	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	11	161	0.0		
+Brain-Frontal-Cortex-BA9	chr3_196734362	chr3_196739633_G_A_b38	5271	-0.690879	host	ENSG00000163964		ENSG00000163964		Y	+	exonic	UTR (3')	1	175	8	77	0.012		
+Brain-Frontal-Cortex-BA9	chr3_197603526	chr3_197682072_A_G_b38	78546	0.560391	host	ENSG00000214135		ENSG00000214135		Y	-	intronic	intronic	1	175	70	104	0.0		
+Brain-Frontal-Cortex-BA9	chr3_197612747	chr3_197621915_C_A_b38	9168	-0.682001	host	ENSG00000214135		ENSG00000214135		Y	-	intronic	intronic	1	175	4	18	0.042		
+Brain-Frontal-Cortex-BA9	chr3_197612785	chr3_197617305_A_G_b38	4520	-0.927642	host	ENSG00000214135		ENSG00000214135		Y	-	intronic	intronic	1	175	3	32	0.0495		
+Brain-Frontal-Cortex-BA9	chr3_197613097	chr3_197621915_C_A_b38	8818	-0.93371	host	ENSG00000214135		ENSG00000214135		Y	-	intronic	intronic	1	175	82	3	0.292		
+Brain-Frontal-Cortex-BA9	chr3_40465995	chr3_40200345_T_C_b38	-265650	-0.460133	host	ENSG00000188846		ENSG00000188846		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr3_40466029	chr3_40479827_C_G_b38	13798	0.422606	host	ENSG00000188846		ENSG00000188846		N	+	exonic	UTR (3')	1	175	110	5	0.091		
+Brain-Frontal-Cortex-BA9	chr3_46515955	chr3_46519231_TTAAG_T_b38	3276	0.569278	host	ENSG00000163827		ENSG00000163827		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr3_46515958	chr3_46515458_T_G_b38	-500	0.643929	host	ENSG00000163827		ENSG00000163827		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr3_46515960	chr3_46515458_T_G_b38	-502	0.658613	host	ENSG00000163827		ENSG00000163827		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr3_46515962	chr3_46515458_T_G_b38	-504	0.669896	host	ENSG00000163827		ENSG00000163827		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr3_49423879	chr3_49223213_T_C_b38	-200666	0.30712	host	ENSG00000145029				N	-	exonic	UTR (3')	1	175	4	134	0.0		
+Brain-Frontal-Cortex-BA9	chr3_53866227	chr3_53906885_T_C_b38	40658	-0.4268	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr3_53866228	chr3_53905324_A_G_b38	39096	-0.694518	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr3_58322080	chr3_58472208_CTGTTGGTCT_C_b38	150128	-0.555494	host	ENSG00000163684		ENSG00000163684		N	+	exonic	UTR (3')	1	175	103	11	0.0815		
+Brain-Frontal-Cortex-BA9	chr3_58566143	chr3_58566602_C_G_b38	459	0.909969	host	ENSG00000168309		ENSG00000168309		Y	-	exonic	UTR (3')	1	175	0	1	0.006		
+Brain-Frontal-Cortex-BA9	chr3_9841564	chr3_9836099_G_A_b38	-5465	-0.63466	host	ENSG00000156990		ENSG00000156990		Y	-	intronic	intronic	1	175	8	43	0.022		
+Brain-Frontal-Cortex-BA9	chr3_9841748	chr3_9836099_G_A_b38	-5649	0.52095	host	ENSG00000156990		ENSG00000156990		Y	-	intronic	intronic	1	175	8	15	0.043		
+Brain-Frontal-Cortex-BA9	chr4_1008036	chr4_1005682_C_T_b38	-2354	0.654002	intergenic					N	+	intergenic	intergenic	1	175	19	28	0.0435		
+Brain-Frontal-Cortex-BA9	chr4_165502247	chr4_166154855_A_AGGGT_b38	652608	0.557544	intergenic					N	+	intergenic	intergenic	1	175	96	66	0.0		
+Brain-Frontal-Cortex-BA9	chr4_17632200	chr4_17604019_A_C_b38	-28181	0.409679	host	ENSG00000118579	0.312902	ENSG00000118579	0.312902	Y	+	exonic	UTR (3')	1	175	38	0	0.286		
+Brain-Frontal-Cortex-BA9	chr4_17632277	chr4_17644319_T_C_b38	12042	0.382294	host	ENSG00000118579	0.294384	ENSG00000118579	0.294384	Y	+	exonic	UTR (3')	1	175	59	2	0.1705		
+Brain-Frontal-Cortex-BA9	chr4_17801993	chr4_17794602_G_A_b38	-7391	0.62127	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	175	89	0	0.333		
+Brain-Frontal-Cortex-BA9	chr4_17801994	chr4_17794602_G_A_b38	-7392	1.19057	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	175	87	20	0.149		
+Brain-Frontal-Cortex-BA9	chr4_186211586	chr4_186869707_G_C_b38	658121	0.553218	host	ENSG00000145476		ENSG00000145476		Y	+	exonic	exon (non-coding transcript)	1	175	106	66	0.0		
+Brain-Frontal-Cortex-BA9	chr4_39549411	chr4_39546492_G_A_b38	-2919	-0.610599	host	ENSG00000163683		ENSG00000163683		Y	-	exonic	UTR (3')	1	175	52	0	0.25		
+Brain-Frontal-Cortex-BA9	chr4_39551200	chr4_39155891_A_G_b38	-395309	0.712606	host	ENSG00000163683				N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr4_70807621	chr4_71131542_T_C_b38	323921	0.439529	intergenic					N	+	intergenic	intergenic	1	175	90	77	0.0		
+Brain-Frontal-Cortex-BA9	chr4_70817385	chr4_71507389_G_A_b38	690004	0.491638	host	ENSG00000132463		ENSG00000132463		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr5_10279677	chr5_10275758_G_C_b38	-3919	0.558952	host	ENSG00000164237		ENSG00000164237		Y	-	exonic	UTR (3')	1	175	3	69	0.013		
+Brain-Frontal-Cortex-BA9	chr5_112878016	chr5_112878050_GTAAC_G_b38	34	0.253492	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	175	3	159	0.0		
+Brain-Frontal-Cortex-BA9	chr5_112878018	chr5_112946364_T_C_b38	68346	-0.250503	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	175	3	161	0.0		
+Brain-Frontal-Cortex-BA9	chr5_126542510	chr5_126541943_A_G_b38	-567	-0.444326	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	175	31	2	0.1585		
+Brain-Frontal-Cortex-BA9	chr5_126542513	chr5_126324977_C_T_b38	-217536	0.533511	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	175	34	49	0.027		
+Brain-Frontal-Cortex-BA9	chr5_126544160	chr5_126544158_G_C_b38	-2	0.659427	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	175	3	14	0.049		
+Brain-Frontal-Cortex-BA9	chr5_126625390	chr5_126625389_A_G_b38	-1	-0.925172	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	175	33	83	0.0		
+Brain-Frontal-Cortex-BA9	chr5_126626527	chr5_126599205_G_T_b38	-27322	2.87135	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	175	7	140	0.0		
+Brain-Frontal-Cortex-BA9	chr5_131202383	chr5_131090655_C_A_b38	-111728	-0.440438	host	ENSG00000186687		ENSG00000186687		N	+	exonic	UTR (3')	1	175	96	0	0.429		
+Brain-Frontal-Cortex-BA9	chr5_131951692	chr5_131045342_A_T_b38	-906350	0.489933	host	ENSG00000164398				N	-	exonic	UTR (3')	1	175	34	37	0.032		
+Brain-Frontal-Cortex-BA9	chr5_131951860	chr5_131710142_T_C_b38	-241718	0.279525	host	ENSG00000164398				N	-	exonic	UTR (3')	1	175	31	0	0.402		
+Brain-Frontal-Cortex-BA9	chr5_131953355	chr5_131679653_A_G_b38	-273702	-0.396098	host	ENSG00000164398				N	-	exonic	UTR (3')	1	175	53	69	0.0		
+Brain-Frontal-Cortex-BA9	chr5_132345610	chr5_132377534_C_T_b38	31924	-0.199095	host	ENSG00000233006	-0.705724	ENSG00000233006	-0.705724	N	-	intronic	intronic	1	175	5	165	0.0		
+Brain-Frontal-Cortex-BA9	chr5_132345611	chr5_132377534_C_T_b38	31923	-0.194124	host	ENSG00000233006	-0.705724	ENSG00000233006	-0.705724	Y	-	intronic	intronic	1	175	5	168	0.0		
+Brain-Frontal-Cortex-BA9	chr5_132693747	chr5_132693722_C_T_b38	-25	-0.293369	host	ENSG00000131437				N	-	exonic	UTR (3')	1	175	8	0	0.318		
+Brain-Frontal-Cortex-BA9	chr5_134900439	chr5_134914906_C_T_b38	14467	0.557866	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	11	0	0.3225		
+Brain-Frontal-Cortex-BA9	chr5_134900498	chr5_134914906_C_T_b38	14408	0.480402	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	10	0	0.304		
+Brain-Frontal-Cortex-BA9	chr5_134900591	chr5_134887903_A_G_b38	-12688	0.502174	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	5	0	0.3575		
+Brain-Frontal-Cortex-BA9	chr5_134900596	chr5_134887903_A_G_b38	-12693	0.511883	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	4	0	0.193		
+Brain-Frontal-Cortex-BA9	chr5_134900597	chr5_134887903_A_G_b38	-12694	0.633066	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	4	1	0.106		
+Brain-Frontal-Cortex-BA9	chr5_134900819	chr5_134887903_A_G_b38	-12916	0.563979	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	22	0	0.538		
+Brain-Frontal-Cortex-BA9	chr5_134900968	chr5_134887903_A_G_b38	-13065	0.383772	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	4	0	0.391		
+Brain-Frontal-Cortex-BA9	chr5_134901040	chr5_134921829_G_A_b38	20789	0.447287	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	1	0	0.4815		
+Brain-Frontal-Cortex-BA9	chr5_134901062	chr5_134594308_T_C_b38	-306754	0.349925	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	175	1	0	0.511		
+Brain-Frontal-Cortex-BA9	chr5_146113161	chr5_146187980_T_C_b38	74819	-0.59027	host	ENSG00000133706	0.366663	ENSG00000133706	0.366663	Y	-	exonic	UTR (3')	1	175	6	84	0.008		
+Brain-Frontal-Cortex-BA9	chr5_146113197	chr5_146132139_C_T_b38	18942	0.315949	host	ENSG00000133706	-0.285632	ENSG00000133706	-0.285632	Y	-	exonic	UTR (3')	1	175	5	154	0.0		
+Brain-Frontal-Cortex-BA9	chr5_146113297	chr5_146176403_G_C_b38	63106	-0.325644	host	ENSG00000133706	0.36034	ENSG00000133706	0.36034	Y	-	exonic	UTR (3')	1	175	4	152	0.0		
+Brain-Frontal-Cortex-BA9	chr5_146113337	chr5_146131448_A_ATGCAAC_b38	18111	-0.550361	host	ENSG00000133706	0.36034	ENSG00000133706	0.36034	Y	-	exonic	UTR (3')	1	175	4	75	0.02		
+Brain-Frontal-Cortex-BA9	chr5_151268176	chr5_151274051_C_G_b38	5875	-0.669714	host	ENSG00000196743		ENSG00000196743		Y	+	exonic	UTR (3')	1	175	77	1	0.235		
+Brain-Frontal-Cortex-BA9	chr5_151271955	chr5_151245539_G_C_b38	-26416	-0.373224	intergenic					Y	+	intergenic	intergenic	1	175	10	4	0.107		
+Brain-Frontal-Cortex-BA9	chr5_151271956	chr5_151271118_TTTG_T_b38	-838	-0.435336	intergenic					Y	+	intergenic	intergenic	1	175	14	0	0.404		
+Brain-Frontal-Cortex-BA9	chr5_151271996	chr5_151271118_TTTG_T_b38	-878	-0.834945	intergenic					Y	+	intergenic	intergenic	1	175	3	24	0.066		
+Brain-Frontal-Cortex-BA9	chr5_151272035	chr5_151271118_TTTG_T_b38	-917	-0.486943	intergenic					Y	+	intergenic	intergenic	1	175	2	49	0.024		
+Brain-Frontal-Cortex-BA9	chr5_157133813	chr5_157128675_G_A_b38	-5138	0.408651	host	ENSG00000135077		ENSG00000135077		N	-	intronic	intronic	1	175	57	116	0.0		
+Brain-Frontal-Cortex-BA9	chr5_1629425	chr5_1593941_A_G_b38	-35484	0.278926	host	ENSG00000188002	-1.17135	ENSG00000188002	-1.17135	Y	-	exonic	exon (non-coding transcript)	1	175	56	119	0.0		
+Brain-Frontal-Cortex-BA9	chr5_1629504	chr5_1593941_A_G_b38	-35563	0.273838	host	ENSG00000188002	-1.17135	ENSG00000188002	-1.17135	Y	-	exonic	exon (non-coding transcript)	1	175	61	114	0.0		
+Brain-Frontal-Cortex-BA9	chr5_1629626	chr5_1593941_A_G_b38	-35685	0.295162	host	ENSG00000188002	-1.17135	ENSG00000188002	-1.17135	Y	-	exonic	exon (non-coding transcript)	1	175	53	122	0.0		
+Brain-Frontal-Cortex-BA9	chr5_17117407	chr5_17122710_T_C_b38	5303	0.172856	host	ENSG00000176788		ENSG00000176788		N	+	intronic	intronic	1	175	113	61	0.0		
+Brain-Frontal-Cortex-BA9	chr5_175529259	chr5_175528581_C_T_b38	-678	0.961763	host	ENSG00000164466		ENSG00000164466		Y	+	exonic	UTR (3')	1	175	3	68	0.0115		
+Brain-Frontal-Cortex-BA9	chr5_175529484	chr5_175532877_A_G_b38	3393	3.3622	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	1	97	0.0		
+Brain-Frontal-Cortex-BA9	chr5_177065890	chr5_176975400_G_A_b38	-90490	0.978439	host	ENSG00000113761		ENSG00000113761		Y	+	exonic	UTR (3')	1	175	42	53	0.036		
+Brain-Frontal-Cortex-BA9	chr5_181264130	chr5_181267490_G_A_b38	3360	0.481127	host	ENSG00000248275	-0.948719			N	+	exonic	exon (non-coding transcript)	1	175	32	96	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264144	chr5_181284084_T_C_b38	19940	0.374152	host	ENSG00000248275	-0.948417	ENSG00000248275	-0.948417	Y	+	exonic	exon (non-coding transcript)	1	175	27	148	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264153	chr5_181225241_T_C_b38	-38912	0.491738	host	ENSG00000248275	-0.837803	ENSG00000248275	-0.837803	Y	+	exonic	exon (non-coding transcript)	1	175	26	84	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264166	chr5_181288809_C_T_b38	24643	0.472543	host	ENSG00000248275	-0.862336	ENSG00000248275	-0.862336	Y	+	exonic	exon (non-coding transcript)	1	175	30	82	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264167	chr5_181288809_C_T_b38	24642	0.470085	host	ENSG00000248275	-0.862336			N	+	exonic	exon (non-coding transcript)	1	175	30	116	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264174	chr5_181263741_C_G_b38	-433	0.554041	host	ENSG00000248275	-0.916344	ENSG00000248275	-0.916344	Y	+	exonic	exon (non-coding transcript)	1	175	35	58	0.02		
+Brain-Frontal-Cortex-BA9	chr5_181264175	chr5_181273510_G_C_b38	9335	0.560094	host	ENSG00000248275	-0.935804			N	+	exonic	exon (non-coding transcript)	1	175	33	96	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264182	chr5_181284106_G_T_b38	19924	0.366459	host	ENSG00000248275	-0.902782			N	+	exonic	exon (non-coding transcript)	1	175	48	112	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264262	chr5_181284084_T_C_b38	19822	0.422473	host	ENSG00000248275	-0.948417			N	+	intronic	intronic	1	175	39	112	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264292	chr5_181223744_T_C_b38	-40548	0.619692	host	ENSG00000248275	-0.817645	ENSG00000248275	-0.817645	Y	+	intronic	intronic	1	175	41	30	0.035		
+Brain-Frontal-Cortex-BA9	chr5_181264315	chr5_181225241_T_C_b38	-39074	0.463034	host	ENSG00000248275	-0.837803			N	+	intronic	intronic	1	175	50	107	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264386	chr5_181288809_C_T_b38	24423	0.342537	host	ENSG00000248275	-0.862336	ENSG00000248275	-0.862336	Y	+	intronic	intronic	1	175	45	117	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264388	chr5_181288809_C_T_b38	24421	0.344881	host	ENSG00000248275	-0.862336	ENSG00000248275	-0.862336	Y	+	intronic	intronic	1	175	39	123	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264390	chr5_181273510_G_C_b38	9120	0.360213	host	ENSG00000248275	-0.935804	ENSG00000248275	-0.935804	Y	+	intronic	intronic	1	175	39	126	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264401	chr5_181284109_A_G_b38	19708	0.443285	host	ENSG00000248275	-0.873872	ENSG00000248275	-0.873872	Y	+	intronic	intronic	1	175	37	91	0.0		
+Brain-Frontal-Cortex-BA9	chr5_181264465	chr5_181288809_C_T_b38	24344	0.290794	host	ENSG00000248275	-0.862336			N	+	intronic	intronic	1	175	55	110	0.0		
+Brain-Frontal-Cortex-BA9	chr5_36193295	chr5_36415712_G_A_b38	222417	0.618913	host	ENSG00000152620		ENSG00000152620		N	-	exonic	UTR (3')	1	175	3	154	0.0		
+Brain-Frontal-Cortex-BA9	chr5_36872442	chr5_37485934_C_T_b38	613492	0.257646	intergenic					Y	-	intergenic	intergenic	1	175	60	101	0.0		
+Brain-Frontal-Cortex-BA9	chr5_36872466	chr5_36963703_G_T_b38	91237	-0.304091	intergenic					Y	-	intergenic	intergenic	1	175	72	96	0.0		
+Brain-Frontal-Cortex-BA9	chr5_36872483	chr5_37012843_A_G_b38	140360	-0.358218	intergenic					N	-	intergenic	intergenic	1	175	62	91	0.0		
+Brain-Frontal-Cortex-BA9	chr5_40825782	chr5_40815519_C_A_b38	-10263	-0.43495	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	175	0	40	0.008		
+Brain-Frontal-Cortex-BA9	chr5_40825834	chr5_40824054_C_T_b38	-1780	-0.207863	host	ENSG00000145592		ENSG00000145592		N	-	exonic	UTR (3')	1	175	0	0	0.122		
+Brain-Frontal-Cortex-BA9	chr5_40825843	chr5_40824054_C_T_b38	-1789	-0.301247	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	175	0	0	0.225		
+Brain-Frontal-Cortex-BA9	chr5_40825948	chr5_40842014_A_G_b38	16066	1.13923	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	175	3	22	0.032		
+Brain-Frontal-Cortex-BA9	chr5_40829801	chr5_40827205_T_C_b38	-2596	-0.456361	host	ENSG00000145592		ENSG00000145592		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr5_40829810	chr5_40819207_A_G_b38	-10603	-0.338192	host	ENSG00000145592		ENSG00000145592		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr5_40829917	chr5_40770126_A_G_b38	-59791	-0.624732	host	ENSG00000145592		ENSG00000145592		N	-	exonic	UTR (3')	1	175	88	7	0.091		
+Brain-Frontal-Cortex-BA9	chr5_6673579	chr5_6673588_C_T_b38	9	-0.791347	host	ENSG00000145545		ENSG00000145545		N	+	exonic	UTR (3')	1	175	35	2	0.155		
+Brain-Frontal-Cortex-BA9	chr5_72207941	chr5_72210702_C_T_b38	2761	-0.529603	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	128	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207945	chr5_72210702_C_T_b38	2757	-0.381972	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	155	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207947	chr5_72210702_C_T_b38	2755	-0.441866	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	126	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207949	chr5_72261486_A_G_b38	53537	-0.383526	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	157	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207951	chr5_72210702_C_T_b38	2751	-0.450868	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	160	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207953	chr5_72210702_C_T_b38	2749	-0.403039	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	144	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207955	chr5_72210702_C_T_b38	2747	-0.385517	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	5	153	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207957	chr5_72210702_C_T_b38	2745	-0.438854	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	6	153	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207959	chr5_72210702_C_T_b38	2743	-0.474369	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	6	154	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207961	chr5_72210702_C_T_b38	2741	-0.437208	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	5	147	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207965	chr5_71477978_C_T_b38	-729987	0.626244	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	143	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207968	chr5_72210702_C_T_b38	2734	2.06438	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	71	0.004		
+Brain-Frontal-Cortex-BA9	chr5_72207970	chr5_72210702_C_T_b38	2732	2.16589	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	77	0.005		
+Brain-Frontal-Cortex-BA9	chr5_72207972	chr5_72210702_C_T_b38	2730	2.3169	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	4	84	0.002		
+Brain-Frontal-Cortex-BA9	chr5_72207973	chr5_72210702_C_T_b38	2729	1.21421	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	9	114	0.0		
+Brain-Frontal-Cortex-BA9	chr5_72207974	chr5_72210702_C_T_b38	2728	1.85699	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	3	91	0.0		
+Brain-Frontal-Cortex-BA9	chr5_74772333	chr5_74764026_G_A_b38	-8307	0.555605	host	ENSG00000164346	1.32909	ENSG00000164346	1.32909	N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr5_77431812	chr5_77532395_T_C_b38	100583	0.153746	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr5_77431865	chr5_77433553_C_A_b38	1688	0.183961	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	102	72	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432756	chr5_77473582_A_T_b38	40826	-0.32251	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	29	145	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432760	chr5_77473582_A_T_b38	40822	-0.333802	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	30	145	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432761	chr5_77473582_A_T_b38	40821	-0.317638	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	32	143	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432762	chr5_77473582_A_T_b38	40820	-0.266494	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	32	142	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432774	chr5_77431882_CT_C_b38	-892	-0.187974	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	55	119	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432777	chr5_77473582_A_T_b38	40805	-0.261369	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	52	123	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432794	chr5_77443145_T_C_b38	10351	-0.304413	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	54	121	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432797	chr5_77558886_AT_A_b38	126089	-0.245312	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	60	115	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432806	chr5_77443145_T_C_b38	10339	-0.32911	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	51	123	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77432818	chr5_77473582_A_T_b38	40764	-0.308544	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	39	134	0.0		
+Brain-Frontal-Cortex-BA9	chr5_77433022	chr5_77433713_C_G_b38	691	-0.271999	host	ENSG00000164253		ENSG00000164253		Y	-	exonic	UTR (3')	1	175	20	155	0.0		
+Brain-Frontal-Cortex-BA9	chr5_80876635	chr5_80869946_G_A_b38	-6689	1.78476	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr6_110898061	chr6_110056200_T_G_b38	-841861	-0.915107	intergenic					N	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr6_116275688	chr6_115388913_CTTGT_C_b38	-886775	-0.241999	none on edited strand			ENSG00000111817		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	44	115	0.0		
+Brain-Frontal-Cortex-BA9	chr6_116277933	chr6_116269987_T_TGAA_b38	-7946	-0.323316	host	ENSG00000111817		ENSG00000111817		Y	+	intronic	intronic	1	175	21	145	0.0		
+Brain-Frontal-Cortex-BA9	chr6_12829808	chr6_12814873_C_G_b38	-14935	-0.626339	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	175	112	2	0.162		
+Brain-Frontal-Cortex-BA9	chr6_12829809	chr6_12814873_C_G_b38	-14936	-0.833577	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	175	109	2	0.264		
+Brain-Frontal-Cortex-BA9	chr6_12829810	chr6_12814873_C_G_b38	-14937	-0.750981	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	175	106	2	0.188		
+Brain-Frontal-Cortex-BA9	chr6_12829811	chr6_12814873_C_G_b38	-14938	0.587552	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	175	105	12	0.0565		
+Brain-Frontal-Cortex-BA9	chr6_12829960	chr6_12835954_T_C_b38	5994	1.13935	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	175	68	57	0.0		
+Brain-Frontal-Cortex-BA9	chr6_13788021	chr6_13788020_T_C_b38	-1	0.473027	host	ENSG00000050393	0.451529	ENSG00000050393	0.451529	Y	-	exonic	UTR (3')	1	175	19	6	0.081		
+Brain-Frontal-Cortex-BA9	chr6_148549884	chr6_148561985_T_G_b38	12101	0.54254	host	ENSG00000111961		ENSG00000111961		N	+	exonic	UTR (3')	1	175	10	159	0.0		
+Brain-Frontal-Cortex-BA9	chr6_158198680	chr6_158200205_C_G_b38	1525	0.406675	host	ENSG00000272047	-0.267379	ENSG00000272047	-0.267379	N	+	exonic	UTR (3')	1	175	53	0	0.258		
+Brain-Frontal-Cortex-BA9	chr6_158198682	chr6_158200090_C_T_b38	1408	-0.558644	host	ENSG00000272047	-0.267379	ENSG00000272047	-0.267379	N	+	exonic	UTR (3')	1	175	49	5	0.1085		
+Brain-Frontal-Cortex-BA9	chr6_159680770	chr6_159646899_G_A_b38	-33871	0.406687	host	ENSG00000112096		ENSG00000112096		Y	-	exonic	UTR (3')	1	175	1	21	0.013		
+Brain-Frontal-Cortex-BA9	chr6_167042069	chr6_167099665_C_T_b38	57596	-0.501284	host	ENSG00000213066				N	+	exonic	UTR (3')	1	175	9	37	0.0285		
+Brain-Frontal-Cortex-BA9	chr6_3022371	chr6_3021044_C_G_b38	-1327	0.679152	host	ENSG00000124588	0.436609	ENSG00000124588	0.436609	N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr6_3022409	chr6_3020455_C_T_b38	-1954	-0.453136	host	ENSG00000124588	0.404756	ENSG00000124588	0.404756	N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr6_3025255	chr6_3026992_C_T_b38	1737	0.513912	host	ENSG00000124588		ENSG00000124588		N	+	exonic	UTR (3')	1	175	99	29	0.0375		
+Brain-Frontal-Cortex-BA9	chr6_3025258	chr6_3024158_T_C_b38	-1100	-0.657572	host	ENSG00000124588	0.306207	ENSG00000124588	0.306207	N	+	exonic	UTR (3')	1	175	105	3	0.1625		
+Brain-Frontal-Cortex-BA9	chr6_31268838	chr6_31268690_G_T_b38	-148	1.03262	host	ENSG00000204525	-0.349552	ENSG00000204525	-0.349552	Y	-	exonic	UTR (3')	1	175	18	155	0.0		
+Brain-Frontal-Cortex-BA9	chr6_31268839	chr6_31268690_G_T_b38	-149	1.02325	host	ENSG00000204525	-0.349552	ENSG00000204525	-0.349552	Y	-	exonic	UTR (3')	1	175	21	151	0.0		
+Brain-Frontal-Cortex-BA9	chr6_31354098	chr6_31268690_G_T_b38	-85408	0.743615	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	0	84	0.002		
+Brain-Frontal-Cortex-BA9	chr6_31354117	chr6_31268690_G_T_b38	-85427	1.26925	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	0	54	0.005		
+Brain-Frontal-Cortex-BA9	chr6_31672706	chr6_31630324_A_AT_b38	-42382	-0.382519	host	ENSG00000240053		ENSG00000240053		Y	+	exonic	UTR (3')	1	175	38	0	0.2		
+Brain-Frontal-Cortex-BA9	chr6_32659957	chr6_32669484_T_C_b38	9527	-0.528494	host	ENSG00000223534		ENSG00000223534		Y	+	exonic	exon (non-coding transcript)	1	175	71	101	0.0		
+Brain-Frontal-Cortex-BA9	chr6_32659960	chr6_32674599_A_T_b38	14639	-0.526234	host	ENSG00000223534				N	+	exonic	exon (non-coding transcript)	1	175	70	103	0.0		
+Brain-Frontal-Cortex-BA9	chr6_32659979	chr6_32667269_A_G_b38	7290	-0.554563	host	ENSG00000223534		ENSG00000223534		Y	+	exonic	exon (non-coding transcript)	1	175	65	110	0.0		
+Brain-Frontal-Cortex-BA9	chr6_32660001	chr6_32669484_T_C_b38	9483	-0.597732	host	ENSG00000223534		ENSG00000223534		Y	+	exonic	exon (non-coding transcript)	1	175	61	102	0.0		
+Brain-Frontal-Cortex-BA9	chr6_32660022	chr6_32667269_A_G_b38	7247	-0.508392	host	ENSG00000223534		ENSG00000223534		Y	+	exonic	exon (non-coding transcript)	1	175	65	106	0.0		
+Brain-Frontal-Cortex-BA9	chr6_42207484	chr6_42169868_G_A_b38	-37616	0.414367	host	ENSG00000048544		ENSG00000048544		Y	-	exonic	UTR (3')	1	175	7	133	0.0		
+Brain-Frontal-Cortex-BA9	chr6_42886741	chr6_42895046_A_G_b38	8305	0.273468	host	ENSG00000146223	-0.269953	ENSG00000146223	-0.269953	Y	+	exonic	UTR (3')	1	175	75	85	0.0		
+Brain-Frontal-Cortex-BA9	chr6_42886835	chr6_42872580_G_A_b38	-14255	0.459608	host	ENSG00000146223	-0.317974	ENSG00000146223	-0.317974	Y	+	exonic	UTR (3')	1	175	28	122	0.0		
+Brain-Frontal-Cortex-BA9	chr6_42886843	chr6_42872580_G_A_b38	-14263	0.352112	host	ENSG00000146223	-0.317974	ENSG00000146223	-0.317974	Y	+	exonic	UTR (3')	1	175	28	122	0.0		
+Brain-Frontal-Cortex-BA9	chr6_42888301	chr6_42890089_A_G_b38	1788	0.553397	host	ENSG00000146223	-0.30533	ENSG00000146223	-0.30533	N	+	exonic	UTR (3')	1	175	5	2	0.0905		
+Brain-Frontal-Cortex-BA9	chr6_43030521	chr6_44012391_A_G_b38	981870	0.729429	host	ENSG00000124541		ENSG00000124541		N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr6_43030692	chr6_43100545_G_GT_b38	69853	0.379252	host	ENSG00000124541		ENSG00000124541		N	+	intronic	intronic	1	175	105	18	0.045		
+Brain-Frontal-Cortex-BA9	chr6_43030714	chr6_43203673_G_A_b38	172959	0.532866	host	ENSG00000124541		ENSG00000124541		N	+	intronic	intronic	1	175	82	85	0.0		
+Brain-Frontal-Cortex-BA9	chr6_43272610	chr6_43275284_C_T_b38	2674	0.324608	host	ENSG00000146216		ENSG00000146216		N	+	intronic	intronic	1	175	102	52	0.0		
+Brain-Frontal-Cortex-BA9	chr6_43785307	chr6_43785314_C_T_b38	7	0.628822	host	ENSG00000112715		ENSG00000112715		Y	+	exonic	UTR (3')	1	175	5	96	0.0		
+Brain-Frontal-Cortex-BA9	chr6_44299260	chr6_43494528_C_T_b38	-804732	0.40239	none on edited strand					N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	68	102	0.0		
+Brain-Frontal-Cortex-BA9	chr6_46151460	chr6_46114401_C_G_b38	-37059	0.803056	intergenic					N	-	intergenic	intergenic	1	175	97	28	0.0315		
+Brain-Frontal-Cortex-BA9	chr6_70588895	chr6_70591545_A_G_b38	2650	0.285508	host	ENSG00000154079	-0.228644	ENSG00000154079	-0.228644	Y	+	exonic	UTR (3')	1	175	22	147	0.0		
+Brain-Frontal-Cortex-BA9	chr6_70588936	chr6_70591545_A_G_b38	2609	0.554275	host	ENSG00000154079	-0.228644	ENSG00000154079	-0.228644	Y	+	exonic	UTR (3')	1	175	17	0	0.848		
+Brain-Frontal-Cortex-BA9	chr6_70588940	chr6_70601359_G_A_b38	12419	-0.215781	host	ENSG00000154079	-0.329767	ENSG00000154079	-0.329767	N	+	exonic	UTR (3')	1	175	16	0	0.339		
+Brain-Frontal-Cortex-BA9	chr6_70589050	chr6_70593759_C_T_b38	4709	-0.243901	host	ENSG00000154079	-0.331544	ENSG00000154079	-0.331544	Y	+	exonic	UTR (3')	1	175	14	0	0.423		
+Brain-Frontal-Cortex-BA9	chr6_70589220	chr6_70598351_C_T_b38	9131	-0.439729	host	ENSG00000154079	-0.306097	ENSG00000154079	-0.306097	Y	+	exonic	UTR (3')	1	175	7	17	0.055		
+Brain-Frontal-Cortex-BA9	chr6_70589226	chr6_70589235_A_G_b38	9	-0.359763	host	ENSG00000154079	-0.228644	ENSG00000154079	-0.228644	Y	+	exonic	UTR (3')	1	175	13	0	0.7745		
+Brain-Frontal-Cortex-BA9	chr6_70589259	chr6_70362530_A_G_b38	-226729	-0.325313	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	175	7	1	0.132		
+Brain-Frontal-Cortex-BA9	chr6_70589283	chr6_70589235_A_G_b38	-48	-0.404947	host	ENSG00000154079	-0.228644	ENSG00000154079	-0.228644	Y	+	exonic	UTR (3')	1	175	10	1	0.185		
+Brain-Frontal-Cortex-BA9	chr6_70589346	chr6_70591545_A_G_b38	2199	-0.310626	host	ENSG00000154079	-0.228644	ENSG00000154079	-0.228644	Y	+	exonic	UTR (3')	1	175	8	1	0.14		
+Brain-Frontal-Cortex-BA9	chr6_70589350	chr6_70591545_A_G_b38	2195	-0.266279	host	ENSG00000154079	-0.228644	ENSG00000154079	-0.228644	Y	+	exonic	UTR (3')	1	175	8	1	0.182		
+Brain-Frontal-Cortex-BA9	chr6_73516358	chr6_73507220_T_G_b38	-9138	0.295058	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	175	71	93	0.0		
+Brain-Frontal-Cortex-BA9	chr6_73516361	chr6_73519535_G_T_b38	3174	0.293019	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	175	67	104	0.0		
+Brain-Frontal-Cortex-BA9	chr6_73516362	chr6_73521136_C_T_b38	4774	0.273701	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	175	67	101	0.0		
+Brain-Frontal-Cortex-BA9	chr6_73516427	chr6_73570055_G_GTATTAGGGTTAGAAGGAAACAAGACATGGTATTCAGACGTGACA_b38	53628	-0.232408	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr6_83171158	chr6_83159016_T_A_b38	-12142	0.514617	host	ENSG00000083097		ENSG00000083097		Y	+	exonic	exon (non-coding transcript)	1	175	22	36	0.036		
+Brain-Frontal-Cortex-BA9	chr6_87514140	chr6_87478591_G_A_b38	-35549	-0.762117	intergenic					Y	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr6_89358241	chr6_89365640_A_G_b38	7399	0.600214	intergenic					N	-	intergenic	intergenic	1	175	79	0	0.5295000000000001		
+Brain-Frontal-Cortex-BA9	chr6_89358247	chr6_89361482_T_C_b38	3235	-0.328933	intergenic					N	-	intergenic	intergenic	1	175	80	0	0.273		
+Brain-Frontal-Cortex-BA9	chr6_89358330	chr6_89360336_A_G_b38	2006	0.846271	intergenic					N	-	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr7_100039323	chr7_100022654_G_C_b38	-16669	1.78028	host	ENSG00000106261		ENSG00000106261		Y	+	exonic	UTR (3')	1	175	10	85	0.0		
+Brain-Frontal-Cortex-BA9	chr7_100211731	chr7_100179799_G_A_b38	-31932	-0.214473	host	ENSG00000239521		ENSG00000239521		Y	-	intronic	intronic	1	175	2	169	0.0		
+Brain-Frontal-Cortex-BA9	chr7_100212727	chr7_100212802_A_G_b38	75	1.92408	host	ENSG00000239521		ENSG00000239521		Y	-	intronic	intronic	1	175	41	3	0.21		
+Brain-Frontal-Cortex-BA9	chr7_101313924	chr7_101335149_C_T_b38	21225	-0.487031	host	ENSG00000128581		ENSG00000128581		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr7_128503169	chr7_128434189_A_G_b38	-68980	0.569709	host	ENSG00000165055		ENSG00000165055		Y	+	exonic	UTR (3')	1	175	46	61	0.026		
+Brain-Frontal-Cortex-BA9	chr7_128503539	chr7_128506850_C_T_b38	3311	0.460645	host	ENSG00000165055	-0.484271	ENSG00000165055	-0.484271	N	+	exonic	UTR (3')	1	175	69	49	0.03		
+Brain-Frontal-Cortex-BA9	chr7_128503900	chr7_129419922_G_A_b38	916022	0.597265	host	ENSG00000165055		ENSG00000165055		N	+	exonic	UTR (3')	1	175	15	134	0.0		
+Brain-Frontal-Cortex-BA9	chr7_128505029	chr7_128403981_A_G_b38	-101048	0.489862	host	ENSG00000165055		ENSG00000165055		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr7_128653379	chr7_128656049_TGGGGCA_T_b38	2670	1.11151	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr7_128661170	chr7_128649074_C_T_b38	-12096	-0.46091	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr7_128661188	chr7_128703800_G_A_b38	42612	0.675817	intergenic					Y	+	intergenic	intergenic	1	175	111	20	0.0455		
+Brain-Frontal-Cortex-BA9	chr7_129488024	chr7_129485373_A_G_b38	-2651	1.24778	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	175	46	0	0.423		
+Brain-Frontal-Cortex-BA9	chr7_129488107	chr7_129461571_GA_G_b38	-26536	0.681508	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	175	26	98	0.0		
+Brain-Frontal-Cortex-BA9	chr7_129488121	chr7_129490723_A_C_b38	2602	1.42856	host	ENSG00000128578		ENSG00000128578		Y	+	exonic	UTR (3')	1	175	29	3	0.189		
+Brain-Frontal-Cortex-BA9	chr7_129488131	chr7_129490723_A_C_b38	2592	1.01196	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	175	27	79	0.0		
+Brain-Frontal-Cortex-BA9	chr7_129488146	chr7_129466795_C_T_b38	-21351	0.712811	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	175	25	87	0.0		
+Brain-Frontal-Cortex-BA9	chr7_129488148	chr7_129466795_C_T_b38	-21353	0.96997	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	175	22	42	0.039		
+Brain-Frontal-Cortex-BA9	chr7_129488149	chr7_129490723_A_C_b38	2574	1.216	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	175	21	14	0.0945		
+Brain-Frontal-Cortex-BA9	chr7_129488151	chr7_129499427_C_A_b38	11276	0.654486	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	175	20	98	0.0		
+Brain-Frontal-Cortex-BA9	chr7_129488152	chr7_129451126_C_T_b38	-37026	0.514444	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	175	20	23	0.042		
+Brain-Frontal-Cortex-BA9	chr7_151360872	chr7_151059531_C_CCCGCTCCCGCCT_b38	-301341	0.208867	host	ENSG00000013374		ENSG00000013374		Y	+	intronic	intronic	1	175	104	70	0.0		
+Brain-Frontal-Cortex-BA9	chr7_25119562	chr7_25157917_T_C_b38	38355	-0.678294	intergenic					Y	-	intergenic	intergenic	1	175	42	0	0.5		
+Brain-Frontal-Cortex-BA9	chr7_2611979	chr7_2612005_A_G_b38	26	0.476764	host	ENSG00000106012		ENSG00000106012		N	+	exonic	UTR (3')	1	175	37	104	0.0		
+Brain-Frontal-Cortex-BA9	chr7_2611980	chr7_2612005_A_G_b38	25	0.749676	host	ENSG00000106012		ENSG00000106012		N	+	exonic	UTR (3')	1	175	37	82	0.0		
+Brain-Frontal-Cortex-BA9	chr7_26540258	chr7_26399079_G_A_b38	-141179	0.396788	host	ENSG00000280255	-1.0271	ENSG00000280255	-1.0271	N	+	exonic	exon (non-coding transcript)	1	175	42	128	0.0		
+Brain-Frontal-Cortex-BA9	chr7_2722486	chr7_2721519_A_G_b38	-967	0.508592	none on edited strand			ENSG00000174945		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	51	82	0.0		
+Brain-Frontal-Cortex-BA9	chr7_2722543	chr7_2743672_T_C_b38	21129	0.999672	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	56	1	0.185		
+Brain-Frontal-Cortex-BA9	chr7_2722544	chr7_2719665_T_TA_b38	-2879	1.17137	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	55	0	0.25		
+Brain-Frontal-Cortex-BA9	chr7_30517331	chr7_30587132_A_G_b38	69801	0.385928	host	ENSG00000196295	-1.19003	ENSG00000196295	-1.19003	Y	-	exonic	exon (non-coding transcript)	1	175	69	97	0.0		
+Brain-Frontal-Cortex-BA9	chr7_30517381	chr7_30544036_C_G_b38	26655	0.360258	host	ENSG00000196295	-1.04716	ENSG00000196295	-1.04716	Y	-	exonic	exon (non-coding transcript)	1	175	54	113	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38723466	chr7_38717809_A_G_b38	-5657	-0.40112	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	7	0	0.7115		
+Brain-Frontal-Cortex-BA9	chr7_38723589	chr7_38770392_G_C_b38	46803	0.424914	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	37	95	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38723661	chr7_38742250_T_C_b38	18589	-0.489422	host	ENSG00000006715		ENSG00000006715		N	-	exonic	UTR (3')	1	175	53	0	0.259		
+Brain-Frontal-Cortex-BA9	chr7_38724592	chr7_38724986_T_C_b38	394	0.43299	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	14	154	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38724600	chr7_38717360_G_T_b38	-7240	0.483774	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	15	138	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38724601	chr7_38724986_T_C_b38	385	0.475691	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	13	151	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38724605	chr7_38719934_C_T_b38	-4671	0.72325	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	14	117	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38724606	chr7_38724986_T_C_b38	380	0.632271	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	15	149	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38724610	chr7_38724986_T_C_b38	376	0.432399	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	19	145	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38724631	chr7_38719934_C_T_b38	-4697	0.365449	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	24	132	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38724659	chr7_38733071_G_A_b38	8412	-0.915917	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	18	2	0.17		
+Brain-Frontal-Cortex-BA9	chr7_38724696	chr7_38718136_G_A_b38	-6560	0.626696	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	24	6	0.075		
+Brain-Frontal-Cortex-BA9	chr7_38724765	chr7_38723561_C_CA_b38	-1204	0.760566	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	27	132	0.0		
+Brain-Frontal-Cortex-BA9	chr7_38724793	chr7_38701278_C_A_b38	-23515	-0.266161	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	175	19	0	0.156		
+Brain-Frontal-Cortex-BA9	chr7_44041310	chr7_44039646_G_A_b38	-1664	0.873467	host	ENSG00000235314		ENSG00000235314		Y	+	exonic	exon (non-coding transcript)	1	175	29	80	0.0		
+Brain-Frontal-Cortex-BA9	chr7_44041652	chr7_44037840_G_A_b38	-3812	-0.351559	host	ENSG00000235314		ENSG00000235314		Y	+	exonic	exon (non-coding transcript)	1	175	8	0	0.421		
+Brain-Frontal-Cortex-BA9	chr7_44041949	chr7_44055226_G_A_b38	13277	0.620879	host	ENSG00000235314	-0.476849	ENSG00000235314	-0.476849	N	+	exonic	exon (non-coding transcript)	1	175	0	85	0.006		
+Brain-Frontal-Cortex-BA9	chr7_44802329	chr7_44801039_G_A_b38	-1290	-1.19059	host	ENSG00000196262		ENSG00000196262		Y	+	exonic	UTR (3')	1	175	9	0	0.5785		
+Brain-Frontal-Cortex-BA9	chr7_44829489	chr7_44827233_T_G_b38	-2256	0.386975	host	ENSG00000105968		ENSG00000105968		Y	-	exonic	UTR (3')	1	175	6	96	0.0		
+Brain-Frontal-Cortex-BA9	chr7_44832701	chr7_44833378_G_A_b38	677	0.26183	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	175	23	0	0.658		
+Brain-Frontal-Cortex-BA9	chr7_44832820	chr7_44825465_A_G_b38	-7355	0.321989	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	175	62	0	0.667		
+Brain-Frontal-Cortex-BA9	chr7_44832822	chr7_44833378_G_A_b38	556	-1.55365	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	175	59	2	0.406		
+Brain-Frontal-Cortex-BA9	chr7_44832888	chr7_44833301_T_C_b38	413	0.396534	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	175	61	0	0.309		
+Brain-Frontal-Cortex-BA9	chr7_44833300	chr7_44833301_T_C_b38	1	-1.96304	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	175	41	3	0.438		
+Brain-Frontal-Cortex-BA9	chr7_4897800	chr7_4898852_T_C_b38	1052	-0.495118	intergenic					N	-	intergenic	intergenic	1	175	37	5	0.125		
+Brain-Frontal-Cortex-BA9	chr7_4897803	chr7_4898852_T_C_b38	1049	-0.65104	intergenic					N	-	intergenic	intergenic	1	175	38	17	0.081		
+Brain-Frontal-Cortex-BA9	chr7_56011380	chr7_55229247_G_A_b38	-782133	-0.487443	host	ENSG00000146733		ENSG00000146733		N	-	exonic	UTR (3')	1	175	73	22	0.049		
+Brain-Frontal-Cortex-BA9	chr7_5848413	chr7_5848098_G_A_b38	-315	0.520147	host	ENSG00000235944		ENSG00000235944		N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr7_64863125	chr7_64887642_C_A_b38	24517	0.216934	host	ENSG00000213640	-0.892708	ENSG00000213640	-0.892708	N	+	exonic	exon (non-coding transcript)	1	175	90	84	0.0		
+Brain-Frontal-Cortex-BA9	chr7_64863155	chr7_64845411_A_G_b38	-17744	0.241623	host	ENSG00000213640	-0.887317	ENSG00000213640	-0.887317	N	+	exonic	exon (non-coding transcript)	1	175	92	82	0.0		
+Brain-Frontal-Cortex-BA9	chr7_64863165	chr7_64853918_G_A_b38	-9247	0.208204	host	ENSG00000213640	-0.916853	ENSG00000213640	-0.916853	N	+	exonic	exon (non-coding transcript)	1	175	99	74	0.0		
+Brain-Frontal-Cortex-BA9	chr7_66154041	chr7_66360926_A_G_b38	206885	-0.470218	host	ENSG00000241258	-0.360049			N	+	exonic	UTR (3')	1	175	0	43	0.024		
+Brain-Frontal-Cortex-BA9	chr7_73698138	chr7_73673722_A_G_b38	-24416	2.40893	host	ENSG00000071462		ENSG00000071462		Y	+	exonic	UTR (3')	1	175	42	118	0.0		
+Brain-Frontal-Cortex-BA9	chr7_92457162	chr7_92439743_A_G_b38	-17419	2.54939	host	ENSG00000157259		ENSG00000157259		Y	+	exonic	UTR (3')	1	175	73	73	0.0		
+Brain-Frontal-Cortex-BA9	chr7_94559808	chr7_94462400_G_A_b38	-97408	0.269368	intergenic					N	+	intergenic	intergenic	0						
+Brain-Frontal-Cortex-BA9	chr7_98846984	chr7_98846664_C_T_b38	-320	0.392678	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	175	1	1	0.027		
+Brain-Frontal-Cortex-BA9	chr7_98846988	chr7_98846664_C_T_b38	-324	0.462398	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	175	1	1	0.029		
+Brain-Frontal-Cortex-BA9	chr7_98846994	chr7_98846664_C_T_b38	-330	0.386731	host	ENSG00000166448		ENSG00000166448		N	-	exonic	UTR (3')	1	175	1	0	0.05		
+Brain-Frontal-Cortex-BA9	chr7_98847020	chr7_98846135_T_A_b38	-885	-0.370911	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	175	1	3	0.02		
+Brain-Frontal-Cortex-BA9	chr7_98847129	chr7_98835248_G_A_b38	-11881	0.47283	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	175	2	2	0.016		
+Brain-Frontal-Cortex-BA9	chr7_98847130	chr7_98846664_C_T_b38	-466	0.505788	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	175	2	6	0.014		
+Brain-Frontal-Cortex-BA9	chr8_103481824	chr8_103611714_T_G_b38	129890	-0.358262	intergenic					N	-	intergenic	intergenic	1	175	108	2	0.148		
+Brain-Frontal-Cortex-BA9	chr8_11786842	chr8_11789003_T_C_b38	2161	0.591142	host	ENSG00000154328		ENSG00000154328		Y	+	exonic	UTR (3')	1	175	0	117	0.0		
+Brain-Frontal-Cortex-BA9	chr8_11842864	chr8_11843821_G_A_b38	957	-1.46099	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	0	1	0.243		
+Brain-Frontal-Cortex-BA9	chr8_11842909	chr8_11842592_T_C_b38	-317	0.199542	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	1	0	0.167		
+Brain-Frontal-Cortex-BA9	chr8_11842910	chr8_11841899_T_G_b38	-1011	0.191668	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	1	0	0.2625		
+Brain-Frontal-Cortex-BA9	chr8_11842917	chr8_11738654_G_A_b38	-104263	-0.340287	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	1	4	0.022		
+Brain-Frontal-Cortex-BA9	chr8_11842926	chr8_11819741_T_A_b38	-23185	0.526255	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	1	125	0.0		
+Brain-Frontal-Cortex-BA9	chr8_11842937	chr8_11841770_C_T_b38	-1167	0.854625	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	1	74	0.006		
+Brain-Frontal-Cortex-BA9	chr8_11842938	chr8_11816749_T_G_b38	-26189	0.319358	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	1	162	0.0		
+Brain-Frontal-Cortex-BA9	chr8_11843176	chr8_11843821_G_A_b38	645	-1.4514	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	1	0	0.24		
+Brain-Frontal-Cortex-BA9	chr8_11843219	chr8_11841899_T_G_b38	-1320	-0.38342	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	0	0	0.044		
+Brain-Frontal-Cortex-BA9	chr8_11843220	chr8_11849665_A_G_b38	6445	0.295793	host	ENSG00000164733	0.266028	ENSG00000164733	0.266028	Y	-	exonic	UTR (3')	1	175	0	0	0.072		
+Brain-Frontal-Cortex-BA9	chr8_11843228	chr8_11845911_C_T_b38	2683	0.2669	host	ENSG00000164733	0.269674	ENSG00000164733	0.269674	Y	-	exonic	UTR (3')	1	175	0	0	0.109		
+Brain-Frontal-Cortex-BA9	chr8_11843774	chr8_10900986_G_A_b38	-942788	0.21367	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	2	0	0.403		
+Brain-Frontal-Cortex-BA9	chr8_11843814	chr8_11850291_T_C_b38	6477	-0.293924	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	9	0	0.2715		
+Brain-Frontal-Cortex-BA9	chr8_11844000	chr8_11840226_G_A_b38	-3774	0.563543	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	2	0	0.095		
+Brain-Frontal-Cortex-BA9	chr8_11844025	chr8_11844019_TCTCA_T_b38	-6	2.17618	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	175	2	125	0.0		
+Brain-Frontal-Cortex-BA9	chr8_142771603	chr8_142771546_C_G_b38	-57	-0.622933	host	ENSG00000180155	0.242596	ENSG00000180155	0.242596	Y	-	exonic	UTR (3')	1	175	0	0	0.023		
+Brain-Frontal-Cortex-BA9	chr8_144973668	chr8_144968405_A_T_b38	-5263	-0.236357	host	ENSG00000196922	0.895009	ENSG00000196922	0.895009	Y	-	exonic	exon (non-coding transcript)	1	175	35	140	0.0		
+Brain-Frontal-Cortex-BA9	chr8_1761489	chr8_1762955_C_G_b38	1466	-0.354748	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	67	96	0.0		
+Brain-Frontal-Cortex-BA9	chr8_1761494	chr8_1763992_AG_A_b38	2498	-0.250529	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	62	108	0.0		
+Brain-Frontal-Cortex-BA9	chr8_1761495	chr8_1763992_AG_A_b38	2497	-0.262292	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	60	111	0.0		
+Brain-Frontal-Cortex-BA9	chr8_1762256	chr8_1764357_C_CAGGCGG_b38	2101	-0.272237	host	ENSG00000182372		ENSG00000182372		Y	+	intronic	intronic	1	175	75	98	0.0		
+Brain-Frontal-Cortex-BA9	chr8_23432566	chr8_23424045_A_T_b38	-8521	0.414063	host	ENSG00000197217		ENSG00000197217		Y	-	exonic	UTR (3')	1	175	65	91	0.0		
+Brain-Frontal-Cortex-BA9	chr8_23432638	chr8_23422685_C_T_b38	-9953	0.201564	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	96	79	0.0		
+Brain-Frontal-Cortex-BA9	chr8_28753337	chr8_28753176_A_C_b38	-161	2.87463	host	ENSG00000012232		ENSG00000012232		Y	+	exonic	UTR (3')	1	175	0	134	0.0		
+Brain-Frontal-Cortex-BA9	chr8_30189434	chr8_30200526_G_T_b38	11092	1.32678	intergenic					N	+	intergenic	intergenic	1	175	77	64	0.0		
+Brain-Frontal-Cortex-BA9	chr8_30189799	chr8_30189800_G_T_b38	1	-0.91557	intergenic					N	+	intergenic	intergenic	1	175	73	1	0.2465		
+Brain-Frontal-Cortex-BA9	chr8_30678463	chr8_30679064_A_G_b38	601	1.41492	host	ENSG00000104687		ENSG00000104687		Y	-	exonic	UTR (3')	1	175	1	0	0.685		
+Brain-Frontal-Cortex-BA9	chr8_38971816	chr8_39731389_G_A_b38	759573	-0.776134	host	ENSG00000169499				N	+	exonic	UTR (3')	1	175	59	13	0.083		
+Brain-Frontal-Cortex-BA9	chr8_42532149	chr8_42625334_T_C_b38	93185	-0.258782	host	ENSG00000168575		ENSG00000168575		N	-	intronic	intronic	1	175	65	106	0.0		
+Brain-Frontal-Cortex-BA9	chr8_42532161	chr8_42625334_T_C_b38	93173	-0.294638	host	ENSG00000168575		ENSG00000168575		N	-	intronic	intronic	1	175	61	111	0.0		
+Brain-Frontal-Cortex-BA9	chr8_42534073	chr8_42518957_C_T_b38	-15116	-0.29099	host	ENSG00000168575		ENSG00000168575		Y	-	intronic	intronic	1	175	92	73	0.0		
+Brain-Frontal-Cortex-BA9	chr8_42534149	chr8_42581813_A_T_b38	47664	-0.228906	host	ENSG00000168575		ENSG00000168575		N	-	intronic	intronic	1	175	115	54	0.0		
+Brain-Frontal-Cortex-BA9	chr8_42534203	chr8_42600703_C_T_b38	66500	-0.436115	host	ENSG00000168575		ENSG00000168575		N	-	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr8_47977119	chr8_48697062_C_T_b38	719943	-0.547148	host	ENSG00000104738		ENSG00000104738		N	+	exonic	UTR (3')	1	175	37	28	0.039		
+Brain-Frontal-Cortex-BA9	chr8_56065063	chr8_56085572_G_A_b38	20509	1.28329	intergenic					N	-	intergenic	intergenic	1	175	11	94	0.0		
+Brain-Frontal-Cortex-BA9	chr8_91060033	chr8_91059916_T_C_b38	-117	-0.187322	none on edited strand			ENSG00000253738		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	87	88	0.0		
+Brain-Frontal-Cortex-BA9	chr8_91060034	chr8_91065340_C_G_b38	5306	-0.199835	none on edited strand			ENSG00000253738		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	175	89	85	0.0		
+Brain-Frontal-Cortex-BA9	chr8_97727440	chr8_97614231_T_C_b38	-113209	0.310593	host	ENSG00000147649		ENSG00000147649		Y	+	exonic	UTR (3')	1	175	84	78	0.0		
+Brain-Frontal-Cortex-BA9	chr8_97727483	chr8_97690643_A_ATAAT_b38	-36840	0.189914	host	ENSG00000147649		ENSG00000147649		Y	+	exonic	UTR (3')	1	175	89	86	0.0		
+Brain-Frontal-Cortex-BA9	chr8_9902049	chr8_9896063_G_C_b38	-5986	-0.480033	host	ENSG00000253230		ENSG00000253230		N	-	exonic	exon (non-coding transcript)	1	175	19	95	0.0		
+Brain-Frontal-Cortex-BA9	chr9_109132165	chr9_109130719_T_C_b38	-1446	0.400141	host	ENSG00000260230		ENSG00000260230		N	-	exonic	UTR (3')	1	175	31	28	0.02		
+Brain-Frontal-Cortex-BA9	chr9_112471656	chr9_112943025_C_T_b38	471369	0.258052	host	ENSG00000230185				N	-	intronic	intronic	1	175	4	165	0.0		
+Brain-Frontal-Cortex-BA9	chr9_112684467	chr9_112686599_C_T_b38	2132	-0.487315	host	ENSG00000148153		ENSG00000148153		Y	-	exonic	UTR (3')	1	175	11	0	0.2105		
+Brain-Frontal-Cortex-BA9	chr9_114645999	chr9_114632085_G_A_b38	-13914	2.13961	host	ENSG00000157693		ENSG00000157693		N	+	exonic	UTR (3')	1	175	32	92	0.0		
+Brain-Frontal-Cortex-BA9	chr9_120853718	chr9_120843433_CGAAGGCGTGAGTAATA_C_b38	-10285	0.257308	host	ENSG00000226752	-1.14439	ENSG00000226752	-1.14439	Y	+	exonic	exon (non-coding transcript)	1	175	79	95	0.0		
+Brain-Frontal-Cortex-BA9	chr9_123104003	chr9_123103999_G_GTA_b38	-4	1.26267	host	ENSG00000011454		ENSG00000011454		N	+	exonic	UTR (3')	1	175	0	50	0.046		
+Brain-Frontal-Cortex-BA9	chr9_127795111	chr9_127870897_C_T_b38	75786	0.693492	host	ENSG00000136877		ENSG00000136877		N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr9_128305396	chr9_128280455_T_G_b38	-24941	0.184742	host	ENSG00000167112		ENSG00000167112		N	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr9_128309254	chr9_128304790_T_C_b38	-4464	-0.321788	host	ENSG00000167112		ENSG00000167112		Y	-	exonic	UTR (3')	1	175	2	0	0.406		
+Brain-Frontal-Cortex-BA9	chr9_128331938	chr9_127443453_TAGTTGTTTA_T_b38	-888485	-1.1773	host	ENSG00000167113		ENSG00000167113		N	+	intronic	intronic	1	175	100	3	0.175		
+Brain-Frontal-Cortex-BA9	chr9_128631661	chr9_129262486_C_A_b38	630825	0.794817	host	ENSG00000197694				N	+	intronic	intronic	0						
+Brain-Frontal-Cortex-BA9	chr9_128809749	chr9_128851358_C_T_b38	41609	0.725232	host	ENSG00000107021		ENSG00000107021		Y	+	exonic	UTR (3')	1	175	0	32	0.021		
+Brain-Frontal-Cortex-BA9	chr9_129148523	chr9_129161251_T_C_b38	12728	-0.360827	host	ENSG00000119383		ENSG00000119383		Y	+	exonic	UTR (3')	1	175	0	0	0.023		
+Brain-Frontal-Cortex-BA9	chr9_129148729	chr9_129142314_C_T_b38	-6415	-0.423234	host	ENSG00000119383		ENSG00000119383		Y	+	exonic	UTR (3')	1	175	0	0	0.03		
+Brain-Frontal-Cortex-BA9	chr9_129504406	chr9_129505976_T_C_b38	1570	0.367071	host	ENSG00000204054		ENSG00000204054		Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Frontal-Cortex-BA9	chr9_129827784	chr9_129800561_G_A_b38	-27223	-0.527967	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	175	7	152	0.0		
+Brain-Frontal-Cortex-BA9	chr9_129827790	chr9_129830357_C_G_b38	2567	1.26808	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	175	3	92	0.0		
+Brain-Frontal-Cortex-BA9	chr9_129827792	chr9_129829146_C_T_b38	1354	0.467516	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	175	4	111	0.0		
+Brain-Frontal-Cortex-BA9	chr9_132375834	chr9_132712971_T_C_b38	337137	0.37427	host	ENSG00000125482		ENSG00000125482		N	-	exonic	UTR (3')	1	175	37	75	0.0		
+Brain-Frontal-Cortex-BA9	chr9_132690448	chr9_132685458_A_C_b38	-4990	0.723261	host	ENSG00000125484		ENSG00000125484		N	+	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr9_136441103	chr9_136444175_G_A_b38	3072	-1.00922	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	175	1	3	0.1355		
+Brain-Frontal-Cortex-BA9	chr9_136441145	chr9_136441147_A_G_b38	2	0.716883	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	175	2	1	0.221		
+Brain-Frontal-Cortex-BA9	chr9_136727964	chr9_136727975_G_GGCCCCCATCCCGCGGCTCGC_b38	11	0.388333	host	ENSG00000233016	-1.1111	ENSG00000233016	-1.1111	N	-	exonic	exon (non-coding transcript)	1	175	18	152	0.0		
+Brain-Frontal-Cortex-BA9	chr9_137610924	chr9_137624332_T_C_b38	13408	-0.61099	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Frontal-Cortex-BA9	chr9_32553262	chr9_31588281_C_T_b38	-964981	0.93472	host	ENSG00000165264				N	-	exonic	UTR (3')	1	175	83	59	0.0		
+Brain-Frontal-Cortex-BA9	chr9_34681752	chr9_34669061_C_T_b38	-12691	0.263771	intergenic					Y	+	intergenic	intergenic	1	175	99	74	0.0		
+Brain-Frontal-Cortex-BA9	chr9_34681760	chr9_34680856_C_A_b38	-904	-0.401187	intergenic					N	+	intergenic	intergenic	1	175	100	2	0.133		
+Brain-Frontal-Cortex-BA9	chr9_35766104	chr9_35752255_G_A_b38	-13849	-0.787054	intergenic					N	+	intergenic	intergenic	1	175	97	1	0.362		
+Brain-Frontal-Cortex-BA9	chr9_36215249	chr9_36216429_G_A_b38	1180	0.453041	host	ENSG00000159921		ENSG00000159921		Y	-	exonic	UTR (3')	1	175	109	0	0.625		
+Brain-Frontal-Cortex-BA9	chr9_36215250	chr9_36217801_G_A_b38	2551	-0.551717	host	ENSG00000159921		ENSG00000159921		Y	-	exonic	UTR (3')	1	175	104	3	0.13		
+Brain-Frontal-Cortex-BA9	chr9_37503420	chr9_37490862_G_A_b38	-12558	0.351199	host	ENSG00000137054		ENSG00000137054		Y	+	exonic	UTR (3')	1	175	37	125	0.0		
+Brain-Frontal-Cortex-BA9	chr9_83938841	chr9_83925982_G_A_b38	-12859	0.35002	host	ENSG00000165118		ENSG00000165118		Y	-	exonic	UTR (3')	0						
+Brain-Frontal-Cortex-BA9	chr9_93444753	chr9_93548974_C_T_b38	104221	0.495918	intergenic					N	-	intergenic	intergenic	0						

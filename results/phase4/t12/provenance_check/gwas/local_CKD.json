@@ -1,0 +1,31 @@
+{
+ "outcome": "CKD",
+ "path": "<EDQTL_EXTERNAL>/paper 6/analysis/data/outcomes/CKD_GCST008065.txt.gz",
+ "bytes": 178405774,
+ "md5": "c77bbc929bec11eca2a931ed4eb198c6",
+ "header": [
+  "Chr",
+  "Pos_b37",
+  "RSID",
+  "Allele1",
+  "Allele2",
+  "Freq1",
+  "Effect",
+  "StdErr",
+  "P-value",
+  "n_total_sum"
+ ],
+ "separator": "whitespace",
+ "first_rows": [
+  "1 752566 rs3094315 a g 0.83 -0.0007 0.0155 0.9614 318839",
+  "1 752721 rs3131972 a g 0.17 -0.0035 0.0161 0.8284 310404",
+  "1 753405 rs3115860 a c 0.85 -0.0073 0.0164 0.6564 318839",
+  "1 753541 rs2073813 a g 0.15 0.0104 0.0169 0.5355 315085",
+  "1 754182 rs3131969 a g 0.15 0.0112 0.0167 0.504 315085"
+ ],
+ "data_rows": 9162323,
+ "n_column": "n_total_sum",
+ "n_min": 75890.0,
+ "n_max": 444971.0,
+ "seconds": 22.3
+}

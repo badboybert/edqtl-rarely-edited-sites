@@ -1,0 +1,7 @@
+site_class	coloc	pairs
+other	distinct	25
+other	shared	10
+other	undecided	29
+rarely edited	distinct	10
+rarely edited	shared	28
+rarely edited	undecided	25

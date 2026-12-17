@@ -1,0 +1,8 @@
+{
+ "expected_share_other_genes": 0.607,
+ "low_missing": {
+  "k": 490,
+  "n": 527,
+  "share": 0.9297912713472486
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "tissue": "Whole-Blood",
+ "src": "<EDQTL_ROOT>/data/gtex_allpairs/Whole-Blood/Whole-Blood.nominal.allpairs.txt.gz",
+ "src_bytes": 1771049332,
+ "rows_scanned": 63194865,
+ "rows_kept": 606792,
+ "sites_wanted": 112,
+ "sites_found": 112,
+ "sites_missing": []
+}

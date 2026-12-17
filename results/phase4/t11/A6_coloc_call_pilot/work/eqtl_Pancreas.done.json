@@ -1,0 +1,14 @@
+{
+ "tissue": "Pancreas",
+ "dataset": "QTD000296",
+ "src": "<EDQTL_EXTERNAL>/paper 6/analysis/data/eqtl/QTD000296.all.tsv.gz",
+ "src_bytes": 2977331266,
+ "rows_scanned": 135889132,
+ "rows_kept": 152138,
+ "genes_in_file": 18870,
+ "genes_wanted": 22,
+ "genes_found": 22,
+ "genes_missing": [],
+ "an_max": 610,
+ "an_distinct": 22
+}

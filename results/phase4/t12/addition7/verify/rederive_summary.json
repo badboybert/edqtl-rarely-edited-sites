@@ -1,0 +1,22 @@
+{
+ "engine": {
+  "nSNP": 743,
+  "max_abs_vs_pilot": 5.551115123125783e-16,
+  "max_rel_vs_pilot": 2.0543579397304125e-13,
+  "max_abs_vs_project": 3.0303631970429734e-07
+ },
+ "myoz1_detail": {
+  "HF": {
+   "lead_overall_shared": true,
+   "best_shared_p": 7.363490000000001e-34,
+   "best_overall_p": 7.363490000000001e-34,
+   "pp_weight_shared": 0.9994240366823606
+  },
+  "AF": {
+   "lead_overall_shared": true,
+   "best_shared_p": 7.363490000000001e-34,
+   "best_overall_p": 7.363490000000001e-34,
+   "pp_weight_shared": 0.999999694510366
+  }
+ }
+}

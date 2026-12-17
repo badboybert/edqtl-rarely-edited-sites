@@ -1,0 +1,12 @@
+Adipose-Subcutaneous 2731 
+Adipose-Visceral-Omentum 1408 
+Artery-Aorta 1290 
+Artery-Tibial 1925 
+Heart-Atrial-Appendage 927 
+Heart-Left-Ventricle 690 
+Liver 305 
+Pancreas 1000 
+Whole-Blood 1538 
+T11 rule (existing + GTF unique-span)   [T11: 11814 pairs, opp 9134; 11633 matrix; 6998/7567; 2029/4066]: all 11814 (opp 9134) | with matrix row 11633 | median 0: 6998 of 7567 | median > 0: 2029 of 4066
+existing strand-aware table only        [T11: 11302 pairs, opp 8750]: all 11302 (opp 8750) | with matrix row 11134 | median 0: 6714 of 7245 | median > 0: 1935 of 3889
+GTF unique-span only                    [T11: 512 pairs, opp 384]: all 512 (opp 384) | with matrix row 499 | median 0: 284 of 322 | median > 0: 94 of 177

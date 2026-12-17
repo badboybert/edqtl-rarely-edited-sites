@@ -1,0 +1,16 @@
+{
+ "tissue": "Artery-Aorta",
+ "dataset": "QTD000131",
+ "src": "<EDQTL_EXTERNAL>/paper 6/analysis/data/eqtl/QTD000131.all.tsv.gz",
+ "src_bytes": 3473236781,
+ "rows_scanned": 156857426,
+ "rows_kept": 186938,
+ "genes_in_file": 21888,
+ "genes_wanted": 29,
+ "genes_found": 28,
+ "genes_missing": [
+  "ENSG00000145029"
+ ],
+ "an_max": 774,
+ "an_distinct": 25
+}

@@ -1,0 +1,27 @@
+{
+ "tissue": "Adipose-Visceral-Omentum",
+ "n_edsite": 62357,
+ "n_significant_sites": 4154,
+ "n_sig_lead_in_signif_pairs": 4154,
+ "sig_by_host_source": {
+  "host_v3_allsites": 3698,
+  "gtf_unique_span": 241,
+  "registry": 215
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 3243,
+  "registry": 207,
+  "gtf_unique_span": 132
+ },
+ "n_sig_lead_is_host_eqtl": 1408,
+ "matrix_rows": 76220,
+ "matrix_rows_matching_plus1": 59586,
+ "matrix_rows_matching_0": 10055,
+ "n_matrix_samples": 469,
+ "n_tpm_samples": 541,
+ "n_common": 469,
+ "n_signif_TRAP1_eqtl_variants": 164,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.140802,
+ "tpm_file": "results/phase4/t11/A2_expression_adjustment/downloads/gene_tpm_2017-06-05_v8_adipose_visceral_omentum.gct.gz",
+ "kept_rows": 1436
+}

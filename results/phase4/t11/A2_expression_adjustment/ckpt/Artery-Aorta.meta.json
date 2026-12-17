@@ -1,0 +1,27 @@
+{
+ "tissue": "Artery-Aorta",
+ "n_edsite": 60113,
+ "n_significant_sites": 3861,
+ "n_sig_lead_in_signif_pairs": 3861,
+ "sig_by_host_source": {
+  "host_v3_allsites": 3453,
+  "gtf_unique_span": 219,
+  "registry": 189
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 3058,
+  "registry": 183,
+  "gtf_unique_span": 129
+ },
+ "n_sig_lead_is_host_eqtl": 1290,
+ "matrix_rows": 63610,
+ "matrix_rows_matching_plus1": 53879,
+ "matrix_rows_matching_0": 8888,
+ "n_matrix_samples": 387,
+ "n_tpm_samples": 432,
+ "n_common": 387,
+ "n_signif_TRAP1_eqtl_variants": 163,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.215965,
+ "tpm_file": "results/phase4/t11/A2_expression_adjustment/downloads/gene_tpm_2017-06-05_v8_artery_aorta.gct.gz",
+ "kept_rows": 1345
+}

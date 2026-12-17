@@ -1,0 +1,3 @@
+Identical counts (R)
+Main identical (R); supplementary 1 within ranking noise, same labels
+Same labels with other seeds (1,123 of 6,036 and 1,328 of 9,615, all opposite; none with the expression step)

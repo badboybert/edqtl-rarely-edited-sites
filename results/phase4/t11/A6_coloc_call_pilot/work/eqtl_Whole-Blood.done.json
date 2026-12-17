@@ -1,0 +1,16 @@
+{
+ "tissue": "Whole-Blood",
+ "dataset": "QTD000356",
+ "src": "<EDQTL_EXTERNAL>/paper 6/analysis/data/eqtl/QTD000356.all.tsv.gz",
+ "src_bytes": 2797518844,
+ "rows_scanned": 123192057,
+ "rows_kept": 279102,
+ "genes_in_file": 16701,
+ "genes_wanted": 33,
+ "genes_found": 32,
+ "genes_missing": [
+  "ENSG00000173209"
+ ],
+ "an_max": 1340,
+ "an_distinct": 37
+}

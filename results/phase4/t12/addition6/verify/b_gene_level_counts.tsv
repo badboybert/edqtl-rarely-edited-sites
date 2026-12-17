@@ -1,0 +1,11 @@
+pattern	best_support	genes	hold_conservative	hold_conservative_alt_any_supported_test	hold_conservative_on_a_pattern_test	tests	sites_in_tissue
+ALL	Strong	5	3	3	3	23	22
+ALL	Moderate	10	0	0	0	23	23
+SOME	Strong	5	3	3	3	20	20
+SOME	Moderate	2	0	0	0	4	4
+NONE	Strong	6	1	1	0	13	11
+NONE	Moderate	7	0	0	0	14	14
+ALL	(both)	15	3	3	3	46	45
+SOME	(both)	7	3	3	3	24	24
+NONE	(both)	13	1	1	0	27	25
+(all)	(both)	35	7	7	6	97	94

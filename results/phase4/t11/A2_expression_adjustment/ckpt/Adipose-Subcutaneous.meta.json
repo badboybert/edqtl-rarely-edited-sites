@@ -1,0 +1,27 @@
+{
+ "tissue": "Adipose-Subcutaneous",
+ "n_edsite": 73822,
+ "n_significant_sites": 7090,
+ "n_sig_lead_in_signif_pairs": 7090,
+ "sig_by_host_source": {
+  "host_v3_allsites": 6321,
+  "gtf_unique_span": 433,
+  "registry": 336
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 5581,
+  "registry": 322,
+  "gtf_unique_span": 256
+ },
+ "n_sig_lead_is_host_eqtl": 2731,
+ "matrix_rows": 87748,
+ "matrix_rows_matching_plus1": 71048,
+ "matrix_rows_matching_0": 11879,
+ "n_matrix_samples": 581,
+ "n_tpm_samples": 663,
+ "n_common": 581,
+ "n_signif_TRAP1_eqtl_variants": 365,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.16834,
+ "tpm_file": "results/phase4/t9_measurement/downloads/gene_tpm_2017-06-05_v8_adipose_subcutaneous.gct.gz",
+ "kept_rows": 2892
+}

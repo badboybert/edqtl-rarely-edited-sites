@@ -1,0 +1,27 @@
+{
+ "tissue": "Heart-Atrial-Appendage",
+ "n_edsite": 50828,
+ "n_significant_sites": 2807,
+ "n_sig_lead_in_signif_pairs": 2807,
+ "sig_by_host_source": {
+  "host_v3_allsites": 2466,
+  "gtf_unique_span": 216,
+  "registry": 125
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 2138,
+  "gtf_unique_span": 136,
+  "registry": 117
+ },
+ "n_sig_lead_is_host_eqtl": 927,
+ "matrix_rows": 54524,
+ "matrix_rows_matching_plus1": 46450,
+ "matrix_rows_matching_0": 8005,
+ "n_matrix_samples": 372,
+ "n_tpm_samples": 429,
+ "n_common": 372,
+ "n_signif_TRAP1_eqtl_variants": 25,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.12226,
+ "tpm_file": "results/phase4/t11/A2_expression_adjustment/downloads/gene_tpm_2017-06-05_v8_heart_atrial_appendage.gct.gz",
+ "kept_rows": 942
+}

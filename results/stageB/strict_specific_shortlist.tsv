@@ -1,0 +1,12 @@
+editing_site	tissue	gene	outcome	tier	PP.H4	recoding	lead_variant	ensg	eQTL_host	eQTL_any	sQTL_host	sQTL_any	editing_specific_host	editing_specific_strict	status	rsid	variant_id	chr_b38	pos_b38
+chr19_44915499	Liver	APOC1	NAFLD	Strong	0.977	False	chr19_44912921_G_T_b38	ENSG00000130208	False	False	False	False	True	True	editing_specific	rs483082	chr19_44912921_G_T_b38	chr19	44912921
+chr17_1464924	Adipose-Subcutaneous	MYO1C	Stroke	Strong	0.932	False	chr17_1461602_A_C_b38	ENSG00000197879	False	False	False	False	True	True	editing_specific	rs11651209	chr17_1461602_A_C_b38	chr17	1461602
+chr1_220058793	Artery-Aorta	BPNT1	NAFLD	Strong	0.918	False	chr1_220800221_C_T_b38	ENSG00000162813	False	False	False	False	True	True	editing_specific	rs2642442	chr1_220800221_C_T_b38	chr1	220800221
+chr4_70807588	Artery-Tibial	intergenic (nearest gene: RUFY3)	AF	Strong	0.891	False	chr4_70728458_G_A_b38	NA	NA	False	NA	False	NA	True	not_assessed_no_host	rs13137545	chr4_70728458_G_A_b38	chr4	70728458
+chr10_80432562	Heart-Left-Ventricle	FAM213A	eGFR	Strong	0.853	False	chr10_80429722_C_T_b38	ENSG00000122378	False	False	False	False	True	True	editing_specific	rs66586255	chr10_80429722_C_T_b38	chr10	80429722
+chr22_43949838	Liver	PNPLA3	NAFLD	Moderate	0.812	False	chr22_43945024_C_T_b38	ENSG00000100344	False	False	False	False	True	True	editing_specific	rs2294915	chr22_43945024_C_T_b38	chr22	43945024
+chr1_23382307	Pancreas	TCEA3	AF	Moderate	0.77	False	chr1_23383982_C_T_b38	ENSG00000204219	False	False	False	False	True	True	editing_specific	rs2298632	chr1_23383982_C_T_b38	chr1	23383982
+chr22_43949516	Liver	PNPLA3	HF	Moderate	0.735	False	chr22_43937490_A_G_b38	ENSG00000100344	False	False	False	False	True	True	editing_specific	rs2076207	chr22_43937490_A_G_b38	chr22	43937490
+chr1_204551266	Adipose-Subcutaneous	MDM4	AF	Moderate	0.732	False	chr1_204558251_A_G_b38	ENSG00000198625	False	False	False	False	True	True	editing_specific	rs1460036	chr1_204558251_A_G_b38	chr1	204558251
+chr2_37100519	Artery-Tibial	EIF2AK2	HF	Moderate	0.689	False	chr2_36989884_A_G_b38	ENSG00000055332	False	False	False	False	True	True	editing_specific	rs2691123	chr2_36989884_A_G_b38	chr2	36989884
+chr14_100294000	Artery-Aorta	SLC25A29	eGFR	Moderate	0.674	False	chr14_100238553_T_G_b38	ENSG00000197119	False	False	False	False	True	True	editing_specific	rs113799953	chr14_100238553_T_G_b38	chr14	100238553

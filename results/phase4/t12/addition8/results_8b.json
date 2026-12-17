@@ -1,0 +1,642 @@
+{
+ "counts": {
+  "measured_records": 2248324,
+  "measured_records_depth_under_20": 6163,
+  "pairs_value_constant": 0,
+  "entering_pairs": 6258,
+  "rarely_edited": 4178,
+  "other": 2080
+ },
+ "main_zscore": {
+  "rarely_edited": {
+   "pairs_total": 4178,
+   "pairs_in": 4178,
+   "pairs_dropped": 0,
+   "pairs_agree": 3842,
+   "host_genes": {
+    "k": 1014,
+    "n": 1107,
+    "share": 0.9159891598915989,
+    "lo": 0.8973611967128917,
+    "hi": 0.9327902196204543
+   },
+   "ties_dropped": 27,
+   "median_observed_over_predicted": 1.9341099565756057,
+   "median_observed_over_predicted_among_agreeing": 2.147418202980999,
+   "median_abs_r": 0.1940113025624795,
+   "median_r": -0.1940113025624795,
+   "prediction_opposite": {
+    "pairs": 3944,
+    "observed_opposite": 3737,
+    "share": 0.9475152129817445
+   },
+   "prediction_same": {
+    "pairs": 234,
+    "observed_opposite": 129,
+    "share": 0.5512820512820513
+   },
+   "difference_points": 39.623316169969314,
+   "discrimination": "DISCRIMINATES",
+   "always_opposite_right": 0.9253231211105792
+  },
+  "other": {
+   "pairs_total": 2080,
+   "pairs_in": 2080,
+   "pairs_dropped": 0,
+   "pairs_agree": 1373,
+   "host_genes": {
+    "k": 321,
+    "n": 464,
+    "share": 0.6918103448275862,
+    "lo": 0.6474468938074122,
+    "hi": 0.734351142434921
+   },
+   "ties_dropped": 37,
+   "median_observed_over_predicted": 5.589941997571199,
+   "median_observed_over_predicted_among_agreeing": 13.353062813930485,
+   "median_abs_r": 0.0986966462168986,
+   "median_r": 0.004545823493034612,
+   "prediction_opposite": {
+    "pairs": 1010,
+    "observed_opposite": 665,
+    "share": 0.6584158415841584
+   },
+   "prediction_same": {
+    "pairs": 1070,
+    "observed_opposite": 362,
+    "share": 0.3383177570093458
+   },
+   "difference_points": 32.00980845748126,
+   "discrimination": "DISCRIMINATES",
+   "always_opposite_right": 0.49375
+  },
+  "label": "PREDICTS DIRECTION",
+  "by_band": {
+   "Z1": {
+    "pairs_total": 2076,
+    "pairs_in": 2076,
+    "pairs_dropped": 0,
+    "pairs_agree": 1369,
+    "host_genes": {
+     "k": 321,
+     "n": 464,
+     "share": 0.6918103448275862,
+     "lo": 0.6474468938074122,
+     "hi": 0.734351142434921
+    },
+    "ties_dropped": 37,
+    "median_observed_over_predicted": 5.584236922386196,
+    "median_observed_over_predicted_among_agreeing": 13.353062813930485,
+    "median_abs_r": 0.0986966462168986,
+    "median_r": 0.004545823493034612,
+    "prediction_opposite": {
+     "pairs": 1008,
+     "observed_opposite": 663,
+     "share": 0.6577380952380952
+    },
+    "prediction_same": {
+     "pairs": 1068,
+     "observed_opposite": 362,
+     "share": 0.3389513108614232
+    },
+    "difference_points": 31.8786784376672,
+    "discrimination": "DISCRIMINATES",
+    "always_opposite_right": 0.49373795761079
+   },
+   "Z2": {
+    "pairs_total": 906,
+    "pairs_in": 906,
+    "pairs_dropped": 0,
+    "pairs_agree": 771,
+    "host_genes": {
+     "k": 300,
+     "n": 358,
+     "share": 0.8379888268156425,
+     "lo": 0.7950102990269194,
+     "hi": 0.877104919702685
+    },
+    "ties_dropped": 15,
+    "median_observed_over_predicted": 4.06531998627091,
+    "median_observed_over_predicted_among_agreeing": 5.532742088534646,
+    "median_abs_r": 0.09457787896091621,
+    "median_r": -0.08923359069501807,
+    "prediction_opposite": {
+     "pairs": 764,
+     "observed_opposite": 704,
+     "share": 0.9214659685863874
+    },
+    "prediction_same": {
+     "pairs": 142,
+     "observed_opposite": 75,
+     "share": 0.528169014084507
+    },
+    "difference_points": 39.32969545018804,
+    "discrimination": "DISCRIMINATES",
+    "always_opposite_right": 0.8598233995584988
+   },
+   "Z3": {
+    "pairs_total": 1487,
+    "pairs_in": 1487,
+    "pairs_dropped": 0,
+    "pairs_agree": 1381,
+    "host_genes": {
+     "k": 489,
+     "n": 528,
+     "share": 0.9261363636363636,
+     "lo": 0.9013800029757477,
+     "hi": 0.9476747110570399
+    },
+    "ties_dropped": 17,
+    "median_observed_over_predicted": 2.244917960375895,
+    "median_observed_over_predicted_among_agreeing": 2.45380698648964,
+    "median_abs_r": 0.1711913736852285,
+    "median_r": -0.1711913736852285,
+    "prediction_opposite": {
+     "pairs": 1421,
+     "observed_opposite": 1358,
+     "share": 0.9556650246305419
+    },
+    "prediction_same": {
+     "pairs": 66,
+     "observed_opposite": 43,
+     "share": 0.6515151515151515
+    },
+    "difference_points": 30.414987311539043,
+    "discrimination": "DISCRIMINATES",
+    "always_opposite_right": 0.9421654337592468
+   },
+   "Z4": {
+    "pairs_total": 1789,
+    "pairs_in": 1789,
+    "pairs_dropped": 0,
+    "pairs_agree": 1694,
+    "host_genes": {
+     "k": 689,
+     "n": 729,
+     "share": 0.9451303155006858,
+     "lo": 0.9262385154738878,
+     "hi": 0.9613748684661677
+    },
+    "ties_dropped": 6,
+    "median_observed_over_predicted": 1.1856209604609496,
+    "median_observed_over_predicted_among_agreeing": 1.2580535175004621,
+    "median_abs_r": 0.30216778471855305,
+    "median_r": -0.30216778471855305,
+    "prediction_opposite": {
+     "pairs": 1761,
+     "observed_opposite": 1677,
+     "share": 0.9522998296422487
+    },
+    "prediction_same": {
+     "pairs": 28,
+     "observed_opposite": 11,
+     "share": 0.39285714285714285
+    },
+    "difference_points": 55.94426867851059,
+    "discrimination": "DISCRIMINATES",
+    "always_opposite_right": 0.9435438792621577
+   }
+  }
+ },
+ "supp1_plus_per_sample_normal_transform": {
+  "rarely_edited": {
+   "pairs_total": 4178,
+   "pairs_in": 4178,
+   "pairs_dropped": 0,
+   "pairs_agree": 3768,
+   "host_genes": {
+    "k": 977,
+    "n": 1108,
+    "share": 0.881768953068592,
+    "lo": 0.8610104982421755,
+    "hi": 0.9003689278346503
+   },
+   "ties_dropped": 26,
+   "median_observed_over_predicted": 1.292851690759349,
+   "median_observed_over_predicted_among_agreeing": 1.4922799897219667,
+   "median_abs_r": 0.25992795922406386,
+   "median_r": -0.25939685020923375,
+   "prediction_opposite": {
+    "pairs": 3858,
+    "observed_opposite": 3657,
+    "share": 0.947900466562986
+   },
+   "prediction_same": {
+    "pairs": 320,
+    "observed_opposite": 209,
+    "share": 0.653125
+   },
+   "difference_points": 29.477546656298603,
+   "discrimination": "DISCRIMINATES",
+   "always_opposite_right": 0.9253231211105792
+  },
+  "other": {
+   "pairs_total": 2080,
+   "pairs_in": 2080,
+   "pairs_dropped": 0,
+   "pairs_agree": 1370,
+   "host_genes": {
+    "k": 324,
+    "n": 461,
+    "share": 0.702819956616052,
+    "lo": 0.6616634683707059,
+    "hi": 0.7423645274814363
+   },
+   "ties_dropped": 40,
+   "median_observed_over_predicted": 5.858512912842823,
+   "median_observed_over_predicted_among_agreeing": 13.422794994330154,
+   "median_abs_r": 0.09709508760730384,
+   "median_r": 0.005908838225127569,
+   "prediction_opposite": {
+    "pairs": 1011,
+    "observed_opposite": 664,
+    "share": 0.6567754698318496
+   },
+   "prediction_same": {
+    "pairs": 1069,
+    "observed_opposite": 363,
+    "share": 0.33956969130028064
+   },
+   "difference_points": 31.7205778531569,
+   "discrimination": "DISCRIMINATES",
+   "always_opposite_right": 0.49375
+  },
+  "label": "PREDICTS DIRECTION",
+  "by_band": {
+   "Z1": {
+    "pairs_total": 2076,
+    "pairs_in": 2076,
+    "pairs_dropped": 0,
+    "pairs_agree": 1367,
+    "host_genes": {
+     "k": 324,
+     "n": 461,
+     "share": 0.702819956616052,
+     "lo": 0.6616634683707059,
+     "hi": 0.7423645274814363
+    },
+    "ties_dropped": 40,
+    "median_observed_over_predicted": 5.858512912842823,
+    "median_observed_over_predicted_among_agreeing": 13.419216386347713,
+    "median_abs_r": 0.09746854704750255,
+    "median_r": 0.006245170607084306,
+    "prediction_opposite": {
+     "pairs": 1008,
+     "observed_opposite": 662,
+     "share": 0.6567460317460317
+    },
+    "prediction_same": {
+     "pairs": 1068,
+     "observed_opposite": 363,
+     "share": 0.3398876404494382
+    },
+    "difference_points": 31.685839129659353,
+    "discrimination": "DISCRIMINATES",
+    "always_opposite_right": 0.49373795761079
+   },
+   "Z2": {
+    "pairs_total": 906,
+    "pairs_in": 906,
+    "pairs_dropped": 0,
+    "pairs_agree": 764,
+    "host_genes": {
+     "k": 289,
+     "n": 362,
+     "share": 0.7983425414364641,
+     "lo": 0.7542219356423483,
+     "hi": 0.8395741413448496
+    },
+    "ties_dropped": 11,
+    "median_observed_over_predicted": 2.6702882518915647,
+    "median_observed_over_predicted_among_agreeing": 3.758147458006059,
+    "median_abs_r": 0.1487114435716407,
+    "median_r": -0.14088067073133986,
+    "prediction_opposite": {
+     "pairs": 767,
+     "observed_opposite": 702,
+     "share": 0.9152542372881356
+    },
+    "prediction_same": {
+     "pairs": 139,
+     "observed_opposite": 77,
+     "share": 0.5539568345323741
+    },
+    "difference_points": 36.12974027557615,
+    "discrimination": "DISCRIMINATES",
+    "always_opposite_right": 0.8598233995584988
+   },
+   "Z3": {
+    "pairs_total": 1487,
+    "pairs_in": 1487,
+    "pairs_dropped": 0,
+    "pairs_agree": 1346,
+    "host_genes": {
+     "k": 478,
+     "n": 533,
+     "share": 0.8968105065666041,
+     "lo": 0.8697318007662835,
+     "hi": 0.9222244355909694
+    },
+    "ties_dropped": 12,
+    "median_observed_over_predicted": 1.4098481899842175,
+    "median_observed_over_predicted_among_agreeing": 1.5959429271128196,
+    "median_abs_r": 0.26660847572114416,
+    "median_r": -0.26577590790052785,
+    "prediction_opposite": {
+     "pairs": 1378,
+     "observed_opposite": 1319,
+     "share": 0.9571843251088534
+    },
+    "prediction_same": {
+     "pairs": 109,
+     "observed_opposite": 82,
+     "share": 0.7522935779816514
+    },
+    "difference_points": 20.4890747127202,
+    "discrimination": "DISCRIMINATES",
+    "always_opposite_right": 0.9421654337592468
+   },
+   "Z4": {
+    "pairs_total": 1789,
+    "pairs_in": 1789,
+    "pairs_dropped": 0,
+    "pairs_agree": 1661,
+    "host_genes": {
+     "k": 670,
+     "n": 726,
+     "share": 0.9228650137741047,
+     "lo": 0.902709581346892,
+     "hi": 0.9422088643302802
+    },
+    "ties_dropped": 9,
+    "median_observed_over_predicted": 0.9596145542033138,
+    "median_observed_over_predicted_among_agreeing": 1.0186205670357384,
+    "median_abs_r": 0.3554445570260697,
+    "median_r": -0.3554445570260697,
+    "prediction_opposite": {
+     "pairs": 1716,
+     "observed_opposite": 1638,
+     "share": 0.9545454545454546
+    },
+    "prediction_same": {
+     "pairs": 73,
+     "observed_opposite": 50,
+     "share": 0.684931506849315
+    },
+    "difference_points": 26.961394769613957,
+    "discrimination": "DISCRIMINATES",
+    "always_opposite_right": 0.9435438792621577
+   }
+  }
+ },
+ "supp2_plus_expression_regressed_out": {
+  "rarely_edited": {
+   "pairs_total": 4178,
+   "pairs_in": 4178,
+   "pairs_dropped": 0,
+   "pairs_agree": 2019,
+   "host_genes": {
+    "k": 479,
+    "n": 1071,
+    "share": 0.44724556489262374,
+    "lo": 0.41451475784027064,
+    "hi": 0.4799236460890048
+   },
+   "ties_dropped": 63,
+   "median_observed_over_predicted": -2.2914826750313626,
+   "median_observed_over_predicted_among_agreeing": 25.80267317728176,
+   "median_abs_r": 0.01957750519708421,
+   "median_r": 0.00035502436408507373,
+   "prediction_opposite": {
+    "pairs": 2055,
+    "observed_opposite": 1881,
+    "share": 0.9153284671532846
+   },
+   "prediction_same": {
+    "pairs": 2123,
+    "observed_opposite": 1985,
+    "share": 0.9349976448422044
+   },
+   "difference_points": -1.9669177688919737,
+   "discrimination": "DOES NOT DISCRIMINATE",
+   "always_opposite_right": 0.9253231211105792
+  },
+  "other": {
+   "pairs_total": 2080,
+   "pairs_in": 2080,
+   "pairs_dropped": 0,
+   "pairs_agree": 960,
+   "host_genes": {
+    "k": 205,
+    "n": 446,
+    "share": 0.45964125560538116,
+    "lo": 0.4101904692668387,
+    "hi": 0.5076303899635917
+   },
+   "ties_dropped": 55,
+   "median_observed_over_predicted": -18.178085351286928,
+   "median_observed_over_predicted_among_agreeing": 139.4050653390544,
+   "median_abs_r": 0.010130409074224425,
+   "median_r": -0.0020962734801581962,
+   "prediction_opposite": {
+    "pairs": 1173,
+    "observed_opposite": 540,
+    "share": 0.46035805626598464
+   },
+   "prediction_same": {
+    "pairs": 907,
+    "observed_opposite": 487,
+    "share": 0.5369349503858876
+   },
+   "difference_points": -7.657689411990293,
+   "discrimination": "DOES NOT DISCRIMINATE",
+   "always_opposite_right": 0.49375
+  },
+  "label": "label not met",
+  "by_band": {
+   "Z1": {
+    "pairs_total": 2076,
+    "pairs_in": 2076,
+    "pairs_dropped": 0,
+    "pairs_agree": 958,
+    "host_genes": {
+     "k": 204,
+     "n": 445,
+     "share": 0.4584269662921348,
+     "lo": 0.41018522202769375,
+     "hi": 0.5067937033968516
+    },
+    "ties_dropped": 56,
+    "median_observed_over_predicted": -18.178085351286928,
+    "median_observed_over_predicted_among_agreeing": 139.4050653390544,
+    "median_abs_r": 0.010130409074224425,
+    "median_r": -0.0020962734801581962,
+    "prediction_opposite": {
+     "pairs": 1171,
+     "observed_opposite": 539,
+     "share": 0.46029035012809566
+    },
+    "prediction_same": {
+     "pairs": 905,
+     "observed_opposite": 486,
+     "share": 0.5370165745856353
+    },
+    "difference_points": -7.6726224457539685,
+    "discrimination": "DOES NOT DISCRIMINATE",
+    "always_opposite_right": 0.49373795761079
+   },
+   "Z2": {
+    "pairs_total": 906,
+    "pairs_in": 906,
+    "pairs_dropped": 0,
+    "pairs_agree": 505,
+    "host_genes": {
+     "k": 193,
+     "n": 350,
+     "share": 0.5514285714285714,
+     "lo": 0.5027148033126294,
+     "hi": 0.6028603411513859
+    },
+    "ties_dropped": 23,
+    "median_observed_over_predicted": 5.226418947111263,
+    "median_observed_over_predicted_among_agreeing": 44.24128715428117,
+    "median_abs_r": 0.012998326876537864,
+    "median_r": -0.002708492551138252,
+    "prediction_opposite": {
+     "pairs": 518,
+     "observed_opposite": 448,
+     "share": 0.8648648648648649
+    },
+    "prediction_same": {
+     "pairs": 388,
+     "observed_opposite": 331,
+     "share": 0.8530927835051546
+    },
+    "difference_points": 1.1772081359710307,
+    "discrimination": "DOES NOT DISCRIMINATE",
+    "always_opposite_right": 0.8598233995584988
+   },
+   "Z3": {
+    "pairs_total": 1487,
+    "pairs_in": 1487,
+    "pairs_dropped": 0,
+    "pairs_agree": 722,
+    "host_genes": {
+     "k": 246,
+     "n": 515,
+     "share": 0.47766990291262135,
+     "lo": 0.4334519439094848,
+     "hi": 0.5253583502366463
+    },
+    "ties_dropped": 30,
+    "median_observed_over_predicted": -2.483492080265505,
+    "median_observed_over_predicted_among_agreeing": 25.40706423553201,
+    "median_abs_r": 0.01954489157407199,
+    "median_r": 0.00021656787433916536,
+    "prediction_opposite": {
+     "pairs": 736,
+     "observed_opposite": 686,
+     "share": 0.9320652173913043
+    },
+    "prediction_same": {
+     "pairs": 751,
+     "observed_opposite": 715,
+     "share": 0.952063914780293
+    },
+    "difference_points": -1.9998697388988629,
+    "discrimination": "DOES NOT DISCRIMINATE",
+    "always_opposite_right": 0.9421654337592468
+   },
+   "Z4": {
+    "pairs_total": 1789,
+    "pairs_in": 1789,
+    "pairs_dropped": 0,
+    "pairs_agree": 794,
+    "host_genes": {
+     "k": 286,
+     "n": 704,
+     "share": 0.40625,
+     "lo": 0.3665148729946524,
+     "hi": 0.4439698275862069
+    },
+    "ties_dropped": 31,
+    "median_observed_over_predicted": -3.1720672106853214,
+    "median_observed_over_predicted_among_agreeing": 18.492085476207528,
+    "median_abs_r": 0.02506849440656175,
+    "median_r": 0.0034231457930564437,
+    "prediction_opposite": {
+     "pairs": 803,
+     "observed_opposite": 748,
+     "share": 0.9315068493150684
+    },
+    "prediction_same": {
+     "pairs": 986,
+     "observed_opposite": 940,
+     "share": 0.9533468559837728
+    },
+    "difference_points": -2.1840006668704337,
+    "discrimination": "DOES NOT DISCRIMINATE",
+    "always_opposite_right": 0.9435438792621577
+   }
+  }
+ },
+ "where_r_comes_from_rarely_edited": {
+  "mean_r": -0.22991137052866722,
+  "from_zero_samples": -0.24486866258474052,
+  "from_samples_with_an_edited_read": 0.014957292056073244,
+  "from_unmeasured_samples": 7.616425788310405e-19
+ },
+ "examples": [
+  {
+   "gene": "TNFRSF14",
+   "tissue": "Pancreas",
+   "site": "chr1_2561775",
+   "samples": 305,
+   "zero": 295,
+   "with_edited_read": 7,
+   "below_20_reads": 3,
+   "r": -0.6551605302414383,
+   "eqtl_slope": 0.429897,
+   "predicted_slope": -0.2816515464692036,
+   "observed_slope": -0.149919,
+   "observed_over_predicted": 0.5322853784379716,
+   "directions_agree": true,
+   "r_with_second_step": -0.6720751819661065,
+   "r_with_expression_regressed": -0.2112602019326947
+  },
+  {
+   "gene": "MYOZ1",
+   "tissue": "Heart-Atrial-Appendage",
+   "site": "chr10_73637911",
+   "samples": 372,
+   "zero": 320,
+   "with_edited_read": 4,
+   "below_20_reads": 48,
+   "r": -0.583786982794743,
+   "eqtl_slope": 1.08086,
+   "predicted_slope": -0.6309919982235258,
+   "observed_slope": -0.88419,
+   "observed_over_predicted": 1.4012697506296745,
+   "directions_agree": true,
+   "r_with_second_step": -0.7185847556024373,
+   "r_with_expression_regressed": -0.18106634958143866
+  },
+  {
+   "gene": "TRAP1",
+   "tissue": "Adipose-Subcutaneous",
+   "site": "chr16_3678761",
+   "samples": 581,
+   "zero": 359,
+   "with_edited_read": 123,
+   "below_20_reads": 99,
+   "r": -0.13242344407451137,
+   "eqtl_slope": 0.93254,
+   "predicted_slope": -0.12349015853724483,
+   "observed_slope": -0.296339,
+   "observed_over_predicted": 2.3996972998510135,
+   "directions_agree": true,
+   "r_with_second_step": -0.17687122822825063,
+   "r_with_expression_regressed": 0.003966196322876377
+  }
+ ]
+}

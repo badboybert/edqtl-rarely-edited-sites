@@ -1,0 +1,6 @@
+file	md5	bytes	url	accessed
+GCST90728695.v2.json	f2478a1bb605bfd36adbaf0b96f7ef15	1089	https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90728695	2026-11-13
+GCST90091033.v2.json	7316e29052c0151e6ee8cafd0541f53e	1160	https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90091033	2026-11-13
+pub_40038546.json	bcb2c9af464c4a01a7c076fc2c98418a	7633	https://www.ebi.ac.uk/gwas/rest/api/v2/publications/40038546	2026-11-13
+pub_34841290.json	1a4760a222f4e57300d8090af5ae8d6d	984	https://www.ebi.ac.uk/gwas/rest/api/v2/publications/34841290	2026-11-13
+pubmed_esummary_40038546_34841290.json	456f89de2199750fddba21a21cac4cfc	15367	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=40038546,34841290&retmode=json	2026-11-13

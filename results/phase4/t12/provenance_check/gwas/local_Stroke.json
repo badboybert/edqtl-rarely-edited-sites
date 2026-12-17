@@ -1,0 +1,36 @@
+{
+ "outcome": "Stroke",
+ "path": "<EDQTL_EXTERNAL>/paper 6/analysis/data/outcomes/Stroke_GCST90104539.h.tsv.gz",
+ "bytes": 325784519,
+ "md5": "6d87ec835688eac867395f17108a82b8",
+ "header": [
+  "chromosome",
+  "base_pair_location",
+  "effect_allele",
+  "other_allele",
+  "beta",
+  "standard_error",
+  "effect_allele_frequency",
+  "p_value",
+  "variant_id",
+  "ci_upper",
+  "ci_lower",
+  "hm_coordinate_conversion",
+  "odds_ratio",
+  "hm_code",
+  "rsid"
+ ],
+ "separator": "tab",
+ "first_rows": [
+  "1\t794299\tG\tC\t0.0309\t0.0127\t0.8127\t0.01491\tNA\t1.0573777262947612\t1.0060260842305464\tlo\t1.0313823604933896\t6\trs4951859",
+  "1\t794707\tC\tT\t-0.0056\t0.0212\t0.06479999999999997\t0.7927\tNA\t1.0366060882045\t0.9539423873270008\tlo\t0.9944156507715943\t11\trs148120343",
+  "1\t798969\tC\tT\t-0.031\t0.0126\t0.16059999999999997\t0.01359\tNA\t0.9937158285197886\t0.9458266234836048\tlo\t0.9694755730760285\t11\trs141242758",
+  "1\t800909\tA\tT\t-0.0264\t0.0129\t0.1688\t0.04042\tNA\t0.99888462249641\t0.949628902167897\tlo\t0.973945433509321\t5\trs79010578",
+  "1\t817186\tA\tG\t0.0292\t0.0115\t0.817\t0.01128\tNA\t1.05310190042133\t1.0066822271168\tlo\t1.02963049998389\t10\trs3094315"
+ ],
+ "data_rows": 7494514,
+ "n_column": null,
+ "n_min": null,
+ "n_max": null,
+ "seconds": 17.8
+}

@@ -1,0 +1,35 @@
+by	level	pattern_tests
+host gene	LARS	12
+host gene	WHAMM	9
+host gene	RAB29	6
+host gene	MEGF9	4
+host gene	ARL16	3
+host gene	CEBPZOS	2
+host gene	NPLOC4	2
+host gene	MYOZ1	2
+host gene	GNB4	2
+host gene	GGCX	2
+host gene	NBEAL1	1
+host gene	SMC6	1
+host gene	NPC1	1
+host gene	AHSA2	1
+host gene	FUT11	1
+host gene	HSD17B12	1
+host gene	CD302	1
+host gene	CEP104	1
+host gene	CWF19L1	1
+host gene	GINM1	1
+host gene	PALMD	1
+host gene	TRAP1	1
+tissue	Adipose-Subcutaneous	24
+tissue	Whole-Blood	8
+tissue	Artery-Tibial	7
+tissue	Heart-Atrial-Appendage	7
+tissue	Heart-Left-Ventricle	4
+tissue	Liver	2
+tissue	Adipose-Visceral-Omentum	2
+tissue	Pancreas	2
+outcome	eGFR	20
+outcome	AF	16
+outcome	Stroke	14
+outcome	HF	6

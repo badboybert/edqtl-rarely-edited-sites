@@ -1,0 +1,163 @@
+ADDITION 8 - INDEPENDENT RE-DERIVATION IN R (second analyst)
+Author: Bertrand Chin-Ming Tan. 2026-11-29. All files in addition8/verify/. None of the first analyst's Addition 8 outputs, run/ext, run/*.py,
+addition5 (except verify), addition4/*.py, per_pair.tsv or results.json were read.
+
+Scripts: a_counts.R, a_extra.R (8a); b_values.R (per-tissue checkpoints ckpt_b/), b_analysis.R, b_extra.R (8b); c_sim.R (checkpoints ckpt_c/) (8c).
+Inputs reused from earlier second analysts (all built in R from raw files): addition6/verify/per_tissue_raw/*.sites.tsv (49 tissues),
+addition1/verify/lead_blocks.tsv (LD block of every entering lead, 49 tissues), addition3/verify/verify_row_sites.tsv + verify_units.tsv
+(site-level list behind each published pair), addition6/verify/a_entering_tests.tsv (screen), addition2/verify/pairs_entering.tsv (8b pairs, blocks).
+8b additionally re-read the four matrices from the tar, the TPM files and the Addition 4 depth .npy files (header asserted '<f4', C order),
+and asserted n_meas / n_zero / sample count of every pair against the borrowed table.
+
+========================= 8a =========================
+Significant site-tissue records 156,395; with a matrix row 147,466. Entering pairs (49 tissues) 53,887, none with a zero slope, all with a block.
+RECORDS WITH NO EDITED READ (every measured sample exactly 0; n_zero == n_meas and max level == 0 agree):
+  records 3,491; distinct coordinates 1,703; 49 tissues; records with a strand-aware host 2,871; distinct host genes 744 (1,943 host-tissue units).
+  entering pairs 1,602 (825 coordinates, 450 host genes, 330 LD blocks).
+  opposite, by pair: 1,454 of 1,602 = 90.76% [83.51, 95.62]
+  opposite, by host gene within tissue (majority; 0 ties): 1,029 of 1,122 = 91.71% [87.94, 94.69]   -> INVERSE WITHOUT EDITED READS (>= 90%)
+  (by host gene pooled over tissues: 405 of 449 = 90.2%, 1 tie)
+AT MOST THREE measured samples with an edited read (zero included):
+  records 14,828; coordinates 5,453; with host 12,211; host genes 1,927 (6,717 units); entering 6,490 (2,530 coordinates, 1,047 genes, 597 blocks)
+  by pair 5,930 of 6,490 = 91.37% [86.78, 94.86]; by host within tissue 3,282 of 3,557 = 92.27% [89.86, 94.50] (6 ties)
+  (exactly 1 to 3: records 11,337; entering 4,888; pair 4,476/4,888 = 91.57%; unit 2,751/2,984 = 92.19%)
+Comparators (49 tissues): all rarely edited (median 0): pair 32,811/35,647 = 92.04% [89.79, 94.05]; unit 8,830/9,771 = 90.37% [88.73, 91.88].
+  rarely edited with 4+ edited samples: pair 26,881/29,157 = 92.19%; unit 7,236/8,060 = 89.78%. Median above zero: pair 8,820/18,240 = 48.36%; unit 2,400/4,736 = 50.68%.
+  => the no-edited-read share is the same as the rarely edited share (90.8 vs 92.0 by pair; 91.7 vs 90.4 by unit); it is not higher.
+By tissue: a_by_tissue.tsv (both definitions). No edited read: 3 to 204 records per tissue (Kidney 3; fibroblasts 204; cerebellum 149; testis 145; thyroid 141).
+  27 tissues have 20+ units; unit share ranges 80.5% (Skin sun-exposed 33/41) to 100% (Aorta 26/26, Tibial artery 20/20, Atrial appendage 32/32); 22 tissues have under 20 units.
+  Pair share lowest: Small intestine 14/24 = 58.3%, Colon sigmoid 18/24, Spleen 27/36 = 75%, Pituitary 30/39.
+Published pairs: 831 units, 188 assessable, 89 with the pattern at every assessable site (matches Addition 3 and 6 tables).
+  no edited read: of the 89, EVERY assessable site is such a record: 0; AT LEAST ONE: 17. (All 188 assessable: 0 and 20.)
+  at most three: of the 89, every: 8; at least one: 36. (All 188: 9 and 54.)
+  The 17: CEP192|Height (12 of 42 sites), DNASE2|BMI (1/18), EXOG|BMI (1/3), FAM208A|Height (1/2), FAM69A|BMI (3/12), FAM69A|Height (2/9), FAM69A|LDL (3/12),
+  FAM69A|Total cholesterol (3/12), GNA12|Height (3/6), GSDMB|Asthma (1/4), GSDMB|PBC (2/7), GSDMB|T1D (2/5), LRRC37A2|Height (12/69), LRRC37A2|Neuroticism (10/62),
+  LRRC37A2|Parkinson (6/21), PABPC1L|Height (1/3), PIAS1|Height (11/44).
+Screen: 97 entering tests, 56 pattern tests reproduced; at a no-edited-read record: 0 of 56 (0 of 97); at an at-most-three record: 0 of 56 (0 of 97).
+  The minimum number of edited samples among the 97 tests is 4 (56 pattern tests: median 30.5).
+What could mislead (8a):
+ 1. Rounding to 3 decimals: NOT an artefact where it can be checked. In the four depth tissues, 152 entering no-edited-read pairs: none has a measured sample with
+    d > 2000 (largest d 612, and d is an upper bound), so one edited read would print as >= 0.002. Over all entering pairs, 363 of 1,415,755 zero cells have d > 2000.
+    Not checkable in the other 45 tissues (no depth).
+ 2. ERAP1: 63 no-edited-read entering pairs in 16 tissues, 58 of them SAME direction = 39% of all 148 same-direction pairs. Without ERAP1: pair 1,449/1,539 = 94.15%,
+    unit 1,028/1,106 = 92.95%. The pair-level interval is wide (83.5 to 95.6) because of such clusters; 401 genes all-opposite, 42 all-same, 7 mixed.
+ 3. Repetition across tissues: 1,602 pairs are 825 coordinates and 450 genes; WDR41 77 pairs/17 tissues, GABPB1-AS1 57/32, RP11-43F13.1 47/27. "n significant edQTLs"
+    counts the same site up to 32 times.
+ 4. 1,848 of the 3,491 records have more than 40% of samples unmeasured (median missing fraction 42%); the published code would have dropped them.
+ 5. In the four depth tissues the rebuilt value has SD < 0.005 at all 152 no-edited-read entering pairs (median 0.0030, max 0.0045) and at 510 of 525 pairs with 1-3
+    edited samples; the code drops a site with SD < 0.005. With d an upper bound the true SD is larger, by the factor d is too large (a factor of ~1.7 would be needed at
+    the median). Either the pipeline's depth is well below recount3's, or this filter, like the 40% one, was not applied to the release. Not resolvable here.
+ 6. "run inverse": 90.8% by pair, 91.7% by unit; 148 pairs do not. The label threshold (90%) is met by 1.7 points at unit level; the lower interval bound is 87.9%.
+
+========================= 8b =========================
+Pairs: Adipose-Subcutaneous 2,759 (581 samples), Pancreas 987 (305), Heart-Atrial-Appendage 943 (372), Whole-Blood 1,569 (670) = 6,258; rarely edited 4,178, other 2,080.
+Depth site lists equal the entering sets; every matrix sample has depth and TPM; every host has a TPM row. Counts lost: none (no constant value, no r of exactly 0, no
+constant TPM) in the main run. Depths are whole numbers. Measured cells with d < 20: 6,163 of 2,248,324 (0.27%); unmeasured cells with d >= 20: 275,765 of 1,057,716 (26%).
+MAIN OUTPUT 1 (agreement of sign(r x eQTL slope) with the edQTL sign):
+  rarely edited: host gene within tissue 1,014 of 1,107 = 91.60% [89.74, 93.29] (27 ties) -> PREDICTS DIRECTION; by pair 3,842 of 4,178 = 91.96% [90.17, 93.51]
+  other:         321 of 464 = 69.18% [64.88, 73.44] (37 ties); by pair 1,373 of 2,080 = 66.01% [61.60, 70.03]
+  median observed / predicted: rarely edited 1.93 (median of |ratio| 2.39); other 5.59 (15.4). Spearman observed vs predicted slope 0.74 and 0.44. Median r -0.194 and +0.005.
+  Examples (r, eQTL slope, predicted, observed, observed/predicted):
+    TNFRSF14 pancreas chr1:2561775:   r -0.6552, 0.4299, -0.2817, -0.1499, 0.532   (302 measured, 295 zero)
+    MYOZ1 atrial app. chr10:73637911: r -0.5838, 1.0809, -0.6310, -0.8842, 1.401   (324 measured, 320 zero)
+    TRAP1 subcut. adipose chr16:3678761: r -0.1324, 0.9325, -0.1235, -0.2963, 2.400 (482 measured, 359 zero)
+MAIN OUTPUT 2 (discrimination, pairs):
+  rarely edited: r negative 3,737 of 3,944 opposite = 94.75% [92.98, 96.27]; r positive 129 of 234 = 55.13% [44.06, 66.90]; difference 39.6 points; smaller group 234
+     -> DISCRIMINATES
+  other: r negative 665 of 1,010 = 65.84%; r positive 362 of 1,070 = 33.83%; difference 32.0 points (no label).
+SUPPLEMENTARY ROW 1 (as implemented: z-score of each entering site across all matrix samples with population SD; then, within each sample, rank-based normal transform
+  qnorm((rank - 0.5)/n) across the ENTERING sites of the tissue only (943 to 2,759 sites, against 43,479 to 87,748 matrix rows); r of the result with expression):
+  rarely edited: units 1,002 of 1,113 = 90.03% [88.15, 91.80] PREDICTS DIRECTION; pairs 3,836/4,178 = 91.81%; median obs/pred 1.32; r<0 3,741/3,958 = 94.52%, r>0 125/220 = 56.82%,
+  37.7 points, DISCRIMINATES. other: units 333/462 = 72.08%; pairs 67.98%; obs/pred 6.76; 67.89% vs 31.93%.
+SUPPLEMENTARY ROW 2 (as implemented: the row-1 value, per site, least squares on the host gene's raw TPM across samples, residuals kept, not normalized again; r = Pearson
+  of the residuals with rank-based inverse normal TPM, the same expression variable as in the main output):
+  rarely edited: units 480 of 1,077 = 44.57% [41.48, 47.75] (no label); pairs 1,961/4,178 = 46.94%; r<0 1,823/1,997 = 91.29%, r>0 2,043/2,181 = 93.67%; -2.4 points,
+  DOES NOT DISCRIMINATE. other: units 209/450 = 46.44%; 45.56% vs 54.18%. Median r +0.001.
+  NOTE: residuals are orthogonal to TPM by construction, so this r measures only the non-linearity between TPM and its normal scores; its sign is close to arbitrary and the
+  row is uninformative about direction by design. Scored against log2(TPM+1) instead: units 428/1,076 = 39.8%.
+SUPPLEMENTARY ROW 3 (bands of zero share, classes pooled; units agree | pairs agree | obs/pred | opp when r<0 | opp when r>0):
+  Z1: 321/464 = 69.18% | 1,369/2,076 = 65.94% | 5.58 | 663/1,008 = 65.77% | 362/1,068 = 33.90%
+  Z2: 300/358 = 83.80% | 771/906 = 85.10%     | 4.07 | 704/764 = 92.15%   | 75/142 = 52.82%
+  Z3: 489/528 = 92.61% | 1,381/1,487 = 92.87% | 2.24 | 1,358/1,421 = 95.57% | 43/66 = 65.15%
+  Z4: 689/729 = 94.51% | 1,694/1,789 = 94.69% | 1.19 | 1,677/1,761 = 95.23% | 11/28 = 39.29%
+By tissue (rarely edited; units | r<0 | r>0): Adipose 424/463 = 91.58% | 1,486/1,594 = 93.22% | 71/151 = 47.02%; Pancreas 177/192 = 92.19% | 676/704 = 96.02% | 25/37 = 67.57%;
+  Atrial appendage 172/187 = 91.98% | 678/707 = 95.90% | 23/30 = 76.67% (19.2 points); Whole blood 241/265 = 90.94% | 897/939 = 95.53% | 10/16 (too few).
+  The pooled discrimination is carried by subcutaneous adipose (151 of the 234 r-positive pairs).
+What could mislead (8b):
+ 1. PREDICTS DIRECTION carries no information beyond the base rate: predicting "opposite" for every rarely edited pair is right for 3,866 of 4,178 = 92.53%; the rebuilt
+    value is right for 3,842 = 91.96%. r is negative at 94.4% of rarely edited pairs, so output 1 nearly restates the opposite share. Only output 2 tests anything.
+ 2. Output 2 rests on 234 pairs (5.6%; 123 host genes, 138 host-tissue units, 111 blocks) whose r is small (median |r| 0.034 against 0.208) and whose zero share is lower
+    (median 0.74 against 0.94). Even there 55% run opposite, above the 34% of r-positive pairs at other sites. By unit: 83 of 137 opposite (r>0) against 999 of 1,074 (r<0).
+    The contrast sharpens with |r|: |r| > 0.05: 3,432/3,575 = 96.0% against 22/73 = 30.1%; |r| > 0.1: 2,945/3,056 = 96.4% against 7/28 = 25%.
+ 3. "and not at other sites" is not what the numbers show: agreement at other sites is 69% [65, 73], above one half, and the two shares there differ by 32 points.
+    The value predicts less well at other sites, not "not".
+ 4. r is the depth of the zero samples. Contribution to r (median): zero samples -0.207, non-zero samples +0.007, unmeasured 0 exactly (they sit at the mean).
+    The zero samples set the sign at 91.5% of rarely edited pairs. With zero samples given one common depth: units 673/992 = 67.8%, shares 94.68% vs 88.46% (6.2 points,
+    would be DOES NOT DISCRIMINATE; 144 pairs constant and dropped). With the level alone and no depth: units 53.2%, 94.04% vs 90.89% (3.1 points). Zero samples only:
+    91.2%, 93.46% vs 22/65 = 33.85%. So the result is the statement that depth rises with expression (median r of log depth with expression +0.54), which Addition 4 had.
+ 5. d < 20 floor: no floor (d as read) units 1,014/1,108 = 91.52%, 94.73% vs 55.17%; such cells treated as unmeasured 1,007/1,104 = 91.21%, 94.70% vs 56.54%. Sign of r
+    changes at 0.1% and 0.3% of rarely edited pairs. Negligible.
+ 6. Rounding k: not rounded, units 1,011/1,107 = 91.33%; 94.74% vs 140/245 = 57.14% (37.6 points). Sign changes at 0.55% of pairs; median |change in r| 0.009.
+ 7. Unmeasured samples dropped instead of mean-filled: signs, agreement and discrimination IDENTICAL (a mean-filled sample adds nothing to the covariance); only the size
+    changes: median r -0.277 instead of -0.194, median obs/pred 1.32 instead of 1.93. The observed/predicted ratio therefore depends on the fill and on the across-site step
+    (1.32 with row 1); "predicts the size" holds only loosely: ratio 1.06 at no-edited-read pairs, 1.19 in Z4, 2.24 in Z3, 4.07 in Z2.
+ 8. ERAP1 (11 rarely edited pairs here): 0 opposite although r is negative at 10. The value does not explain that locus.
+ 9. Supplementary row 1 is an approximation on 1 to 6% of the tissue's sites; it flips the sign of r at 5.8% of rarely edited pairs.
+10. d is an upper bound; if the over-count rises with expression, zero-sample values fall more steeply and r is biased negative. Not testable here.
+
+========================= 8c =========================
+Seeds 77120801 to 77120810 (ten; one tissue each). 400 samples; 7,000 sites; 1,000 per level. Run A = README workflow; run B = residuals on TPM before the regression.
+RUN A, pooled (kept | significant P < 1e-5 | opposite among significant | range of significant share over seeds):
+  0:      6,036 | 1,123 (18.61%) | 1,123 (100%) | 16.45 to 21.22%
+  0.0004: 9,615 | 1,328 (13.81%) | 1,328 (100%) | 12.45 to 14.85%
+  0.002: 10,000 |   448 (4.48%)  |   448 (100%) | 3.6 to 6.3%
+  0.005: 10,000 |    66 (0.66%)  |    66 (100%) | 0.2 to 1.1%
+  0.02:  10,000 |     2 (0.02%)  |     2 (100%) | 0 to 0.1%
+  0.10:  10,000 |     0          |     -        |
+  0.30:  10,000 |     0          |     -        |
+  -> REPRODUCED (0 and 0.0004: 100% opposite, 1,123 and 1,328 significant; 0.30: 0 significant of 10,000).
+RUN B: 0 significant at every level in every seed (65,651 kept sites of 70,000). By the plan's rule: NOT REPRODUCED (fewer than 100 significant at 0 and 0.0004).
+Per seed, run A, kept/significant/opposite at levels 0, 0.0004, 0.002, 0.005, 0.02, 0.10, 0.30:
+  77120801: 596/119/119 973/125/125 1000/46/46 1000/10/10 1000/0/0 1000/0/0 1000/0/0
+  77120802: 602/109/109 956/142/142 1000/38/38 1000/7/7  1000/1/1 1000/0/0 1000/0/0
+  77120803: 610/115/115 968/141/141 1000/47/47 1000/8/8  1000/0/0 1000/0/0 1000/0/0
+  77120804: 616/105/105 953/133/133 1000/39/39 1000/3/3  1000/0/0 1000/0/0 1000/0/0
+  77120805: 593/108/108 959/129/129 1000/48/48 1000/7/7  1000/1/1 1000/0/0 1000/0/0
+  77120806: 598/123/123 964/120/120 1000/42/42 1000/2/2  1000/0/0 1000/0/0 1000/0/0
+  77120807: 608/129/129 954/140/140 1000/36/36 1000/6/6  1000/0/0 1000/0/0 1000/0/0
+  77120808: 614/101/101 955/134/134 1000/44/44 1000/8/8  1000/0/0 1000/0/0 1000/0/0
+  77120809: 612/111/111 965/132/132 1000/63/63 1000/4/4  1000/0/0 1000/0/0 1000/0/0
+  77120810: 587/103/103 968/132/132 1000/45/45 1000/11/11 1000/0/0 1000/0/0 1000/0/0
+Filters (pooled over ten seeds, of 10,000 per level): under 60 measured: 0 at every level; over 40% unmeasured: 0 at every level (mean unmeasured 19.9%);
+  SD < 0.005: 3,964 at level 0 (39.6%), 385 at 0.0004 (3.9%), 0 elsewhere. Zero share reached (mean): 1.000; 0.979; 0.900; 0.773; 0.396; 0.026; 0.00007.
+  All-zero sites: 10,000 at level 0 (6,036 kept; 1,123 significant, all opposite); 6 at 0.0004 (4 kept, 0 significant). Median r of the final value with expression:
+  -0.556, -0.524, -0.434, -0.321, -0.149, -0.060, -0.031. eQTL P < 1e-5 at 94% of sites.
+What could mislead (8c):
+ 1. Site mix (seed 77120801 rerun): mostly well edited (200/300/500/1000/1500/2000/1500): level 0 20/123 = 16.3%, 0.0004 35/284 = 12.3%, 0.30 0/1,500; mostly rare
+    (2500/2000/1000/500/400/300/300): 304/1,542 = 19.7%, 277/1,920 = 14.4%, 0/300; equal mix same seed 119/596 = 20.0%, 125/973 = 12.8%. All significant opposite.
+    The result does not depend on the mix. Without the across-site step at all (3 seeds): 193/1,808 = 10.7% and 145/2,897 = 5.0%, all opposite; the step roughly doubles
+    the hit rate at rare sites but does not create the direction.
+ 2. SD filter is a knife edge at the plan's depth. Median SD of a level-0 site is 0.00504 against the 0.005 line: 39.6% dropped. Without the filter (3 seeds):
+    513/3,000 = 17.1% significant at level 0, all opposite (so the filter does not make the result). But at mean depth 100 (seed 77120801) the filter drops 995 of 1,000
+    level-0 sites and 582 of 1,000 at 0.0004 (kept 5 and 418; 3 and 97 significant, all opposite); with the filter off at depth 100: 371/1,000 and 247/1,000.
+    At mean depth 25 the 40% filter drops 71 to 74% of sites at every level and no level-0 site survives. The count of level-0 hits in run A is set by the choice "40".
+ 3. 100% opposite is by construction (no true editing effect, positive depth-expression link, strong eQTL with R2 about 9% at every site). It shows the mechanism is
+    sufficient, not what share it explains in GTEx (observed there: 91 to 92%).
+ 4. Run B returns nothing because a linear fit on TPM removes the only route from genotype to the value. If the release had applied that step to every site, the
+    simulation predicts no such edQTLs; the plan's label for B is NOT REPRODUCED and should be read as "the artefact is removed by a correct expression adjustment".
+ 5. The 40% filter never bites in the main run (0 dropped), so "applied as the code has it" is untested there.
+ 6. Significance uses P < 1e-5 with no multiple-testing step; at 0.30, 0 of 10,000 at 1e-5 (expected 0.1 under the null).
+
+========================= CHOICES THE PLAN LEFT =========================
+8a: (1) "no edited read" from the 3-decimal matrix (n_zero == n_meas). (2) units for the interval = host gene x tissue, assigned to the block with most pairs (ties lower
+    coordinate); blocks from addition1/verify. (3) published pairs: Addition 3 units with the pattern at every assessable site (89); "every such site" = every assessable
+    site-tissue of the unit is such a record. (4) screen tests matched on site and tissue. (5) per-tissue shares only with 20+ units/pairs.
+8b: (1) samples = all matrix samples (all have depth and TPM). (2) site mean and z-score over all matrix samples; z-score with population SD (irrelevant to r).
+    (3) rank-based inverse normal of TPM with Blom offset 0.375, average ties, across the tissue's matrix samples. (4) k = round(level x d), R rounding (half to even).
+    (5) d < 20 at a measured sample set to 20 (plan). (6) rarely edited = median exactly 0 over all matrix samples. (7) agreement units: host gene within tissue, majority
+    of pairs, ties dropped. (8) observed/predicted = median over pairs of edQTL slope / (r x eQTL slope). (9) rows 1 and 2 as described above. (10) discrimination at pair
+    level, interval by block bootstrap of pairs.
+8c: (1) seeds 77120801-77120810. (2) "median TPM of the gene" = the site's sample median over the 400 samples. (3) genotype binomial(2, 0.25). (4) SD and z-score with
+    population SD (numpy default); SD filter after the mean fill, as the code. (5) across-site transform qnorm((rank - 0.5)/n), average ties. (6) P from the t statistic of
+    simple regression, 398 df. (7) eQTL on Blom normal scores of TPM; direction from slope signs (eQTL not required significant; 94% are). (8) run B: residuals of the final
+    value on raw TPM for every kept site. (9) a site kept needs 60+ measured and at most 40% unmeasured (240+ measured of 400, so the 60 rule never binds).

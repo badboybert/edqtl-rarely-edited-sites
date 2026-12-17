@@ -1,0 +1,7 @@
+{
+ "src": "<EDQTL_ROOT>/data/phase2_downloads/gtex_v8_lookup/GTEx_Analysis_2017-06-05_v8_WholeGenomeSeq_838Indiv_Analysis_Freeze.lookup_table.txt.gz",
+ "src_bytes": 821916072,
+ "rows_scanned": 46569704,
+ "rows_kept": 301809,
+ "positions_needed": 301211
+}

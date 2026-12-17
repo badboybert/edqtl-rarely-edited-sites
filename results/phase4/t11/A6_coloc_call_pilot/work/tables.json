@@ -1,0 +1,141 @@
+{
+ "pairs": 208,
+ "SHARED": 38,
+ "DISTINCT": 43,
+ "NOT ASSESSABLE": 127,
+ "reasons": {
+  "NA4 ambiguous": 109,
+  "NA3 low power: neither trait (H0 largest)": 13,
+  "NA3 low power: edQTL only, no eQTL signal (H1 largest)": 3,
+  "NA1 host gene has no rows in the eQTL file": 2
+ },
+ "x_pairs": {
+  "DISTINCT": {
+   "editing-specific": 4,
+   "linked (eQTL or sQTL of host)": 39,
+   "total": 43
+  },
+  "NOT ASSESSABLE": {
+   "editing-specific": 55,
+   "linked (eQTL or sQTL of host)": 72,
+   "total": 127
+  },
+  "SHARED": {
+   "editing-specific": 0,
+   "linked (eQTL or sQTL of host)": 38,
+   "total": 38
+  },
+  "total": {
+   "editing-specific": 59,
+   "linked (eQTL or sQTL of host)": 149,
+   "total": 208
+  }
+ },
+ "x_pairs_3way": {
+  "DISTINCT": {
+   "editing-specific": 4,
+   "lead is host eQTL": 35,
+   "lead is host sQTL only": 4,
+   "total": 43
+  },
+  "NOT ASSESSABLE": {
+   "editing-specific": 55,
+   "lead is host eQTL": 54,
+   "lead is host sQTL only": 18,
+   "total": 127
+  },
+  "SHARED": {
+   "editing-specific": 0,
+   "lead is host eQTL": 38,
+   "lead is host sQTL only": 0,
+   "total": 38
+  },
+  "total": {
+   "editing-specific": 59,
+   "lead is host eQTL": 127,
+   "lead is host sQTL only": 22,
+   "total": 208
+  }
+ },
+ "x_support": {
+  "DISTINCT": {
+   "other": 35,
+   "strong/moderate": 8,
+   "total": 43
+  },
+  "NOT ASSESSABLE": {
+   "other": 108,
+   "strong/moderate": 19,
+   "total": 127
+  },
+  "SHARED": {
+   "other": 29,
+   "strong/moderate": 9,
+   "total": 38
+  },
+  "total": {
+   "other": 172,
+   "strong/moderate": 36,
+   "total": 208
+  }
+ },
+ "x_tests": {
+  "DISTINCT": {
+   "editing-specific": 4,
+   "linked (eQTL or sQTL of host)": 39,
+   "total": 43
+  },
+  "NOT ASSESSABLE": {
+   "editing-specific": 70,
+   "linked (eQTL or sQTL of host)": 80,
+   "total": 150
+  },
+  "SHARED": {
+   "editing-specific": 0,
+   "linked (eQTL or sQTL of host)": 41,
+   "total": 41
+  },
+  "total": {
+   "editing-specific": 74,
+   "linked (eQTL or sQTL of host)": 160,
+   "total": 234
+  }
+ },
+ "x_tests_support": {
+  "DISTINCT": {
+   "other": 35,
+   "strong/moderate": 8,
+   "total": 43
+  },
+  "NOT ASSESSABLE": {
+   "other": 130,
+   "strong/moderate": 20,
+   "total": 150
+  },
+  "SHARED": {
+   "other": 32,
+   "strong/moderate": 9,
+   "total": 41
+  },
+  "total": {
+   "other": 197,
+   "strong/moderate": 37,
+   "total": 234
+  }
+ },
+ "call_1e6_rel": {
+  "NOT ASSESSABLE": 144,
+  "DISTINCT": 51,
+  "SHARED": 13
+ },
+ "call_1e5_cal": {
+  "NOT ASSESSABLE": 105,
+  "DISTINCT": 55,
+  "SHARED": 43
+ },
+ "call_1e6_cal": {
+  "NOT ASSESSABLE": 117,
+  "DISTINCT": 70,
+  "SHARED": 16
+ }
+}

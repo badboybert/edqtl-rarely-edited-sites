@@ -1,0 +1,104 @@
+{
+ "recount3_samples_in_project": 1293,
+ "smtsd_values": [
+  "Adipose - Subcutaneous",
+  "Adipose - Visceral (Omentum)"
+ ],
+ "matrix_samples": 581,
+ "matched_by_SAMPID": 581,
+ "unmatched_examples": [],
+ "duplicated_SAMPID_in_recount3": 0,
+ "ten_samples": [
+  {
+   "sample": "GTEX-XBED-2326-SM-47JYR",
+   "recount3_depth_at_site": 40.0,
+   "matrix_value": "0.036",
+   "matrix_state": "non-zero",
+   "seconds": 8.69,
+   "requests": 12,
+   "bytes": 23180
+  },
+  {
+   "sample": "GTEX-REY6-0326-SM-2TF5A",
+   "recount3_depth_at_site": 46.0,
+   "matrix_value": "0.000",
+   "matrix_state": "zero",
+   "seconds": 8.71,
+   "requests": 12,
+   "bytes": 23487
+  },
+  {
+   "sample": "GTEX-Q2AG-0226-SM-2S1P4",
+   "recount3_depth_at_site": 6.0,
+   "matrix_value": "NA",
+   "matrix_state": "missing",
+   "seconds": 8.87,
+   "requests": 12,
+   "bytes": 22887
+  },
+  {
+   "sample": "GTEX-1R7EV-1926-SM-EVYBF",
+   "recount3_depth_at_site": 29.0,
+   "matrix_value": "0.000",
+   "matrix_state": "zero",
+   "seconds": 8.71,
+   "requests": 12,
+   "bytes": 23420
+  },
+  {
+   "sample": "GTEX-Y3IK-2526-SM-4WWDM",
+   "recount3_depth_at_site": 29.0,
+   "matrix_value": "0.000",
+   "matrix_state": "zero",
+   "seconds": 8.66,
+   "requests": 12,
+   "bytes": 23125
+  },
+  {
+   "sample": "GTEX-1QP6S-0126-SM-E9J4K",
+   "recount3_depth_at_site": 51.0,
+   "matrix_value": "0.000",
+   "matrix_state": "zero",
+   "seconds": 8.68,
+   "requests": 12,
+   "bytes": 23483
+  },
+  {
+   "sample": "GTEX-18A66-0326-SM-718BE",
+   "recount3_depth_at_site": 19.0,
+   "matrix_value": "NA",
+   "matrix_state": "missing",
+   "seconds": 8.73,
+   "requests": 12,
+   "bytes": 23288
+  },
+  {
+   "sample": "GTEX-1AMFI-2126-SM-731BT",
+   "recount3_depth_at_site": 39.0,
+   "matrix_value": "0.000",
+   "matrix_state": "zero",
+   "seconds": 8.69,
+   "requests": 12,
+   "bytes": 23189
+  },
+  {
+   "sample": "GTEX-ZPCL-2126-SM-57WFZ",
+   "recount3_depth_at_site": 30.0,
+   "matrix_value": "0.000",
+   "matrix_state": "zero",
+   "seconds": 8.74,
+   "requests": 12,
+   "bytes": 23110
+  },
+  {
+   "sample": "GTEX-RWSA-0226-SM-2XCBA",
+   "recount3_depth_at_site": 30.0,
+   "matrix_value": "NA",
+   "matrix_state": "missing",
+   "seconds": 8.76,
+   "requests": 12,
+   "bytes": 23577
+  }
+ ],
+ "url_pattern": "https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/gtex/base_sums/<last 2 letters of project>/<project>/<last 2 characters of SAMPID>/gtex.base_sums.<project>_<external_id>.ALL.bw"
+}

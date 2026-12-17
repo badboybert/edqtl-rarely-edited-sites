@@ -1,0 +1,216 @@
+ADDITION 6 - INDEPENDENT RE-DERIVATION IN R (second analyst)
+Author: Bertrand Chin-Ming Tan. Written 2026-11-29. All files in results/phase4/t12/addition6/verify/.
+
+VERDICT
+The screen counts reproduce exactly (218 / 205 / 97 / 56). The reader's counts quoted in PLAN section 0 all reproduce.
+ONE DISAGREEMENT WITH THE PLAN'S "KNOWN" TOTALS: PLAN section 0 says "89 assessable published pairs, 69 with the pattern".
+From the raw files there are 188 assessable pairs; 89 is the number with the pattern at every assessable site; 127 have it at
+one or more; 69 is the number of DISTINCT GENES among the 89. "89 assessable, 69 with the pattern" is not what the data give.
+
+HOW IT WAS DONE
+- 01_sites.R: for all 49 tissues, from the raw files only (.edsite, .signif_variant_site_pairs, the eQTL tar member, the
+  editing-level matrix tar member, the strand-step host table): lead, edQTL slope, strand-aware host, median, zero share,
+  whether the lead is a significant eQTL of the host, eQTL slope. One checkpoint per tissue (per_tissue_raw/).
+- 02_counts.R: every count below. 03_control.R: control and liveness probe. 04_extra.R: fragility figures.
+- Not read: addition6/*.py, results.json, other addition6 tsv, run/ext, run/*.py, supporting/, addition3/units.tsv,
+  examples.json, EXAMPLES.md, independent_readers/.
+- The earlier second analyst's tables (addition3/verify/per_tissue) were used only as a comparison: 156,395 site-tissue
+  pairs in 49 tissues, 0 mismatches in lead, slopes, host, matrix row, median, zero count, eQTL flag. No count below
+  depends on them.
+
+CHECKS OF THE READERS
+- Liveness: Liver chr1_632450 lead chr1_893953_G_A_b38, slope -1.46588 recovered as in the file head.
+- Registry official lead equals the .edsite lead in 883 of 883 records; registry host gene_id equals the strand-step host
+  in 832 of 832 records with a host. All 883 screen site-tissue pairs and all 208 pilot pairs are significant sites.
+- Pilot: the lookup call "lead is host eQTL" equals my raw flag in 208 of 208 pairs; pilot host equals strand-step host 208 of 208.
+- No zero slope, no matrix row without a measured value, no site lacking a matrix row among supported tests with a host.
+- Positive control C3 (6,998 of 7,567; 2,029 of 4,066) is NOT reproduced with the strand-aware host alone: 6,714 of 7,245
+  and 1,935 of 3,889 (nine tissues of the pre-extracted eQTL folder, existing host table). The same figures appear in the
+  earlier second analyst's log (addition3/verify/03_aggregate.log), and addition1/verify/REPORT.md attributes the gap to
+  T11's strand-unaware fallback host. Not an Addition 6 problem, but C3 as written cannot be met.
+- Two matrix rows sit on unplaced contigs (Testis chr4_GL000008v2_random_153492; Thyroid chrUn_KI270742v1_1384); handled.
+
+(a) SCREEN  [a_reproduction_counts.tsv, a_two_by_two.tsv, a_entering_tests.tsv]
+Records 883. Supported tests 218 (Strong 78, Moderate 140). With strand-aware host 205 (13 have none); all 205 have a
+matrix row. Lead is a host-gene eQTL 97. Rarely edited with inverse effects 56.
+
+site class     direction  tests  sites(in tissue)  coordinates  host genes  Strong  Moderate  supported cons.  H4 cons <0.5
+rarely edited  inverse      56        55               55           22        22       34          13              43
+rarely edited  same          5         5                5            1         5        0           0               3
+other          inverse      27        25               25           14        12       15           4              21
+other          same          9         9                9            8         1        8           1               8
+rarely edited  both         61        60               60           23        27       34          13              46
+other          both         36        34               34           19        13       23           5              29
+both           inverse      83        80               80           30        34       49          17              64
+both           same         14        14               14            9         6        8           1              11
+all                         97        94               94           35        40       57          18              75
+
+Host genes in more than one cell: 10 of 35 (cell gene counts sum to 45). AHSA2 (other/same + rarely/inverse); ARRB2, MDM4,
+RASA4 (other/inverse + other/same); CEBPZOS, CEP104, GNB4, NPLOC4, PALMD, TRAP1 (other/inverse + rarely/inverse).
+No coordinate is tested in two tissues among the 97, so sites in tissue = distinct coordinates everywhere here.
+Better-edited sites: 27 of 36 tests inverse; 14 of 19 genes have an inverse test; 25 of 34 sites.
+The five rarely-edited same-direction tests are all MMP24-AS1, adipose subcutaneous, stroke.
+
+Fragility of the 56 [a_pattern_tests_by_gene_tissue_outcome.tsv]
+- By gene: LARS 12, WHAMM 9, RAB29 6, MEGF9 4, ARL16 3, CEBPZOS 2, NPLOC4 2, MYOZ1 2, GNB4 2, GGCX 2, and one each for
+  NBEAL1, SMC6, NPC1, AHSA2, FUT11, HSD17B12, CD302, CEP104, CWF19L1, GINM1, PALMD, TRAP1. Three largest genes: 27 of 56.
+- By tissue: adipose subcutaneous 24 of 56 (of 46 entering tests there); whole blood 8; artery tibial 7; heart atrial
+  appendage 7; heart left ventricle 4; liver 2; adipose visceral 2; pancreas 2. Without adipose subcutaneous: 32 of 51.
+- By outcome: eGFR 20, AF 16, stroke 14, HF 6. Twelve of the 14 stroke tests are LARS, all Moderate, none supported at
+  the conservative prior (largest H4 there 0.216).
+- 56 tests = 55 sites = 50 distinct leads = 24 gene-outcome pairs = 22 genes. Without the three largest genes: 29 of 70.
+- Support: Strong 22, Moderate 34; 13 supported at the conservative prior (WHAMM 6, GNB4 2, MYOZ1 2, RAB29 1, PALMD 1,
+  TRAP1 1); 43 have H4 under 0.5 at the conservative prior.
+- The class boundary is not fragile: no entering test has a median between 0 and 0.018; rarely edited entering tests have
+  zero shares of 0.51 to 0.99.
+
+(b) BY HOST GENE  [b_by_host_gene.tsv, b_gene_level_counts.tsv]
+35 host genes. Pattern ALL 15, SOME 7, NONE 13.
+
+pattern  best support  genes  hold at conservative prior  tests  sites
+ALL      Strong          5        3                         23     22
+ALL      Moderate       10        0                         23     23
+SOME     Strong          5        3                         20     20
+SOME     Moderate        2        0                          4      4
+NONE     Strong          6        1                         13     11
+NONE     Moderate        7        0                         14     14
+ALL      both           15        3                         46     45
+SOME     both            7        3                         24     24
+NONE     both           13        1                         27     25
+all                     35        7                         97     94
+
+ALL, Strong: GGCX (HF; 2 tests; not conservative), MEGF9 (eGFR; 4; not), MYOZ1 (AF, HF; 2 tests at 1 site; conservative 2),
+RAB29 (AF; 6; conservative 1), WHAMM (eGFR; 9; conservative 6).
+ALL, Moderate: ARL16 (AF; 3), CD302 (AF; 1), CWF19L1 (eGFR; 1), FUT11 (eGFR; 1), GINM1 (eGFR; 1), HSD17B12 (HF; 1),
+LARS (stroke; 12), NBEAL1 (stroke; 1), NPC1 (HF; 1), SMC6 (HF; 1). None holds at the conservative prior.
+SOME: AHSA2 (AF; 1 of 2 sites; Moderate), CEBPZOS (AF, stroke; 2 of 5; Strong), CEP104 (eGFR; 1 of 2; Moderate),
+GNB4 (AF; 2 of 3; Strong; conservative 3), NPLOC4 (eGFR; 2 of 4; Strong), PALMD (AF; 1 of 3; Strong; conservative 3),
+TRAP1 (AF, eGFR; 1 of 5; Strong; conservative 2).
+NONE: ARRB2, CDK10, CYTH1, GGNBP2, HSPB7, INPP5B, LATS1, MDM4, MMP24-AS1, NUP43, RASA4 (conservative 1), TOM1L2, TRIM65.
+Eight of the 15 ALL genes rest on one test at one site; nine of the 15 on one site (MYOZ1: one site, two outcomes).
+The three ALL genes that hold at the conservative prior are MYOZ1, RAB29, WHAMM.
+
+(c) PUBLISHED PAIRS  [c_published_pairs_by_trait_group.tsv, c_units.tsv, c_trait_map.tsv]
+Sheet rows 20,583; H4 >= 0.9: 1,974 (none at exactly 0.9); 42 labels, 30 traits, 49 tissues. Rows by gene_name: resolved
+gene 1,583; site identifier 329; not a GENCODE v26 symbol 60; ambiguous symbol 2. Rows reaching one or more sites 1,153
+(818 through ref_SNP, 335 through the gene); rows with an assessable site 567.
+Pairs (gene_name x trait): 831 (228 site identifiers, 24 not GENCODE symbols, 1 ambiguous, 578 resolved genes).
+Assessable 188; pattern at every assessable site 89; at one or more 127. Distinct genes: 144 assessable, 69 pattern-every.
+
+group / trait                     all pairs  excl. site ids  assessable  every site  one or more
+Anthropometric                       461        353             115          56          78
+  height                             337        234              76          36          52
+  body mass index                    124        119              39          20          26
+Immune-mediated                      165        111              35          17          25
+  psoriasis                           31         12               2           1           1
+  type 1 diabetes                     26          9               4           1           3
+  Crohn's disease                     25         10               3           1           3
+  primary biliary cirrhosis           12          9               4           1           2
+  inflammatory bowel disease          11         11               3           3           3
+  celiac disease                      10         10               3           1           1
+  multiple sclerosis                  10         10               4           3           3
+  rheumatoid arthritis                 9          9               2           0           1
+  ulcerative colitis                   8          8               1           1           1
+  asthma                               7          7               2           2           2
+  atopic dermatitis                    6          6               2           0           2
+  systemic sclerosis                   6          6               4           3           3
+  primary sclerosing cholangitis       2          2               0           0           0
+  autoimmune thyroid disease           1          1               0           0           0
+  lupus                                1          1               1           0           0
+Cardiometabolic                      141         88              25          11          17
+  total cholesterol                   44         24               6           4           5
+  LDL cholesterol                     43         22               6           4           5
+  HDL cholesterol                     27         23               8           3           4
+  triglycerides                       15         11               4           0           2
+  coronary artery disease             12          8               1           0           1
+  type 2 diabetes                      0          0               0           0           0
+Neurological and psychiatric          64         51              13           5           7
+  schizophrenia                       26         25               4           0           0
+  neuroticism                         16         10               4           2           3
+  Alzheimer's disease                 11          7               1           0           0
+  Parkinson's disease                  5          3               3           2           3
+  depression                           5          5               1           1           1
+  amyotrophic lateral sclerosis        1          1               0           0           0
+Other (exfoliation syndrome)           0          0               0           0           0
+All                                  831        603             188          89         127
+
+Type 2 diabetes and exfoliation syndrome have no row at H4 >= 0.9, so 28 of the 30 traits appear and the Other group is empty.
+Height and body mass index are 56 of the 89 (and 115 of the 188 assessable): the share with the pattern is about the same
+in every group (56/115, 17/35, 11/25, 5/13), so the anthropometric weight reflects the published table, not the pattern.
+54 of the 188 assessable pairs rest on one assessable site; 38 are mixed (some but not all sites).
+No single gene dominates: largest among the 89 are FAM69A 4, GSDMB 4, TNFRSF14 4, LRRC37A2 3.
+
+(d) PILOT PAIRS  [d_pilot_lookup_by_coloc.tsv, d_pilot_pairs_with_class.tsv]
+208 pairs (artery aorta 40, pancreas 56, whole blood 112). Every pair has a matrix row, so "class not available" is empty.
+
+site class      lookup call              SHARED  DISTINCT  undecided  total
+all pairs       lead is host eQTL          38       35        54       127
+all pairs       lead is host sQTL only      0        4        18        22
+all pairs       editing-specific            0        4        55        59
+rarely edited   lead is host eQTL          28       10        25        63
+rarely edited   lead is host sQTL only      0        0         5         5
+rarely edited   editing-specific            0        0        24        24
+other           lead is host eQTL          10       25        29        64
+other           lead is host sQTL only      0        4        13        17
+other           editing-specific            0        4        31        35
+
+Rarely edited 92 pairs, other 116. All 8 DISTINCT calls outside "lead is host eQTL" are at better-edited sites. Two of the
+undecided pairs have status "NA1 host gene has no rows in the eQTL file" rather than a coloc result.
+
+(e) TRAP1 AND TNFRSF14  [e_TRAP1_TNFRSF14_sites.tsv]
+TRAP1 (ENSG00000126602): 10 screen records at its sites, 5 supported; no row in the published sheet at any H4.
+  chr16_3678761  adipose subcutaneous  eGFR  Strong/Strong      H4 0.986 / 0.878  median 0       zero share 0.745  rarely edited  lead chr16_3678516_C_T  host eQTL yes  slopes -0.296 / +0.933  inverse  PATTERN
+  chr16_3679110  adipose subcutaneous  eGFR  Strong/Moderate    H4 0.973 / 0.785  median 0.023   zero share 0.405  other          lead chr16_3678516_C_T  host eQTL yes  slopes -0.281 / +0.933  inverse
+  chr16_3679204  adipose subcutaneous  AF    Moderate/Ambiguous H4 0.700 / 0.189  median 0.203   zero share 0.013  other          lead chr16_3678583_C_T  host eQTL yes  slopes -0.291 / +0.305  inverse
+  chr16_3679228  adipose subcutaneous  AF    Moderate/Ambiguous H4 0.617 / 0.139  median 0.024   zero share 0.386  other          lead chr16_3678583_C_T  host eQTL yes  slopes -0.266 / +0.305  inverse
+  chr16_3679233  artery tibial         eGFR  Moderate/Ambiguous H4 0.780 / 0.262  median 0.0185  zero share 0.456  other          lead chr16_3678707_T_C  host eQTL yes  slopes -0.250 / +0.690  inverse
+  The better-edited TRAP1 site is present: chr16_3679204 (median 0.203) is the only one clearly edited; the other three
+  "other" sites have medians of 0.018 to 0.024 and zero shares of 0.39 to 0.46. All five are inverse.
+TNFRSF14 (ENSG00000157873): no screen record. Published: 8 rows at H4 >= 0.9 (58 at any H4), 4 pairs, all 4 with the pattern.
+  chr1_2561775  pancreas   celiac disease (H4 0.984, ref_SNP 1_2607961), multiple sclerosis (0.929, 1_2589088); through ref_SNP;
+                median 0, zero share 0.977, rarely edited; lead chr1_2566239_A_G; host eQTL yes; slopes -0.150 / +0.430; inverse; PATTERN
+  chr1_2561860  pituitary  inflammatory bowel disease (0.935), ulcerative colitis (0.924); ref_SNP 1_2540642 is not a
+                significant edQTL variant there, so reached through the gene; median 0, zero share 0.990, rarely edited;
+                lead chr1_2569454_G_A; host eQTL yes; slopes -0.167 / +0.341; inverse; PATTERN
+  chr1_2562058  spleen     inflammatory bowel disease (0.942), ulcerative colitis (0.930); through ref_SNP; median 0.014,
+                zero share 0.379, other; lead chr1_2566202_G_A is NOT a significant eQTL of TNFRSF14 in spleen
+                (edQTL slope -0.385), so no direction: listed, class only, not assessable
+  brain nucleus accumbens  inflammatory bowel disease (0.945), ulcerative colitis (0.928): no significant site hosted by
+                TNFRSF14 in that tissue; not assessed.
+  The spleen site is present but unassessable. So the IBD and UC pairs count as "pattern at every assessable site" on the
+  strength of the pituitary site alone, while the better-edited spleen site (the one reached through the reported variant)
+  drops out of the denominator. The pancreas and pituitary sites have almost no edited reads (zero shares 0.98 and 0.99).
+  TNFRSF14-AS1 (7 pairs, 11 rows) is not a GENCODE v26 symbol and is unassessable under the Addition 3 rule.
+
+CHOICES THE PLAN LEFT OPEN, AND WHAT I CHOSE
+1. "Its sites" for ALL/SOME/NONE (section 3): the gene's sites among the 97 tests (supported, lead is host eQTL). Counting
+   every supported site of the gene with a host and levels instead gives ALL 13, SOME 9, NONE 13 (two ALL genes have a
+   further supported site whose lead is not a host eQTL).
+2. "Holds at the conservative prior": at least one of the gene's 97-set tests keeps Strong or Moderate. Using any supported
+   test of the gene gives the same 7 genes. Requiring the conservative support to sit on a pattern test gives 6 (RASA4 drops;
+   it is NONE anyway); for ALL and SOME the count is unchanged (3 and 3).
+3. Zero-slope rule of C1: applied; no case arises.
+4. "Lead is a host-gene eQTL": gene matched on version-less Ensembl ID; lead taken from .edsite even if not itself in the
+   significant-pairs file.
+5. Units in (c): gene_name x trait as printed in the sheet, so site identifiers (228 pairs) and unresolvable names are in
+   "all pairs"; a column without site identifiers (603) and resolved genes (578) is given.
+6. Gene symbol to ID: GENCODE v26, PAR_Y copies dropped; a symbol with two IDs is unassessable (1 pair). Two names are
+   Excel dates ("44257", "44450": damaged gene symbols in the published workbook), counted as not GENCODE symbols.
+7. Depression: only "Depression-Meta-Analysis" exists in this sheet; mapped to depression.
+8. (d) colocalization call column call_1e5_rel; NOT ASSESSABLE shown as undecided, including the 2 pairs with no eQTL rows.
+9. (e) published rows matched on gene_name exactly; TNFRSF14-AS1 rows are therefore not in the TNFRSF14 list.
+10. Site within tissue vs coordinate: both counted; identical in (a) and (b) because no coordinate recurs across tissues.
+
+WHAT LOOKS FRAGILE
+- The 56: 27 from three genes (LARS, WHAMM, RAB29), 24 from one tissue; 43 of 56 fall under H4 0.5 at the conservative
+  prior; LARS alone is 12 Moderate stroke tests, none conservative. By gene it is 22 of 35 genes with any pattern site.
+- "ALL" at gene level: 10 of 15 are Moderate only; 8 of 15 rest on a single test; only MYOZ1, RAB29, WHAMM hold at the
+  conservative prior.
+- "Other" class is mostly barely edited: of TRAP1's four better-edited sites, three have medians near 0.02.
+- (c): the plan's "89 assessable, 69 with the pattern" does not match (188 / 89 / 127; 69 = genes). Check which statement
+  the manuscript facts carry.
+- (c) TNFRSF14 IBD/UC: pattern status rests on a pituitary site reached through the gene, not the reported variant.
+- All counts are from the same GTEx files as the published colocalizations; nothing here is independent replication.
+
+NOT DONE
+- No comparison against the first analyst's output (not read, by instruction). No second round.

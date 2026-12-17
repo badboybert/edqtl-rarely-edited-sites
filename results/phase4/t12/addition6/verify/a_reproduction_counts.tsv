@@ -1,0 +1,7 @@
+count	n	expected
+records in screen	883	883
+supported tests (Strong or Moderate, default prior)	218	218
+supported, strand-aware host	205	NA
+supported, host and editing levels	205	205
+supported, lead is host-gene eQTL (host, levels)	97	97
+supported, rarely edited with inverse effects	56	56

@@ -1,0 +1,687 @@
+tissue	site	lead	lead_dist	edqtl_slope	host_status	host_sa	host_sa_eqtl_slope	host_t11	host_t11_eqtl_slope	in_existing_table	edited_strand	region	region_detail	in_matrix	n_samples	n_missing	n_zero	median	n_nonzero_with_tpm	rho_nonzero_tpm
+Brain-Spinal-cord-cervical-c-1	chr10_100233029	chr10_100880775_T_C_b38	647746	0.371715	host	ENSG00000095485		ENSG00000095485		Y	-	exonic	UTR (3')	1	126	24	98	0.0		
+Brain-Spinal-cord-cervical-c-1	chr10_100525362	chr10_100007404_G_GC_b38	-517958	0.477761	host	ENSG00000166136				N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr10_102863348	chr10_102863296_C_G_b38	-52	-0.68009	host	ENSG00000166275	-0.65072	ENSG00000166275	-0.65072	Y	+	exonic	UTR (3')	1	126	16	28	0.042499999999999996		
+Brain-Spinal-cord-cervical-c-1	chr10_117281143	chr10_117264991_C_T_b38	-16152	-0.300403	host	ENSG00000165650	0.473576	ENSG00000165650	0.473576	Y	-	exonic	UTR (3')	1	126	20	96	0.0		
+Brain-Spinal-cord-cervical-c-1	chr10_15075711	chr10_15057957_C_T_b38	-17754	-1.06251	intergenic					N	-	intergenic	intergenic	1	126	3	0	0.634		
+Brain-Spinal-cord-cervical-c-1	chr10_22536652	chr10_22536661_AATC_A_b38	9	2.59288	host	ENSG00000150867		ENSG00000150867		N	-	exonic	UTR (3')	1	126	0	87	0.0		
+Brain-Spinal-cord-cervical-c-1	chr10_28523667	chr10_28634806_A_G_b38	111139	0.553051	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	126	14	9	0.0495		
+Brain-Spinal-cord-cervical-c-1	chr10_28523674	chr10_28501522_G_A_b38	-22152	0.585615	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	126	12	20	0.042		
+Brain-Spinal-cord-cervical-c-1	chr10_28523698	chr10_28492438_G_A_b38	-31260	0.621514	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	126	13	25	0.039		
+Brain-Spinal-cord-cervical-c-1	chr10_29460668	chr10_29476801_G_A_b38	16133	0.221567	host	ENSG00000224597	0.659077	ENSG00000224597	0.659077	Y	+	intronic	intronic	1	126	60	65	0.0		
+Brain-Spinal-cord-cervical-c-1	chr10_29460743	chr10_29451155_A_G_b38	-9588	0.218192	host	ENSG00000224597	0.740444	ENSG00000224597	0.740444	Y	+	intronic	intronic	1	126	60	66	0.0		
+Brain-Spinal-cord-cervical-c-1	chr10_29460794	chr10_29465680_T_C_b38	4886	0.276474	host	ENSG00000197321		ENSG00000197321		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr10_63623753	chr10_63624807_A_G_b38	1054	0.915613	host	ENSG00000165476		ENSG00000165476		Y	+	exonic	UTR (3')	1	126	0	45	0.017		
+Brain-Spinal-cord-cervical-c-1	chr10_71299923	chr10_71334999_T_C_b38	35076	0.811119	host	ENSG00000107731		ENSG00000107731		Y	+	exonic	UTR (3')	1	126	19	40	0.024		
+Brain-Spinal-cord-cervical-c-1	chr10_80432426	chr10_80434508_G_A_b38	2082	0.717969	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	0	40	0.004		
+Brain-Spinal-cord-cervical-c-1	chr10_80432476	chr10_80434508_G_A_b38	2032	0.643061	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	0	33	0.006		
+Brain-Spinal-cord-cervical-c-1	chr10_80432482	chr10_80422572_G_A_b38	-9910	0.782602	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	0	21	0.007		
+Brain-Spinal-cord-cervical-c-1	chr10_80432520	chr10_80411827_G_A_b38	-20693	0.250249	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	0	0	0.0545		
+Brain-Spinal-cord-cervical-c-1	chr10_80432547	chr10_80429722_C_T_b38	-2825	0.545615	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	0	3	0.033		
+Brain-Spinal-cord-cervical-c-1	chr10_80432601	chr10_80439034_C_T_b38	6433	0.512614	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	0	17	0.0135		
+Brain-Spinal-cord-cervical-c-1	chr10_80435134	chr10_80434508_G_A_b38	-626	0.526164	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr10_80435139	chr10_80435570_A_ACTC_b38	431	0.382423	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr10_80435557	chr10_80301076_T_G_b38	-134481	0.508931	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	58	27	0.031		
+Brain-Spinal-cord-cervical-c-1	chr10_80435562	chr10_80434508_G_A_b38	-1054	0.549888	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	62	32	0.01		
+Brain-Spinal-cord-cervical-c-1	chr10_80436227	chr10_80436537_T_C_b38	310	0.71407	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	126	40	0	0.483		
+Brain-Spinal-cord-cervical-c-1	chr10_80521913	chr10_79811857_T_C_b38	-710056	-0.533982	host	ENSG00000108219		ENSG00000108219		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr10_87208315	chr10_87246159_C_T_b38	37844	0.559899	host	ENSG00000223482		ENSG00000223482		Y	-	intronic	intronic	1	126	35	0	0.681		
+Brain-Spinal-cord-cervical-c-1	chr10_89331265	chr10_89331657_G_A_b38	392	-0.445681	host	ENSG00000107798				N	-	intronic	intronic	1	126	3	0	0.403		
+Brain-Spinal-cord-cervical-c-1	chr10_89331310	chr10_89332949_T_C_b38	1639	0.293974	host	ENSG00000107798				N	-	intronic	intronic	1	126	2	0	0.2285		
+Brain-Spinal-cord-cervical-c-1	chr10_89331335	chr10_89331455_G_C_b38	120	-0.601639	host	ENSG00000107798				N	-	intronic	intronic	1	126	4	0	0.333		
+Brain-Spinal-cord-cervical-c-1	chr10_89331347	chr10_89351930_T_C_b38	20583	-0.335763	host	ENSG00000107798				N	-	intronic	intronic	1	126	6	0	0.3865		
+Brain-Spinal-cord-cervical-c-1	chr10_89331351	chr10_89394156_C_CCTGTGCAGCATGTTA_b38	62805	-0.531335	host	ENSG00000107798				N	-	intronic	intronic	1	126	6	1	0.161		
+Brain-Spinal-cord-cervical-c-1	chr10_89331352	chr10_89330794_T_C_b38	-558	-0.60183	host	ENSG00000107798				N	-	intronic	intronic	1	126	6	0	0.3575		
+Brain-Spinal-cord-cervical-c-1	chr10_89331742	chr10_89331455_G_C_b38	-287	1.1204	host	ENSG00000107798				N	-	intronic	intronic	1	126	9	3	0.108		
+Brain-Spinal-cord-cervical-c-1	chr10_89331776	chr10_89331455_G_C_b38	-321	-0.664319	host	ENSG00000107798				N	-	intronic	intronic	1	126	11	0	0.425		
+Brain-Spinal-cord-cervical-c-1	chr10_89331777	chr10_89331455_G_C_b38	-322	-0.708827	host	ENSG00000107798				N	-	intronic	intronic	1	126	14	3	0.154		
+Brain-Spinal-cord-cervical-c-1	chr10_89331783	chr10_89306318_A_G_b38	-25465	-0.654251	host	ENSG00000107798				N	-	intronic	intronic	1	126	13	0	0.398		
+Brain-Spinal-cord-cervical-c-1	chr10_89332065	chr10_89394156_C_CCTGTGCAGCATGTTA_b38	62091	-0.600388	host	ENSG00000107798				N	-	intronic	intronic	1	126	29	0	0.239		
+Brain-Spinal-cord-cervical-c-1	chr10_89332074	chr10_89332949_T_C_b38	875	-0.665689	host	ENSG00000107798				N	-	intronic	intronic	1	126	25	2	0.347		
+Brain-Spinal-cord-cervical-c-1	chr10_89332174	chr10_89330755_A_AT_b38	-1419	-0.864131	host	ENSG00000107798				N	-	intronic	intronic	1	126	6	34	0.0205		
+Brain-Spinal-cord-cervical-c-1	chr10_89333600	chr10_89306703_T_A_b38	-26897	-0.527601	host	ENSG00000107798				N	-	intronic	intronic	1	126	18	0	0.184		
+Brain-Spinal-cord-cervical-c-1	chr11_112021996	chr11_112095773_A_G_b38	73777	1.54719	host	ENSG00000150764		ENSG00000150764		Y	+	exonic	UTR (3')	1	126	2	121	0.0		
+Brain-Spinal-cord-cervical-c-1	chr11_117168870	chr11_118141908_C_T_b38	973038	0.887332	host	ENSG00000168092		ENSG00000168092		Y	+	exonic	UTR (3')	1	126	2	97	0.0		
+Brain-Spinal-cord-cervical-c-1	chr11_117202827	chr11_117217734_A_G_b38	14907	0.426151	host	ENSG00000149591		ENSG00000149591		Y	+	exonic	UTR (5')	1	126	30	63	0.0		
+Brain-Spinal-cord-cervical-c-1	chr11_119016070	chr11_119001694_T_C_b38	-14376	0.367903	host	ENSG00000118181		ENSG00000118181		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr11_16756926	chr11_16701912_C_T_b38	-55014	-0.478776	intergenic					Y	+	intergenic	intergenic	1	126	61	23	0.037		
+Brain-Spinal-cord-cervical-c-1	chr11_18530679	chr11_18748477_C_T_b38	217798	0.812093	host	ENSG00000151116		ENSG00000151116		N	-	exonic	UTR (3')	1	126	28	89	0.0		
+Brain-Spinal-cord-cervical-c-1	chr11_43857429	chr11_43837004_G_A_b38	-20425	-0.567671	none on edited strand			ENSG00000246250		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Spinal-cord-cervical-c-1	chr11_43857435	chr11_43825300_T_C_b38	-32135	-0.549753	none on edited strand			ENSG00000246250		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Spinal-cord-cervical-c-1	chr11_43866168	chr11_43772023_CAT_C_b38	-94145	-0.679331	none on edited strand			ENSG00000246250		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Spinal-cord-cervical-c-1	chr11_63573118	chr11_63014350_A_G_b38	-558768	-0.345849	intergenic					N	-	intergenic	intergenic	1	126	0	0	0.136		
+Brain-Spinal-cord-cervical-c-1	chr11_68614763	chr11_68640367_T_G_b38	25604	0.539987	host	ENSG00000110075		ENSG00000110075		Y	+	exonic	UTR (3')	1	126	5	53	0.013		
+Brain-Spinal-cord-cervical-c-1	chr11_767865	chr11_775275_A_G_b38	7410	0.463141	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	126	3	6	0.043		
+Brain-Spinal-cord-cervical-c-1	chr11_769112	chr11_748427_A_AT_b38	-20685	0.740943	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	126	13	10	0.073		
+Brain-Spinal-cord-cervical-c-1	chr11_770002	chr11_774982_C_A_b38	4980	-0.488714	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	126	9	64	0.0		
+Brain-Spinal-cord-cervical-c-1	chr11_77022888	chr11_76976472_T_C_b38	-46416	0.612125	host	ENSG00000078124		ENSG00000078124		Y	+	exonic	UTR (3')	1	126	60	0	0.348		
+Brain-Spinal-cord-cervical-c-1	chr11_77023912	chr11_76964480_T_C_b38	-59432	-1.51767	host	ENSG00000078124		ENSG00000078124		N	+	exonic	UTR (3')	1	126	49	26	0.045		
+Brain-Spinal-cord-cervical-c-1	chr11_77025513	chr11_76714401_G_A_b38	-311112	-0.724767	host	ENSG00000078124		ENSG00000078124		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr11_93478754	chr11_93477650_A_G_b38	-1104	-0.607649	host	ENSG00000166002		ENSG00000166002		Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr12_102050193	chr12_102005601_A_C_b38	-44592	-0.278393	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	9	117	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_102050203	chr12_102005601_A_C_b38	-44602	-0.313922	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	14	111	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_102050278	chr12_102445218_A_G_b38	394940	0.256026	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	27	99	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_109851679	chr12_109861120_A_G_b38	9441	-0.404538	host	ENSG00000139433	-0.285495	ENSG00000139433	-0.285495	Y	-	exonic	UTR (3')	1	126	0	1	0.023		
+Brain-Spinal-cord-cervical-c-1	chr12_109851752	chr12_109851696_T_G_b38	-56	-0.326095	host	ENSG00000139433	-0.284873	ENSG00000139433	-0.284873	Y	-	exonic	UTR (3')	1	126	0	0	0.0275		
+Brain-Spinal-cord-cervical-c-1	chr12_109851849	chr12_109852268_G_A_b38	419	0.580403	host	ENSG00000139433	-0.317014	ENSG00000139433	-0.317014	Y	-	exonic	UTR (3')	1	126	0	17	0.024		
+Brain-Spinal-cord-cervical-c-1	chr12_120461110	chr12_120494263_A_G_b38	33153	0.414362	host	ENSG00000257218	-0.749794	ENSG00000257218	-0.749794	Y	+	exonic	UTR (3')	1	126	42	56	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_120461182	chr12_120483358_G_A_b38	22176	0.592401	host	ENSG00000257218	-0.751758	ENSG00000257218	-0.751758	N	+	exonic	UTR (3')	1	126	38	17	0.04		
+Brain-Spinal-cord-cervical-c-1	chr12_120461211	chr12_120442803_T_A_b38	-18408	-0.25126	none on edited strand			ENSG00000257218	0.746695	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	34	89	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_120461264	chr12_120948690_G_A_b38	487426	0.537572	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	23	94	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_120461676	chr12_120473983_G_A_b38	12307	-0.221651	host	ENSG00000111786				N	-	exonic	UTR (3')	1	126	19	106	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_120763885	chr12_120807355_T_C_b38	43470	0.83263	host	ENSG00000157837		ENSG00000157837		Y	-	exonic	UTR (3')	1	126	9	41	0.021		
+Brain-Spinal-cord-cervical-c-1	chr12_131922592	chr12_131927943_C_A_b38	5351	0.79289	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	126	16	3	0.1325		
+Brain-Spinal-cord-cervical-c-1	chr12_132770838	chr12_132433656_G_A_b38	-337182	0.431413	host	ENSG00000090615		ENSG00000090615		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr12_26972445	chr12_26971595_GATTT_G_b38	-850	0.399216	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	51	75	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_50931553	chr12_51352050_C_T_b38	420497	0.300867	host	ENSG00000185432		ENSG00000185432		N	+	exonic	UTR (3')	1	126	9	113	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_50931560	chr12_51352050_C_T_b38	420490	0.272098	host	ENSG00000185432		ENSG00000185432		N	+	exonic	UTR (3')	1	126	9	111	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_53158304	chr12_53248484_G_GATTT_b38	90180	0.824722	host	ENSG00000139631		ENSG00000139631		N	-	exonic	UTR (3')	1	126	5	111	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_56229741	chr12_56220157_G_A_b38	-9584	1.14766	host	ENSG00000139579		ENSG00000139579		Y	+	exonic	UTR (3')	1	126	18	100	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_56314601	chr12_56284551_T_C_b38	-30050	0.334253	host	ENSG00000257727		ENSG00000257727		Y	-	intronic	intronic	1	126	8	117	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_64715337	chr12_63938864_G_A_b38	-776473	-0.333451	host	ENSG00000135677		ENSG00000135677		N	-	exonic	UTR (3')	1	126	17	103	0.0		
+Brain-Spinal-cord-cervical-c-1	chr12_68843262	chr12_68830617_C_A_b38	-12645	-0.723932	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	126	4	12	0.053		
+Brain-Spinal-cord-cervical-c-1	chr12_68843263	chr12_68830617_C_A_b38	-12646	-0.880731	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	126	4	0	0.46		
+Brain-Spinal-cord-cervical-c-1	chr12_68843739	chr12_68830617_C_A_b38	-13122	0.307462	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	126	3	0	0.23		
+Brain-Spinal-cord-cervical-c-1	chr12_98549424	chr12_98519084_G_T_b38	-30340	1.26774	host	ENSG00000120802		ENSG00000120802		Y	+	exonic	UTR (3')	1	126	33	34	0.03		
+Brain-Spinal-cord-cervical-c-1	chr13_110895411	chr13_110892851_A_AGT_b38	-2560	0.507383	host	ENSG00000088448		ENSG00000088448		Y	-	intronic	intronic	1	126	61	0	0.349		
+Brain-Spinal-cord-cervical-c-1	chr13_110895426	chr13_110903016_C_A_b38	7590	0.431207	host	ENSG00000088448		ENSG00000088448		Y	-	intronic	intronic	1	126	64	1	0.1725		
+Brain-Spinal-cord-cervical-c-1	chr13_21374363	chr13_21418799_G_A_b38	44436	0.209181	host	ENSG00000180776		ENSG00000180776		Y	-	exonic	UTR (3')	1	126	1	0	0.732		
+Brain-Spinal-cord-cervical-c-1	chr13_21375022	chr13_21403673_A_G_b38	28651	0.18199	host	ENSG00000180776		ENSG00000180776		N	-	exonic	UTR (3')	1	126	5	0	0.5		
+Brain-Spinal-cord-cervical-c-1	chr13_36846098	chr13_36822081_A_G_b38	-24017	0.480306	host	ENSG00000120693		ENSG00000120693		Y	-	exonic	UTR (3')	1	126	10	0	0.211		
+Brain-Spinal-cord-cervical-c-1	chr13_36846114	chr13_36821956_G_A_b38	-24158	-1.9654	host	ENSG00000120693		ENSG00000120693		Y	-	exonic	UTR (3')	1	126	7	24	0.043		
+Brain-Spinal-cord-cervical-c-1	chr13_40919549	chr13_40868980_T_C_b38	-50569	0.446558	host	ENSG00000239827				N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr13_40920112	chr13_40925479_T_C_b38	5367	0.498053	host	ENSG00000239827				N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr13_41129946	chr13_40431164_C_A_b38	-698782	-0.489871	host	ENSG00000165572		ENSG00000165572		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr13_45334031	chr13_45334032_C_T_b38	1	1.63232	host	ENSG00000133112		ENSG00000133112		Y	-	exonic	UTR (3')	1	126	63	16	0.2		
+Brain-Spinal-cord-cervical-c-1	chr13_45334037	chr13_45352169_A_G_b38	18132	0.475221	host	ENSG00000133112		ENSG00000133112		Y	-	exonic	UTR (3')	1	126	64	9	0.071		
+Brain-Spinal-cord-cervical-c-1	chr14_100294000	chr14_100300327_G_A_b38	6327	-0.588449	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	126	0	11	0.025		
+Brain-Spinal-cord-cervical-c-1	chr14_100294017	chr14_100296403_A_G_b38	2386	-0.441557	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	126	1	2	0.05		
+Brain-Spinal-cord-cervical-c-1	chr14_100296167	chr14_100303030_C_A_b38	6863	-0.678341	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	126	7	32	0.016		
+Brain-Spinal-cord-cervical-c-1	chr14_100296396	chr14_100300327_G_A_b38	3931	-0.656003	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	126	16	36	0.014		
+Brain-Spinal-cord-cervical-c-1	chr14_100296407	chr14_100300327_G_A_b38	3920	-1.05608	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	126	13	0	0.191		
+Brain-Spinal-cord-cervical-c-1	chr14_100296636	chr14_100301670_T_C_b38	5034	-0.790957	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	1	126	14	7	0.074		
+Brain-Spinal-cord-cervical-c-1	chr14_100296637	chr14_100300327_G_A_b38	3690	-0.639101	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	1	126	14	1	0.1945		
+Brain-Spinal-cord-cervical-c-1	chr14_100296651	chr14_100293401_A_C_b38	-3250	0.703766	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	1	126	19	40	0.01		
+Brain-Spinal-cord-cervical-c-1	chr14_100296862	chr14_100303030_C_A_b38	6168	0.513651	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	1	126	11	12	0.038		
+Brain-Spinal-cord-cervical-c-1	chr14_20366937	chr14_20110251_G_A_b38	-256686	-1.12775	host	ENSG00000129566		ENSG00000129566		Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr14_20449733	chr14_20449283_A_T_b38	-450	0.952945	host	ENSG00000092094	0.697572	ENSG00000092094	0.697572	Y	-	intronic	intronic	1	126	61	6	0.194		
+Brain-Spinal-cord-cervical-c-1	chr14_21024150	chr14_21024151_C_T_b38	1	-0.70919	host	ENSG00000165795		ENSG00000165795		Y	-	exonic	UTR (5')	1	126	58	30	0.035500000000000004		
+Brain-Spinal-cord-cervical-c-1	chr14_21204973	chr14_21204968_CA_C_b38	-5	1.08467	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	33	66	0.0		
+Brain-Spinal-cord-cervical-c-1	chr14_50325985	chr14_50015948_G_C_b38	-310037	0.664956	none on edited strand			ENSG00000125375		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	37	76	0.0		
+Brain-Spinal-cord-cervical-c-1	chr14_50326139	chr14_50753457_T_A_b38	427318	0.525445	host	ENSG00000125375		ENSG00000125375		N	+	exonic	UTR (3')	1	126	29	41	0.024		
+Brain-Spinal-cord-cervical-c-1	chr14_55367486	chr14_55271878_T_C_b38	-95608	0.549409	host	ENSG00000126775	0.198389	ENSG00000126775	0.198389	Y	-	exonic	UTR (3')	1	126	30	0	0.5515000000000001		
+Brain-Spinal-cord-cervical-c-1	chr14_55368348	chr14_55268394_C_T_b38	-99954	1.19743	host	ENSG00000126775	0.196056	ENSG00000126775	0.196056	Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr14_64934114	chr14_64922532_T_C_b38	-11582	-0.696309	host	ENSG00000258289		ENSG00000258289		Y	+	exonic	UTR (3')	1	126	2	12	0.031		
+Brain-Spinal-cord-cervical-c-1	chr14_64934298	chr14_64921750_A_G_b38	-12548	-0.476445	host	ENSG00000258289		ENSG00000258289		Y	+	exonic	UTR (3')	1	126	1	0	0.074		
+Brain-Spinal-cord-cervical-c-1	chr14_67566550	chr14_67566564_GC_G_b38	14	-0.458322	host	ENSG00000054690		ENSG00000054690		N	+	intronic	intronic	1	126	50	0	0.333		
+Brain-Spinal-cord-cervical-c-1	chr14_73885026	chr14_73875710_T_C_b38	-9316	0.820017	host	ENSG00000140043		ENSG00000140043		Y	+	exonic	UTR (3')	1	126	9	51	0.017		
+Brain-Spinal-cord-cervical-c-1	chr14_73885027	chr14_73913686_G_A_b38	28659	0.960257	host	ENSG00000140043				N	+	exonic	UTR (3')	1	126	9	56	0.013		
+Brain-Spinal-cord-cervical-c-1	chr14_74058084	chr14_74105171_G_A_b38	47087	0.323716	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	126	1	0	0.363		
+Brain-Spinal-cord-cervical-c-1	chr14_92118927	chr14_92119243_C_T_b38	316	0.609938	host	ENSG00000183648		ENSG00000183648		Y	-	exonic	UTR (5')	1	126	60	46	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_34146170	chr15_33457373_A_G_b38	-688797	0.636049	host	ENSG00000134152		ENSG00000134152		N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr15_41581110	chr15_41576029_G_A_b38	-5081	-0.539267	host	ENSG00000092445		ENSG00000092445		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr15_41583163	chr15_41574881_G_A_b38	-8282	-0.476808	host	ENSG00000092445		ENSG00000092445		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr15_41583405	chr15_41579710_G_T_b38	-3695	-0.648244	host	ENSG00000092445		ENSG00000092445		N	+	exonic	UTR (3')	1	126	47	9	0.071		
+Brain-Spinal-cord-cervical-c-1	chr15_44563010	chr15_45540031_A_ATT_b38	977021	0.49549	host	ENSG00000104133				N	-	exonic	UTR (3')	1	126	3	121	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_50369666	chr15_50319839_A_AAAAT_b38	-49827	0.617542	host	ENSG00000244879	0.749109	ENSG00000244879	0.749109	Y	+	exonic	exon (non-coding transcript)	1	126	46	16	0.0635		
+Brain-Spinal-cord-cervical-c-1	chr15_50369701	chr15_50358726_C_T_b38	-10975	-0.525766	host	ENSG00000244879	0.76565	ENSG00000244879	0.76565	Y	+	exonic	exon (non-coding transcript)	1	126	60	37	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_50369784	chr15_50273511_T_C_b38	-96273	-0.309383	host	ENSG00000244879	0.545274	ENSG00000244879	0.545274	Y	+	exonic	exon (non-coding transcript)	1	126	49	75	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_50369785	chr15_50356142_T_C_b38	-13643	-0.305352	host	ENSG00000244879	0.773269	ENSG00000244879	0.773269	Y	+	exonic	exon (non-coding transcript)	1	126	50	76	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_50369786	chr15_50356142_T_C_b38	-13644	-0.304466	host	ENSG00000244879	0.773269	ENSG00000244879	0.773269	Y	+	exonic	exon (non-coding transcript)	1	126	48	76	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_50369787	chr15_50270366_C_T_b38	-99421	-0.331695	host	ENSG00000244879	0.515998	ENSG00000244879	0.515998	Y	+	exonic	exon (non-coding transcript)	1	126	47	63	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_50703158	chr15_50750617_G_T_b38	47459	-0.461952	host	ENSG00000138600		ENSG00000138600		Y	-	exonic	UTR (3')	1	126	40	10	0.0745		
+Brain-Spinal-cord-cervical-c-1	chr15_52634216	chr15_52553711_CAG_C_b38	-80505	-0.349756	host	ENSG00000047346		ENSG00000047346		N	-	intronic	intronic	1	126	43	83	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_55317492	chr15_55303984_A_G_b38	-13508	0.665289	host	ENSG00000225973		ENSG00000225973		Y	-	exonic	UTR (3')	1	126	16	76	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_55317493	chr15_55293507_A_G_b38	-23986	0.554365	host	ENSG00000225973		ENSG00000225973		Y	-	exonic	UTR (3')	1	126	17	83	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_63070302	chr15_63085105_T_A_b38	14803	-0.835255	host	ENSG00000140416		ENSG00000140416		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr15_64154774	chr15_64154773_C_G_b38	-1	-1.17671	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	126	10	28	0.033		
+Brain-Spinal-cord-cervical-c-1	chr15_64154842	chr15_64124422_G_A_b38	-30420	0.635951	host	ENSG00000157734		ENSG00000157734		N	+	exonic	UTR (3')	1	126	26	2	0.1355		
+Brain-Spinal-cord-cervical-c-1	chr15_64155223	chr15_64135505_A_C_b38	-19718	-0.541323	host	ENSG00000157734		ENSG00000157734		N	+	exonic	UTR (3')	1	126	8	8	0.042		
+Brain-Spinal-cord-cervical-c-1	chr15_64155237	chr15_64154766_G_A_b38	-471	-0.645207	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	126	9	0	0.326		
+Brain-Spinal-cord-cervical-c-1	chr15_64155442	chr15_64153482_GC_G_b38	-1960	-0.34805	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	126	8	0	0.1815		
+Brain-Spinal-cord-cervical-c-1	chr15_66333607	chr15_66232826_C_T_b38	-100781	0.548324	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	3	100	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_75353371	chr15_75336500_C_G_b38	-16871	0.544205	host	ENSG00000140398		ENSG00000140398		Y	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr15_78235873	chr15_78243095_C_G_b38	7222	0.327047	host	ENSG00000103740	-0.378349	ENSG00000103740	-0.378349	N	-	intronic	intronic	1	126	61	0	0.288		
+Brain-Spinal-cord-cervical-c-1	chr15_78978226	chr15_78984905_A_C_b38	6679	-1.49139	host	ENSG00000058335		ENSG00000058335		N	-	intronic	intronic	1	126	58	23	0.0385		
+Brain-Spinal-cord-cervical-c-1	chr15_78978227	chr15_78973524_G_A_b38	-4703	-0.58181	host	ENSG00000058335		ENSG00000058335		N	-	intronic	intronic	1	126	60	7	0.09		
+Brain-Spinal-cord-cervical-c-1	chr15_78978230	chr15_79007251_A_G_b38	29021	2.27942	host	ENSG00000058335		ENSG00000058335		N	-	intronic	intronic	1	126	63	58	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_84643665	chr15_84643645_ACTTGGCTCCGTGTTCCAT_A_b38	-20	0.334649	host	ENSG00000177082				N	-	exonic	CDS	1	126	51	75	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_85119396	chr15_84926894_C_G_b38	-192502	-0.261334	host	ENSG00000073417		ENSG00000073417		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr15_89200620	chr15_88327931_A_G_b38	-872689	0.614823	host	ENSG00000140526		ENSG00000140526		N	+	exonic	UTR (3')	1	126	46	75	0.0		
+Brain-Spinal-cord-cervical-c-1	chr15_89899374	chr15_89880061_T_C_b38	-19313	0.728248	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr15_89901422	chr15_89901449_G_T_b38	27	-0.780757	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	126	29	2	0.174		
+Brain-Spinal-cord-cervical-c-1	chr15_89901453	chr15_89901449_G_T_b38	-4	-0.596841	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	126	44	5	0.1355		
+Brain-Spinal-cord-cervical-c-1	chr15_89901461	chr15_89826522_T_C_b38	-74939	0.640269	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	126	30	6	0.0815		
+Brain-Spinal-cord-cervical-c-1	chr15_89901476	chr15_89901449_G_T_b38	-27	-0.502744	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	1	126	37	0	0.367		
+Brain-Spinal-cord-cervical-c-1	chr15_90083360	chr15_90083359_C_A_b38	-1	-0.700614	host	ENSG00000182054		ENSG00000182054		Y	-	exonic	UTR (3')	1	126	9	20	0.057		
+Brain-Spinal-cord-cervical-c-1	chr16_1361127	chr16_1361128_C_T_b38	1	-1.01597	host	ENSG00000090581		ENSG00000090581		Y	+	intronic	intronic	1	126	61	1	0.345		
+Brain-Spinal-cord-cervical-c-1	chr16_15411542	chr16_15510011_C_A_b38	98469	0.553849	host	ENSG00000156968				N	+	exonic	UTR (3')	1	126	54	61	0.0		
+Brain-Spinal-cord-cervical-c-1	chr16_15700515	chr16_15701191_T_C_b38	676	1.01365	host	ENSG00000072864	0.392065	ENSG00000072864	0.392065	Y	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_15701178	chr16_15700528_C_T_b38	-650	-2.33645	host	ENSG00000072864		ENSG00000072864		Y	+	intronic	intronic	1	126	50	17	0.309		
+Brain-Spinal-cord-cervical-c-1	chr16_15701244	chr16_15654523_G_C_b38	-46721	0.600834	host	ENSG00000072864	0.316469	ENSG00000072864	0.316469	Y	+	intronic	intronic	1	126	25	41	0.022		
+Brain-Spinal-cord-cervical-c-1	chr16_15732866	chr16_15727006_C_T_b38	-5860	-0.582873	host	ENSG00000133392		ENSG00000133392		Y	-	intronic	intronic	1	126	33	88	0.0		
+Brain-Spinal-cord-cervical-c-1	chr16_24875367	chr16_24875406_A_ACTT_b38	39	-0.497858	host	ENSG00000158865		ENSG00000158865		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_24920467	chr16_24914993_T_G_b38	-5474	-0.929804	host	ENSG00000140750	0.483747	ENSG00000140750	0.483747	N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_24921947	chr16_24910624_C_A_b38	-11323	-1.4319	host	ENSG00000140750	0.497471	ENSG00000140750	0.497471	N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_24921959	chr16_24931749_T_TG_b38	9790	-1.16514	host	ENSG00000140750	0.481073	ENSG00000140750	0.481073	N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_24922000	chr16_24996228_G_T_b38	74228	-1.50699	host	ENSG00000140750	0.47704	ENSG00000140750	0.47704	N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_31040970	chr16_31002926_G_A_b38	-38044	-1.05962	host	ENSG00000103496		ENSG00000103496		Y	+	intronic	intronic	1	126	41	0	0.821		
+Brain-Spinal-cord-cervical-c-1	chr16_50317895	chr16_50337298_T_G_b38	19403	0.450637	host	ENSG00000121281		ENSG00000121281		Y	+	exonic	UTR (3')	1	126	4	122	0.0		
+Brain-Spinal-cord-cervical-c-1	chr16_50317896	chr16_50337298_T_G_b38	19402	0.433283	host	ENSG00000121281				N	+	exonic	UTR (3')	1	126	4	119	0.0		
+Brain-Spinal-cord-cervical-c-1	chr16_58513168	chr16_58644487_G_A_b38	131319	0.767857	host	ENSG00000103034		ENSG00000103034		Y	+	exonic	UTR (3')	1	126	0	21	0.022		
+Brain-Spinal-cord-cervical-c-1	chr16_69322876	chr16_69322791_C_T_b38	-85	1.07386	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr16_69322885	chr16_69440943_G_A_b38	118058	0.73713	host	ENSG00000213380				N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr16_69702644	chr16_69596950_C_T_b38	-105694	-0.545567	host	ENSG00000102908		ENSG00000102908		Y	+	exonic	UTR (3')	1	126	34	12	0.079		
+Brain-Spinal-cord-cervical-c-1	chr16_74448578	chr16_74323041_C_T_b38	-125537	0.71646	host	ENSG00000090863		ENSG00000090863		N	-	exonic	UTR (3')	1	126	14	97	0.0		
+Brain-Spinal-cord-cervical-c-1	chr16_75445424	chr16_75385849_T_G_b38	-59575	-0.42474	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76554673	chr16_76554516_G_A_b38	-157	-0.563849	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76554675	chr16_76555875_A_G_b38	1200	-0.427894	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76554687	chr16_76555031_G_T_b38	344	-0.352489	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76554690	chr16_76555875_A_G_b38	1185	-0.968559	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76554993	chr16_76552642_A_G_b38	-2351	-0.538218	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76555004	chr16_76555572_C_T_b38	568	0.420955	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76555011	chr16_76555572_C_T_b38	561	0.571742	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76555035	chr16_76528882_G_A_b38	-26153	-0.509192	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76555037	chr16_76555572_C_T_b38	535	-0.74298	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_76555042	chr16_76552642_A_G_b38	-2400	-0.498217	host	ENSG00000152910				N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_80980779	chr16_80995762_C_G_b38	14983	0.319221	host	ENSG00000103121		ENSG00000103121		Y	-	exonic	UTR (3')	1	126	2	0	0.528		
+Brain-Spinal-cord-cervical-c-1	chr16_88717971	chr16_88718798_C_T_b38	827	-0.675942	host	ENSG00000103335		ENSG00000103335		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_88718836	chr16_88718798_C_T_b38	-38	0.728261	host	ENSG00000103335		ENSG00000103335		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr16_89563498	chr16_89563804_T_A_b38	306	1.18614	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	126	38	6	0.129		
+Brain-Spinal-cord-cervical-c-1	chr16_89563499	chr16_89563804_T_A_b38	305	0.916535	host	ENSG00000167526		ENSG00000167526		Y	+	exonic	UTR (3')	1	126	44	58	0.0		
+Brain-Spinal-cord-cervical-c-1	chr16_9110918	chr16_9106381_A_G_b38	-4537	-0.603349	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	126	50	8	0.08		
+Brain-Spinal-cord-cervical-c-1	chr17_1004014	chr17_1004075_C_T_b38	61	-0.724938	host	ENSG00000159842		ENSG00000159842		Y	-	exonic	UTR (3')	1	126	0	10	0.0175		
+Brain-Spinal-cord-cervical-c-1	chr17_12994499	chr17_12817354_T_C_b38	-177145	0.499669	host	ENSG00000006744		ENSG00000006744		N	-	exonic	CDS	1	126	6	117	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_15977592	chr17_16025286_G_C_b38	47694	-0.363854	host	ENSG00000214941		ENSG00000214941		Y	-	exonic	UTR (3')	1	126	37	78	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_212997	chr17_215819_G_T_b38	2822	-0.49608	host	ENSG00000181031	0.906914	ENSG00000181031	0.906914	Y	-	exonic	UTR (3')	1	126	58	60	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_213132	chr17_215523_C_T_b38	2391	-0.620742	host	ENSG00000181031	0.905163	ENSG00000181031	0.905163	Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr17_30186159	chr17_30139239_G_A_b38	-46920	0.592274	host	ENSG00000126653		ENSG00000126653		Y	+	exonic	UTR (3')	1	126	2	13	0.032		
+Brain-Spinal-cord-cervical-c-1	chr17_3501741	chr17_3505836_T_C_b38	4095	-0.915677	host	ENSG00000108381		ENSG00000108381		Y	+	exonic	UTR (3')	1	126	6	10	0.068		
+Brain-Spinal-cord-cervical-c-1	chr17_3661417	chr17_3661542_ACT_A_b38	125	1.09107	host	ENSG00000040531	-0.45843	ENSG00000040531	-0.45843	Y	+	exonic	UTR (3')	1	126	27	78	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_37477987	chr17_37477986_C_T_b38	-1	1.14445	host	ENSG00000276234		ENSG00000276234		Y	+	exonic	UTR (3')	1	126	66	37	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_38849925	chr17_38846410_C_T_b38	-3515	-0.573726	host	ENSG00000125691		ENSG00000125691		Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr17_40283037	chr17_39607676_G_A_b38	-675361	0.659943	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr17_40283394	chr17_40232666_A_T_b38	-50728	0.898047	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr17_43139828	chr17_43116191_C_CT_b38	-23637	0.695288	host	ENSG00000198496	-1.18129	ENSG00000198496	-1.18129	Y	+	exonic	exon (non-coding transcript)	1	126	52	43	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_43139838	chr17_43116191_C_CT_b38	-23647	0.753142	host	ENSG00000198496	-1.18129	ENSG00000198496	-1.18129	Y	+	exonic	exon (non-coding transcript)	1	126	51	33	0.023		
+Brain-Spinal-cord-cervical-c-1	chr17_43139861	chr17_43020464_G_T_b38	-119397	0.651009	host	ENSG00000198496	-1.05213	ENSG00000198496	-1.05213	Y	+	exonic	exon (non-coding transcript)	1	126	47	43	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_43877233	chr17_43871057_C_CTTTTT_b38	-6176	-0.912918	host	ENSG00000108852		ENSG00000108852		Y	-	exonic	UTR (3')	1	126	6	98	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_46548839	chr17_46015363_TAAA_T_b38	-533476	-0.43796	host	ENSG00000238083	1.11361	ENSG00000238083	1.11361	Y	+	exonic	CDS	1	126	32	94	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_46549288	chr17_46280411_C_T_b38	-268877	-0.463019	host	ENSG00000238083	1.11361			N	+	exonic	CDS	1	126	57	69	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_6121444	chr17_6121466_G_T_b38	22	0.705647	host	ENSG00000179314		ENSG00000179314		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr17_64322726	chr17_64322640_G_A_b38	-86	1.12276	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	126	5	19	0.074		
+Brain-Spinal-cord-cervical-c-1	chr17_64322728	chr17_64304354_T_C_b38	-18374	0.535525	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	126	4	58	0.0075		
+Brain-Spinal-cord-cervical-c-1	chr17_64322804	chr17_64319386_T_C_b38	-3418	-0.55237	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	126	12	41	0.015		
+Brain-Spinal-cord-cervical-c-1	chr17_64322813	chr17_64330722_T_C_b38	7909	-0.46667	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	126	9	88	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_64322886	chr17_64332968_C_CA_b38	10082	-0.418134	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	126	5	0	0.111		
+Brain-Spinal-cord-cervical-c-1	chr17_64322892	chr17_64322640_G_A_b38	-252	-0.618246	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	126	7	33	0.022		
+Brain-Spinal-cord-cervical-c-1	chr17_68975233	chr17_69116315_C_G_b38	141082	-0.399007	host	ENSG00000154258	0.702748			N	-	exonic	UTR (3')	1	126	15	106	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975254	chr17_69116315_C_G_b38	141061	-0.441252	host	ENSG00000154258	0.702748	ENSG00000154258	0.702748	Y	-	exonic	UTR (3')	1	126	15	110	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975255	chr17_69116315_C_G_b38	141060	-0.455021	host	ENSG00000154258	0.702748	ENSG00000154258	0.702748	Y	-	exonic	UTR (3')	1	126	15	109	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975261	chr17_69116315_C_G_b38	141054	-0.467632	host	ENSG00000154258	0.702748			N	-	exonic	UTR (3')	1	126	16	97	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975270	chr17_69082543_G_A_b38	107273	-0.408643	host	ENSG00000154258	0.737699			N	-	exonic	UTR (3')	1	126	18	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975273	chr17_69092897_C_T_b38	117624	-0.40951	host	ENSG00000154258	0.779273			N	-	exonic	UTR (3')	1	126	18	103	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975274	chr17_69116315_C_G_b38	141041	-0.45975	host	ENSG00000154258	0.702748			N	-	exonic	UTR (3')	1	126	18	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975282	chr17_69113521_G_A_b38	138239	-0.494406	host	ENSG00000154258	0.760708			N	-	exonic	UTR (3')	1	126	19	106	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975283	chr17_69092897_C_T_b38	117614	-0.452572	host	ENSG00000154258	0.779273			N	-	exonic	UTR (3')	1	126	19	102	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975289	chr17_69113521_G_A_b38	138232	-0.45376	host	ENSG00000154258	0.760708			N	-	exonic	UTR (3')	1	126	21	100	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975290	chr17_69113521_G_A_b38	138231	-0.499804	host	ENSG00000154258	0.760708			N	-	exonic	UTR (3')	1	126	20	104	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975299	chr17_69113521_G_A_b38	138222	-0.401836	host	ENSG00000154258	0.760708			N	-	exonic	UTR (3')	1	126	19	98	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975307	chr17_69113521_G_A_b38	138214	-0.424158	host	ENSG00000154258	0.760708	ENSG00000154258	0.760708	Y	-	exonic	UTR (3')	1	126	19	99	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_68975329	chr17_69111549_C_T_b38	136220	-0.380533	host	ENSG00000154258	0.71128			N	-	exonic	UTR (3')	1	126	24	102	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_7419167	chr17_7419142_C_G_b38	-25	0.699207	host	ENSG00000169992		ENSG00000169992		Y	+	exonic	UTR (3')	1	126	1	19	0.023		
+Brain-Spinal-cord-cervical-c-1	chr17_75889923	chr17_75890807_A_G_b38	884	1.46967	host	ENSG00000141569	0.520395	ENSG00000141569	0.520395	Y	-	exonic	UTR (3')	1	126	38	12	0.22		
+Brain-Spinal-cord-cervical-c-1	chr17_75890794	chr17_75839094_T_C_b38	-51700	-0.629234	host	ENSG00000141569	0.469394	ENSG00000141569	0.469394	Y	-	exonic	CDS	1	126	61	13	0.059		
+Brain-Spinal-cord-cervical-c-1	chr17_75944359	chr17_76915117_T_C_b38	970758	-0.912482	host	ENSG00000161533				N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr17_78674672	chr17_78797646_G_A_b38	122974	0.834974	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	126	0	34	0.007		
+Brain-Spinal-cord-cervical-c-1	chr17_78674747	chr17_78674729_A_C_b38	-18	-0.721216	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	126	0	23	0.015		
+Brain-Spinal-cord-cervical-c-1	chr17_78674793	chr17_78681399_A_G_b38	6606	0.643596	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	126	0	53	0.004		
+Brain-Spinal-cord-cervical-c-1	chr17_81112210	chr17_81074667_C_T_b38	-37543	0.590932	none on edited strand			ENSG00000175866	-0.586087	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	18	108	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81112865	chr17_81101017_C_T_b38	-11848	0.527466	host	ENSG00000175866	-0.568169	ENSG00000175866	-0.568169	N	+	intronic	intronic	1	126	30	91	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81112881	chr17_81113737_G_C_b38	856	0.576587	host	ENSG00000175866	-0.564214	ENSG00000175866	-0.564214	N	+	intronic	intronic	1	126	36	71	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81112889	chr17_81101017_C_T_b38	-11872	0.472142	host	ENSG00000175866	-0.568169	ENSG00000175866	-0.568169	N	+	intronic	intronic	1	126	32	93	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81112890	chr17_81101017_C_T_b38	-11873	0.469345	host	ENSG00000175866	-0.568169	ENSG00000175866	-0.568169	N	+	intronic	intronic	1	126	30	94	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81112891	chr17_81101017_C_T_b38	-11874	0.522684	host	ENSG00000175866	-0.568169	ENSG00000175866	-0.568169	N	+	intronic	intronic	1	126	30	94	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81112893	chr17_81101017_C_T_b38	-11876	0.490361	host	ENSG00000175866	-0.568169	ENSG00000175866	-0.568169	N	+	intronic	intronic	1	126	30	94	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81112981	chr17_81101017_C_T_b38	-11964	0.442879	host	ENSG00000175866	-0.568169	ENSG00000175866	-0.568169	N	+	intronic	intronic	1	126	24	97	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81113033	chr17_81113737_G_C_b38	704	0.550409	host	ENSG00000175866	-0.564214	ENSG00000175866	-0.564214	N	+	intronic	intronic	1	126	34	74	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81113037	chr17_81073478_A_G_b38	-39559	0.555323	host	ENSG00000175866	-0.497718	ENSG00000175866	-0.497718	N	+	intronic	intronic	1	126	31	77	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81113042	chr17_81101017_C_T_b38	-12025	0.536374	host	ENSG00000175866	-0.568169	ENSG00000175866	-0.568169	N	+	intronic	intronic	1	126	35	73	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81113142	chr17_81113737_G_C_b38	595	0.486078	host	ENSG00000175866	-0.564214	ENSG00000175866	-0.564214	N	+	intronic	intronic	1	126	38	81	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81114254	chr17_81067334_G_C_b38	-46920	0.406302	host	ENSG00000175866	-0.49656	ENSG00000175866	-0.49656	N	+	intronic	intronic	1	126	30	95	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_81681398	chr17_81674706_T_C_b38	-6692	0.30407	host	ENSG00000214087	-0.733018	ENSG00000214087	-0.733018	Y	-	exonic	UTR (3')	1	126	5	112	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_82656759	chr17_82666173_C_T_b38	9414	0.417006	none on edited strand			ENSG00000141542		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	26	90	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_82656867	chr17_82655541_G_C_b38	-1326	-0.402629	none on edited strand			ENSG00000141542		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	49	67	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_82656894	chr17_82664468_G_A_b38	7574	0.323217	none on edited strand			ENSG00000141542		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	43	77	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_82656920	chr17_82657057_T_C_b38	137	-0.406249	none on edited strand			ENSG00000141542		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	38	81	0.0		
+Brain-Spinal-cord-cervical-c-1	chr17_9914257	chr17_9914557_G_A_b38	300	-0.602276	host	ENSG00000007237		ENSG00000007237		N	-	exonic	UTR (3')	1	126	0	59	0.004		
+Brain-Spinal-cord-cervical-c-1	chr17_9914429	chr17_9915809_T_C_b38	1380	-0.488069	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	126	1	55	0.005		
+Brain-Spinal-cord-cervical-c-1	chr18_13103541	chr18_13049949_G_GA_b38	-53592	0.403592	host	ENSG00000101639	-0.969018	ENSG00000101639	-0.969018	Y	+	exonic	CDS	1	126	35	90	0.0		
+Brain-Spinal-cord-cervical-c-1	chr18_23532340	chr18_24189406_C_T_b38	657066	1.08721	host	ENSG00000141458		ENSG00000141458		N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr18_62577765	chr18_62589965_A_G_b38	12200	0.61222	host	ENSG00000141664		ENSG00000141664		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr18_74576245	chr18_74577316_G_A_b38	1071	0.60338	host	ENSG00000150656		ENSG00000150656		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr18_74576251	chr18_74577316_G_A_b38	1065	0.983874	host	ENSG00000150656		ENSG00000150656		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr18_74576277	chr18_74576370_G_A_b38	93	0.98508	host	ENSG00000150656		ENSG00000150656		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr18_74576339	chr18_74577316_G_A_b38	977	0.961055	host	ENSG00000150656		ENSG00000150656		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr18_74576348	chr18_74576370_G_A_b38	22	1.16085	host	ENSG00000150656		ENSG00000150656		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr18_74576350	chr18_74576370_G_A_b38	20	0.966277	host	ENSG00000150656		ENSG00000150656		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr18_74576354	chr18_74576370_G_A_b38	16	0.665051	host	ENSG00000150656		ENSG00000150656		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr18_74576400	chr18_74576370_G_A_b38	-30	0.663762	host	ENSG00000150656		ENSG00000150656		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr19_10553581	chr19_10556965_G_C_b38	3384	-0.228463	host	ENSG00000129347	0.767312	ENSG00000129347	0.767312	Y	-	exonic	UTR (3')	1	126	42	84	0.0		
+Brain-Spinal-cord-cervical-c-1	chr19_10553590	chr19_10565861_C_A_b38	12271	-0.256601	host	ENSG00000129347	0.758206	ENSG00000129347	0.758206	Y	-	exonic	UTR (3')	1	126	42	82	0.0		
+Brain-Spinal-cord-cervical-c-1	chr19_10711689	chr19_11323909_A_G_b38	612220	0.684072	host	ENSG00000213339		ENSG00000213339		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr19_1087007	chr19_1088286_T_C_b38	1279	-0.237089	host	ENSG00000099817		ENSG00000099817		Y	-	exonic	UTR (3')	1	126	20	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr19_10933113	chr19_10894945_G_A_b38	-38168	1.19843	host	ENSG00000142444		ENSG00000142444		Y	+	intronic	intronic	1	126	65	28	0.033		
+Brain-Spinal-cord-cervical-c-1	chr19_11449612	chr19_11449938_G_T_b38	326	0.373361	host	ENSG00000130175		ENSG00000130175		Y	+	intronic	intronic	1	126	1	0	0.614		
+Brain-Spinal-cord-cervical-c-1	chr19_12632581	chr19_11937207_T_C_b38	-695374	0.440105	host	ENSG00000173875				N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr19_13761030	chr19_13761044_C_T_b38	14	0.377154	host	ENSG00000104957		ENSG00000104957		Y	+	intronic	intronic	1	126	64	0	0.511		
+Brain-Spinal-cord-cervical-c-1	chr19_13772565	chr19_13773986_T_C_b38	1421	1.04773	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	126	32	4	0.14150000000000001		
+Brain-Spinal-cord-cervical-c-1	chr19_13773384	chr19_13789245_A_G_b38	15861	-0.668667	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	126	9	0	0.425		
+Brain-Spinal-cord-cervical-c-1	chr19_13773912	chr19_13778631_C_T_b38	4719	1.18009	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	126	9	38	0.023		
+Brain-Spinal-cord-cervical-c-1	chr19_13773928	chr19_13787746_C_A_b38	13818	0.404731	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	126	7	0	0.463		
+Brain-Spinal-cord-cervical-c-1	chr19_18365386	chr19_18366207_A_G_b38	821	-0.916334	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	126	14	73	0.0		
+Brain-Spinal-cord-cervical-c-1	chr19_18367005	chr19_18388974_C_G_b38	21969	1.05109	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	126	14	41	0.032		
+Brain-Spinal-cord-cervical-c-1	chr19_18367006	chr19_18367004_G_A_b38	-2	0.764678	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	126	12	51	0.0175		
+Brain-Spinal-cord-cervical-c-1	chr19_18367105	chr19_18367130_C_T_b38	25	-0.816976	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	126	18	9	0.076		
+Brain-Spinal-cord-cervical-c-1	chr19_18781924	chr19_18781918_C_A_b38	-6	-0.984653	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	126	25	2	0.212		
+Brain-Spinal-cord-cervical-c-1	chr19_18781979	chr19_18778892_C_T_b38	-3087	-0.542303	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	126	35	2	0.25		
+Brain-Spinal-cord-cervical-c-1	chr19_21288458	chr19_21288032_ACAC_A_b38	-426	0.99245	intergenic					N	-	intergenic	intergenic	1	126	53	21	0.04		
+Brain-Spinal-cord-cervical-c-1	chr19_21292092	chr19_21471950_TG_T_b38	179858	-0.38818	host	ENSG00000182141		ENSG00000182141		N	-	exonic	UTR (3')	1	126	63	0	0.345		
+Brain-Spinal-cord-cervical-c-1	chr19_21292139	chr19_21347928_C_T_b38	55789	0.317114	host	ENSG00000182141		ENSG00000182141		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr19_2231054	chr19_1548014_G_A_b38	-683040	0.525283	host	ENSG00000104885				N	+	exonic	UTR (3')	1	126	50	65	0.0		
+Brain-Spinal-cord-cervical-c-1	chr19_2248198	chr19_2248153_T_TGGAGTCCACCCTCCAGCCCCC_b38	-45	2.02819	host	ENSG00000104897		ENSG00000104897		N	+	exonic	CDS	1	126	1	60	0.007		
+Brain-Spinal-cord-cervical-c-1	chr19_35331599	chr19_35331596_G_A_b38	-3	-0.543073	host	ENSG00000012124				N	+	intronic	intronic	1	126	59	8	0.059		
+Brain-Spinal-cord-cervical-c-1	chr19_3536814	chr19_2971592_T_C_b38	-565222	1.38812	host	ENSG00000105325		ENSG00000105325		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr19_3540318	chr19_3540771_T_C_b38	453	-0.607929	host	ENSG00000161091		ENSG00000161091		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr19_36033549	chr19_36129010_C_T_b38	95461	-0.254791	host	ENSG00000267698		ENSG00000267698		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr19_36033590	chr19_36129010_C_T_b38	95420	-0.289772	host	ENSG00000267698		ENSG00000267698		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr19_39493305	chr19_39486044_T_C_b38	-7261	0.715027	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	0						
+Brain-Spinal-cord-cervical-c-1	chr19_50488036	chr19_50465410_G_A_b38	-22626	0.556554	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	48	1	0.106		
+Brain-Spinal-cord-cervical-c-1	chr19_52617465	chr19_52618551_C_T_b38	1086	1.41328	host	ENSG00000167766	0.466031	ENSG00000167766	0.466031	Y	-	exonic	UTR (5')	1	126	33	6	0.21		
+Brain-Spinal-cord-cervical-c-1	chr19_52617468	chr19_52618551_C_T_b38	1083	1.25765	host	ENSG00000167766	0.466031	ENSG00000167766	0.466031	Y	-	exonic	UTR (5')	1	126	33	0	0.7		
+Brain-Spinal-cord-cervical-c-1	chr19_52617474	chr19_52618551_C_T_b38	1077	1.50989	host	ENSG00000167766	0.466031	ENSG00000167766	0.466031	Y	-	exonic	UTR (5')	1	126	34	0	0.614		
+Brain-Spinal-cord-cervical-c-1	chr19_52617551	chr19_52618551_C_T_b38	1000	0.645351	host	ENSG00000167766	0.466031	ENSG00000167766	0.466031	Y	-	exonic	UTR (5')	0						
+Brain-Spinal-cord-cervical-c-1	chr19_52617559	chr19_52615776_T_C_b38	-1783	0.579543	host	ENSG00000167766	0.462741	ENSG00000167766	0.462741	Y	-	exonic	UTR (5')	0						
+Brain-Spinal-cord-cervical-c-1	chr19_52618317	chr19_52618316_G_A_b38	-1	-0.641681	host	ENSG00000167766	0.458444	ENSG00000167766	0.458444	Y	-	intronic	intronic	1	126	65	15	0.048		
+Brain-Spinal-cord-cervical-c-1	chr19_52618482	chr19_52615776_T_C_b38	-2706	1.02197	host	ENSG00000167766	0.462741	ENSG00000167766	0.462741	Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr19_52618491	chr19_52616555_C_T_b38	-1936	0.450286	host	ENSG00000167766	0.456328	ENSG00000167766	0.456328	Y	-	intronic	intronic	1	126	66	1	0.2175		
+Brain-Spinal-cord-cervical-c-1	chr19_52618534	chr19_52618551_C_T_b38	17	0.379783	host	ENSG00000167766	0.466031	ENSG00000167766	0.466031	Y	-	intronic	intronic	1	126	61	0	0.528		
+Brain-Spinal-cord-cervical-c-1	chr19_52618535	chr19_52615776_T_C_b38	-2759	0.770072	host	ENSG00000167766	0.462741	ENSG00000167766	0.462741	Y	-	intronic	intronic	1	126	60	0	0.247		
+Brain-Spinal-cord-cervical-c-1	chr19_52618543	chr19_52619999_T_C_b38	1456	0.840047	host	ENSG00000167766		ENSG00000167766		Y	-	intronic	intronic	1	126	62	3	0.113		
+Brain-Spinal-cord-cervical-c-1	chr19_52618590	chr19_52618249_G_A_b38	-341	0.550325	host	ENSG00000167766	0.462741	ENSG00000167766	0.462741	Y	-	intronic	intronic	1	126	63	14	0.042		
+Brain-Spinal-cord-cervical-c-1	chr19_52618624	chr19_52616555_C_T_b38	-2069	-0.390954	host	ENSG00000167766	0.456328	ENSG00000167766	0.456328	Y	-	intronic	intronic	1	126	52	0	0.444		
+Brain-Spinal-cord-cervical-c-1	chr19_53874769	chr19_53876319_C_T_b38	1550	-1.2168	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	1	126	58	59	0.0		
+Brain-Spinal-cord-cervical-c-1	chr19_53875799	chr19_53874845_G_A_b38	-954	-0.824808	host	ENSG00000179820		ENSG00000179820		Y	+	exonic	UTR (3')	1	126	6	25	0.03		
+Brain-Spinal-cord-cervical-c-1	chr19_57222528	chr19_57222138_C_G_b38	-390	0.798001	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr19_6441851	chr19_6436846_T_C_b38	-5005	-1.0554	host	ENSG00000125648		ENSG00000125648		Y	-	exonic	UTR (3')	1	126	0	8	0.0575		
+Brain-Spinal-cord-cervical-c-1	chr19_8263025	chr19_8195528_A_C_b38	-67497	0.736428	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_100290340	chr1_99348705_G_A_b38	-941635	0.578446	host	ENSG00000137996		ENSG00000137996		Y	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_10380496	chr1_10357996_T_C_b38	-22500	0.69562	host	ENSG00000054523	0.232266	ENSG00000054523	0.232266	Y	+	exonic	UTR (3')	1	126	1	86	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_108930547	chr1_108956778_G_A_b38	26231	0.956475	host	ENSG00000121940				N	-	exonic	UTR (3')	1	126	7	22	0.024		
+Brain-Spinal-cord-cervical-c-1	chr1_108930785	chr1_109518088_C_T_b38	587303	0.637708	host	ENSG00000121957				N	+	exonic	UTR (3')	1	126	15	102	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_108932002	chr1_108868014_C_T_b38	-63988	-0.413125	host	ENSG00000121957				N	+	exonic	UTR (3')	1	126	9	0	0.174		
+Brain-Spinal-cord-cervical-c-1	chr1_108932154	chr1_108930395_C_T_b38	-1759	-0.474154	host	ENSG00000121957		ENSG00000121957		Y	+	exonic	UTR (3')	1	126	5	0	0.186		
+Brain-Spinal-cord-cervical-c-1	chr1_108932163	chr1_108930395_C_T_b38	-1768	-0.57015	host	ENSG00000121957		ENSG00000121957		Y	+	exonic	UTR (3')	1	126	5	4	0.138		
+Brain-Spinal-cord-cervical-c-1	chr1_109063646	chr1_109063648_G_T_b38	2	-0.691994	host	ENSG00000197780		ENSG00000197780		Y	-	intronic	intronic	1	126	3	36	0.014		
+Brain-Spinal-cord-cervical-c-1	chr1_109735291	chr1_109736980_T_G_b38	1689	-0.527224	host	ENSG00000134202	1.26006	ENSG00000134202	1.26006	Y	-	exonic	UTR (3')	1	126	22	103	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_109735304	chr1_109737630_ATCC_A_b38	2326	-0.477828	host	ENSG00000134202	1.01149	ENSG00000134202	1.01149	Y	-	exonic	UTR (3')	1	126	21	103	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_109735353	chr1_109728936_C_T_b38	-6417	-0.536036	host	ENSG00000134202	1.33199	ENSG00000134202	1.33199	Y	-	exonic	UTR (3')	1	126	23	103	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_11287946	chr1_11267386_A_G_b38	-20560	1.47096	host	ENSG00000120942		ENSG00000120942		Y	+	exonic	UTR (3')	1	126	41	80	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_1428746	chr1_1426261_C_T_b38	-2485	-0.133388	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.3735		
+Brain-Spinal-cord-cervical-c-1	chr1_1428853	chr1_1430020_G_C_b38	1167	0.398434	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.054		
+Brain-Spinal-cord-cervical-c-1	chr1_1428879	chr1_1428763_A_G_b38	-116	0.453101	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.128		
+Brain-Spinal-cord-cervical-c-1	chr1_1429011	chr1_1433374_T_C_b38	4363	0.149171	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.144		
+Brain-Spinal-cord-cervical-c-1	chr1_1429022	chr1_1430020_G_C_b38	998	0.530986	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.175		
+Brain-Spinal-cord-cervical-c-1	chr1_1429152	chr1_1547675_G_A_b38	118523	-0.379612	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.0335		
+Brain-Spinal-cord-cervical-c-1	chr1_1429201	chr1_1430020_G_C_b38	819	0.540926	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.125		
+Brain-Spinal-cord-cervical-c-1	chr1_1429986	chr1_1479704_G_A_b38	49718	-0.248148	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.131		
+Brain-Spinal-cord-cervical-c-1	chr1_1429987	chr1_1430020_G_C_b38	33	-0.260065	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.103		
+Brain-Spinal-cord-cervical-c-1	chr1_1429990	chr1_1430020_G_C_b38	30	-0.249528	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.131		
+Brain-Spinal-cord-cervical-c-1	chr1_1429997	chr1_1430020_G_C_b38	23	-0.7641	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.023		
+Brain-Spinal-cord-cervical-c-1	chr1_1430000	chr1_1430020_G_C_b38	20	-0.461322	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.2325		
+Brain-Spinal-cord-cervical-c-1	chr1_1430002	chr1_1430020_G_C_b38	18	-0.628877	intergenic					N	+	intergenic	intergenic	1	126	0	2	0.015		
+Brain-Spinal-cord-cervical-c-1	chr1_1430007	chr1_1430020_G_C_b38	13	-0.484017	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.022		
+Brain-Spinal-cord-cervical-c-1	chr1_1430110	chr1_1428763_A_G_b38	-1347	-0.298184	intergenic					N	+	intergenic	intergenic	1	126	0	0	0.535		
+Brain-Spinal-cord-cervical-c-1	chr1_150308768	chr1_150317053_G_A_b38	8285	0.629412	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	126	41	0	0.182		
+Brain-Spinal-cord-cervical-c-1	chr1_150732729	chr1_151022760_G_A_b38	290031	-0.437215	host	ENSG00000163131		ENSG00000163131		N	-	exonic	UTR (3')	1	126	13	99	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_160142603	chr1_160142602_G_A_b38	-1	1.30489	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	126	0	84	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_160142627	chr1_160141022_C_T_b38	-1605	1.05528	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	126	0	34	0.007		
+Brain-Spinal-cord-cervical-c-1	chr1_160142662	chr1_160141022_C_T_b38	-1640	-0.66093	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	126	0	0	0.0805		
+Brain-Spinal-cord-cervical-c-1	chr1_161164779	chr1_160567169_A_G_b38	-597610	1.72198	host	ENSG00000143258		ENSG00000143258		N	+	intronic	intronic	1	126	63	61	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_161367027	chr1_161354875_C_A_b38	-12152	-0.933726	host	ENSG00000143252		ENSG00000143252		Y	+	exonic	UTR (3')	1	126	12	7	0.0885		
+Brain-Spinal-cord-cervical-c-1	chr1_1663501	chr1_1740160_G_A_b38	76659	0.963303	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	126	19	26	0.03		
+Brain-Spinal-cord-cervical-c-1	chr1_1663506	chr1_1740017_C_T_b38	76511	0.65834	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	126	20	32	0.020999999999999998		
+Brain-Spinal-cord-cervical-c-1	chr1_1663554	chr1_1665061_C_T_b38	1507	0.38076	host	ENSG00000189339	-0.871499	ENSG00000189339	-0.871499	Y	-	exonic	UTR (3')	1	126	24	99	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_1663624	chr1_1665061_C_T_b38	1437	0.471732	host	ENSG00000189339	-0.871499	ENSG00000189339	-0.871499	Y	-	exonic	UTR (3')	1	126	24	97	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_1663644	chr1_1665061_C_T_b38	1417	0.48028	host	ENSG00000189339	-0.871499	ENSG00000189339	-0.871499	Y	-	exonic	UTR (3')	1	126	26	99	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_17083236	chr1_17086006_A_G_b38	2770	0.496513	host	ENSG00000117115		ENSG00000117115		Y	-	intronic	intronic	1	126	50	0	0.2435		
+Brain-Spinal-cord-cervical-c-1	chr1_17083262	chr1_17064244_CGA_C_b38	-19018	0.398511	host	ENSG00000117115		ENSG00000117115		N	-	intronic	intronic	1	126	64	0	0.5245		
+Brain-Spinal-cord-cervical-c-1	chr1_1728605	chr1_1665581_C_G_b38	-63024	-0.602173	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	126	26	100	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_1729411	chr1_1665581_C_G_b38	-63830	-0.993268	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729416	chr1_1652913_C_T_b38	-76503	-0.714924	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729576	chr1_1669576_G_A_b38	-60000	-0.682626	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729584	chr1_1669576_G_A_b38	-60008	-0.883436	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729585	chr1_1669576_G_A_b38	-60009	-0.859275	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729594	chr1_1668717_C_G_b38	-60877	-0.77412	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729597	chr1_1659060_G_A_b38	-70537	-0.852084	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729599	chr1_1668717_C_G_b38	-60882	-0.857685	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729608	chr1_1658830_C_G_b38	-70778	-0.9057	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729613	chr1_1665581_C_G_b38	-64032	-0.799943	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729614	chr1_1659060_G_A_b38	-70554	-1.04218	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_1729660	chr1_1665581_C_G_b38	-64079	-1.02923	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	126	54	0	0.3595		
+Brain-Spinal-cord-cervical-c-1	chr1_1729665	chr1_1658830_C_G_b38	-70835	-1.94473	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	126	54	0	0.529		
+Brain-Spinal-cord-cervical-c-1	chr1_176862399	chr1_176803144_G_T_b38	-59255	1.08285	host	ENSG00000152092		ENSG00000152092		N	-	exonic	UTR (3')	1	126	44	63	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_179075142	chr1_178079086_T_G_b38	-996056	0.536078	host	ENSG00000116199		ENSG00000116199		N	+	exonic	UTR (3')	1	126	58	61	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_19259059	chr1_19255440_G_T_b38	-3619	-0.559103	host	ENSG00000053372		ENSG00000053372		Y	+	exonic	UTR (3')	1	126	48	0	0.298		
+Brain-Spinal-cord-cervical-c-1	chr1_19293671	chr1_19279880_G_A_b38	-13791	-1.66364	intergenic					N	-	intergenic	intergenic	1	126	41	5	0.088		
+Brain-Spinal-cord-cervical-c-1	chr1_19329171	chr1_20304101_A_C_b38	974930	0.592965	none on edited strand			ENSG00000040487		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	12	108	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_19329173	chr1_20304101_A_C_b38	974928	0.610549	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	11	108	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_202585066	chr1_202582810_G_A_b38	-2256	-0.617393	host	ENSG00000077157		ENSG00000077157		Y	+	exonic	UTR (3')	1	126	35	2	0.162		
+Brain-Spinal-cord-cervical-c-1	chr1_204556405	chr1_204498787_C_CG_b38	-57618	0.877618	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	126	22	20	0.051		
+Brain-Spinal-cord-cervical-c-1	chr1_204556406	chr1_204502618_C_A_b38	-53788	0.75374	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	126	22	32	0.028		
+Brain-Spinal-cord-cervical-c-1	chr1_204556420	chr1_204618112_G_A_b38	61692	-0.377647	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	126	21	0	0.386		
+Brain-Spinal-cord-cervical-c-1	chr1_204556463	chr1_204587095_C_T_b38	30632	-0.2864	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	126	22	0	0.2785		
+Brain-Spinal-cord-cervical-c-1	chr1_205519747	chr1_205519626_C_T_b38	-121	1.09127	host	ENSG00000117266		ENSG00000117266		N	+	intronic	intronic	1	126	58	48	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_220058711	chr1_220775488_C_T_b38	716777	-1.0023	host	ENSG00000162813		ENSG00000162813		N	-	exonic	UTR (3')	1	126	26	9	0.0805		
+Brain-Spinal-cord-cervical-c-1	chr1_225786866	chr1_225787271_G_A_b38	405	0.556835	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	CDS	1	126	2	17	0.032		
+Brain-Spinal-cord-cervical-c-1	chr1_225786970	chr1_225787420_T_C_b38	450	1.36615	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	UTR (3')	1	126	1	10	0.053		
+Brain-Spinal-cord-cervical-c-1	chr1_230798385	chr1_230796812_A_C_b38	-1573	-0.5211	none on edited strand			ENSG00000135773		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	12	1	0.2745		
+Brain-Spinal-cord-cervical-c-1	chr1_230799587	chr1_230821634_G_A_b38	22047	-0.558366	none on edited strand			ENSG00000135773		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	14	5	0.084		
+Brain-Spinal-cord-cervical-c-1	chr1_230799591	chr1_230821634_G_A_b38	22043	-0.862056	none on edited strand			ENSG00000135773		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	16	0	0.3895		
+Brain-Spinal-cord-cervical-c-1	chr1_230799592	chr1_230796812_A_C_b38	-2780	-0.745524	none on edited strand			ENSG00000135773		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	17	0	0.238		
+Brain-Spinal-cord-cervical-c-1	chr1_24474305	chr1_24541291_G_T_b38	66986	-0.437744	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_24474308	chr1_24525024_T_G_b38	50716	-0.74744	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_245088364	chr1_244996265_C_T_b38	-92099	0.356275	host	ENSG00000203666	-0.788459	ENSG00000203666	-0.788459	N	+	intronic	intronic	1	126	6	114	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_28498819	chr1_28464150_A_G_b38	-34669	-0.922315	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	1	126	51	0	0.423		
+Brain-Spinal-cord-cervical-c-1	chr1_28498833	chr1_28520382_G_A_b38	21549	1.49971	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	1	126	51	58	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_28498907	chr1_27748748_C_T_b38	-750159	-1.00919	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr1_28499378	chr1_28511429_C_CT_b38	12051	0.68048	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	1	126	63	54	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_28509367	chr1_27874018_C_G_b38	-635349	0.870551	host	ENSG00000180198				N	+	intronic	intronic	1	126	6	49	0.013		
+Brain-Spinal-cord-cervical-c-1	chr1_3813086	chr1_3815093_C_T_b38	2007	1.26109	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	1	126	24	27	0.036000000000000004		
+Brain-Spinal-cord-cervical-c-1	chr1_3813267	chr1_3815093_C_T_b38	1826	1.85472	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	1	126	42	57	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_39006945	chr1_39016016_G_A_b38	9071	-0.494955	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_39006954	chr1_39064048_T_C_b38	57094	-0.44072	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_39006982	chr1_39069587_C_T_b38	62605	-0.391466	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_39007011	chr1_39064910_G_A_b38	57899	-0.431765	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_39007218	chr1_39020427_G_A_b38	13209	-0.430854	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_6222199	chr1_6554466_A_G_b38	332267	0.736557	host	ENSG00000116237		ENSG00000116237		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr1_6522287	chr1_6116124_G_A_b38	-406163	0.809966	host	ENSG00000162408		ENSG00000162408		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr1_78642508	chr1_78645509_C_T_b38	3001	1.58959	host	ENSG00000137959		ENSG00000137959		Y	+	exonic	UTR (3')	1	126	25	55	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_86747497	chr1_86747316_A_G_b38	-181	1.63781	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	0	78	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_9271208	chr1_9271218_G_T_b38	10	0.555316	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	126	31	59	0.0		
+Brain-Spinal-cord-cervical-c-1	chr1_9927404	chr1_9921596_G_T_b38	-5808	-0.635013	host	ENSG00000162441		ENSG00000162441		Y	-	intronic	intronic	1	126	6	7	0.0435		
+Brain-Spinal-cord-cervical-c-1	chr1_9927786	chr1_9935196_G_A_b38	7410	-1.57737	host	ENSG00000162441		ENSG00000162441		N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr1_9927874	chr1_9354338_G_A_b38	-573536	-0.525446	host	ENSG00000162441		ENSG00000162441		N	-	intronic	intronic	1	126	55	0	0.481		
+Brain-Spinal-cord-cervical-c-1	chr1_9928226	chr1_9919127_C_T_b38	-9099	-0.67929	host	ENSG00000162441		ENSG00000162441		N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr20_18487893	chr20_18502461_T_C_b38	14568	-0.670795	host	ENSG00000089050		ENSG00000089050		Y	-	exonic	UTR (3')	1	126	29	40	0.027		
+Brain-Spinal-cord-cervical-c-1	chr20_57169779	chr20_57234654_A_AG_b38	64875	-0.360765	host	ENSG00000101144	0.908358	ENSG00000101144	0.908358	N	-	exonic	UTR (3')	1	126	10	112	0.0		
+Brain-Spinal-cord-cervical-c-1	chr20_57169786	chr20_57234654_A_AG_b38	64868	-0.38759	host	ENSG00000101144	0.908358	ENSG00000101144	0.908358	N	-	exonic	UTR (3')	1	126	9	113	0.0		
+Brain-Spinal-cord-cervical-c-1	chr20_57169790	chr20_57230750_T_C_b38	60960	-0.341569	host	ENSG00000101144	0.840809	ENSG00000101144	0.840809	N	-	exonic	UTR (3')	1	126	9	104	0.0		
+Brain-Spinal-cord-cervical-c-1	chr20_57169791	chr20_57234654_A_AG_b38	64863	-0.462218	host	ENSG00000101144	0.908358	ENSG00000101144	0.908358	N	-	exonic	UTR (3')	1	126	9	96	0.0		
+Brain-Spinal-cord-cervical-c-1	chr20_57169792	chr20_57231284_G_A_b38	61492	-0.433842	host	ENSG00000101144	0.888111	ENSG00000101144	0.888111	N	-	exonic	UTR (3')	1	126	9	114	0.0		
+Brain-Spinal-cord-cervical-c-1	chr20_57169825	chr20_57214858_G_A_b38	45033	-0.403464	host	ENSG00000101144	0.756214	ENSG00000101144	0.756214	N	-	exonic	UTR (3')	1	126	16	83	0.0		
+Brain-Spinal-cord-cervical-c-1	chr20_6037758	chr20_6009192_G_A_b38	-28566	-0.182811	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	126	9	117	0.0		
+Brain-Spinal-cord-cervical-c-1	chr21_33355768	chr21_34161276_G_A_b38	805508	0.515244	host	ENSG00000142166		ENSG00000142166		N	+	exonic	UTR (3')	1	126	7	108	0.0		
+Brain-Spinal-cord-cervical-c-1	chr21_37072505	chr21_37080883_A_G_b38	8378	0.21482	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	126	2	123	0.0		
+Brain-Spinal-cord-cervical-c-1	chr21_37072528	chr21_37084769_C_T_b38	12241	0.37396	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	126	8	117	0.0		
+Brain-Spinal-cord-cervical-c-1	chr21_37072529	chr21_37084972_G_A_b38	12443	0.396891	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	126	8	115	0.0		
+Brain-Spinal-cord-cervical-c-1	chr21_37072530	chr21_37084972_G_A_b38	12442	0.380529	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	126	8	118	0.0		
+Brain-Spinal-cord-cervical-c-1	chr21_42910234	chr21_42668148_C_T_b38	-242086	0.587261	host	ENSG00000160194		ENSG00000160194		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr21_44769419	chr21_44888935_C_CG_b38	119516	1.19941	host	ENSG00000184787		ENSG00000184787		Y	-	exonic	UTR (3')	1	126	3	113	0.0		
+Brain-Spinal-cord-cervical-c-1	chr22_20065600	chr22_20062878_T_C_b38	-2722	0.532222	host	ENSG00000183597		ENSG00000183597		Y	+	exonic	UTR (3')	1	126	5	68	0.0		
+Brain-Spinal-cord-cervical-c-1	chr22_24576472	chr22_24553338_T_C_b38	-23134	-1.09238	host	ENSG00000100028		ENSG00000100028		N	+	intronic	intronic	1	126	8	1	0.167		
+Brain-Spinal-cord-cervical-c-1	chr22_25453341	chr22_25459662_G_A_b38	6321	-0.607409	host	ENSG00000100058		ENSG00000100058		Y	+	intronic	intronic	1	126	42	83	0.0		
+Brain-Spinal-cord-cervical-c-1	chr22_37948064	chr22_37948046_G_A_b38	-18	-0.488044	none on edited strand			ENSG00000128346		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	18	0	0.4875		
+Brain-Spinal-cord-cervical-c-1	chr22_41599627	chr22_41378377_G_A_b38	-221250	0.753065	host	ENSG00000100418		ENSG00000100418		Y	-	exonic	UTR (3')	1	126	39	28	0.03		
+Brain-Spinal-cord-cervical-c-1	chr22_42511242	chr22_42510952_C_T_b38	-290	-0.367833	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	126	25	100	0.0		
+Brain-Spinal-cord-cervical-c-1	chr22_45340857	chr22_45378554_TA_T_b38	37697	-0.651158	host	ENSG00000100376	1.51602	ENSG00000100376	1.51602	Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr22_45340871	chr22_45317139_A_G_b38	-23732	1.02199	host	ENSG00000100376	-1.48024	ENSG00000100376	-1.48024	Y	+	exonic	UTR (3')	1	126	65	56	0.0		
+Brain-Spinal-cord-cervical-c-1	chr22_45340872	chr22_45309360_G_T_b38	-31512	0.85084	host	ENSG00000100376	-1.44981	ENSG00000100376	-1.44981	Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr22_45340877	chr22_45382645_A_AG_b38	41768	0.635287	host	ENSG00000100376	-1.63334	ENSG00000100376	-1.63334	Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr22_45340907	chr22_45388069_CTT_C_b38	47162	-0.776018	host	ENSG00000100376	1.51602	ENSG00000100376	1.51602	Y	+	exonic	UTR (3')	1	126	64	49	0.0		
+Brain-Spinal-cord-cervical-c-1	chr22_45340955	chr22_45382645_A_AG_b38	41690	0.681553	host	ENSG00000100376	-1.63334	ENSG00000100376	-1.63334	Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr22_45340994	chr22_45378554_TA_T_b38	37560	-0.768238	host	ENSG00000100376	1.51602	ENSG00000100376	1.51602	Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr22_46685170	chr22_46653241_C_A_b38	-31929	0.332421	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	19	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr22_46685171	chr22_46653241_C_A_b38	-31930	0.325307	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	18	107	0.0		
+Brain-Spinal-cord-cervical-c-1	chr22_47174680	chr22_47175560_G_A_b38	880	0.733823	host	ENSG00000054611		ENSG00000054611		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr22_47174696	chr22_47175560_G_A_b38	864	0.745429	host	ENSG00000054611		ENSG00000054611		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr22_50623777	chr22_50614703_G_A_b38	-9074	-0.624176	host	ENSG00000100299		ENSG00000100299		Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr22_50623799	chr22_50623794_G_C_b38	-5	0.342194	host	ENSG00000100299		ENSG00000100299		N	-	exonic	UTR (3')	1	126	64	0	0.479		
+Brain-Spinal-cord-cervical-c-1	chr22_50623970	chr22_50617472_C_T_b38	-6498	-0.650294	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	126	20	9	0.067		
+Brain-Spinal-cord-cervical-c-1	chr22_50624210	chr22_50621912_G_C_b38	-2298	-1.15391	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	126	58	0	0.4565		
+Brain-Spinal-cord-cervical-c-1	chr2_127055425	chr2_127055489_CA_C_b38	64	0.530856	host	ENSG00000136717		ENSG00000136717		N	-	intronic	intronic	1	126	38	55	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_127843852	chr2_127844943_C_T_b38	1091	0.667082	host	ENSG00000144231		ENSG00000144231		Y	-	exonic	UTR (3')	1	126	11	1	0.156		
+Brain-Spinal-cord-cervical-c-1	chr2_127844009	chr2_127843916_T_C_b38	-93	0.921433	host	ENSG00000144231	-0.366231	ENSG00000144231	-0.366231	Y	-	exonic	UTR (3')	1	126	17	12	0.077		
+Brain-Spinal-cord-cervical-c-1	chr2_127844878	chr2_127843916_T_C_b38	-962	-0.491092	host	ENSG00000144231	-0.366231	ENSG00000144231	-0.366231	N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr2_128191703	chr2_128670439_T_C_b38	478736	0.431042	host	ENSG00000136731		ENSG00000136731		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr2_130152066	chr2_130149032_C_T_b38	-3034	0.571674	host	ENSG00000136699		ENSG00000136699		Y	-	exonic	UTR (3')	1	126	5	4	0.084		
+Brain-Spinal-cord-cervical-c-1	chr2_131513118	chr2_131939393_A_G_b38	426275	0.352298	host	ENSG00000152117		ENSG00000152117		Y	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr2_171749221	chr2_172024653_A_G_b38	275432	0.305908	intergenic					Y	+	intergenic	intergenic	1	126	18	100	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_171749336	chr2_171775105_T_G_b38	25769	0.406049	intergenic					N	+	intergenic	intergenic	1	126	35	79	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_190934854	chr2_190882022_G_T_b38	-52832	1.12999	host	ENSG00000115419		ENSG00000115419		Y	+	exonic	UTR (3')	1	126	19	44	0.024		
+Brain-Spinal-cord-cervical-c-1	chr2_201165460	chr2_201159120_T_C_b38	-6340	0.588772	host	ENSG00000003402		ENSG00000003402		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr2_201165555	chr2_200710757_C_T_b38	-454798	-0.543687	host	ENSG00000003402		ENSG00000003402		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr2_206122535	chr2_206171716_T_C_b38	49181	0.25704	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Spinal-cord-cervical-c-1	chr2_20618525	chr2_20618433_G_A_b38	-92	-1.08532	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	126	15	70	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_20618570	chr2_20616006_G_A_b38	-2564	1.01763	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	126	11	35	0.029		
+Brain-Spinal-cord-cervical-c-1	chr2_207754742	chr2_208172436_T_G_b38	417694	0.486362	host	ENSG00000163249		ENSG00000163249		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr2_216038719	chr2_216038027_GTGAGCC_G_b38	-692	0.640136	host	ENSG00000115425		ENSG00000115425		Y	-	exonic	UTR (3')	1	126	63	31	0.026		
+Brain-Spinal-cord-cervical-c-1	chr2_216501792	chr2_216502272_G_A_b38	480	0.475767	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	126	29	0	0.32		
+Brain-Spinal-cord-cervical-c-1	chr2_216502229	chr2_216514734_CG_C_b38	12505	-0.44277	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	126	9	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_25158637	chr2_25162092_T_C_b38	3455	-0.636661	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	126	3	11	0.045		
+Brain-Spinal-cord-cervical-c-1	chr2_3561398	chr2_3563566_C_G_b38	2168	0.645589	host	ENSG00000234171	-0.982567	ENSG00000234171	-0.982567	Y	+	exonic	exon (non-coding transcript)	1	126	24	81	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_37204461	chr2_37211850_G_A_b38	7389	0.275224	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	126	5	0	0.194		
+Brain-Spinal-cord-cervical-c-1	chr2_37204463	chr2_37210534_CATTCT_C_b38	6071	0.520896	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	126	5	38	0.015		
+Brain-Spinal-cord-cervical-c-1	chr2_48598819	chr2_48603155_G_A_b38	4336	0.454374	none on edited strand			ENSG00000068781		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	30	0	0.266		
+Brain-Spinal-cord-cervical-c-1	chr2_48603967	chr2_48605915_G_A_b38	1948	-0.470947	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	17	0	0.379		
+Brain-Spinal-cord-cervical-c-1	chr2_48604175	chr2_48603155_G_A_b38	-1020	0.657626	none on edited strand			ENSG00000068781		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	10	67	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_55175928	chr2_55232237_T_G_b38	56309	-0.305232	host	ENSG00000162994	1.29654	ENSG00000162994	1.29654	Y	-	exonic	CDS	0						
+Brain-Spinal-cord-cervical-c-1	chr2_61142040	chr2_61161255_T_C_b38	19215	-0.51864	host	ENSG00000212978				N	-	exonic	exon (non-coding transcript)	0						
+Brain-Spinal-cord-cervical-c-1	chr2_61178391	chr2_61177770_C_G_b38	-621	-0.445594	host	ENSG00000173209	0.72102	ENSG00000173209	0.72102	Y	+	exonic	UTR (5')	1	126	6	99	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_61189281	chr2_61177770_C_G_b38	-11511	-0.282194	host	ENSG00000115464		ENSG00000115464		Y	-	intronic	intronic	1	126	28	98	0.0		
+Brain-Spinal-cord-cervical-c-1	chr2_86499927	chr2_86495893_G_C_b38	-4034	2.39044	intergenic					Y	-	intergenic	intergenic	1	126	4	83	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_10151791	chr3_10151025_C_T_b38	-766	-0.418684	host	ENSG00000134086		ENSG00000134086		Y	+	exonic	UTR (3')	1	126	10	0	0.3015		
+Brain-Spinal-cord-cervical-c-1	chr3_10152909	chr3_10161506_A_T_b38	8597	-0.359677	intergenic					Y	+	intergenic	intergenic	1	126	5	0	0.231		
+Brain-Spinal-cord-cervical-c-1	chr3_10152941	chr3_10151078_T_C_b38	-1863	0.606498	intergenic					Y	+	intergenic	intergenic	1	126	3	4	0.075		
+Brain-Spinal-cord-cervical-c-1	chr3_10152942	chr3_10163569_T_C_b38	10627	0.706433	intergenic					Y	+	intergenic	intergenic	1	126	3	3	0.1		
+Brain-Spinal-cord-cervical-c-1	chr3_10153060	chr3_10163569_T_C_b38	10509	-1.30085	intergenic					Y	+	intergenic	intergenic	1	126	10	23	0.036		
+Brain-Spinal-cord-cervical-c-1	chr3_10153206	chr3_10150988_G_A_b38	-2218	-0.365796	intergenic					Y	+	intergenic	intergenic	1	126	2	0	0.127		
+Brain-Spinal-cord-cervical-c-1	chr3_10153223	chr3_10185298_A_C_b38	32075	-0.532071	intergenic					Y	+	intergenic	intergenic	1	126	2	37	0.014		
+Brain-Spinal-cord-cervical-c-1	chr3_10153299	chr3_10151999_T_G_b38	-1300	-0.789611	intergenic					Y	+	intergenic	intergenic	1	126	2	0	0.075		
+Brain-Spinal-cord-cervical-c-1	chr3_10153300	chr3_10161200_C_A_b38	7900	-0.773921	intergenic					Y	+	intergenic	intergenic	1	126	2	0	0.139		
+Brain-Spinal-cord-cervical-c-1	chr3_10153301	chr3_10164461_A_G_b38	11160	-0.738731	intergenic					Y	+	intergenic	intergenic	1	126	2	5	0.039		
+Brain-Spinal-cord-cervical-c-1	chr3_10153304	chr3_10150988_G_A_b38	-2316	-0.269246	intergenic					Y	+	intergenic	intergenic	1	126	2	0	0.214		
+Brain-Spinal-cord-cervical-c-1	chr3_132681432	chr3_132717470_T_A_b38	36038	0.353378	host	ENSG00000113971	-0.82688	ENSG00000113971	-0.82688	Y	-	exonic	exon (non-coding transcript)	1	126	14	112	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_132681469	chr3_132717469_C_T_b38	36000	0.351162	host	ENSG00000113971	-0.82688	ENSG00000113971	-0.82688	Y	-	exonic	exon (non-coding transcript)	1	126	15	108	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_133773232	chr3_133771490_A_C_b38	-1742	-0.698708	host	ENSG00000091513		ENSG00000091513		N	+	intronic	intronic	1	126	34	9	0.0655		
+Brain-Spinal-cord-cervical-c-1	chr3_139357086	chr3_139519526_A_G_b38	162440	0.240132	host	ENSG00000175110	-0.573886			N	+	exonic	UTR (3')	1	126	24	101	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_139357087	chr3_139316346_T_C_b38	-40741	-0.297755	host	ENSG00000175110	1.20413	ENSG00000175110	1.20413	Y	+	exonic	UTR (3')	1	126	22	103	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_139357091	chr3_139519526_A_G_b38	162435	0.248959	host	ENSG00000175110	-0.573886			N	+	exonic	UTR (3')	1	126	24	100	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_14944630	chr3_14942097_T_TAGA_b38	-2533	0.37094	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	126	0	0	0.4945		
+Brain-Spinal-cord-cervical-c-1	chr3_14944946	chr3_14939755_A_C_b38	-5191	0.472862	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	126	0	0	0.1585		
+Brain-Spinal-cord-cervical-c-1	chr3_15410470	chr3_15453151_C_G_b38	42681	-0.572049	host	ENSG00000206562		ENSG00000206562		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr3_156540497	chr3_156540498_C_T_b38	1	2.06701	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	126	28	70	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_156541440	chr3_156537900_G_A_b38	-3540	0.585053	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	126	3	2	0.125		
+Brain-Spinal-cord-cervical-c-1	chr3_156541506	chr3_156538618_T_G_b38	-2888	0.287819	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	126	4	0	0.3605		
+Brain-Spinal-cord-cervical-c-1	chr3_156541574	chr3_156541559_G_A_b38	-15	-0.42177	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	126	6	0	0.2815		
+Brain-Spinal-cord-cervical-c-1	chr3_16228654	chr3_16223756_G_T_b38	-4898	1.27033	host	ENSG00000131386		ENSG00000131386		Y	+	exonic	UTR (3')	1	126	0	50	0.004		
+Brain-Spinal-cord-cervical-c-1	chr3_16230593	chr3_16232051_A_G_b38	1458	0.50083	host	ENSG00000131386		ENSG00000131386		Y	+	intronic	intronic	1	126	6	14	0.039		
+Brain-Spinal-cord-cervical-c-1	chr3_16230609	chr3_16230677_C_T_b38	68	-0.688711	host	ENSG00000131386		ENSG00000131386		Y	+	intronic	intronic	1	126	6	3	0.074		
+Brain-Spinal-cord-cervical-c-1	chr3_16230614	chr3_16230677_C_T_b38	63	-0.428281	host	ENSG00000131386		ENSG00000131386		Y	+	intronic	intronic	1	126	6	0	0.293		
+Brain-Spinal-cord-cervical-c-1	chr3_16230676	chr3_16230677_C_T_b38	1	-0.721207	host	ENSG00000131386		ENSG00000131386		Y	+	intronic	intronic	1	126	4	49	0.011		
+Brain-Spinal-cord-cervical-c-1	chr3_16230678	chr3_16230677_C_T_b38	-1	-0.829715	host	ENSG00000131386		ENSG00000131386		Y	+	intronic	intronic	1	126	7	17	0.036		
+Brain-Spinal-cord-cervical-c-1	chr3_179397623	chr3_179429064_C_A_b38	31441	-0.485303	host	ENSG00000114450		ENSG00000114450		Y	-	exonic	UTR (3')	1	126	8	0	0.2365		
+Brain-Spinal-cord-cervical-c-1	chr3_183986728	chr3_184458987_G_T_b38	472259	0.943352	host	ENSG00000114770		ENSG00000114770		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr3_38524473	chr3_38324743_G_A_b38	-199730	0.576862	host	ENSG00000157036		ENSG00000157036		Y	+	exonic	UTR (3')	1	126	57	62	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_40538398	chr3_40987502_G_A_b38	449104	0.617839	host	ENSG00000172888		ENSG00000172888		N	+	exonic	UTR (3')	1	126	13	89	0.0		
+Brain-Spinal-cord-cervical-c-1	chr3_44749199	chr3_45549987_G_A_b38	800788	-0.823538	host	ENSG00000163807		ENSG00000163807		N	-	exonic	UTR (3')	1	126	10	4	0.0815		
+Brain-Spinal-cord-cervical-c-1	chr3_45680550	chr3_45683118_C_T_b38	2568	-0.473872	host	ENSG00000144791		ENSG00000144791		Y	+	exonic	UTR (3')	1	126	36	0	0.474		
+Brain-Spinal-cord-cervical-c-1	chr3_45680563	chr3_45680781_C_T_b38	218	-1.10125	host	ENSG00000144791		ENSG00000144791		Y	+	exonic	UTR (3')	1	126	34	0	0.5925		
+Brain-Spinal-cord-cervical-c-1	chr3_57090544	chr3_57077923_G_T_b38	-12621	-0.394184	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr3_57090578	chr3_57077318_C_CAG_b38	-13260	0.52396	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr3_9931702	chr3_9995198_G_A_b38	63496	0.506508	none on edited strand			ENSG00000163702		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	52	69	0.0		
+Brain-Spinal-cord-cervical-c-1	chr4_107909270	chr4_107915465_A_C_b38	6195	-0.717586	host	ENSG00000245293				N	-	intronic	intronic	1	126	2	24	0.023		
+Brain-Spinal-cord-cervical-c-1	chr4_107909384	chr4_107908187_T_C_b38	-1197	-0.973777	host	ENSG00000245293				N	-	intronic	intronic	1	126	3	8	0.069		
+Brain-Spinal-cord-cervical-c-1	chr4_17629076	chr4_17599105_A_C_b38	-29971	0.541472	host	ENSG00000118579		ENSG00000118579		N	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr4_17801993	chr4_17817262_T_C_b38	15269	0.561333	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	126	36	0	0.269		
+Brain-Spinal-cord-cervical-c-1	chr4_17801994	chr4_17801995_C_T_b38	1	1.24054	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	126	36	17	0.14100000000000001		
+Brain-Spinal-cord-cervical-c-1	chr4_39477369	chr4_38918917_C_T_b38	-558452	0.621687	host	ENSG00000121897		ENSG00000121897		N	+	exonic	UTR (3')	1	126	9	104	0.0		
+Brain-Spinal-cord-cervical-c-1	chr4_39532289	chr4_39527318_T_A_b38	-4971	-0.409869	host	ENSG00000249348		ENSG00000249348		Y	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr4_39549411	chr4_39546492_G_A_b38	-2919	-0.682546	host	ENSG00000163683		ENSG00000163683		Y	-	exonic	UTR (3')	1	126	21	6	0.093		
+Brain-Spinal-cord-cervical-c-1	chr4_51887180	chr4_51947707_G_C_b38	60527	0.921219	host	ENSG00000109184		ENSG00000109184		Y	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr4_777800	chr4_783123_T_C_b38	5323	0.686349	host	ENSG00000249592		ENSG00000249592		N	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr5_112878016	chr5_112893068_C_A_b38	15052	-0.316081	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	126	5	118	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_112878018	chr5_112887897_T_C_b38	9879	-0.290427	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	126	4	117	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_115830653	chr5_115062262_C_G_b38	-768391	0.474567	host	ENSG00000145782		ENSG00000145782		N	-	exonic	UTR (3')	1	126	5	15	0.04		
+Brain-Spinal-cord-cervical-c-1	chr5_126544160	chr5_126544147_C_T_b38	-13	-0.536393	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	126	9	14	0.046		
+Brain-Spinal-cord-cervical-c-1	chr5_126625390	chr5_126625389_A_G_b38	-1	-0.986571	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	126	45	43	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_134900555	chr5_134985856_G_A_b38	85301	0.392731	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	126	14	0	0.312		
+Brain-Spinal-cord-cervical-c-1	chr5_134900591	chr5_134921829_G_A_b38	21238	0.559731	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	126	11	0	0.391		
+Brain-Spinal-cord-cervical-c-1	chr5_134900596	chr5_134887903_A_G_b38	-12693	0.530752	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	126	8	0	0.295		
+Brain-Spinal-cord-cervical-c-1	chr5_151268255	chr5_151262704_A_G_b38	-5551	0.438655	host	ENSG00000196743		ENSG00000196743		Y	+	exonic	UTR (3')	1	126	0	2	0.071		
+Brain-Spinal-cord-cervical-c-1	chr5_151271956	chr5_151271118_TTTG_T_b38	-838	-0.398674	intergenic					Y	+	intergenic	intergenic	1	126	1	0	0.43		
+Brain-Spinal-cord-cervical-c-1	chr5_151271988	chr5_151271118_TTTG_T_b38	-870	0.331128	intergenic					N	+	intergenic	intergenic	1	126	1	0	0.093		
+Brain-Spinal-cord-cervical-c-1	chr5_151271996	chr5_151267219_A_C_b38	-4777	-0.755479	intergenic					Y	+	intergenic	intergenic	1	126	1	3	0.062		
+Brain-Spinal-cord-cervical-c-1	chr5_151272035	chr5_151271118_TTTG_T_b38	-917	-0.639242	intergenic					Y	+	intergenic	intergenic	1	126	1	14	0.02		
+Brain-Spinal-cord-cervical-c-1	chr5_1629425	chr5_1593941_A_G_b38	-35484	0.293524	host	ENSG00000188002	-1.20433	ENSG00000188002	-1.20433	Y	-	exonic	exon (non-coding transcript)	1	126	41	85	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_1629626	chr5_1630027_G_A_b38	401	0.354263	host	ENSG00000188002	-1.2406	ENSG00000188002	-1.2406	Y	-	exonic	exon (non-coding transcript)	1	126	33	93	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_175529259	chr5_175528581_C_T_b38	-678	0.808982	host	ENSG00000164466		ENSG00000164466		Y	+	exonic	UTR (3')	1	126	26	63	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_175529484	chr5_175529484_T_TAAAC_b38	0	2.84107	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	19	66	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_177065890	chr5_177005584_T_C_b38	-60306	0.642604	host	ENSG00000113761		ENSG00000113761		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr5_181264144	chr5_181288809_C_T_b38	24665	0.400369	host	ENSG00000248275	-0.806259	ENSG00000248275	-0.806259	Y	+	exonic	exon (non-coding transcript)	1	126	26	98	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_181264262	chr5_181290649_C_T_b38	26387	0.497509	host	ENSG00000248275	-0.968299			N	+	intronic	intronic	1	126	35	80	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_181264388	chr5_181271629_C_T_b38	7241	0.465804	host	ENSG00000248275	-0.899814	ENSG00000248275	-0.899814	Y	+	intronic	intronic	1	126	35	73	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_181264390	chr5_181264199_C_G_b38	-191	0.487319	host	ENSG00000248275	-0.9833	ENSG00000248275	-0.9833	Y	+	intronic	intronic	1	126	35	79	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_36872442	chr5_37037242_A_G_b38	164800	-0.303825	intergenic					Y	-	intergenic	intergenic	1	126	46	77	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_40825843	chr5_40821222_T_C_b38	-4621	-0.203461	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	126	0	0	0.405		
+Brain-Spinal-cord-cervical-c-1	chr5_40825948	chr5_40820056_A_C_b38	-5892	1.41839	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	126	2	7	0.033		
+Brain-Spinal-cord-cervical-c-1	chr5_40829801	chr5_40827205_T_C_b38	-2596	-0.303596	host	ENSG00000145592		ENSG00000145592		N	-	exonic	UTR (3')	1	126	5	0	0.184		
+Brain-Spinal-cord-cervical-c-1	chr5_40829917	chr5_40808844_C_G_b38	-21073	-0.790062	host	ENSG00000145592		ENSG00000145592		N	-	exonic	UTR (3')	1	126	3	12	0.044		
+Brain-Spinal-cord-cervical-c-1	chr5_72207968	chr5_72210702_C_T_b38	2734	1.90267	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	0	48	0.028999999999999998		
+Brain-Spinal-cord-cervical-c-1	chr5_72207970	chr5_72210702_C_T_b38	2732	2.00804	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	0	52	0.0285		
+Brain-Spinal-cord-cervical-c-1	chr5_72207972	chr5_72210702_C_T_b38	2730	2.16402	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	0	51	0.034		
+Brain-Spinal-cord-cervical-c-1	chr5_72207973	chr5_72210702_C_T_b38	2729	1.03968	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	0	90	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_72207974	chr5_72210702_C_T_b38	2728	1.70033	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	0	54	0.0135		
+Brain-Spinal-cord-cervical-c-1	chr5_77432756	chr5_77432260_C_T_b38	-496	-0.30848	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	14	112	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432760	chr5_77432260_C_T_b38	-500	-0.331356	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	16	110	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432761	chr5_77432260_C_T_b38	-501	-0.346863	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	15	111	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432762	chr5_77432260_C_T_b38	-502	-0.320413	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	15	111	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432774	chr5_77432260_C_T_b38	-514	-0.309555	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	21	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432777	chr5_77432260_C_T_b38	-517	-0.303619	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	21	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432794	chr5_77432260_C_T_b38	-534	-0.311493	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	20	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432797	chr5_77432260_C_T_b38	-537	-0.279358	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	22	104	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432806	chr5_77432260_C_T_b38	-546	-0.28662	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	19	107	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_77432818	chr5_77432260_C_T_b38	-558	-0.36104	host	ENSG00000164253	0.702043	ENSG00000164253	0.702043	Y	-	exonic	UTR (3')	1	126	18	108	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_80627542	chr5_80668600_T_C_b38	41058	-0.611136	host	ENSG00000228716	-0.513449	ENSG00000228716	-0.513449	Y	-	exonic	UTR (3')	1	126	21	2	0.2		
+Brain-Spinal-cord-cervical-c-1	chr5_80628097	chr5_80628255_G_C_b38	158	0.644264	host	ENSG00000228716	-0.54793	ENSG00000228716	-0.54793	N	-	exonic	UTR (3')	1	126	59	45	0.0		
+Brain-Spinal-cord-cervical-c-1	chr5_80876635	chr5_80869946_G_A_b38	-6689	1.61913	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr5_88287547	chr5_88244393_T_C_b38	-43154	0.262814	host	ENSG00000247828	-0.660876	ENSG00000247828	-0.660876	Y	+	exonic	exon (non-coding transcript)	1	126	12	110	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_105099078	chr6_105100306_G_A_b38	1228	-0.849592	host	ENSG00000112276		ENSG00000112276		Y	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr6_110897254	chr6_111199794_GTTTA_G_b38	302540	-0.659095	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr6_149244849	chr6_149217381_C_G_b38	-27468	-0.540109	host	ENSG00000228408	0.794955			N	+	exonic	exon (non-coding transcript)	1	126	3	108	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_149659904	chr6_149787414_T_C_b38	127510	0.774777	host	ENSG00000131023		ENSG00000131023		N	-	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr6_159679878	chr6_159690202_G_A_b38	10324	0.282622	host	ENSG00000112096		ENSG00000112096		Y	-	exonic	UTR (3')	1	126	0	0	0.057		
+Brain-Spinal-cord-cervical-c-1	chr6_159679894	chr6_159620255_C_T_b38	-59639	-1.21273	host	ENSG00000112096		ENSG00000112096		Y	-	exonic	UTR (3')	1	126	0	8	0.016		
+Brain-Spinal-cord-cervical-c-1	chr6_31268838	chr6_31268690_G_T_b38	-148	1.00498	host	ENSG00000204525		ENSG00000204525		Y	-	exonic	UTR (3')	1	126	0	120	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_31268839	chr6_31268690_G_T_b38	-149	1.03433	host	ENSG00000204525		ENSG00000204525		Y	-	exonic	UTR (3')	1	126	2	118	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_31354098	chr6_31344970_C_T_b38	-9128	1.11867	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	0	43	0.002		
+Brain-Spinal-cord-cervical-c-1	chr6_31354117	chr6_31268690_G_T_b38	-85427	1.56008	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	0	27	0.007		
+Brain-Spinal-cord-cervical-c-1	chr6_31355313	chr6_31358213_C_A_b38	2900	-0.515451	host	ENSG00000234745		ENSG00000234745		Y	-	intronic	intronic	1	126	61	65	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_31355314	chr6_31358213_C_A_b38	2899	-0.516931	host	ENSG00000234745		ENSG00000234745		Y	-	intronic	intronic	1	126	62	64	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_32643249	chr6_32636379_G_A_b38	-6870	-0.899493	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	36	77	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_32662023	chr6_32663518_G_A_b38	1495	0.589628	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	5	120	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_32662079	chr6_32461526_G_A_b38	-200553	0.546747	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	7	110	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_32662088	chr6_32636633_T_A_b38	-25455	0.618034	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	8	117	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_33084544	chr6_33085249_C_G_b38	705	0.783603	host	ENSG00000223865		ENSG00000223865		Y	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr6_36953048	chr6_36944623_T_G_b38	-8425	-0.648053	host	ENSG00000164530	1.01422	ENSG00000164530	1.01422	N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr6_42207425	chr6_42938050_G_A_b38	730625	0.698017	host	ENSG00000048544		ENSG00000048544		N	-	exonic	UTR (3')	1	126	29	92	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_42888269	chr6_42329938_G_A_b38	-558331	0.611052	host	ENSG00000146223		ENSG00000146223		N	+	exonic	UTR (3')	1	126	8	29	0.026		
+Brain-Spinal-cord-cervical-c-1	chr6_42943135	chr6_42228389_C_T_b38	-714746	0.965927	host	ENSG00000231113		ENSG00000231113		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr6_70588895	chr6_70540230_G_A_b38	-48665	0.310048	host	ENSG00000154079	-0.347365	ENSG00000154079	-0.347365	Y	+	exonic	UTR (3')	1	126	34	86	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_70589283	chr6_70591545_A_G_b38	2262	-0.451016	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	126	26	0	0.2155		
+Brain-Spinal-cord-cervical-c-1	chr6_70861570	chr6_71144787_A_C_b38	283217	0.393039	host	ENSG00000112305		ENSG00000112305		Y	+	exonic	UTR (3')	1	126	12	114	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_73516484	chr6_73516522_G_T_b38	38	0.278219	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	126	13	107	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_75919115	chr6_75937483_G_A_b38	18368	0.23715	host	ENSG00000196586		ENSG00000196586		Y	+	exonic	UTR (3')	1	126	10	115	0.0		
+Brain-Spinal-cord-cervical-c-1	chr6_87514140	chr6_87537533_A_C_b38	23393	-0.748028	intergenic					Y	-	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr6_89636785	chr6_89845065_C_T_b38	208280	0.653565	host	ENSG00000083099		ENSG00000083099		N	-	exonic	UTR (3')	1	126	22	98	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_100039323	chr7_100045122_A_G_b38	5799	2.37327	host	ENSG00000106261		ENSG00000106261		Y	+	exonic	UTR (3')	1	126	4	59	0.018		
+Brain-Spinal-cord-cervical-c-1	chr7_100212727	chr7_100212802_A_G_b38	75	2.58223	host	ENSG00000239521	-0.346339	ENSG00000239521	-0.346339	Y	-	intronic	intronic	1	126	13	20	0.043		
+Brain-Spinal-cord-cervical-c-1	chr7_101091744	chr7_101090284_A_G_b38	-1460	1.08863	host	ENSG00000169871		ENSG00000169871		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr7_107919848	chr7_107919746_C_T_b38	-102	-0.184822	host	ENSG00000091140	0.320689	ENSG00000091140	0.320689	Y	+	exonic	UTR (3')	1	126	19	107	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_107919865	chr7_107919746_C_T_b38	-119	-0.181666	host	ENSG00000091140	0.320689	ENSG00000091140	0.320689	Y	+	exonic	UTR (3')	1	126	17	109	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_107919875	chr7_107919746_C_T_b38	-129	-0.180692	host	ENSG00000091140	0.320689	ENSG00000091140	0.320689	Y	+	exonic	UTR (3')	1	126	14	112	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_107919877	chr7_107919746_C_T_b38	-131	-0.18559	host	ENSG00000091140	0.320689	ENSG00000091140	0.320689	Y	+	exonic	UTR (3')	1	126	10	115	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_107919898	chr7_107919746_C_T_b38	-152	-0.187501	host	ENSG00000091140	0.320689	ENSG00000091140	0.320689	Y	+	exonic	UTR (3')	1	126	17	109	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_128527129	chr7_128346491_C_A_b38	-180638	0.848593	host	ENSG00000273270		ENSG00000273270		N	-	exonic	exon (non-coding transcript)	1	126	48	56	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_128653379	chr7_128605563_C_T_b38	-47816	1.92852	intergenic					Y	+	intergenic	intergenic	1	126	52	19	0.044		
+Brain-Spinal-cord-cervical-c-1	chr7_25119562	chr7_25119565_T_C_b38	3	0.480309	intergenic					Y	-	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr7_2722486	chr7_2721519_A_G_b38	-967	0.806225	none on edited strand			ENSG00000174945		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	16	52	0.019		
+Brain-Spinal-cord-cervical-c-1	chr7_2722543	chr7_2721543_T_C_b38	-1000	1.19354	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	15	1	0.179		
+Brain-Spinal-cord-cervical-c-1	chr7_2722544	chr7_2720161_C_T_b38	-2383	1.30131	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	16	1	0.185		
+Brain-Spinal-cord-cervical-c-1	chr7_29648745	chr7_29684581_C_T_b38	35836	-0.597798	host	ENSG00000225264	1.1339	ENSG00000225264	1.1339	N	-	intronic	intronic	1	126	55	70	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_30517256	chr7_30659288_G_A_b38	142032	0.688446	host	ENSG00000196295	-1.3051			N	-	exonic	exon (non-coding transcript)	1	126	44	11	0.043		
+Brain-Spinal-cord-cervical-c-1	chr7_30517331	chr7_30659288_G_A_b38	141957	0.50358	host	ENSG00000196295	-1.3051	ENSG00000196295	-1.3051	Y	-	exonic	exon (non-coding transcript)	1	126	65	59	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_30517362	chr7_30587132_A_G_b38	69770	0.585764	host	ENSG00000196295	-1.30299	ENSG00000196295	-1.30299	Y	-	exonic	exon (non-coding transcript)	1	126	56	63	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_330366	chr7_329431_TG_T_b38	-935	0.651537	intergenic					N	-	intergenic	intergenic	1	126	58	0	0.2715		
+Brain-Spinal-cord-cervical-c-1	chr7_38723466	chr7_38750262_G_C_b38	26796	0.447297	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	126	24	0	0.7124999999999999		
+Brain-Spinal-cord-cervical-c-1	chr7_38724592	chr7_38710412_C_T_b38	-14180	0.487554	host	ENSG00000006715	-0.293916	ENSG00000006715	-0.293916	Y	-	exonic	UTR (3')	1	126	29	89	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_38724601	chr7_38710412_C_T_b38	-14189	0.318858	host	ENSG00000006715	-0.293916	ENSG00000006715	-0.293916	Y	-	exonic	UTR (3')	1	126	27	95	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_38724696	chr7_38702847_C_T_b38	-21849	1.12404	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	126	44	19	0.039		
+Brain-Spinal-cord-cervical-c-1	chr7_44832820	chr7_44809141_T_C_b38	-23679	0.472493	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	126	34	0	0.651		
+Brain-Spinal-cord-cervical-c-1	chr7_44832822	chr7_44833378_G_A_b38	556	-1.47378	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	126	31	2	0.372		
+Brain-Spinal-cord-cervical-c-1	chr7_44832874	chr7_44771386_G_A_b38	-61488	-0.367182	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	126	28	0	0.593		
+Brain-Spinal-cord-cervical-c-1	chr7_44832888	chr7_44833312_A_G_b38	424	0.550869	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	126	32	0	0.28		
+Brain-Spinal-cord-cervical-c-1	chr7_44833300	chr7_44833301_T_C_b38	1	-1.8047	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	126	27	0	0.476		
+Brain-Spinal-cord-cervical-c-1	chr7_4897800	chr7_4898852_T_C_b38	1052	-0.673552	intergenic					N	-	intergenic	intergenic	1	126	22	3	0.125		
+Brain-Spinal-cord-cervical-c-1	chr7_4897803	chr7_4898852_T_C_b38	1049	-0.8483	intergenic					N	-	intergenic	intergenic	1	126	22	10	0.0685		
+Brain-Spinal-cord-cervical-c-1	chr7_56011371	chr7_56053188_G_A_b38	41817	-0.51798	host	ENSG00000146733		ENSG00000146733		Y	-	exonic	UTR (3')	1	126	35	23	0.036		
+Brain-Spinal-cord-cervical-c-1	chr7_56011417	chr7_56812583_G_C_b38	801166	0.562212	host	ENSG00000146733		ENSG00000146733		N	-	exonic	UTR (3')	1	126	59	7	0.054		
+Brain-Spinal-cord-cervical-c-1	chr7_64520741	chr7_64559214_G_A_b38	38473	0.255358	none on edited strand			ENSG00000173041	-0.508937	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	55	69	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_66659736	chr7_66744070_A_C_b38	84334	0.556766	host	ENSG00000226824	-1.14261			N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr7_7246205	chr7_7242918_A_G_b38	-3287	0.701958	host	ENSG00000106392		ENSG00000106392		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr7_73698138	chr7_73667681_G_A_b38	-30457	2.49647	host	ENSG00000071462		ENSG00000071462		Y	+	exonic	UTR (3')	1	126	22	92	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_79460682	chr7_79384364_C_T_b38	-76318	-0.245412	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	63	62	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_79460683	chr7_79393441_C_T_b38	-67242	-0.224062	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	62	64	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_92457162	chr7_92544744_A_G_b38	87582	2.58436	host	ENSG00000157259		ENSG00000157259		Y	+	exonic	UTR (3')	1	126	41	57	0.0		
+Brain-Spinal-cord-cervical-c-1	chr7_92493469	chr7_92495503_C_T_b38	2034	-0.769977	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	54	11	0.0465		
+Brain-Spinal-cord-cervical-c-1	chr8_11831943	chr8_11835060_G_T_b38	3117	-0.719751	host	ENSG00000079459		ENSG00000079459		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr8_11842864	chr8_11843821_G_A_b38	957	-1.3179	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	126	0	2	0.2095		
+Brain-Spinal-cord-cervical-c-1	chr8_11842937	chr8_11842928_C_T_b38	-9	1.0467	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	126	7	46	0.009		
+Brain-Spinal-cord-cervical-c-1	chr8_11843176	chr8_11843821_G_A_b38	645	-1.22349	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	126	0	0	0.3415		
+Brain-Spinal-cord-cervical-c-1	chr8_11843219	chr8_11843218_A_C_b38	-1	-0.474679	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	126	0	0	0.101		
+Brain-Spinal-cord-cervical-c-1	chr8_11843228	chr8_11847630_C_T_b38	4402	-0.303074	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	126	0	0	0.244		
+Brain-Spinal-cord-cervical-c-1	chr8_11849345	chr8_11848720_T_C_b38	-625	0.606368	host	ENSG00000164733		ENSG00000164733		Y	-	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr8_120055101	chr8_120032988_A_C_b38	-22113	-0.496371	host	ENSG00000254343	0.506893	ENSG00000254343	0.506893	N	+	intronic	intronic	1	126	59	15	0.045		
+Brain-Spinal-cord-cervical-c-1	chr8_140508483	chr8_140493187_G_C_b38	-15296	0.72398	intergenic					N	-	intergenic	intergenic	1	126	11	2	0.1		
+Brain-Spinal-cord-cervical-c-1	chr8_143297565	chr8_143305749_A_G_b38	8184	0.441215	host	ENSG00000185730		ENSG00000185730		Y	+	exonic	UTR (3')	0						
+Brain-Spinal-cord-cervical-c-1	chr8_144395809	chr8_144372935_C_T_b38	-22874	0.373783	host	ENSG00000071894	-0.934622	ENSG00000071894	-0.934622	Y	-	intronic	intronic	1	126	42	76	0.0		
+Brain-Spinal-cord-cervical-c-1	chr8_1761494	chr8_1761427_C_G_b38	-67	-0.349525	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	26	99	0.0		
+Brain-Spinal-cord-cervical-c-1	chr8_1761495	chr8_1763992_AG_A_b38	2497	-0.336679	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	27	95	0.0		
+Brain-Spinal-cord-cervical-c-1	chr8_1761520	chr8_1762811_A_C_b38	1291	-0.387038	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	24	91	0.0		
+Brain-Spinal-cord-cervical-c-1	chr8_1762256	chr8_1761427_C_G_b38	-829	-0.36274	host	ENSG00000182372		ENSG00000182372		Y	+	intronic	intronic	1	126	37	86	0.0		
+Brain-Spinal-cord-cervical-c-1	chr8_1782164	chr8_1810206_C_A_b38	28042	-0.710338	host	ENSG00000182372		ENSG00000182372		Y	+	exonic	UTR (3')	1	126	20	0	0.274		
+Brain-Spinal-cord-cervical-c-1	chr8_28753337	chr8_28753176_A_C_b38	-161	1.56055	host	ENSG00000012232		ENSG00000012232		Y	+	exonic	UTR (3')	1	126	3	105	0.0		
+Brain-Spinal-cord-cervical-c-1	chr8_30678463	chr8_30679064_A_G_b38	601	1.41049	host	ENSG00000104687		ENSG00000104687		Y	-	exonic	UTR (3')	1	126	8	0	0.615		
+Brain-Spinal-cord-cervical-c-1	chr8_94792208	chr8_95292201_A_G_b38	499993	0.487475	host	ENSG00000156162				N	+	exonic	UTR (3')	1	126	19	73	0.0		
+Brain-Spinal-cord-cervical-c-1	chr9_112684445	chr9_112685202_C_T_b38	757	0.447187	host	ENSG00000148153		ENSG00000148153		Y	-	exonic	UTR (3')	1	126	34	0	0.5235000000000001		
+Brain-Spinal-cord-cervical-c-1	chr9_123104003	chr9_123103999_G_GTA_b38	-4	1.20735	host	ENSG00000011454		ENSG00000011454		N	+	exonic	UTR (3')	1	126	3	38	0.035		
+Brain-Spinal-cord-cervical-c-1	chr9_127410470	chr9_127405059_C_T_b38	-5411	0.886329	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr9_128426056	chr9_128424008_G_T_b38	-2048	0.666005	host	ENSG00000167123		ENSG00000167123		N	+	intronic	intronic	0						
+Brain-Spinal-cord-cervical-c-1	chr9_128809749	chr9_128809477_G_A_b38	-272	0.822425	host	ENSG00000107021		ENSG00000107021		Y	+	exonic	UTR (3')	1	126	5	42	0.02		
+Brain-Spinal-cord-cervical-c-1	chr9_129504406	chr9_129505976_T_C_b38	1570	0.503047	host	ENSG00000204054		ENSG00000204054		Y	+	exonic	exon (non-coding transcript)	0						
+Brain-Spinal-cord-cervical-c-1	chr9_129827784	chr9_129800561_G_A_b38	-27223	-0.456419	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	126	4	118	0.0		
+Brain-Spinal-cord-cervical-c-1	chr9_129827790	chr9_129828581_A_G_b38	791	1.37376	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	126	4	58	0.0135		
+Brain-Spinal-cord-cervical-c-1	chr9_136441103	chr9_136453326_A_G_b38	12223	-0.916161	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	126	10	6	0.123		
+Brain-Spinal-cord-cervical-c-1	chr9_136441145	chr9_136481974_A_G_b38	40829	0.694918	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	126	12	1	0.167		
+Brain-Spinal-cord-cervical-c-1	chr9_136727964	chr9_136727975_G_GGCCCCCATCCCGCGGCTCGC_b38	11	0.566087	host	ENSG00000233016	-1.15872	ENSG00000233016	-1.15872	N	-	exonic	exon (non-coding transcript)	1	126	9	114	0.0		
+Brain-Spinal-cord-cervical-c-1	chr9_34369514	chr9_34374851_A_G_b38	5337	-0.623959	host	ENSG00000164976		ENSG00000164976		N	-	exonic	UTR (3')	1	126	51	17	0.043		
+Brain-Spinal-cord-cervical-c-1	chr9_35766104	chr9_35766119_C_T_b38	15	-0.792038	intergenic					N	+	intergenic	intergenic	0						
+Brain-Spinal-cord-cervical-c-1	chr9_36215250	chr9_36216429_G_A_b38	1179	-0.814477	host	ENSG00000159921		ENSG00000159921		Y	-	exonic	UTR (3')	1	126	64	3	0.20700000000000002		
+Brain-Spinal-cord-cervical-c-1	chr9_37503420	chr9_37490933_G_T_b38	-12487	0.42866	host	ENSG00000137054		ENSG00000137054		Y	+	exonic	UTR (3')	1	126	40	86	0.0		
+Brain-Spinal-cord-cervical-c-1	chr9_37880061	chr9_37753801_C_T_b38	-126260	-0.326576	host	ENSG00000122696	1.00141			N	-	exonic	exon (non-coding transcript)	0						
+Brain-Spinal-cord-cervical-c-1	chr9_37880117	chr9_37880419_T_C_b38	302	-0.538627	host	ENSG00000122696	1.24208			N	-	exonic	exon (non-coding transcript)	0						
+Brain-Spinal-cord-cervical-c-1	chr9_37880143	chr9_37880419_T_C_b38	276	-0.364503	host	ENSG00000122696	1.24208			N	-	exonic	exon (non-coding transcript)	0						
+Brain-Spinal-cord-cervical-c-1	chr9_38548236	chr9_38549933_G_C_b38	1697	-0.429966	none on edited strand					N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Spinal-cord-cervical-c-1	chr9_38549395	chr9_38548833_G_A_b38	-562	-0.386588	none on edited strand					N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	64	0	0.4385		
+Brain-Spinal-cord-cervical-c-1	chr9_38549400	chr9_38542691_G_A_b38	-6709	-0.420609	none on edited strand					N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	126	66	0	0.3795		
+Brain-Spinal-cord-cervical-c-1	chr9_98215384	chr9_98214607_G_A_b38	-777	1.49039	host	ENSG00000095383		ENSG00000095383		N	-	intronic	intronic	0						

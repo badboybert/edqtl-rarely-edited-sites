@@ -1,0 +1,7 @@
+pattern	best_support	genes	of_which_hold_at_conservative_prior
+ALL	Strong	5	3
+ALL	Moderate	10	0
+SOME	Strong	5	3
+SOME	Moderate	2	0
+NONE	Strong	6	1
+NONE	Moderate	7	0

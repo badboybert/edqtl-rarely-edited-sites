@@ -1,0 +1,12 @@
+outcome	gene	tissue	tier	PP.H4	lead	n_proxies	coding_confounded_anyGene	coding_confounded_hostGene	coding_proxies	editing_site
+NAFLD	APOC1	Liver	Strong	0.977	rs483082	4	False	False		chr19_44915499
+Stroke	MYO1C	Adipose-Subcutaneous	Strong	0.932	rs11651209	2	False	False		chr17_1464924
+NAFLD	BPNT1	Artery-Aorta	Strong	0.918	rs2642442	4	False	False		chr1_220058793
+AF	intergenic (nearest gene: RUFY3)	Artery-Tibial	Strong	0.891	rs13137545	4	False	NA		chr4_70807588
+eGFR	FAM213A	Heart-Left-Ventricle	Strong	0.853	rs66586255	22	True	True	rs10788620(r2=0.87,PRXL2A,missense_variant)	chr10_80432562
+NAFLD	PNPLA3	Liver	Moderate	0.812	rs2294915	5	True	True	rs738409(r2=0.86,PNPLA3,missense_variant); rs738408(r2=0.86,PNPLA3,missense_variant)	chr22_43949838
+AF	TCEA3	Pancreas	Moderate	0.77	rs2298632	1	False	False		chr1_23382307
+HF	PNPLA3	Liver	Moderate	0.735	rs2076207	61	True	True	rs16991175(r2=0.98,PNPLA3,missense_variant); rs3761472(r2=0.82,SAMM50,missense_variant)	chr22_43949516
+AF	MDM4	Adipose-Subcutaneous	Moderate	0.732	rs1460036	116	False	False		chr1_204551266
+HF	EIF2AK2	Artery-Tibial	Moderate	0.689	rs2691123	34	False	False		chr2_37100519
+eGFR	SLC25A29	Artery-Aorta	Moderate	0.674	rs113799953	14	True	False	rs35696661(r2=0.98,YY1,missense_variant)	chr14_100294000

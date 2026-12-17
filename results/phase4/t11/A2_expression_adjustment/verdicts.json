@@ -1,0 +1,132 @@
+{
+ "genomewide": {
+  "V1": "C",
+  "V2": "C",
+  "V3": "C",
+  "V4": "C"
+ },
+ "trap1_site": {
+  "V1": {
+   "n_pairs": 3,
+   "tissues": [
+    "Adipose-Subcutaneous",
+    "Artery-Tibial",
+    "Pancreas"
+   ],
+   "n_sign_match": 3,
+   "n_b_ci_excludes_0": 2,
+   "n_both": 2,
+   "test_tissue_b": 0.0951160141122595,
+   "test_tissue_b_se": 0.0454366074845721,
+   "test_tissue_pred": -0.0891034656065328,
+   "test_tissue_obs": -0.296339,
+   "test_tissue_ratio": 3.325785343844954,
+   "outcome": "C",
+   "outcome_test_tissue_only": "B"
+  },
+  "V2": {
+   "n_pairs": 3,
+   "tissues": [
+    "Adipose-Subcutaneous",
+    "Artery-Tibial",
+    "Pancreas"
+   ],
+   "n_sign_match": 3,
+   "n_b_ci_excludes_0": 3,
+   "n_both": 3,
+   "test_tissue_b": 0.1097028633412554,
+   "test_tissue_b_se": 0.0453680614937133,
+   "test_tissue_pred": -0.1029235105606454,
+   "test_tissue_obs": -0.296339,
+   "test_tissue_ratio": 2.879215821397666,
+   "outcome": "B",
+   "outcome_test_tissue_only": "B"
+  },
+  "V3": {
+   "n_pairs": 3,
+   "tissues": [
+    "Adipose-Subcutaneous",
+    "Artery-Tibial",
+    "Pancreas"
+   ],
+   "n_sign_match": 0,
+   "n_b_ci_excludes_0": 0,
+   "n_both": 0,
+   "test_tissue_b": -0.0355016084649932,
+   "test_tissue_b_se": 0.041532384014503,
+   "test_tissue_pred": 0.0331275529309908,
+   "test_tissue_obs": -0.296339,
+   "test_tissue_ratio": -8.945393600828707,
+   "outcome": "C",
+   "outcome_test_tissue_only": "C"
+  },
+  "V4": {
+   "n_pairs": 3,
+   "tissues": [
+    "Adipose-Subcutaneous",
+    "Artery-Tibial",
+    "Pancreas"
+   ],
+   "n_sign_match": 2,
+   "n_b_ci_excludes_0": 0,
+   "n_both": 0,
+   "test_tissue_b": 0.0146027046051502,
+   "test_tissue_b_se": 0.0415541505551028,
+   "test_tissue_pred": -0.0136190582869648,
+   "test_tissue_obs": -0.296339,
+   "test_tissue_ratio": 21.759140298535517,
+   "outcome": "C",
+   "outcome_test_tissue_only": "C"
+  }
+ },
+ "trap1_intron": {
+  "V1": {
+   "n_assessable": 32,
+   "n_b_ci_excl_0": 18,
+   "sign_match_among_bsig": 16,
+   "share": 0.8888888888888888,
+   "sign_match_all": 28,
+   "median_ratio": 3.6055103058860487,
+   "median_abs_ratio": 3.879146956943032,
+   "max_abs_pred": 0.2356243609776331,
+   "median_abs_obs": 0.2488685,
+   "outcome": "B"
+  },
+  "V2": {
+   "n_assessable": 32,
+   "n_b_ci_excl_0": 21,
+   "sign_match_among_bsig": 19,
+   "share": 0.9047619047619048,
+   "sign_match_all": 29,
+   "median_ratio": 3.409007133281406,
+   "median_abs_ratio": 3.6762264904455098,
+   "max_abs_pred": 0.24372415034843434,
+   "median_abs_obs": 0.2488685,
+   "outcome": "B"
+  },
+  "V3": {
+   "n_assessable": 32,
+   "n_b_ci_excl_0": 18,
+   "sign_match_among_bsig": 6,
+   "share": 0.3333333333333333,
+   "sign_match_all": 13,
+   "median_ratio": -1.4462545739562072,
+   "median_abs_ratio": 6.391505423263518,
+   "max_abs_pred": 0.3910694974802741,
+   "median_abs_obs": 0.2488685,
+   "outcome": "C"
+  },
+  "V4": {
+   "n_assessable": 32,
+   "n_b_ci_excl_0": 10,
+   "sign_match_among_bsig": 6,
+   "share": 0.6,
+   "sign_match_all": 15,
+   "median_ratio": -2.275274638778588,
+   "median_abs_ratio": 12.224861093529372,
+   "max_abs_pred": 0.10339513791061627,
+   "median_abs_obs": 0.2488685,
+   "outcome": "C"
+  }
+ }
+}

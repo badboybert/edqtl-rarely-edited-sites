@@ -1,0 +1,10 @@
+{
+  "title": "Code and derived tables: RNA-editing QTLs at rarely edited sites mirror host-gene expression QTLs, including at disease-colocalizing loci",
+  "upload_type": "software",
+  "description": "Analysis code and derived tables for the manuscript. Third-party input files are not redistributed; README.md lists their sources and expected paths.",
+  "license": "mit",
+  "creators": [
+    {"name": "Hsueh, Cheng-Yu", "affiliation": "Department of Biomedical Sciences, College of Medicine, Chang Gung University, Taoyuan City 33302, Taiwan"},
+    {"name": "Tan, Bertrand Chin-Ming", "orcid": "0000-0002-2218-7115", "affiliation": "Department of Biomedical Sciences, College of Medicine, Chang Gung University, Taoyuan City 33302, Taiwan"}
+  ]
+}

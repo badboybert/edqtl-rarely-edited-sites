@@ -1,0 +1,26 @@
+author_notes: "The file contains:\nchromosome=chromosome number\nbase_pair_location=base\
+  \ pair position on GRCh37/hg19\neffect_allele_frequency=risk allele frequency\n\
+  beta=effect size or log(OR)\nstandard_error=standard error\np_value=p-value\nodds_ratio=odds\
+  \ ration\nci_lower=95% lower confidence interval\nci_upper=95% upper confidence\
+  \ interval\n effect_allele=risk allele\nother_allele=non risk allele"
+coordinate_system: 1-based
+data_file_md5sum: 6d87ec835688eac867395f17108a82b8
+data_file_name: GCST90104539.h.tsv.gz
+date_metadata_last_modified: 2025-06-26
+file_type: pre-GWAS-SSF
+genome_assembly: GRCh38
+genotyping_technology:
+- Genome-wide genotyping array
+gwas_catalog_api: https://www.ebi.ac.uk/gwas/rest/api/studies/GCST90104539
+gwas_id: GCST90104539
+harmonisation_reference: ftp://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/dna/
+is_harmonised: true
+is_sorted: true
+ontology_mapping:
+- EFO_0000712
+samples:
+- sample_ancestry_category:
+  - European
+  sample_size: 1308460
+trait_description:
+- Stroke

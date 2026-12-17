@@ -1,0 +1,43 @@
+# Study meta-data
+gwas_id: GCST90091033
+author_notes: "1. Ghodsian N, Abner E, Emdin CA, Gobeil É, Taba N, Haas ME, Perrot
+  N, Manikpurage HD, Gagnon É, Bourgault J, St-Amand A, Couture C, Mitchell PL, Bossé
+  Y, Mathieu P, Vohl MC, Tchernof A, Thériault S, Khera AV, Esko T, Arsenault BJ.
+  Electronic health record-based genome-wide meta-analysis provides insights on the
+  genetic architecture of non-alcoholic fatty liver disease. Cell Rep Med. 2021 Nov
+  3;2(11):100437. doi: 10.1016/j.xcrm.2021.100437. PMID: 34841290; PMCID: PMC8606899.\n
+  2. Direction - summary of effect direction for each study, with one '+' or '-' per
+  study\nHetISq    - I^2 statistic which measures heterogeneity on scale of 0-100%\n\
+  HetChiSq  - chi-squared statistic in simple test of heterogeneity\ndf        - degrees
+  of freedom for heterogeneity statistic\nHetPVal   - P-value for heterogeneity statistic\n
+  3. Order of cohorts in meta-analysis: UKBB,FinnGen,eMERGE,EBB"
+gwas_catalog_api: https://www.ebi.ac.uk/gwas/rest/api/studies/GCST90091033
+date_metadata_last_modified: 2025-01-14
+
+# Trait Information
+trait_description:
+  - Non-alcoholic fatty liver disease
+ontology_mapping:
+  - ''
+
+# Genotyping Information
+genome_assembly: GRCh38
+coordinate_system: 1-based
+genotyping_technology:
+  - Genome-wide genotyping array
+
+# Sample Information
+samples:
+  - sample_ancestry_category:
+      - European
+    sample_size: 778614
+
+# Summary Statistic information
+data_file_name: 34841290-GCST90091033-EFO_0003095.h.tsv.gz
+file_type: pre-GWAS-SSF
+data_file_md5sum: 126496bbc3248f90319ff9406b1c76c3
+
+# Harmonization status
+is_harmonised: true
+is_sorted: false
+harmonisation_reference: ftp://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/dna/

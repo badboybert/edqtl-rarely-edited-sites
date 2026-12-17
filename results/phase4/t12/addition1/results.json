@@ -1,0 +1,243 @@
+{
+ "positive_control": {
+  "got": [
+   6998,
+   7567,
+   2029,
+   4066
+  ],
+  "expected": [
+   6998,
+   7567,
+   2029,
+   4066
+  ],
+  "dropped_zero_slope": 0
+ },
+ "losses_held_out": {
+  "significant_site_tissue_records": 122786,
+  "host_status": {
+   "host": 106431,
+   "intergenic": 9022,
+   "none on edited strand": 7333
+  },
+  "with_strand_aware_host": 106431,
+  "lead_is_host_eqtl": 43411,
+  "of_which_no_matrix_row": 1466,
+  "dropped_zero_slope": 0,
+  "entering_pairs": 41945,
+  "entering_pairs_median_zero": 27845,
+  "entering_pairs_median_above_zero": 14100,
+  "entering_pairs_site_in_existing_table": 26337
+ },
+ "primary": {
+  "label": "40 held-out tissues, strand-aware host",
+  "median_zero": {
+   "k": 6848,
+   "n": 7589,
+   "share": 0.9023586770325471,
+   "lo": 0.8863768553406349,
+   "hi": 0.9168809519158037
+  },
+  "median_above_zero": {
+   "k": 1855,
+   "n": 3700,
+   "share": 0.5013513513513513,
+   "lo": 0.4564416531142934,
+   "hi": 0.547023518993735
+  },
+  "difference": {
+   "diff": 0.4010073256811958,
+   "lo": 0.35573113381394805,
+   "hi": 0.4451094204239707
+  },
+  "ties_zero": 68,
+  "ties_above": 250,
+  "eligible_tissues": 31,
+  "eligible_tissues_at_least_65pct": 31,
+  "category": "CONFIRMED",
+  "host_genes_zero": 2002,
+  "host_genes_above": 954,
+  "blocks": 861,
+  "pairs_zero": 27845,
+  "pairs_above": 14100,
+  "pair_level_zero": [
+   25596,
+   27845
+  ],
+  "pair_level_above": [
+   6754,
+   14100
+  ]
+ },
+ "second_row_hosts_never_in_nine": {
+  "label": "host genes that never occur among entering pairs of the nine tissues",
+  "median_zero": {
+   "k": 1713,
+   "n": 1920,
+   "share": 0.8921875,
+   "lo": 0.871587455831966,
+   "hi": 0.9105972566104829
+  },
+  "median_above_zero": {
+   "k": 424,
+   "n": 789,
+   "share": 0.5373891001267427,
+   "lo": 0.4828850855745721,
+   "hi": 0.5963570401166456
+  },
+  "difference": {
+   "diff": 0.35479839987325734,
+   "lo": 0.2958858550868306,
+   "hi": 0.4094884407488412
+  },
+  "ties_zero": 4,
+  "ties_above": 36,
+  "eligible_tissues": 11,
+  "eligible_tissues_at_least_65pct": 11,
+  "category": "CONFIRMED",
+  "host_genes_zero": 1141,
+  "host_genes_above": 472,
+  "blocks": 673,
+  "pairs_zero": 4430,
+  "pairs_above": 1940,
+  "pair_level_zero": [
+   3995,
+   4430
+  ],
+  "pair_level_above": [
+   1059,
+   1940
+  ]
+ },
+ "nine_tissues_strand_aware_reference": {
+  "label": "nine tissues, strand-aware host (reference only)",
+  "median_zero": {
+   "k": 1982,
+   "n": 2182,
+   "share": 0.9083409715857012,
+   "lo": 0.8896766455831904,
+   "hi": 0.9258542020208743
+  },
+  "median_above_zero": {
+   "k": 545,
+   "n": 1036,
+   "share": 0.5260617760617761,
+   "lo": 0.4789981800766283,
+   "hi": 0.5733737287511557
+  },
+  "difference": {
+   "diff": 0.3822791955239251,
+   "lo": 0.3355485504961959,
+   "hi": 0.42902700523992193
+  },
+  "ties_zero": 14,
+  "ties_above": 70,
+  "eligible_tissues": 9,
+  "eligible_tissues_at_least_65pct": 9,
+  "category": "CONFIRMED",
+  "host_genes_zero": 1003,
+  "host_genes_above": 483,
+  "blocks": 618,
+  "pairs_zero": 7802,
+  "pairs_above": 4140,
+  "pair_level_zero": [
+   7215,
+   7802
+  ],
+  "pair_level_above": [
+   2066,
+   4140
+  ]
+ },
+ "overlap": {
+  "host_genes_held_out": 2312,
+  "host_genes_also_in_nine": 944,
+  "blocks_held_out": 900,
+  "blocks_also_in_nine": 579,
+  "sites_held_out": 14875,
+  "sites_also_in_nine": 4095,
+  "donors": "the same GTEx v8 donors"
+ },
+ "control_i": {
+  "non_spanning": {
+   "k": 6728,
+   "n": 11526,
+   "share": 0.5837237549887212,
+   "lo": 0.5546077457795432,
+   "hi": 0.6160569108128667,
+   "records": 46871,
+   "ties": 268,
+   "category": "HOST-SPECIFIC"
+  },
+  "non_spanning_lead_within_150bp": {
+   "k": 386,
+   "n": 690,
+   "share": 0.5594202898550724,
+   "lo": 0.49081751794913814,
+   "hi": 0.6231220033780103,
+   "records": 1198,
+   "ties": 6,
+   "category": "HOST-SPECIFIC"
+  },
+  "non_spanning_lead_beyond_150bp": {
+   "k": 6608,
+   "n": 11323,
+   "share": 0.5835909211339751,
+   "lo": 0.5517392451356445,
+   "hi": 0.6150616108102686,
+   "records": 45673,
+   "ties": 245,
+   "category": "HOST-SPECIFIC"
+  },
+  "spanning_genes": {
+   "k": 491,
+   "n": 620,
+   "share": 0.7919354838709678,
+   "lo": 0.7113714537495026,
+   "hi": 0.8582938361594489,
+   "records": 2177,
+   "ties": 3,
+   "category": "PARTIAL"
+  },
+  "nonhost_slope_same_sign_as_host_slope_non_spanning": {
+   "k": 29494,
+   "n": 46871,
+   "share": 0.6292590301039022
+  },
+  "median_zero_pairs": 27845,
+  "median_zero_pairs_with_a_nonhost_record": 18486
+ },
+ "control_ii": {
+  "main": {
+   "k": 1161,
+   "n": 2273,
+   "share": 0.5107787065552134,
+   "lo": 0.3996555364366923,
+   "hi": 0.6286704963586408,
+   "groups": 1182,
+   "host_genes": 246,
+   "category": "SITE-LEVEL"
+  },
+  "median_at_least_0_05": {
+   "k": 538,
+   "n": 1356,
+   "share": 0.3967551622418879,
+   "lo": 0.3105236969417971,
+   "hi": 0.5058043165133929,
+   "groups": 749,
+   "host_genes": 179,
+   "category": "SITE-LEVEL"
+  },
+  "groups_whose_median_zero_sites_are_mostly_opposite": {
+   "k": 1038,
+   "n": 1647,
+   "share": 0.6302367941712204,
+   "lo": 0.5525657206740185,
+   "hi": 0.725780818648457,
+   "groups": 963,
+   "host_genes": 206,
+   "category": "MIXED"
+  }
+ }
+}

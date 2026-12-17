@@ -1,0 +1,80 @@
+Addition 7 - independent re-derivation notes (2026-11-29)
+Author: Bertrand Chin-Ming Tan
+
+TOOL. Python (numpy/pandas). Wakefield approximate Bayes factors and the H0-H4 posteriors typed out from the coloc 5.2.3
+source (approx.bf.estimates, sdY.est, combine.abf, logsum, logdiff, adjust_prior, read with Rscript -e). coloc.abf was
+never called. Not read: addition7/*.R, addition7/results.json, addition7/*.tsv outside verify/, independent_readers/.
+Files: abf_engine.py (engine), rederive.py (all parts; log rederive_run.log), rederive_extra.py (duplicate-rsID and
+cohort-size checks; log rederive_extra.log). Tables: engine_check.tsv, myoz1_posteriors.tsv,
+myoz1_HF_shared_variants.tsv, myoz1_AF_shared_variants.tsv, myoz1_duplicate_rsid_sensitivity.tsv,
+trap1_existing_rows.tsv, trap1_posteriors.tsv.
+
+0. ENGINE CHECK (edQTL chr16_3678761 x TRAP1 eQTL, adipose, +/-250 kb; harm_SANITY_TRAP1_adipose_250kb.tsv, 743 rows)
+   Against the pilot_code column of sanity_trap1.tsv (same 743 variants): max absolute difference 5.6e-16, max relative
+   difference 2.1e-13 over the ten posteriors. Against the project column (744 variants, one more than the file holds):
+   max absolute difference 3.0e-07 (H4 at 1e-6), i.e. the one-variant difference already recorded in that file.
+   Mine: H4 0.999474680742 (1e-5), 0.994771526978 (1e-6).
+
+1. MYOZ1 eQTL (QTD000251, GTEx atrial appendage, N = 744/2 = 372)
+   eQTL file: 5,070 rows, 4,890 distinct variants, 5,067 distinct rsIDs (167 variants carry more than one rsID; 4 rows
+   without an rs number; none removed by the filters). Lead rs2177843 (10:73650119 C>T), P = 7.36e-34.
+   HEART FAILURE: 2,176 shared variants (joined rows 2,176; de-duplication removed 0).
+     p12 1e-5: H0 2.716e-44, H1 4.828e-19, H2 1.766e-28, H3 0.002142, H4 0.997858 -> SHARED (Strong)
+     p12 1e-6: H0 2.664e-43, H1 4.736e-18, H2 1.733e-27, H3 0.021019, H4 0.978981 -> SHARED (Strong)
+     eQTL lead rs2177843 P 7.36e-34; outcome lead rs2177843 P 1.23e-22; top H4 variant rs2177843, share 0.9978.
+   ATRIAL FIBRILLATION: 2,277 shared variants (joined rows 2,277; de-duplication removed 0).
+     p12 1e-5: H0 2.863e-54, H1 5.233e-29, H2 2.331e-26, H3 0.425567, H4 0.574433 -> UNDECIDED (Suggestive)
+     p12 1e-6: H0 5.927e-54, H1 1.083e-28, H2 4.827e-26, H3 0.881072, H4 0.118928 -> DISTINCT
+     eQTL lead rs2177843 P 7.36e-34; outcome lead rs7915134 P 9.67e-35; top H4 variant rs60212594, share 0.6884.
+     MYOZ1 IS NOT SHARED FOR ATRIAL FIBRILLATION at either prior (H4/(H3+H4) = 0.574 < 0.66 at the default prior).
+   Checks:
+   (i)  The eQTL lead is among the shared variants for both outcomes (best shared P = best overall P = 7.36e-34).
+        Shared = 44.5% (HF) / 46.6% (AF) of all eQTL variants, but 80.0% / 81.6% of those with P < 5e-8, and 0.9994 /
+        1.0000 of the eQTL-alone single-variant posterior weight. The missing variants do not carry the signal.
+   (ii) +/-500 kb: HF n 1,204, H4 0.997856 / 0.978971 (Strong / Strong); AF n 1,253, H3 0.416018 H4 0.583982 (Suggestive)
+        and H3 0.876905 H4 0.123095 (DISTINCT).
+        +/-250 kb: HF n 391, H4 0.997856 / 0.978964 (Strong / Strong); AF n 407, H3 0.410313 H4 0.589687 (Suggestive) and
+        H3 0.874343 H4 0.125657 (DISTINCT). No label changes with the window.
+   (iii) For a case-control trait given beta and varbeta, coloc uses prior SD 0.2 and the variance only; MAF, N and the
+        case share never enter. Which MAF is given for the outcome cannot change anything (difference exactly zero).
+        Extra: estimating the eQTL's sdY from the outcome EAF, or fixing sdY = 1, changes no label (HF H4 0.997857 /
+        0.997859; AF H4 0.578514 / 0.559332 at 1e-5, 0.120690 / 0.112632 at 1e-6).
+   (iv) No rsID matched more than one eQTL variant in the join, no position holds more than one shared variant, the
+        de-duplication removed nothing. One (HF) and seven (AF) shared rsIDs are listed twice in the outcome extract
+        with different statistics (a second, rare allele at the site; the screen keeps the first row). Dropping them or
+        taking the last row changes H4 by < 3e-5 and no label. SNPs only (indels out): no label change.
+   Other observations:
+   - The outcome extracts carry no alleles, so allele identity at an rsID cannot be confirmed; eQTL MAF against folded
+     outcome EAF agrees (r 0.981 HF, 0.976 AF; 2 and 4 variants differ by > 0.10, none of them associated).
+   - HEART FAILURE standard errors are 0.53 x those expected from N = 241,501 and case share 0.108 (effective sample
+     about 3.6 x larger than stated). This does not touch the posteriors (see iii) but the stated cohort size and the
+     file do not describe the same study size; worth checking which heart-failure GWAS the extract is before the
+     cohort is named in text. AF: ratio 1.13.
+   - The single-causal-variant assumption is the obvious caveat for AF: the outcome's best variants (rs7915134,
+     rs60212594, rs60632610; P about 1e-34) are in the same block as the eQTL lead (AF P 5.3e-31 at rs2177843).
+
+2. TRAP1 eQTL (adipose) x eGFR: existing rows of results/phase2/p26_dnase1/pairwise_coloc.tsv (4 rows, all beta/se)
+   window 1000 kb, published (the label row), nSNP 5,298:
+     1e-5: H0 5.29931e-89, H1 9.95065e-05, H2 4.07313e-86, H3 0.0755580, H4 0.9243425 -> Strong -> SHARED (Strong)
+     1e-6: H0 3.15263e-88, H1 5.91977e-04, H2 2.42316e-85, H3 0.4495046, H4 0.5499034 -> Suggestive -> UNDECIDED
+   window 1000 kb, E_and_T_official_z (TRAP1 SE x 0.933385), nSNP 5,298: H0 3.97992e-102 / 2.36770e-101,
+     H2 3.05903e-99 / 1.81986e-98; H1, H3, H4 identical to the published row.
+   window 250 kb, published, nSNP 1,193:
+     1e-5: H0 7.35333e-89, H1 9.91564e-05, H2 5.67111e-86, H3 0.0755480, H4 0.9243529 -> Strong
+     1e-6: H0 4.37484e-88, H1 5.89927e-04, H2 3.37400e-85, H3 0.4494698, H4 0.5499403 -> Suggestive
+   window 250 kb, E_and_T_official_z, nSNP 1,193: H0 5.80612e-102 / 3.45433e-101, H2 4.47785e-99 / 2.66408e-98; H1, H3,
+     H4 identical to the published row.
+   Inputs found: results/phase2/p26_dnase1/harmonised_tracks_1Mb.tsv.gz (script 42_p26_dnase1_07: exact variant_id
+   join, both traits quant, N 581 and 567,460, MAF = maf column, maf <= 0.5). Recomputed in Python: all four rows
+   reproduce, nSNP identical, max absolute difference 4.4e-16, max relative difference 1.2e-13. The SE multiplier
+   0.933385417595357 was re-derived from eqtl_eqtlcat_vs_official.tsv (median over 365 TRAP1 pairs).
+   Second route with different inputs (raw eqtlcat_QTD000116_region.tsv.gz, ENSG00000126602, joined by rsID to the
+   screen's results/stageB/outcome_eGFR.tsv, as in Part 1): 1000 kb n 3,911: H3 0.0755577 H4 0.924343 (1e-5), H3 0.449504
+   H4 0.549905 (1e-6); 250 kb n 714: H3 0.0755496 H4 0.924351, H3 0.449476 H4 0.549935. Same labels.
+   What the number means: eQTL lead rs4786429 (P 2.74e-74) takes all of the H4 share (1.000000); its eGFR P is 2.05e-08
+   while the eGFR lead is rs1635404 (P 2.53e-10, eQTL P 2.1e-49). H4/H3 is 12.2 at the default prior and 1.22 at the
+   conservative one: the SHARED label holds at p12 = 1e-5 only and is UNDECIDED (Suggestive) at 1e-6.
+
+VERDICT for the sentence "at MYOZ1 and TRAP1 the expression QTL of the host gene itself colocalizes with the outcome":
+   MYOZ1 x heart failure: supported at both priors. MYOZ1 x atrial fibrillation: NOT supported (UNDECIDED at the
+   default prior, DISTINCT at the conservative prior). TRAP1 x eGFR: supported at the default prior only.

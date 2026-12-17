@@ -1,0 +1,787 @@
+tissue	site	lead	lead_dist	edqtl_slope	host_status	host_sa	host_sa_eqtl_slope	host_t11	host_t11_eqtl_slope	in_existing_table	edited_strand	region	region_detail	in_matrix	n_samples	n_missing	n_zero	median	n_nonzero_with_tpm	rho_nonzero_tpm
+Brain-Putamen-basal-ganglia	chr10_100274928	chr10_100285041_C_T_b38	10113	0.773659	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	166	0.0		
+Brain-Putamen-basal-ganglia	chr10_102476485	chr10_102542580_C_T_b38	66095	0.537956	host	ENSG00000138111	0.333728	ENSG00000138111	0.333728	Y	+	exonic	UTR (3')	1	170	15	101	0.0		
+Brain-Putamen-basal-ganglia	chr10_102863348	chr10_102863821_C_T_b38	473	-0.537916	host	ENSG00000166275	-0.582771	ENSG00000166275	-0.582771	Y	+	exonic	UTR (3')	1	170	37	30	0.042		
+Brain-Putamen-basal-ganglia	chr10_11196760	chr10_11195965_G_A_b38	-795	0.29999	host	ENSG00000048740		ENSG00000048740		N	+	intronic	intronic	1	170	52	113	0.0		
+Brain-Putamen-basal-ganglia	chr10_131966695	chr10_131958518_G_A_b38	-8177	0.352999	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	170	77	93	0.0		
+Brain-Putamen-basal-ganglia	chr10_131966699	chr10_131958518_G_A_b38	-8181	0.389743	host	ENSG00000176171		ENSG00000176171		Y	-	exonic	UTR (3')	1	170	82	87	0.0		
+Brain-Putamen-basal-ganglia	chr10_15075708	chr10_15057957_C_T_b38	-17751	-0.529926	intergenic					N	-	intergenic	intergenic	1	170	0	1	0.087		
+Brain-Putamen-basal-ganglia	chr10_15075711	chr10_15072092_C_A_b38	-3619	-1.02189	intergenic					N	-	intergenic	intergenic	1	170	0	0	0.579		
+Brain-Putamen-basal-ganglia	chr10_15075717	chr10_15072092_C_A_b38	-3625	-0.363166	intergenic					N	-	intergenic	intergenic	1	170	0	0	0.1795		
+Brain-Putamen-basal-ganglia	chr10_15076511	chr10_15064282_C_G_b38	-12229	-0.572334	intergenic					N	-	intergenic	intergenic	1	170	1	6	0.035		
+Brain-Putamen-basal-ganglia	chr10_15076513	chr10_15077175_G_A_b38	662	-0.401571	intergenic					N	-	intergenic	intergenic	1	170	1	0	0.081		
+Brain-Putamen-basal-ganglia	chr10_15076570	chr10_15074105_G_C_b38	-2465	-0.219762	intergenic					N	-	intergenic	intergenic	1	170	3	0	0.521		
+Brain-Putamen-basal-ganglia	chr10_15076608	chr10_15940168_C_T_b38	863560	-0.842366	intergenic					N	-	intergenic	intergenic	1	170	3	7	0.048		
+Brain-Putamen-basal-ganglia	chr10_15077415	chr10_15074105_G_C_b38	-3310	-0.299563	intergenic					N	-	intergenic	intergenic	1	170	1	1	0.182		
+Brain-Putamen-basal-ganglia	chr10_15077624	chr10_15080373_A_G_b38	2749	0.590688	host	ENSG00000176244		ENSG00000176244		N	-	exonic	UTR (3')	1	170	4	1	0.0615		
+Brain-Putamen-basal-ganglia	chr10_22536652	chr10_22536661_AATC_A_b38	9	1.67629	host	ENSG00000150867		ENSG00000150867		N	-	exonic	UTR (3')	1	170	1	145	0.0		
+Brain-Putamen-basal-ganglia	chr10_27111444	chr10_26205810_A_G_b38	-905634	0.440979	host	ENSG00000136758		ENSG00000136758		N	-	exonic	UTR (3')	1	170	6	153	0.0		
+Brain-Putamen-basal-ganglia	chr10_28523043	chr10_28514790_A_G_b38	-8253	0.655712	host	ENSG00000254635	-0.409713	ENSG00000254635	-0.409713	Y	-	exonic	exon (non-coding transcript)	1	170	19	14	0.058		
+Brain-Putamen-basal-ganglia	chr10_28523105	chr10_28511094_C_T_b38	-12011	0.431344	host	ENSG00000254635	-0.411035	ENSG00000254635	-0.411035	Y	-	exonic	exon (non-coding transcript)	1	170	8	2	0.1345		
+Brain-Putamen-basal-ganglia	chr10_28523185	chr10_28565185_C_A_b38	42000	0.292519	host	ENSG00000254635	-0.441279	ENSG00000254635	-0.441279	Y	-	exonic	exon (non-coding transcript)	1	170	16	149	0.0		
+Brain-Putamen-basal-ganglia	chr10_28523218	chr10_28502655_T_C_b38	-20563	0.484408	host	ENSG00000254635	-0.415101	ENSG00000254635	-0.415101	Y	-	exonic	exon (non-coding transcript)	1	170	16	38	0.026		
+Brain-Putamen-basal-ganglia	chr10_28523221	chr10_28502655_T_C_b38	-20566	0.218581	host	ENSG00000254635	-0.415101	ENSG00000254635	-0.415101	Y	-	exonic	exon (non-coding transcript)	1	170	12	157	0.0		
+Brain-Putamen-basal-ganglia	chr10_28523223	chr10_28506286_G_A_b38	-16937	0.628659	host	ENSG00000254635	-0.402177	ENSG00000254635	-0.402177	Y	-	exonic	exon (non-coding transcript)	1	170	12	6	0.111		
+Brain-Putamen-basal-ganglia	chr10_28523254	chr10_28525308_C_T_b38	2054	0.612226	host	ENSG00000254635	-0.409448	ENSG00000254635	-0.409448	Y	-	exonic	exon (non-coding transcript)	1	170	15	33	0.036		
+Brain-Putamen-basal-ganglia	chr10_28523667	chr10_28521449_T_C_b38	-2218	0.55071	host	ENSG00000254635	-0.409448	ENSG00000254635	-0.409448	Y	-	exonic	exon (non-coding transcript)	1	170	24	12	0.083		
+Brain-Putamen-basal-ganglia	chr10_28523689	chr10_28506780_G_T_b38	-16909	0.714086	host	ENSG00000254635		ENSG00000254635		Y	-	exonic	exon (non-coding transcript)	1	170	19	23	0.065		
+Brain-Putamen-basal-ganglia	chr10_28523698	chr10_28510311_C_T_b38	-13387	0.589306	host	ENSG00000254635	-0.420589	ENSG00000254635	-0.420589	Y	-	exonic	exon (non-coding transcript)	1	170	23	16	0.067		
+Brain-Putamen-basal-ganglia	chr10_3125913	chr10_3133571_T_C_b38	7658	-0.466668	host	ENSG00000067057		ENSG00000067057		Y	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr10_3128620	chr10_3119443_T_TA_b38	-9177	0.258506	host	ENSG00000067057		ENSG00000067057		N	+	intronic	intronic	1	170	56	114	0.0		
+Brain-Putamen-basal-ganglia	chr10_73249034	chr10_73026835_G_A_b38	-222199	-0.591476	host	ENSG00000182180				N	-	exonic	UTR (3')	1	170	2	4	0.0565		
+Brain-Putamen-basal-ganglia	chr10_80432482	chr10_80436473_C_T_b38	3991	0.905315	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	26	0.006		
+Brain-Putamen-basal-ganglia	chr10_80432520	chr10_80435599_A_C_b38	3079	0.212894	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	0	0.0555		
+Brain-Putamen-basal-ganglia	chr10_80432547	chr10_80436537_T_C_b38	3990	0.490981	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	0	0.032		
+Brain-Putamen-basal-ganglia	chr10_80432601	chr10_80434508_G_A_b38	1907	0.47106	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	0	15	0.011		
+Brain-Putamen-basal-ganglia	chr10_80434012	chr10_80436193_T_C_b38	2181	0.378593	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr10_80435103	chr10_80435599_A_C_b38	496	-0.331032	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	95	0	0.308		
+Brain-Putamen-basal-ganglia	chr10_80435134	chr10_80435570_A_ACTC_b38	436	0.636126	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	88	26	0.053500000000000006		
+Brain-Putamen-basal-ganglia	chr10_80435562	chr10_80411769_T_C_b38	-23793	0.456739	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	64	37	0.035		
+Brain-Putamen-basal-ganglia	chr10_80435603	chr10_80436473_C_T_b38	870	0.46259	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	79	1	0.308		
+Brain-Putamen-basal-ganglia	chr10_80436227	chr10_80437823_AC_A_b38	1596	0.634172	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	20	0	0.5145		
+Brain-Putamen-basal-ganglia	chr10_80436232	chr10_80435599_A_C_b38	-633	0.335204	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	23	0	0.348		
+Brain-Putamen-basal-ganglia	chr10_80436254	chr10_80434508_G_A_b38	-1746	-0.395077	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	12	2	0.153		
+Brain-Putamen-basal-ganglia	chr10_80436326	chr10_80436537_T_C_b38	211	0.256532	host	ENSG00000122378		ENSG00000122378		Y	+	exonic	UTR (3')	1	170	12	0	0.3365		
+Brain-Putamen-basal-ganglia	chr10_87208222	chr10_87266645_CAG_C_b38	58423	0.632308	host	ENSG00000223482		ENSG00000223482		N	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr10_87208302	chr10_87243107_G_A_b38	34805	0.349545	host	ENSG00000223482		ENSG00000223482		Y	-	intronic	intronic	1	170	39	0	0.519		
+Brain-Putamen-basal-ganglia	chr10_87208312	chr10_87466373_C_T_b38	258061	0.656344	host	ENSG00000223482		ENSG00000223482		N	-	intronic	intronic	1	170	39	79	0.0		
+Brain-Putamen-basal-ganglia	chr10_89331265	chr10_89336360_C_A_b38	5095	-0.455991	host	ENSG00000107798				N	-	intronic	intronic	1	170	38	0	0.433		
+Brain-Putamen-basal-ganglia	chr10_89331335	chr10_89334781_G_A_b38	3446	-0.382828	host	ENSG00000107798				N	-	intronic	intronic	1	170	64	0	0.3		
+Brain-Putamen-basal-ganglia	chr10_89331352	chr10_89363541_G_C_b38	32189	-0.574223	host	ENSG00000107798				N	-	intronic	intronic	1	170	67	0	0.304		
+Brain-Putamen-basal-ganglia	chr10_89331742	chr10_89342341_C_G_b38	10599	0.702418	host	ENSG00000107798				N	-	intronic	intronic	1	170	84	5	0.106		
+Brain-Putamen-basal-ganglia	chr10_89331776	chr10_89330794_T_C_b38	-982	-0.451412	host	ENSG00000107798				N	-	intronic	intronic	1	170	95	0	0.391		
+Brain-Putamen-basal-ganglia	chr10_89331777	chr10_89332891_G_C_b38	1114	-0.439969	host	ENSG00000107798				N	-	intronic	intronic	1	170	97	2	0.154		
+Brain-Putamen-basal-ganglia	chr11_10513712	chr11_11511116_T_TC_b38	997404	0.417056	host	ENSG00000110315		ENSG00000110315		N	-	exonic	UTR (3')	1	170	1	144	0.0		
+Brain-Putamen-basal-ganglia	chr11_111728933	chr11_112224960_A_C_b38	496027	0.464596	host	ENSG00000170145				N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr11_119094649	chr11_119094628_T_A_b38	-21	0.466054	host	ENSG00000188486		ENSG00000188486		Y	-	exonic	UTR (3')	1	170	27	65	0.014		
+Brain-Putamen-basal-ganglia	chr11_68614763	chr11_68477090_G_T_b38	-137673	-0.488676	host	ENSG00000110075		ENSG00000110075		Y	+	exonic	UTR (3')	1	170	2	95	0.0		
+Brain-Putamen-basal-ganglia	chr11_72286193	chr11_72566960_T_C_b38	280767	0.7294	intergenic					N	-	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr11_767855	chr11_813264_G_A_b38	45409	0.355701	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	170	2	3	0.061		
+Brain-Putamen-basal-ganglia	chr11_767865	chr11_774568_C_T_b38	6703	0.39642	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	170	1	8	0.042		
+Brain-Putamen-basal-ganglia	chr11_769112	chr11_751726_C_T_b38	-17386	0.77993	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	170	10	9	0.091		
+Brain-Putamen-basal-ganglia	chr11_770002	chr11_775423_C_T_b38	5421	-0.553995	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	170	6	95	0.0		
+Brain-Putamen-basal-ganglia	chr11_781185	chr11_780827_C_T_b38	-358	-0.263652	host	ENSG00000255284	0.768581	ENSG00000255284	0.768581	N	+	intronic	intronic	1	170	80	89	0.0		
+Brain-Putamen-basal-ganglia	chr12_102050193	chr12_102158076_G_T_b38	107883	-0.27752	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	71	98	0.0		
+Brain-Putamen-basal-ganglia	chr12_102050203	chr12_102158076_G_T_b38	107873	-0.252984	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	85	85	0.0		
+Brain-Putamen-basal-ganglia	chr12_102050278	chr12_102158076_G_T_b38	107798	-0.228893	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	101	69	0.0		
+Brain-Putamen-basal-ganglia	chr12_120763885	chr12_120756250_C_T_b38	-7635	0.687562	host	ENSG00000157837	-0.284839	ENSG00000157837	-0.284839	Y	-	exonic	UTR (3')	1	170	9	71	0.02		
+Brain-Putamen-basal-ganglia	chr12_121778219	chr12_121778716_A_G_b38	497	-0.575989	host	ENSG00000188735				N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr12_131922207	chr12_131923913_G_A_b38	1706	-0.64672	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	170	9	44	0.014		
+Brain-Putamen-basal-ganglia	chr12_131922592	chr12_131922544_A_G_b38	-48	1.24167	host	ENSG00000177169		ENSG00000177169		Y	+	exonic	UTR (3')	1	170	1	6	0.147		
+Brain-Putamen-basal-ganglia	chr12_132769991	chr12_132863453_G_A_b38	93462	0.689051	host	ENSG00000090615		ENSG00000090615		N	-	exonic	UTR (3')	1	170	7	145	0.0		
+Brain-Putamen-basal-ganglia	chr12_27030242	chr12_26303293_T_C_b38	-726949	0.598142	host	ENSG00000152944		ENSG00000152944		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr12_45921080	chr12_45330294_G_A_b38	-590786	0.353337	host	ENSG00000139218		ENSG00000139218		N	-	exonic	UTR (3')	1	170	73	91	0.0		
+Brain-Putamen-basal-ganglia	chr12_50133903	chr12_49728623_G_T_b38	-405280	0.907409	host	ENSG00000139624				N	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr12_50930339	chr12_50975057_G_C_b38	44718	0.395423	host	ENSG00000185432		ENSG00000185432		Y	+	exonic	UTR (3')	1	170	8	0	0.352		
+Brain-Putamen-basal-ganglia	chr12_50930653	chr12_50975057_G_C_b38	44404	0.273219	host	ENSG00000185432		ENSG00000185432		Y	+	exonic	UTR (3')	1	170	0	0	0.3125		
+Brain-Putamen-basal-ganglia	chr12_50930684	chr12_50382220_T_G_b38	-548464	-0.322119	host	ENSG00000185432		ENSG00000185432		Y	+	exonic	UTR (3')	1	170	1	0	0.246		
+Brain-Putamen-basal-ganglia	chr12_50931636	chr12_50845464_T_A_b38	-86172	-0.288528	host	ENSG00000185432		ENSG00000185432		Y	+	exonic	UTR (3')	1	170	0	0	0.1105		
+Brain-Putamen-basal-ganglia	chr12_50931645	chr12_51015304_T_C_b38	83659	0.816517	host	ENSG00000185432		ENSG00000185432		Y	+	exonic	UTR (3')	1	170	0	32	0.013		
+Brain-Putamen-basal-ganglia	chr12_56229741	chr12_56024894_C_T_b38	-204847	1.33956	host	ENSG00000139579		ENSG00000139579		Y	+	exonic	UTR (3')	1	170	4	150	0.0		
+Brain-Putamen-basal-ganglia	chr12_68843262	chr12_68830617_C_A_b38	-12645	-0.765134	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	170	11	20	0.056		
+Brain-Putamen-basal-ganglia	chr12_68843263	chr12_68828577_C_A_b38	-14686	-0.798298	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	170	12	0	0.425		
+Brain-Putamen-basal-ganglia	chr12_68843729	chr12_68830617_C_A_b38	-13112	-0.228792	host	ENSG00000135679				N	+	exonic	UTR (3')	1	170	3	0	0.218		
+Brain-Putamen-basal-ganglia	chr12_68843749	chr12_68837854_A_AT_b38	-5895	-0.264636	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	170	1	0	0.333		
+Brain-Putamen-basal-ganglia	chr12_69820698	chr12_69790675_C_T_b38	-30023	-0.364882	host	ENSG00000127328	0.593059			N	+	exonic	UTR (3')	1	170	98	72	0.0		
+Brain-Putamen-basal-ganglia	chr12_71702925	chr12_70832377_A_G_b38	-870548	0.408128	host	ENSG00000139291		ENSG00000139291		N	+	exonic	UTR (3')	1	170	92	66	0.0		
+Brain-Putamen-basal-ganglia	chr12_98604855	chr12_98607783_G_A_b38	2928	-0.401458	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	170	69	0	0.56		
+Brain-Putamen-basal-ganglia	chr12_98604856	chr12_98623942_A_G_b38	19086	0.332933	host	ENSG00000075415		ENSG00000075415		Y	+	exonic	UTR (3')	1	170	70	0	0.5805		
+Brain-Putamen-basal-ganglia	chr13_42319648	chr13_42319717_T_C_b38	69	-0.454287	host	ENSG00000023516	0.116114	ENSG00000023516	0.116114	Y	+	exonic	UTR (3')	1	170	99	28	0.028		
+Brain-Putamen-basal-ganglia	chr13_45334031	chr13_45334032_C_T_b38	1	1.45662	host	ENSG00000133112		ENSG00000133112		Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr13_45392758	chr13_45377645_G_A_b38	-15113	0.369034	host	ENSG00000170919		ENSG00000170919		N	+	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr14_100296407	chr14_100300327_G_A_b38	3920	-0.564714	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	0						
+Brain-Putamen-basal-ganglia	chr14_100296637	chr14_100301732_G_T_b38	5095	-0.384121	host	ENSG00000197119		ENSG00000197119		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr14_100846310	chr14_100846532_G_A_b38	222	0.423245	host	ENSG00000214548				N	+	exonic	exon (non-coding transcript)	1	170	10	0	0.7925		
+Brain-Putamen-basal-ganglia	chr14_100850615	chr14_100848826_A_G_b38	-1789	1.9505	host	ENSG00000214548				N	+	intronic	intronic	1	170	2	115	0.0		
+Brain-Putamen-basal-ganglia	chr14_100850616	chr14_100842045_T_C_b38	-8571	0.741805	host	ENSG00000214548				N	+	intronic	intronic	1	170	2	103	0.0		
+Brain-Putamen-basal-ganglia	chr14_100850618	chr14_100846532_G_A_b38	-4086	0.770969	host	ENSG00000214548				N	+	intronic	intronic	1	170	2	100	0.0		
+Brain-Putamen-basal-ganglia	chr14_100851442	chr14_100846532_G_A_b38	-4910	0.268058	host	ENSG00000214548				N	+	intronic	intronic	1	170	41	0	0.456		
+Brain-Putamen-basal-ganglia	chr14_101837408	chr14_102004057_T_C_b38	166649	0.860469	host	ENSG00000078304				N	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr14_20449733	chr14_20450086_T_C_b38	353	0.923232	host	ENSG00000092094	0.721869	ENSG00000092094	0.721869	Y	-	intronic	intronic	1	170	99	7	0.2		
+Brain-Putamen-basal-ganglia	chr14_21024150	chr14_21024151_C_T_b38	1	-1.07346	host	ENSG00000165795		ENSG00000165795		Y	-	exonic	UTR (5')	1	170	16	47	0.0375		
+Brain-Putamen-basal-ganglia	chr14_21204973	chr14_21204968_CA_C_b38	-5	0.725648	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Putamen-basal-ganglia	chr14_50326796	chr14_50789519_C_A_b38	462723	0.467272	host	ENSG00000259071				N	-	intronic	intronic	1	170	63	93	0.0		
+Brain-Putamen-basal-ganglia	chr14_50327207	chr14_50252897_G_A_b38	-74310	-0.410148	host	ENSG00000259071		ENSG00000259071		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr14_55367486	chr14_55282889_G_A_b38	-84597	0.401831	host	ENSG00000126775	0.280958	ENSG00000126775	0.280958	Y	-	exonic	UTR (3')	1	170	88	0	0.4265		
+Brain-Putamen-basal-ganglia	chr14_64934298	chr14_64926200_G_A_b38	-8098	-0.508068	host	ENSG00000258289	0.598061	ENSG00000258289	0.598061	Y	+	exonic	UTR (3')	1	170	1	1	0.063		
+Brain-Putamen-basal-ganglia	chr14_73700281	chr14_73035934_T_C_b38	-664347	0.425963	host	ENSG00000119661				N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr14_73803452	chr14_73787509_G_A_b38	-15943	-0.271118	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr14_73885026	chr14_73875710_T_C_b38	-9316	0.659303	host	ENSG00000140043		ENSG00000140043		Y	+	exonic	UTR (3')	1	170	6	67	0.019		
+Brain-Putamen-basal-ganglia	chr14_73885027	chr14_73914380_G_A_b38	29353	0.924781	host	ENSG00000140043				N	+	exonic	UTR (3')	1	170	6	65	0.019		
+Brain-Putamen-basal-ganglia	chr14_73885103	chr14_73881887_A_G_b38	-3216	0.524033	host	ENSG00000140043	-0.319276	ENSG00000140043	-0.319276	Y	+	exonic	UTR (3')	1	170	19	104	0.0		
+Brain-Putamen-basal-ganglia	chr14_73885276	chr14_73879645_T_TTGCGTAGAGA_b38	-5631	0.330542	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	4	140	0.0		
+Brain-Putamen-basal-ganglia	chr14_74058062	chr14_74103651_T_C_b38	45589	0.170994	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	170	0	0	0.105		
+Brain-Putamen-basal-ganglia	chr14_74058071	chr14_74144568_A_G_b38	86497	-0.138618	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	170	0	0	0.8465		
+Brain-Putamen-basal-ganglia	chr14_74058146	chr14_74091758_G_A_b38	33612	0.286533	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	170	0	0	0.0735		
+Brain-Putamen-basal-ganglia	chr14_74058154	chr14_74144568_A_G_b38	86414	-0.165076	host	ENSG00000119711		ENSG00000119711		Y	-	exonic	UTR (3')	1	170	0	0	0.1		
+Brain-Putamen-basal-ganglia	chr14_74406649	chr14_74404782_G_T_b38	-1867	-1.62832	host	ENSG00000183379		ENSG00000183379		N	-	exonic	UTR (3')	1	170	0	17	0.0115		
+Brain-Putamen-basal-ganglia	chr14_74406697	chr14_74404782_G_T_b38	-1915	-1.28156	host	ENSG00000183379		ENSG00000183379		N	-	exonic	UTR (3')	1	170	0	8	0.025		
+Brain-Putamen-basal-ganglia	chr14_96595786	chr14_96698628_T_C_b38	102842	-0.704912	intergenic					N	+	intergenic	intergenic	1	170	76	9	0.068		
+Brain-Putamen-basal-ganglia	chr15_40033664	chr15_40036091_A_G_b38	2427	-0.192052	host	ENSG00000128829		ENSG00000128829		Y	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr15_40419883	chr15_40425103_G_A_b38	5220	0.28368	host	ENSG00000128928		ENSG00000128928		Y	+	exonic	UTR (3')	1	170	0	147	0.0		
+Brain-Putamen-basal-ganglia	chr15_41305457	chr15_41297708_C_G_b38	-7749	-0.783803	host	ENSG00000247556		ENSG00000247556		N	+	exonic	exon (non-coding transcript)	1	170	0	65	0.007		
+Brain-Putamen-basal-ganglia	chr15_43405510	chr15_42616884_T_C_b38	-788626	-0.606512	host	ENSG00000067369				N	-	exonic	UTR (3')	1	170	101	65	0.0		
+Brain-Putamen-basal-ganglia	chr15_44535313	chr15_43844759_G_T_b38	-690554	0.55051	host	ENSG00000179523		ENSG00000179523		N	-	exonic	exon (non-coding transcript)	1	170	89	59	0.0		
+Brain-Putamen-basal-ganglia	chr15_50369666	chr15_50358726_C_T_b38	-10940	0.590368	host	ENSG00000244879	0.825949	ENSG00000244879	0.825949	Y	+	exonic	exon (non-coding transcript)	1	170	90	18	0.08549999999999999		
+Brain-Putamen-basal-ganglia	chr15_50369701	chr15_50369685_T_C_b38	-16	0.500664	host	ENSG00000244879	-0.825949	ENSG00000244879	-0.825949	Y	+	exonic	exon (non-coding transcript)	1	170	101	36	0.0		
+Brain-Putamen-basal-ganglia	chr15_51815168	chr15_51795909_A_G_b38	-19259	-0.541055	host	ENSG00000128872		ENSG00000128872		N	+	exonic	UTR (3')	1	170	0	85	0.0015		
+Brain-Putamen-basal-ganglia	chr15_55317493	chr15_55324032_T_C_b38	6539	0.361031	host	ENSG00000225973		ENSG00000225973		Y	-	exonic	UTR (3')	1	170	65	82	0.0		
+Brain-Putamen-basal-ganglia	chr15_63070302	chr15_63062893_C_G_b38	-7409	1.43225	host	ENSG00000140416		ENSG00000140416		Y	+	exonic	UTR (3')	1	170	62	28	0.10250000000000001		
+Brain-Putamen-basal-ganglia	chr15_64154774	chr15_64154773_C_G_b38	-1	-0.817945	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	170	55	42	0.034		
+Brain-Putamen-basal-ganglia	chr15_64155237	chr15_64154766_G_A_b38	-471	-0.641081	host	ENSG00000157734		ENSG00000157734		Y	+	exonic	UTR (3')	1	170	39	0	0.312		
+Brain-Putamen-basal-ganglia	chr15_67525985	chr15_67568249_G_A_b38	42264	-0.479033	host	ENSG00000189227		ENSG00000189227		N	+	intronic	intronic	1	170	82	0	0.29		
+Brain-Putamen-basal-ganglia	chr15_67525992	chr15_67643682_G_A_b38	117690	-0.817212	host	ENSG00000189227		ENSG00000189227		N	+	intronic	intronic	1	170	80	14	0.08449999999999999		
+Brain-Putamen-basal-ganglia	chr15_67525995	chr15_67387871_T_C_b38	-138124	-0.414815	host	ENSG00000189227		ENSG00000189227		N	+	intronic	intronic	1	170	81	6	0.068		
+Brain-Putamen-basal-ganglia	chr15_75353371	chr15_75342258_G_A_b38	-11113	1.07512	host	ENSG00000140398		ENSG00000140398		Y	+	intronic	intronic	1	170	95	5	0.28		
+Brain-Putamen-basal-ganglia	chr15_75353746	chr15_75353624_CCT_C_b38	-122	-0.676889	host	ENSG00000140398		ENSG00000140398		Y	+	exonic	CDS	1	170	45	0	0.857		
+Brain-Putamen-basal-ganglia	chr15_84642125	chr15_85367806_G_A_b38	725681	0.483426	host	ENSG00000176700				N	+	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr15_84643665	chr15_84624583_G_C_b38	-19082	-0.364405	host	ENSG00000177082				N	-	exonic	CDS	1	170	37	133	0.0		
+Brain-Putamen-basal-ganglia	chr15_89899374	chr15_89905144_T_C_b38	5770	0.484408	host	ENSG00000242498		ENSG00000242498		Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr15_89901462	chr15_89879754_T_C_b38	-21708	-0.538786	host	ENSG00000242498				N	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr15_90082853	chr15_90075850_C_G_b38	-7003	0.612797	intergenic					N	-	intergenic	intergenic	1	170	72	22	0.0645		
+Brain-Putamen-basal-ganglia	chr15_90083360	chr15_90083359_C_A_b38	-1	-0.75261	host	ENSG00000182054		ENSG00000182054		Y	-	exonic	UTR (3')	1	170	1	6	0.065		
+Brain-Putamen-basal-ganglia	chr16_1361127	chr16_1361128_C_T_b38	1	-0.794175	host	ENSG00000090581		ENSG00000090581		Y	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr16_14330676	chr16_14320668_G_A_b38	-10008	-0.466019	intergenic					Y	+	intergenic	intergenic	1	170	89	8	0.086		
+Brain-Putamen-basal-ganglia	chr16_22285928	chr16_22747151_C_G_b38	461223	0.553154	host	ENSG00000103319		ENSG00000103319		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr16_4688732	chr16_4691635_T_C_b38	2903	-0.286878	host	ENSG00000102858	0.666703	ENSG00000102858	0.666703	Y	+	exonic	UTR (3')	1	170	110	50	0.0		
+Brain-Putamen-basal-ganglia	chr16_5018409	chr16_5018410_T_C_b38	1	-0.568816	host	ENSG00000103184				N	+	exonic	UTR (3')	1	170	15	69	0.007		
+Brain-Putamen-basal-ganglia	chr16_50317895	chr16_50367672_A_G_b38	49777	0.424301	host	ENSG00000121281		ENSG00000121281		Y	+	exonic	UTR (3')	1	170	26	142	0.0		
+Brain-Putamen-basal-ganglia	chr16_50317896	chr16_50337298_T_G_b38	19402	0.439378	host	ENSG00000121281				N	+	exonic	UTR (3')	1	170	27	143	0.0		
+Brain-Putamen-basal-ganglia	chr16_54113933	chr16_54903430_C_T_b38	789497	0.718293	host	ENSG00000140718		ENSG00000140718		N	+	exonic	UTR (3')	1	170	1	120	0.0		
+Brain-Putamen-basal-ganglia	chr16_58513168	chr16_58551465_C_A_b38	38297	1.15672	host	ENSG00000103034		ENSG00000103034		Y	+	exonic	UTR (3')	1	170	0	17	0.02		
+Brain-Putamen-basal-ganglia	chr16_69322876	chr16_69322791_C_T_b38	-85	1.07712	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr16_69322883	chr16_68349319_CAT_C_b38	-973564	-0.6107	host	ENSG00000213380				N	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr16_69701109	chr16_69339820_A_G_b38	-361289	0.60713	none on edited strand			ENSG00000102908		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Putamen-basal-ganglia	chr16_69702644	chr16_69517995_T_C_b38	-184649	-0.582117	host	ENSG00000102908		ENSG00000102908		Y	+	exonic	UTR (3')	1	170	46	13	0.086		
+Brain-Putamen-basal-ganglia	chr16_70379798	chr16_70205201_G_A_b38	-174597	0.184679	host	ENSG00000157350		ENSG00000157350		Y	-	exonic	UTR (3')	1	170	19	150	0.0		
+Brain-Putamen-basal-ganglia	chr16_75444036	chr16_75440929_G_A_b38	-3107	-0.741109	host	ENSG00000166822		ENSG00000166822		Y	-	exonic	UTR (3')	1	170	25	36	0.037		
+Brain-Putamen-basal-ganglia	chr16_75528686	chr16_75168199_AATT_A_b38	-360487	-1.04757	host	ENSG00000135702				N	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr16_77200763	chr16_77199441_C_T_b38	-1322	-0.207339	host	ENSG00000103111	0.266536			N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr16_80980779	chr16_80996049_C_G_b38	15270	0.238845	host	ENSG00000103121		ENSG00000103121		Y	-	exonic	UTR (3')	1	170	1	0	0.5		
+Brain-Putamen-basal-ganglia	chr16_84666893	chr16_83943972_G_C_b38	-722921	0.653033	host	ENSG00000135686		ENSG00000135686		N	+	exonic	exon (non-coding transcript)	1	170	5	139	0.0		
+Brain-Putamen-basal-ganglia	chr16_89563498	chr16_89563804_T_A_b38	306	0.915134	host	ENSG00000167526	-0.305673	ENSG00000167526	-0.305673	Y	+	exonic	UTR (3')	1	170	102	8	0.1		
+Brain-Putamen-basal-ganglia	chr16_89563499	chr16_89558166_A_T_b38	-5333	0.794849	host	ENSG00000167526	-0.302165	ENSG00000167526	-0.302165	Y	+	exonic	UTR (3')	1	170	104	57	0.0		
+Brain-Putamen-basal-ganglia	chr16_89564076	chr16_89561052_T_G_b38	-3024	0.29698	host	ENSG00000167526	-0.329703	ENSG00000167526	-0.329703	Y	+	exonic	UTR (3')	1	170	20	143	0.0		
+Brain-Putamen-basal-ganglia	chr16_9110918	chr16_9106465_A_C_b38	-4453	-0.554029	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	170	69	10	0.091		
+Brain-Putamen-basal-ganglia	chr16_9110958	chr16_9106375_GT_G_b38	-4583	-0.56199	host	ENSG00000182831		ENSG00000182831		Y	+	intronic	intronic	1	170	56	38	0.035		
+Brain-Putamen-basal-ganglia	chr17_1004014	chr17_1004075_C_T_b38	61	-0.662362	host	ENSG00000159842		ENSG00000159842		Y	-	exonic	UTR (3')	1	170	0	7	0.007		
+Brain-Putamen-basal-ganglia	chr17_15977592	chr17_15983696_C_T_b38	6104	-0.266261	host	ENSG00000214941	-0.36941	ENSG00000214941	-0.36941	Y	-	exonic	UTR (3')	1	170	86	75	0.0		
+Brain-Putamen-basal-ganglia	chr17_17212651	chr17_17228555_T_C_b38	15904	-0.223043	host	ENSG00000154803	0.47128	ENSG00000154803	0.47128	Y	-	exonic	UTR (3')	1	170	4	159	0.0		
+Brain-Putamen-basal-ganglia	chr17_30186159	chr17_29651437_G_A_b38	-534722	0.476565	host	ENSG00000126653		ENSG00000126653		Y	+	exonic	UTR (3')	1	170	1	37	0.026		
+Brain-Putamen-basal-ganglia	chr17_30794622	chr17_30797985_G_A_b38	3363	0.734792	none on edited strand			ENSG00000176390		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	104	20	0.044		
+Brain-Putamen-basal-ganglia	chr17_30795816	chr17_30729320_G_A_b38	-66496	0.338482	none on edited strand			ENSG00000176390	0.444973	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	14	0	0.31		
+Brain-Putamen-basal-ganglia	chr17_30795829	chr17_30729320_G_A_b38	-66509	0.306377	none on edited strand			ENSG00000176390	0.444973	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	17	0	0.613		
+Brain-Putamen-basal-ganglia	chr17_30795912	chr17_30811578_T_C_b38	15666	0.582691	none on edited strand			ENSG00000176390		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	102	0	0.3		
+Brain-Putamen-basal-ganglia	chr17_32328709	chr17_32412094_A_G_b38	83385	0.46294	host	ENSG00000108666				N	-	exonic	UTR (3')	1	170	104	0	0.2545		
+Brain-Putamen-basal-ganglia	chr17_32380972	chr17_32318486_A_C_b38	-62486	1.47141	host	ENSG00000010244		ENSG00000010244		Y	+	exonic	UTR (3')	1	170	94	75	0.0		
+Brain-Putamen-basal-ganglia	chr17_3501741	chr17_3506594_A_C_b38	4853	-0.650111	host	ENSG00000108381		ENSG00000108381		Y	+	exonic	UTR (3')	1	170	15	7	0.087		
+Brain-Putamen-basal-ganglia	chr17_3661417	chr17_3661393_C_T_b38	-24	0.912066	host	ENSG00000040531	-0.438174	ENSG00000040531	-0.438174	Y	+	exonic	UTR (3')	1	170	57	90	0.0		
+Brain-Putamen-basal-ganglia	chr17_37477971	chr17_37477986_C_T_b38	15	0.492628	host	ENSG00000276234		ENSG00000276234		Y	+	exonic	UTR (3')	1	170	93	7	0.091		
+Brain-Putamen-basal-ganglia	chr17_37477987	chr17_37477986_C_T_b38	-1	0.927273	host	ENSG00000276234		ENSG00000276234		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr17_39636430	chr17_39628947_T_G_b38	-7483	0.518301	host	ENSG00000131771		ENSG00000131771		N	+	exonic	UTR (3')	1	170	0	0	0.016		
+Brain-Putamen-basal-ganglia	chr17_40283040	chr17_40283055_G_A_b38	15	0.827692	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	170	84	6	0.107		
+Brain-Putamen-basal-ganglia	chr17_40283394	chr17_40231266_T_C_b38	-52128	1.23088	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	170	60	88	0.0		
+Brain-Putamen-basal-ganglia	chr17_40283397	chr17_40818382_G_A_b38	534985	0.516919	host	ENSG00000171475		ENSG00000171475		N	+	exonic	UTR (3')	1	170	62	103	0.0		
+Brain-Putamen-basal-ganglia	chr17_4162318	chr17_4162317_C_T_b38	-1	-0.810462	host	ENSG00000167740		ENSG00000167740		N	+	intronic	intronic	1	170	78	0	0.239		
+Brain-Putamen-basal-ganglia	chr17_42545808	chr17_42484150_C_T_b38	-61658	0.242773	none on edited strand			ENSG00000266929		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	108	55	0.0		
+Brain-Putamen-basal-ganglia	chr17_43139828	chr17_43319126_T_C_b38	179298	0.449059	host	ENSG00000198496	-1.22768	ENSG00000198496	-1.22768	Y	+	exonic	exon (non-coding transcript)	1	170	105	49	0.0		
+Brain-Putamen-basal-ganglia	chr17_43139838	chr17_43355452_A_G_b38	215614	0.448044	host	ENSG00000198496	-1.17528	ENSG00000198496	-1.17528	Y	+	exonic	exon (non-coding transcript)	1	170	99	45	0.0		
+Brain-Putamen-basal-ganglia	chr17_43139861	chr17_43326863_G_T_b38	187002	0.489366	host	ENSG00000198496	-1.13074	ENSG00000198496	-1.13074	Y	+	exonic	exon (non-coding transcript)	1	170	90	56	0.0		
+Brain-Putamen-basal-ganglia	chr17_43877233	chr17_43871066_T_C_b38	-6167	-0.696054	host	ENSG00000108852		ENSG00000108852		Y	-	exonic	UTR (3')	1	170	35	116	0.0		
+Brain-Putamen-basal-ganglia	chr17_46548839	chr17_46167560_T_G_b38	-381279	-0.711959	host	ENSG00000238083	1.20334	ENSG00000238083	1.20334	Y	+	exonic	CDS	1	170	54	116	0.0		
+Brain-Putamen-basal-ganglia	chr17_46549288	chr17_45772049_T_C_b38	-777239	-0.589418	host	ENSG00000238083	1.118			N	+	exonic	CDS	1	170	77	92	0.0		
+Brain-Putamen-basal-ganglia	chr17_4787551	chr17_4787322_A_G_b38	-229	-0.403024	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	95	3	0.1		
+Brain-Putamen-basal-ganglia	chr17_4787552	chr17_4786277_T_C_b38	-1275	-0.536745	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	96	7	0.126		
+Brain-Putamen-basal-ganglia	chr17_4787575	chr17_4789759_G_A_b38	2184	0.436941	none on edited strand			ENSG00000280254		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	96	2	0.16799999999999998		
+Brain-Putamen-basal-ganglia	chr17_47947681	chr17_47944964_G_A_b38	-2717	0.195064	host	ENSG00000108439		ENSG00000108439		Y	+	exonic	UTR (3')	1	170	45	122	0.0		
+Brain-Putamen-basal-ganglia	chr17_5026642	chr17_4421066_C_T_b38	-605576	-0.368773	host	ENSG00000129250		ENSG00000129250		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr17_50964506	chr17_50672559_T_C_b38	-291947	0.863195	host	ENSG00000008294		ENSG00000008294		N	-	exonic	UTR (3')	1	170	110	28	0.028		
+Brain-Putamen-basal-ganglia	chr17_517873	chr17_1477140_T_C_b38	959267	0.565028	host	ENSG00000141252		ENSG00000141252		N	-	exonic	UTR (3')	1	170	71	78	0.0		
+Brain-Putamen-basal-ganglia	chr17_56888499	chr17_56890043_T_C_b38	1544	0.716794	host	ENSG00000121060		ENSG00000121060		Y	-	exonic	UTR (3')	1	170	101	43	0.0		
+Brain-Putamen-basal-ganglia	chr17_64322726	chr17_64322640_G_A_b38	-86	1.19012	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	12	40	0.0635		
+Brain-Putamen-basal-ganglia	chr17_64322788	chr17_64288119_C_T_b38	-34669	-0.278394	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	25	134	0.0		
+Brain-Putamen-basal-ganglia	chr17_64322792	chr17_64293207_T_G_b38	-29585	-0.339064	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	19	139	0.0		
+Brain-Putamen-basal-ganglia	chr17_64322803	chr17_64319386_T_C_b38	-3417	-0.373856	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	18	115	0.0		
+Brain-Putamen-basal-ganglia	chr17_64322804	chr17_64327030_T_C_b38	4226	-0.558916	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	16	74	0.0095		
+Brain-Putamen-basal-ganglia	chr17_64322805	chr17_64293207_T_G_b38	-29598	-0.289625	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	16	150	0.0		
+Brain-Putamen-basal-ganglia	chr17_64322813	chr17_64319386_T_C_b38	-3427	-0.296454	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	12	141	0.0		
+Brain-Putamen-basal-ganglia	chr17_64322925	chr17_64319386_T_C_b38	-3539	-0.302392	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	170	21	140	0.0		
+Brain-Putamen-basal-ganglia	chr17_64543443	chr17_64425894_G_C_b38	-117549	0.539318	host	ENSG00000108854		ENSG00000108854		N	-	exonic	UTR (3')	1	170	99	68	0.0		
+Brain-Putamen-basal-ganglia	chr17_7419167	chr17_7419142_C_G_b38	-25	0.911691	host	ENSG00000169992		ENSG00000169992		Y	+	exonic	UTR (3')	1	170	0	19	0.023		
+Brain-Putamen-basal-ganglia	chr17_74770671	chr17_74770652_G_A_b38	-19	1.55311	host	ENSG00000109065		ENSG00000109065		N	-	exonic	UTR (3')	1	170	5	107	0.0		
+Brain-Putamen-basal-ganglia	chr17_75889923	chr17_75890807_A_G_b38	884	1.34392	host	ENSG00000141569	0.269986	ENSG00000141569	0.269986	Y	-	exonic	UTR (3')	1	170	87	10	0.25		
+Brain-Putamen-basal-ganglia	chr17_77094629	chr17_77361347_C_CATCT_b38	266718	0.757894	host	ENSG00000129657				N	+	intronic	intronic	1	170	37	116	0.0		
+Brain-Putamen-basal-ganglia	chr17_78674672	chr17_78697629_A_G_b38	22957	0.610718	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	170	1	32	0.022		
+Brain-Putamen-basal-ganglia	chr17_78674793	chr17_78743768_C_T_b38	68975	0.424934	host	ENSG00000108669		ENSG00000108669		Y	-	exonic	UTR (3')	1	170	1	80	0.005		
+Brain-Putamen-basal-ganglia	chr17_81112210	chr17_81116398_C_T_b38	4188	0.335507	none on edited strand			ENSG00000175866		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	54	114	0.0		
+Brain-Putamen-basal-ganglia	chr17_81388971	chr17_81408210_G_A_b38	19239	-0.544168	host	ENSG00000262877	0.752785	ENSG00000262877	0.752785	N	-	exonic	exon (non-coding transcript)	1	170	55	105	0.0		
+Brain-Putamen-basal-ganglia	chr17_81681398	chr17_81667132_T_G_b38	-14266	0.28793	host	ENSG00000214087	-1.05479	ENSG00000214087	-1.05479	Y	-	exonic	UTR (3')	1	170	2	162	0.0		
+Brain-Putamen-basal-ganglia	chr17_81681402	chr17_81668028_C_T_b38	-13374	0.317565	host	ENSG00000214087	-1.03001	ENSG00000214087	-1.03001	Y	-	exonic	UTR (3')	1	170	2	156	0.0		
+Brain-Putamen-basal-ganglia	chr17_82656759	chr17_82664468_G_A_b38	7709	0.241846	none on edited strand			ENSG00000141542		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	47	118	0.0		
+Brain-Putamen-basal-ganglia	chr17_9914257	chr17_9917378_C_T_b38	3121	-0.551564	host	ENSG00000007237		ENSG00000007237		N	-	exonic	UTR (3')	1	170	1	64	0.006		
+Brain-Putamen-basal-ganglia	chr17_9914324	chr17_9916961_T_C_b38	2637	-0.616477	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	170	1	66	0.006		
+Brain-Putamen-basal-ganglia	chr17_9914332	chr17_9915653_T_A_b38	1321	-0.451094	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	170	3	72	0.005		
+Brain-Putamen-basal-ganglia	chr17_9914391	chr17_9918399_C_T_b38	4008	-0.454956	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	170	3	84	0.0		
+Brain-Putamen-basal-ganglia	chr17_9914407	chr17_9912909_A_G_b38	-1498	-0.443211	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	170	4	96	0.0		
+Brain-Putamen-basal-ganglia	chr17_9914429	chr17_9916961_T_C_b38	2532	-0.630661	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	170	5	72	0.007		
+Brain-Putamen-basal-ganglia	chr17_9914460	chr17_9915809_T_C_b38	1349	-0.477156	host	ENSG00000007237		ENSG00000007237		Y	-	exonic	UTR (3')	1	170	4	93	0.0		
+Brain-Putamen-basal-ganglia	chr18_13103541	chr18_13005474_T_C_b38	-98067	0.24049	host	ENSG00000101639	-0.929743	ENSG00000101639	-0.929743	Y	+	exonic	CDS	1	170	55	115	0.0		
+Brain-Putamen-basal-ganglia	chr18_63390256	chr18_64347380_T_C_b38	957124	0.229266	host	ENSG00000119541		ENSG00000119541		N	-	exonic	UTR (3')	1	170	15	138	0.0		
+Brain-Putamen-basal-ganglia	chr19_10304999	chr19_10304972_G_A_b38	-27	-0.716485	host	ENSG00000220201		ENSG00000220201		N	-	exonic	UTR (3')	1	170	40	5	0.182		
+Brain-Putamen-basal-ganglia	chr19_10553581	chr19_10556428_G_C_b38	2847	0.190999	host	ENSG00000129347	-0.373618	ENSG00000129347	-0.373618	Y	-	exonic	UTR (3')	1	170	58	112	0.0		
+Brain-Putamen-basal-ganglia	chr19_10553590	chr19_10553956_A_G_b38	366	-0.187192	host	ENSG00000129347	0.49533	ENSG00000129347	0.49533	Y	-	exonic	UTR (3')	1	170	61	109	0.0		
+Brain-Putamen-basal-ganglia	chr19_10923024	chr19_10337067_G_A_b38	-585957	0.197267	host	ENSG00000130733				N	-	exonic	UTR (3')	1	170	1	166	0.0		
+Brain-Putamen-basal-ganglia	chr19_10933113	chr19_10930862_T_G_b38	-2251	1.4176	host	ENSG00000142444		ENSG00000142444		Y	+	intronic	intronic	1	170	51	61	0.0		
+Brain-Putamen-basal-ganglia	chr19_10933395	chr19_10938902_A_G_b38	5507	0.404744	host	ENSG00000142444		ENSG00000142444		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr19_11450442	chr19_10954781_C_T_b38	-495661	0.545944	host	ENSG00000130175		ENSG00000130175		N	+	intronic	intronic	1	170	20	141	0.0		
+Brain-Putamen-basal-ganglia	chr19_12244076	chr19_12144174_G_A_b38	-99902	0.499782	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Putamen-basal-ganglia	chr19_13772565	chr19_13773910_G_C_b38	1345	0.837913	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	105	3	0.147		
+Brain-Putamen-basal-ganglia	chr19_13773034	chr19_13773382_G_GT_b38	348	-0.593891	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	106	5	0.1275		
+Brain-Putamen-basal-ganglia	chr19_13773270	chr19_13770242_G_A_b38	-3028	0.586792	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	35	0	0.759		
+Brain-Putamen-basal-ganglia	chr19_13773310	chr19_13757855_G_A_b38	-15455	0.182758	host	ENSG00000037757	-0.688638			N	+	exonic	UTR (3')	1	170	37	133	0.0		
+Brain-Putamen-basal-ganglia	chr19_13773384	chr19_13773382_G_GT_b38	-2	-0.640095	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	24	0	0.457		
+Brain-Putamen-basal-ganglia	chr19_13773824	chr19_13773986_T_C_b38	162	0.44562	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	31	91	0.0		
+Brain-Putamen-basal-ganglia	chr19_13773912	chr19_13773910_G_C_b38	-2	1.26461	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	13	60	0.018		
+Brain-Putamen-basal-ganglia	chr19_13773928	chr19_13773841_G_A_b38	-87	0.322147	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	9	0	0.513		
+Brain-Putamen-basal-ganglia	chr19_13773934	chr19_13775403_T_C_b38	1469	0.58598	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	170	9	22	0.043		
+Brain-Putamen-basal-ganglia	chr19_1497466	chr19_1497467_G_A_b38	1	-0.93363	host	ENSG00000115255	-0.694525	ENSG00000115255	-0.694525	Y	+	exonic	UTR (3')	1	170	13	8	0.103		
+Brain-Putamen-basal-ganglia	chr19_16551790	chr19_16286480_G_A_b38	-265310	0.355734	host	ENSG00000127526				N	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr19_18365386	chr19_18366207_A_G_b38	821	-0.428798	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr19_18367005	chr19_18367004_G_A_b38	-1	0.757418	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr19_18367006	chr19_18367004_G_A_b38	-2	0.434673	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr19_18367105	chr19_18366207_A_G_b38	-898	-0.648999	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr19_18368205	chr19_18368209_A_G_b38	4	0.48809	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	1	170	83	28	0.038		
+Brain-Putamen-basal-ganglia	chr19_18781924	chr19_18781918_C_A_b38	-6	-1.14693	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	170	0	0	0.1955		
+Brain-Putamen-basal-ganglia	chr19_18781979	chr19_18781918_C_A_b38	-61	-0.42472	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	170	0	0	0.1685		
+Brain-Putamen-basal-ganglia	chr19_18782010	chr19_18781918_C_A_b38	-92	-0.565889	host	ENSG00000105662		ENSG00000105662		Y	+	exonic	UTR (3')	1	170	0	0	0.1585		
+Brain-Putamen-basal-ganglia	chr19_19756584	chr19_19756585_T_C_b38	1	0.53256	intergenic					N	-	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr19_19789690	chr19_18941011_C_T_b38	-848679	0.486591	host	ENSG00000267419				N	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr19_2072437	chr19_1287396_C_G_b38	-785041	0.545339	host	ENSG00000172081		ENSG00000172081		Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr19_2248198	chr19_2248153_T_TGGAGTCCACCCTCCAGCCCCC_b38	-45	1.65232	host	ENSG00000104897		ENSG00000104897		N	+	exonic	CDS	1	170	4	80	0.009		
+Brain-Putamen-basal-ganglia	chr19_39400150	chr19_39396177_G_A_b38	-3973	-0.501442	host	ENSG00000063322		ENSG00000063322		N	+	exonic	UTR (3')	1	170	0	1	0.044		
+Brain-Putamen-basal-ganglia	chr19_39493305	chr19_39456187_G_A_b38	-37118	0.634689	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	1	170	108	2	0.191		
+Brain-Putamen-basal-ganglia	chr19_39493314	chr19_39430056_A_G_b38	-63258	-0.464505	host	ENSG00000105197		ENSG00000105197		N	+	exonic	exon (non-coding transcript)	1	170	90	1	0.1455		
+Brain-Putamen-basal-ganglia	chr19_43785915	chr19_43789204_T_C_b38	3289	-0.436669	intergenic					N	-	intergenic	intergenic	1	170	58	89	0.0		
+Brain-Putamen-basal-ganglia	chr19_43785918	chr19_43789204_T_C_b38	3286	-0.838538	intergenic					N	-	intergenic	intergenic	1	170	53	33	0.042		
+Brain-Putamen-basal-ganglia	chr19_43785928	chr19_43789204_T_C_b38	3276	-0.401638	intergenic					N	-	intergenic	intergenic	1	170	44	98	0.0		
+Brain-Putamen-basal-ganglia	chr19_43785931	chr19_43787249_T_C_b38	1318	-1.30961	intergenic					N	-	intergenic	intergenic	1	170	45	5	0.185		
+Brain-Putamen-basal-ganglia	chr19_43785939	chr19_43795268_G_A_b38	9329	-0.459887	intergenic					N	-	intergenic	intergenic	1	170	41	77	0.0		
+Brain-Putamen-basal-ganglia	chr19_43785944	chr19_43786083_C_T_b38	139	-0.517585	intergenic					N	-	intergenic	intergenic	1	170	42	67	0.0		
+Brain-Putamen-basal-ganglia	chr19_43785951	chr19_43786083_C_T_b38	132	-0.883423	intergenic					N	-	intergenic	intergenic	1	170	44	32	0.042499999999999996		
+Brain-Putamen-basal-ganglia	chr19_43785961	chr19_43786083_C_T_b38	122	-1.15503	intergenic					N	-	intergenic	intergenic	1	170	42	15	0.072		
+Brain-Putamen-basal-ganglia	chr19_43785967	chr19_43786083_C_T_b38	116	-0.595909	intergenic					N	-	intergenic	intergenic	1	170	37	67	0.0		
+Brain-Putamen-basal-ganglia	chr19_45549650	chr19_45568166_C_T_b38	18516	0.797937	host	ENSG00000125741		ENSG00000125741		Y	-	exonic	UTR (3')	1	170	110	39	0.0		
+Brain-Putamen-basal-ganglia	chr19_46042086	chr19_46039991_T_C_b38	-2095	0.4881	none on edited strand			ENSG00000204869		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Putamen-basal-ganglia	chr19_46467481	chr19_46467482_C_T_b38	1	0.750248	host	ENSG00000182013	-0.288999	ENSG00000182013	-0.288999	Y	-	exonic	UTR (3')	1	170	18	22	0.047		
+Brain-Putamen-basal-ganglia	chr19_47742299	chr19_47751135_T_C_b38	8836	-0.550853	host	ENSG00000024422		ENSG00000024422		Y	+	exonic	UTR (3')	1	170	5	90	0.0		
+Brain-Putamen-basal-ganglia	chr19_47784120	chr19_47281127_C_T_b38	-502993	0.727945	host	ENSG00000178980		ENSG00000178980		N	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr19_50488036	chr19_50488088_C_T_b38	52	0.622223	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	97	2	0.172		
+Brain-Putamen-basal-ganglia	chr19_50488048	chr19_50485504_C_T_b38	-2544	0.573696	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	103	12	0.088		
+Brain-Putamen-basal-ganglia	chr19_52613586	chr19_52618316_G_A_b38	4730	-0.243533	host	ENSG00000167766	0.334686	ENSG00000167766	0.334686	Y	-	exonic	CDS	1	170	6	163	0.0		
+Brain-Putamen-basal-ganglia	chr19_52616786	chr19_52618551_C_T_b38	1765	-0.40932	host	ENSG00000167766	0.338771	ENSG00000167766	0.338771	Y	-	exonic	CDS	1	170	48	79	0.0		
+Brain-Putamen-basal-ganglia	chr19_52617465	chr19_52618551_C_T_b38	1086	0.979894	host	ENSG00000167766	0.338771	ENSG00000167766	0.338771	Y	-	exonic	UTR (5')	1	170	86	7	0.195		
+Brain-Putamen-basal-ganglia	chr19_52617468	chr19_52618551_C_T_b38	1083	1.05823	host	ENSG00000167766	0.338771	ENSG00000167766	0.338771	Y	-	exonic	UTR (5')	1	170	86	0	0.687		
+Brain-Putamen-basal-ganglia	chr19_52617474	chr19_52618316_G_A_b38	842	0.949948	host	ENSG00000167766	0.334686	ENSG00000167766	0.334686	Y	-	exonic	UTR (5')	1	170	94	0	0.6935		
+Brain-Putamen-basal-ganglia	chr19_52617505	chr19_52618505_G_A_b38	1000	-0.440137	host	ENSG00000167766		ENSG00000167766		Y	-	exonic	UTR (5')	0						
+Brain-Putamen-basal-ganglia	chr19_52876635	chr19_53747251_C_T_b38	870616	-0.333235	host	ENSG00000182986		ENSG00000182986		N	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr19_53578826	chr19_53431511_T_C_b38	-147315	0.631445	host	ENSG00000130844		ENSG00000130844		N	+	exonic	UTR (3')	1	170	99	46	0.0		
+Brain-Putamen-basal-ganglia	chr19_53874769	chr19_53871963_A_G_b38	-2806	1.63162	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr19_53874779	chr19_53874994_C_T_b38	215	1.08496	host	ENSG00000232220		ENSG00000232220		Y	-	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr19_53988457	chr19_53988455_A_C_b38	-2	0.420654	host	ENSG00000142408		ENSG00000142408		N	+	exonic	UTR (3')	1	170	90	41	0.0		
+Brain-Putamen-basal-ganglia	chr19_55039472	chr19_55040849_G_A_b38	1377	0.882499	host	ENSG00000160439				N	-	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr19_56378725	chr19_56364629_A_G_b38	-14096	0.715449	host	ENSG00000240225		ENSG00000240225		Y	+	exonic	exon (non-coding transcript)	1	170	84	2	0.2455		
+Brain-Putamen-basal-ganglia	chr19_57222528	chr19_57226296_G_A_b38	3768	0.817848	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	1	170	110	31	0.0		
+Brain-Putamen-basal-ganglia	chr19_6441851	chr19_6436180_C_T_b38	-5671	1.36263	host	ENSG00000125648		ENSG00000125648		Y	-	exonic	UTR (3')	1	170	0	1	0.0765		
+Brain-Putamen-basal-ganglia	chr1_10380496	chr1_10356935_G_A_b38	-23561	0.581968	host	ENSG00000054523		ENSG00000054523		Y	+	exonic	UTR (3')	1	170	0	107	0.0		
+Brain-Putamen-basal-ganglia	chr1_108932002	chr1_108930395_C_T_b38	-1607	-0.516654	host	ENSG00000121957				N	+	exonic	UTR (3')	1	170	10	8	0.111		
+Brain-Putamen-basal-ganglia	chr1_108932154	chr1_108930395_C_T_b38	-1759	-0.501043	host	ENSG00000121957		ENSG00000121957		Y	+	exonic	UTR (3')	1	170	9	2	0.114		
+Brain-Putamen-basal-ganglia	chr1_109735291	chr1_109705846_A_G_b38	-29445	0.341607	host	ENSG00000134202	-1.06909	ENSG00000134202	-1.06909	Y	-	exonic	UTR (3')	1	170	30	139	0.0		
+Brain-Putamen-basal-ganglia	chr1_109735304	chr1_109734239_T_C_b38	-1065	-0.337307	host	ENSG00000134202	1.00944	ENSG00000134202	1.00944	Y	-	exonic	UTR (3')	1	170	26	139	0.0		
+Brain-Putamen-basal-ganglia	chr1_109735353	chr1_109740350_G_T_b38	4997	-0.214153	host	ENSG00000134202	0.730796	ENSG00000134202	0.730796	Y	-	exonic	UTR (3')	1	170	29	139	0.0		
+Brain-Putamen-basal-ganglia	chr1_11287946	chr1_11460462_C_T_b38	172516	1.1498	host	ENSG00000120942		ENSG00000120942		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr1_1428853	chr1_1430020_G_C_b38	1167	0.535476	intergenic					N	+	intergenic	intergenic	1	170	1	1	0.087		
+Brain-Putamen-basal-ganglia	chr1_1428879	chr1_1428763_A_G_b38	-116	0.42167	intergenic					N	+	intergenic	intergenic	1	170	1	0	0.16		
+Brain-Putamen-basal-ganglia	chr1_1429011	chr1_1426261_C_T_b38	-2750	0.210568	intergenic					N	+	intergenic	intergenic	1	170	3	0	0.165		
+Brain-Putamen-basal-ganglia	chr1_1429013	chr1_1366681_T_TGA_b38	-62332	0.394385	intergenic					N	+	intergenic	intergenic	1	170	2	5	0.0465		
+Brain-Putamen-basal-ganglia	chr1_1429022	chr1_1430020_G_C_b38	998	0.550892	intergenic					N	+	intergenic	intergenic	1	170	3	0	0.277		
+Brain-Putamen-basal-ganglia	chr1_1429201	chr1_1430020_G_C_b38	819	0.474573	intergenic					N	+	intergenic	intergenic	1	170	1	0	0.15		
+Brain-Putamen-basal-ganglia	chr1_1429997	chr1_1430020_G_C_b38	23	-0.952046	intergenic					N	+	intergenic	intergenic	1	170	1	5	0.037		
+Brain-Putamen-basal-ganglia	chr1_1430000	chr1_1430020_G_C_b38	20	-0.557074	intergenic					N	+	intergenic	intergenic	1	170	1	0	0.327		
+Brain-Putamen-basal-ganglia	chr1_150308645	chr1_150339792_C_T_b38	31147	0.603265	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	170	58	6	0.1355		
+Brain-Putamen-basal-ganglia	chr1_150308646	chr1_150359828_G_A_b38	51182	0.445176	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	170	57	27	0.043		
+Brain-Putamen-basal-ganglia	chr1_150308768	chr1_150308767_A_C_b38	-1	0.722082	host	ENSG00000266472		ENSG00000266472		Y	+	exonic	UTR (3')	1	170	23	2	0.167		
+Brain-Putamen-basal-ganglia	chr1_150993320	chr1_151232156_C_G_b38	238836	0.41586	none on edited strand			ENSG00000143412		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	35	104	0.0		
+Brain-Putamen-basal-ganglia	chr1_153662042	chr1_152808046_T_C_b38	-853996	0.500701	none on edited strand			ENSG00000143621		N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	63	102	0.0		
+Brain-Putamen-basal-ganglia	chr1_15489935	chr1_15640218_C_T_b38	150283	0.448722	none on edited strand			ENSG00000215704		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Putamen-basal-ganglia	chr1_160142627	chr1_160141022_C_T_b38	-1605	1.20618	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	170	0	2	0.006		
+Brain-Putamen-basal-ganglia	chr1_160142628	chr1_160141022_C_T_b38	-1606	0.823217	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	170	0	2	0.01		
+Brain-Putamen-basal-ganglia	chr1_160142658	chr1_160141022_C_T_b38	-1636	-0.393527	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	170	0	0	0.1045		
+Brain-Putamen-basal-ganglia	chr1_160142662	chr1_160141022_C_T_b38	-1640	-0.932498	host	ENSG00000018625		ENSG00000018625		Y	+	exonic	UTR (3')	1	170	0	0	0.074		
+Brain-Putamen-basal-ganglia	chr1_160142676	chr1_160141010_A_T_b38	-1666	-0.91147	host	ENSG00000018625		ENSG00000018625		N	+	exonic	UTR (3')	1	170	0	1	0.015		
+Brain-Putamen-basal-ganglia	chr1_160215998	chr1_160074026_C_T_b38	-141972	-1.01265	host	ENSG00000132716		ENSG00000132716		N	-	exonic	UTR (3')	1	170	0	3	0.0825		
+Brain-Putamen-basal-ganglia	chr1_1663501	chr1_1736472_C_T_b38	72971	1.07241	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	170	40	41	0.025		
+Brain-Putamen-basal-ganglia	chr1_1663506	chr1_1736472_C_T_b38	72966	0.968824	host	ENSG00000189339		ENSG00000189339		Y	-	exonic	UTR (3')	1	170	37	51	0.03		
+Brain-Putamen-basal-ganglia	chr1_1663554	chr1_1639685_G_A_b38	-23869	0.281335	host	ENSG00000189339	-0.825513	ENSG00000189339	-0.825513	Y	-	exonic	UTR (3')	1	170	51	115	0.0		
+Brain-Putamen-basal-ganglia	chr1_167917551	chr1_168673688_A_T_b38	756137	0.772208	host	ENSG00000143158		ENSG00000143158		N	-	exonic	UTR (3')	1	170	106	51	0.0		
+Brain-Putamen-basal-ganglia	chr1_1728605	chr1_1669576_G_A_b38	-59029	-0.438302	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	19	150	0.0		
+Brain-Putamen-basal-ganglia	chr1_1729246	chr1_1665581_C_G_b38	-63665	-0.194987	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729249	chr1_1665581_C_G_b38	-63668	-0.233539	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729250	chr1_1665581_C_G_b38	-63669	-0.22139	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729252	chr1_1665581_C_G_b38	-63671	-0.211225	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729411	chr1_1658830_C_G_b38	-70581	-1.01769	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	94	9	0.14250000000000002		
+Brain-Putamen-basal-ganglia	chr1_1729416	chr1_1658830_C_G_b38	-70586	-0.83381	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	102	5	0.1245		
+Brain-Putamen-basal-ganglia	chr1_1729574	chr1_1658830_C_G_b38	-70744	-0.516224	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729579	chr1_1649846_G_A_b38	-79733	-0.637691	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729584	chr1_1665581_C_G_b38	-64003	-0.730334	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729585	chr1_1665581_C_G_b38	-64004	-0.720586	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729594	chr1_1639685_G_A_b38	-89909	-0.864008	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729597	chr1_1665581_C_G_b38	-64016	-0.604191	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr1_1729599	chr1_1665581_C_G_b38	-64018	-0.571636	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	108	10	0.061		
+Brain-Putamen-basal-ganglia	chr1_1729608	chr1_1669613_G_A_b38	-59995	-0.829118	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	107	1	0.254		
+Brain-Putamen-basal-ganglia	chr1_1729613	chr1_1665581_C_G_b38	-64032	-0.769937	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	101	0	0.171		
+Brain-Putamen-basal-ganglia	chr1_1729614	chr1_1668717_C_G_b38	-60897	-0.916692	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	98	0	0.2165		
+Brain-Putamen-basal-ganglia	chr1_1729660	chr1_1665581_C_G_b38	-64079	-0.941231	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	76	0	0.364		
+Brain-Putamen-basal-ganglia	chr1_1729665	chr1_1668542_C_T_b38	-61123	-1.40344	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	170	74	0	0.595		
+Brain-Putamen-basal-ganglia	chr1_176862399	chr1_176856152_A_G_b38	-6247	1.80952	host	ENSG00000152092	-0.301248	ENSG00000152092	-0.301248	N	-	exonic	UTR (3')	1	170	9	113	0.0		
+Brain-Putamen-basal-ganglia	chr1_19216118	chr1_19107459_G_A_b38	-108659	0.248421	host	ENSG00000127463	-0.611635	ENSG00000127463	-0.611635	Y	-	exonic	UTR (3')	1	170	28	140	0.0		
+Brain-Putamen-basal-ganglia	chr1_19258999	chr1_19259409_G_A_b38	410	-0.492656	host	ENSG00000053372	-0.271658	ENSG00000053372	-0.271658	Y	+	exonic	UTR (3')	1	170	28	16	0.058499999999999996		
+Brain-Putamen-basal-ganglia	chr1_19259025	chr1_19259409_G_A_b38	384	-0.422724	host	ENSG00000053372	-0.271658	ENSG00000053372	-0.271658	Y	+	exonic	UTR (3')	1	170	31	2	0.148		
+Brain-Putamen-basal-ganglia	chr1_19259059	chr1_19255440_G_T_b38	-3619	-0.529438	host	ENSG00000053372	-0.271658	ENSG00000053372	-0.271658	Y	+	exonic	UTR (3')	1	170	29	0	0.389		
+Brain-Putamen-basal-ganglia	chr1_19259065	chr1_19251698_G_A_b38	-7367	0.195764	host	ENSG00000053372		ENSG00000053372		Y	+	exonic	UTR (3')	1	170	29	139	0.0		
+Brain-Putamen-basal-ganglia	chr1_19293671	chr1_19287257_C_A_b38	-6414	-1.19853	intergenic					N	-	intergenic	intergenic	1	170	80	3	0.129		
+Brain-Putamen-basal-ganglia	chr1_19329136	chr1_19343124_A_G_b38	13988	-0.329286	host	ENSG00000040487		ENSG00000040487		Y	+	exonic	UTR (3')	1	170	31	0	0.37		
+Brain-Putamen-basal-ganglia	chr1_202585066	chr1_202579694_C_T_b38	-5372	-0.541125	host	ENSG00000077157		ENSG00000077157		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr1_204556405	chr1_204544274_G_A_b38	-12131	0.881582	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	170	39	46	0.038		
+Brain-Putamen-basal-ganglia	chr1_204556406	chr1_204525155_C_T_b38	-31251	0.516414	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	170	38	43	0.031		
+Brain-Putamen-basal-ganglia	chr1_204556420	chr1_204540177_C_T_b38	-16243	-0.276213	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	170	41	0	0.339		
+Brain-Putamen-basal-ganglia	chr1_204557576	chr1_204626771_C_T_b38	69195	-0.336988	host	ENSG00000198625		ENSG00000198625		N	+	exonic	UTR (3')	1	170	48	1	0.1615		
+Brain-Putamen-basal-ganglia	chr1_220058785	chr1_220048304_G_A_b38	-10481	0.479372	host	ENSG00000162813		ENSG00000162813		N	-	exonic	UTR (3')	1	170	87	74	0.0		
+Brain-Putamen-basal-ganglia	chr1_224192796	chr1_224191000_C_G_b38	-1796	-0.361837	host	ENSG00000143753	0.27168	ENSG00000143753	0.27168	Y	+	exonic	UTR (3')	1	170	1	1	0.091		
+Brain-Putamen-basal-ganglia	chr1_225786912	chr1_225781503_G_A_b38	-5409	0.156264	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	CDS	1	170	3	0	0.487		
+Brain-Putamen-basal-ganglia	chr1_225786970	chr1_225787420_T_C_b38	450	1.34871	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	UTR (3')	1	170	1	25	0.055		
+Brain-Putamen-basal-ganglia	chr1_225786972	chr1_225781370_G_A_b38	-5602	0.31073	host	ENSG00000143742		ENSG00000143742		N	+	exonic	UTR (3')	1	170	1	0	0.129		
+Brain-Putamen-basal-ganglia	chr1_234325678	chr1_234325677_C_T_b38	-1	0.735212	intergenic					N	+	intergenic	intergenic	1	170	107	1	0.25		
+Brain-Putamen-basal-ganglia	chr1_24474339	chr1_24473062_G_C_b38	-1277	0.369493	intergenic					N	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr1_24476136	chr1_24461457_A_G_b38	-14679	-0.42706	intergenic					N	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr1_245088364	chr1_245083878_G_A_b38	-4486	0.227	host	ENSG00000203666	-0.583235	ENSG00000203666	-0.583235	N	+	intronic	intronic	1	170	58	112	0.0		
+Brain-Putamen-basal-ganglia	chr1_245122723	chr1_244970360_G_C_b38	-152363	0.22535	host	ENSG00000203666	-0.799601	ENSG00000203666	-0.799601	N	+	exonic	UTR (3')	1	170	108	61	0.0		
+Brain-Putamen-basal-ganglia	chr1_28498819	chr1_28464150_A_G_b38	-34669	-1.32293	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	1	170	103	0	0.435		
+Brain-Putamen-basal-ganglia	chr1_28498828	chr1_28475271_T_C_b38	-23557	1.14084	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	1	170	102	6	0.087		
+Brain-Putamen-basal-ganglia	chr1_28498833	chr1_28464150_A_G_b38	-34683	1.31899	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	1	170	107	53	0.0		
+Brain-Putamen-basal-ganglia	chr1_28498872	chr1_29191179_G_C_b38	692307	0.500984	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr1_28499378	chr1_28475271_T_C_b38	-24107	0.738104	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr1_28499592	chr1_28567763_T_A_b38	68171	0.474661	host	ENSG00000204138		ENSG00000204138		Y	+	exonic	UTR (3')	1	170	49	2	0.098		
+Brain-Putamen-basal-ganglia	chr1_3061476	chr1_3061479_G_C_b38	3	0.594365	host	ENSG00000177133		ENSG00000177133		N	-	exonic	exon (non-coding transcript)	1	170	28	40	0.0365		
+Brain-Putamen-basal-ganglia	chr1_35434090	chr1_35433237_G_A_b38	-853	0.519032	host	ENSG00000142687		ENSG00000142687		Y	-	exonic	UTR (3')	1	170	5	152	0.0		
+Brain-Putamen-basal-ganglia	chr1_3780493	chr1_3776661_A_G_b38	-3832	1.22119	host	ENSG00000130764		ENSG00000130764		Y	-	exonic	UTR (3')	1	170	0	34	0.014		
+Brain-Putamen-basal-ganglia	chr1_37860989	chr1_37916939_C_T_b38	55950	0.292565	host	ENSG00000204084		ENSG00000204084		Y	-	exonic	UTR (3')	1	170	16	0	0.1935		
+Brain-Putamen-basal-ganglia	chr1_3813086	chr1_3844494_C_T_b38	31408	0.897794	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	1	170	91	36	0.028		
+Brain-Putamen-basal-ganglia	chr1_3813267	chr1_3813576_C_T_b38	309	1.60672	host	ENSG00000116198		ENSG00000116198		Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr1_39006982	chr1_39023549_G_A_b38	16567	-0.257119	intergenic					N	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr1_39682184	chr1_39674099_C_G_b38	-8085	0.616512	host	ENSG00000116983		ENSG00000116983		N	-	exonic	UTR (3')	1	170	103	0	0.478		
+Brain-Putamen-basal-ganglia	chr1_78642508	chr1_78639903_T_G_b38	-2605	1.04101	host	ENSG00000137959		ENSG00000137959		Y	+	exonic	UTR (3')	1	170	30	96	0.0		
+Brain-Putamen-basal-ganglia	chr1_86747497	chr1_86747316_A_G_b38	-181	1.42555	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	0	100	0.0		
+Brain-Putamen-basal-ganglia	chr1_9270961	chr1_9273069_C_A_b38	2108	0.353786	host	ENSG00000049239	-0.336481	ENSG00000049239	-0.336481	Y	+	exonic	UTR (3')	1	170	49	109	0.0		
+Brain-Putamen-basal-ganglia	chr1_9270963	chr1_9273069_C_A_b38	2106	0.400506	host	ENSG00000049239	-0.336481	ENSG00000049239	-0.336481	Y	+	exonic	UTR (3')	1	170	42	127	0.0		
+Brain-Putamen-basal-ganglia	chr1_9270992	chr1_9273069_C_A_b38	2077	0.318709	host	ENSG00000049239	-0.336481	ENSG00000049239	-0.336481	Y	+	exonic	UTR (3')	1	170	15	145	0.0		
+Brain-Putamen-basal-ganglia	chr1_9271041	chr1_9265617_C_T_b38	-5424	0.582778	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	170	7	46	0.029		
+Brain-Putamen-basal-ganglia	chr1_9271168	chr1_9265617_C_T_b38	-5551	0.553396	host	ENSG00000049239		ENSG00000049239		Y	+	exonic	UTR (3')	1	170	27	52	0.027		
+Brain-Putamen-basal-ganglia	chr1_9271194	chr1_9271185_T_C_b38	-9	0.242935	host	ENSG00000049239	-0.271323	ENSG00000049239	-0.271323	Y	+	exonic	UTR (3')	1	170	24	138	0.0		
+Brain-Putamen-basal-ganglia	chr20_18487893	chr20_18568859_C_T_b38	80966	-0.602144	host	ENSG00000089050	-0.271506	ENSG00000089050	-0.271506	Y	-	exonic	UTR (3')	1	170	89	17	0.043		
+Brain-Putamen-basal-ganglia	chr20_2658274	chr20_2657933_T_C_b38	-341	0.209607	host	ENSG00000101361		ENSG00000101361		Y	+	exonic	CDS	1	170	1	168	0.0		
+Brain-Putamen-basal-ganglia	chr20_3178720	chr20_2881250_G_T_b38	-297470	0.610759	intergenic					N	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr20_36652409	chr20_36044264_G_A_b38	-608145	0.355327	host	ENSG00000101079		ENSG00000101079		N	-	exonic	UTR (3')	1	170	2	162	0.0		
+Brain-Putamen-basal-ganglia	chr20_3875301	chr20_3245089_C_G_b38	-630212	-1.0373	host	ENSG00000088888		ENSG00000088888		N	+	exonic	UTR (3')	1	170	2	28	0.031		
+Brain-Putamen-basal-ganglia	chr20_3928568	chr20_3931990_G_T_b38	3422	0.415905	host	ENSG00000101236	0.399703	ENSG00000101236	0.399703	Y	-	exonic	UTR (3')	1	170	62	3	0.208		
+Brain-Putamen-basal-ganglia	chr20_3928660	chr20_3931712_C_T_b38	3052	-0.497357	host	ENSG00000125779		ENSG00000125779		Y	+	intronic	intronic	1	170	99	16	0.05		
+Brain-Putamen-basal-ganglia	chr20_45078404	chr20_45951651_G_T_b38	873247	-0.580303	host	ENSG00000101109		ENSG00000101109		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr20_50184957	chr20_51104802_G_A_b38	919845	0.86305	host	ENSG00000277449		ENSG00000277449		N	-	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr20_6037814	chr20_6017981_G_A_b38	-19833	-0.136866	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	4	166	0.0		
+Brain-Putamen-basal-ganglia	chr20_6037833	chr20_6017981_G_A_b38	-19852	-0.182414	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	6	161	0.0		
+Brain-Putamen-basal-ganglia	chr20_6037841	chr20_6017981_G_A_b38	-19860	-0.162572	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	8	161	0.0		
+Brain-Putamen-basal-ganglia	chr20_6037844	chr20_6017981_G_A_b38	-19863	-0.16413	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	8	161	0.0		
+Brain-Putamen-basal-ganglia	chr20_6037858	chr20_6017981_G_A_b38	-19877	-0.169135	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	5	164	0.0		
+Brain-Putamen-basal-ganglia	chr20_6037860	chr20_6017981_G_A_b38	-19879	-0.179424	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	5	163	0.0		
+Brain-Putamen-basal-ganglia	chr20_6037872	chr20_6017981_G_A_b38	-19891	-0.173024	host	ENSG00000088766		ENSG00000088766		Y	+	exonic	UTR (3')	1	170	6	163	0.0		
+Brain-Putamen-basal-ganglia	chr21_20742850	chr21_20748600_A_G_b38	5750	0.22351	host	ENSG00000224924	-0.41062	ENSG00000224924	-0.41062	N	-	exonic	exon (non-coding transcript)	1	170	75	95	0.0		
+Brain-Putamen-basal-ganglia	chr21_33296728	chr21_33268483_A_G_b38	-28245	-0.184527	host	ENSG00000243646	0.602762	ENSG00000243646	0.602762	N	+	exonic	UTR (3')	1	170	58	109	0.0		
+Brain-Putamen-basal-ganglia	chr21_33296842	chr21_33394195_A_C_b38	97353	0.606372	host	ENSG00000243646		ENSG00000243646		N	+	exonic	UTR (3')	1	170	16	135	0.0		
+Brain-Putamen-basal-ganglia	chr21_37072506	chr21_37079626_A_G_b38	7120	0.220565	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	170	34	135	0.0		
+Brain-Putamen-basal-ganglia	chr21_37072528	chr21_37123549_A_G_b38	51021	0.30636	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	170	63	107	0.0		
+Brain-Putamen-basal-ganglia	chr21_37072529	chr21_37123549_A_G_b38	51020	0.295307	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	170	63	107	0.0		
+Brain-Putamen-basal-ganglia	chr21_37072530	chr21_37123549_A_G_b38	51019	0.288311	host	ENSG00000185808		ENSG00000185808		Y	-	exonic	CDS	1	170	63	106	0.0		
+Brain-Putamen-basal-ganglia	chr21_42911616	chr21_42864668_T_C_b38	-46948	-0.453379	host	ENSG00000160194		ENSG00000160194		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr21_44769552	chr21_44769315_A_T_b38	-237	0.365509	host	ENSG00000184787		ENSG00000184787		Y	-	exonic	UTR (3')	1	170	0	22	0.022		
+Brain-Putamen-basal-ganglia	chr22_17179982	chr22_17199629_A_C_b38	19647	-0.205487	host	ENSG00000093072	0.501358	ENSG00000093072	0.501358	Y	-	exonic	UTR (3')	1	170	75	94	0.0		
+Brain-Putamen-basal-ganglia	chr22_17180933	chr22_17199169_C_T_b38	18236	-0.210839	host	ENSG00000093072	0.508298	ENSG00000093072	0.508298	Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr22_20065600	chr22_20062878_T_C_b38	-2722	0.395855	host	ENSG00000183597		ENSG00000183597		Y	+	exonic	UTR (3')	1	170	3	98	0.0		
+Brain-Putamen-basal-ganglia	chr22_20890867	chr22_20024314_T_C_b38	-866553	0.240867	host	ENSG00000099940		ENSG00000099940		Y	+	exonic	UTR (3')	1	170	9	141	0.0		
+Brain-Putamen-basal-ganglia	chr22_22320921	chr22_22309850_C_T_b38	-11071	0.203198	intergenic					Y	+	intergenic	intergenic	1	170	5	163	0.0		
+Brain-Putamen-basal-ganglia	chr22_23391370	chr22_23391745_T_G_b38	375	1.37943	host	ENSG00000133519		ENSG00000133519		N	-	exonic	exon (non-coding transcript)	1	170	83	67	0.0		
+Brain-Putamen-basal-ganglia	chr22_24576472	chr22_24572558_C_T_b38	-3914	-0.831011	host	ENSG00000100028		ENSG00000100028		N	+	intronic	intronic	1	170	31	1	0.2		
+Brain-Putamen-basal-ganglia	chr22_25453341	chr22_25459662_G_A_b38	6321	-0.781138	host	ENSG00000100058	1.15163	ENSG00000100058	1.15163	Y	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr22_39248269	chr22_39234282_A_G_b38	-13987	0.570592	intergenic					N	+	intergenic	intergenic	1	170	86	29	0.039		
+Brain-Putamen-basal-ganglia	chr22_39248270	chr22_39248268_G_A_b38	-2	0.494998	intergenic					N	+	intergenic	intergenic	1	170	86	27	0.041		
+Brain-Putamen-basal-ganglia	chr22_41243760	chr22_41231523_A_G_b38	-12237	-0.494165	intergenic					Y	-	intergenic	intergenic	1	170	105	20	0.057		
+Brain-Putamen-basal-ganglia	chr22_41243765	chr22_41276267_A_C_b38	32502	-0.416038	intergenic					N	-	intergenic	intergenic	1	170	107	0	0.182		
+Brain-Putamen-basal-ganglia	chr22_41599627	chr22_41386419_C_A_b38	-213208	0.605737	host	ENSG00000100418		ENSG00000100418		Y	-	exonic	UTR (3')	1	170	50	21	0.048		
+Brain-Putamen-basal-ganglia	chr22_42511242	chr22_42516841_C_T_b38	5599	-0.539214	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	170	16	150	0.0		
+Brain-Putamen-basal-ganglia	chr22_42511249	chr22_42506532_G_GC_b38	-4717	-0.548888	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	170	15	128	0.0		
+Brain-Putamen-basal-ganglia	chr22_42511255	chr22_42508774_T_G_b38	-2481	-0.526026	host	ENSG00000189306				N	-	exonic	UTR (3')	1	170	12	85	0.0		
+Brain-Putamen-basal-ganglia	chr22_45340863	chr22_45335658_C_T_b38	-5205	-0.615222	host	ENSG00000100376	-1.39622	ENSG00000100376	-1.39622	N	+	exonic	UTR (3')	1	170	87	14	0.05		
+Brain-Putamen-basal-ganglia	chr22_45340871	chr22_45348973_A_G_b38	8102	0.63539	host	ENSG00000100376	-1.53542	ENSG00000100376	-1.53542	Y	+	exonic	UTR (3')	1	170	79	86	0.0		
+Brain-Putamen-basal-ganglia	chr22_45340872	chr22_45417565_G_A_b38	76693	-0.577763	host	ENSG00000100376	1.33153	ENSG00000100376	1.33153	Y	+	exonic	UTR (3')	1	170	80	73	0.0		
+Brain-Putamen-basal-ganglia	chr22_45340964	chr22_45417565_G_A_b38	76601	-0.640024	host	ENSG00000100376	1.33153	ENSG00000100376	1.33153	Y	+	exonic	UTR (3')	1	170	92	61	0.0		
+Brain-Putamen-basal-ganglia	chr22_45340994	chr22_45388069_CTT_C_b38	47075	-0.741966	host	ENSG00000100376	1.46459	ENSG00000100376	1.46459	Y	+	exonic	UTR (3')	1	170	90	77	0.0		
+Brain-Putamen-basal-ganglia	chr22_45341025	chr22_45309360_G_T_b38	-31665	0.524084	host	ENSG00000100376	-1.50792	ENSG00000100376	-1.50792	Y	+	exonic	UTR (3')	1	170	76	70	0.0		
+Brain-Putamen-basal-ganglia	chr22_46685158	chr22_46685155_CTCTT_C_b38	-3	0.593969	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	170	29	135	0.0		
+Brain-Putamen-basal-ganglia	chr22_46685159	chr22_46685155_CTCTT_C_b38	-4	0.647318	host	ENSG00000100422		ENSG00000100422		Y	-	exonic	UTR (3')	1	170	29	139	0.0		
+Brain-Putamen-basal-ganglia	chr22_46685170	chr22_46685155_CTCTT_C_b38	-15	0.333838	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	12	153	0.0		
+Brain-Putamen-basal-ganglia	chr22_46685171	chr22_46685155_CTCTT_C_b38	-16	0.315538	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	12	153	0.0		
+Brain-Putamen-basal-ganglia	chr22_50623970	chr22_50617472_C_T_b38	-6498	-0.520711	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	170	58	13	0.087		
+Brain-Putamen-basal-ganglia	chr22_50624025	chr22_50624290_C_T_b38	265	0.513971	host	ENSG00000100299		ENSG00000100299		N	-	intronic	intronic	1	170	36	12	0.079		
+Brain-Putamen-basal-ganglia	chr22_50624101	chr22_50624226_T_C_b38	125	-0.507902	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	170	54	28	0.0405		
+Brain-Putamen-basal-ganglia	chr22_50624104	chr22_50626390_T_C_b38	2286	-0.499517	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	170	63	65	0.0		
+Brain-Putamen-basal-ganglia	chr22_50624106	chr22_50625559_G_C_b38	1453	-0.521951	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	1	170	61	28	0.038		
+Brain-Putamen-basal-ganglia	chr22_50624210	chr22_50614703_G_A_b38	-9507	-0.933945	host	ENSG00000100299		ENSG00000100299		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr2_100275580	chr2_100269530_A_G_b38	-6050	0.590942	host	ENSG00000170500		ENSG00000170500		N	-	exonic	UTR (3')	1	170	29	22	0.038		
+Brain-Putamen-basal-ganglia	chr2_107891235	chr2_108638605_G_C_b38	747370	-0.291118	intergenic					Y	+	intergenic	intergenic	1	170	90	79	0.0		
+Brain-Putamen-basal-ganglia	chr2_113707738	chr2_113080567_C_T_b38	-627171	0.700745	host	ENSG00000115084		ENSG00000115084		N	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr2_127843852	chr2_127845954_G_T_b38	2102	0.552881	host	ENSG00000144231		ENSG00000144231		Y	-	exonic	UTR (3')	1	170	11	0	0.22		
+Brain-Putamen-basal-ganglia	chr2_127844009	chr2_127835074_G_A_b38	-8935	0.64943	host	ENSG00000144231	-0.382202	ENSG00000144231	-0.382202	Y	-	exonic	UTR (3')	1	170	34	20	0.087		
+Brain-Putamen-basal-ganglia	chr2_130152066	chr2_130178855_C_T_b38	26789	0.451159	host	ENSG00000136699		ENSG00000136699		Y	-	exonic	UTR (3')	1	170	9	8	0.081		
+Brain-Putamen-basal-ganglia	chr2_131469809	chr2_131567762_A_G_b38	97953	-0.523272	host	ENSG00000173272	-0.568137	ENSG00000173272	-0.568137	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr2_131469941	chr2_131492343_AC_A_b38	22402	-0.454714	host	ENSG00000173272	-0.616839	ENSG00000173272	-0.616839	N	-	exonic	exon (non-coding transcript)	1	170	88	64	0.0		
+Brain-Putamen-basal-ganglia	chr2_131469955	chr2_131473805_G_C_b38	3850	-0.41742	host	ENSG00000173272	-0.62794	ENSG00000173272	-0.62794	N	-	exonic	exon (non-coding transcript)	1	170	101	58	0.0		
+Brain-Putamen-basal-ganglia	chr2_131469960	chr2_131492343_AC_A_b38	22383	-0.344233	host	ENSG00000173272	-0.616839	ENSG00000173272	-0.616839	Y	-	exonic	exon (non-coding transcript)	1	170	99	69	0.0		
+Brain-Putamen-basal-ganglia	chr2_131470017	chr2_131540655_C_T_b38	70638	-0.457517	host	ENSG00000173272	-0.634378	ENSG00000173272	-0.634378	N	-	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr2_190934854	chr2_190905887_T_G_b38	-28967	0.732314	host	ENSG00000115419		ENSG00000115419		Y	+	exonic	UTR (3')	1	170	12	97	0.0		
+Brain-Putamen-basal-ganglia	chr2_201164144	chr2_201010250_G_C_b38	-153894	-0.777396	host	ENSG00000003402		ENSG00000003402		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr2_206122518	chr2_206136174_T_C_b38	13656	0.161735	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	110	60	0.0		
+Brain-Putamen-basal-ganglia	chr2_206122535	chr2_206101113_T_G_b38	-21422	0.185855	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	88	81	0.0		
+Brain-Putamen-basal-ganglia	chr2_20618525	chr2_20612444_G_C_b38	-6081	1.16858	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	170	19	96	0.0		
+Brain-Putamen-basal-ganglia	chr2_20618570	chr2_20614611_C_A_b38	-3959	0.713864	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	170	21	35	0.045		
+Brain-Putamen-basal-ganglia	chr2_216502120	chr2_216502547_G_A_b38	427	-0.415399	host	ENSG00000197756		ENSG00000197756		Y	+	exonic	UTR (3')	1	170	16	151	0.0		
+Brain-Putamen-basal-ganglia	chr2_232878817	chr2_232878653_C_T_b38	-164	-0.915553	host	ENSG00000066248		ENSG00000066248		N	-	exonic	UTR (3')	1	170	1	0	0.055		
+Brain-Putamen-basal-ganglia	chr2_25158637	chr2_25158601_G_C_b38	-36	-0.75798	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	170	0	4	0.0395		
+Brain-Putamen-basal-ganglia	chr2_25158660	chr2_25158601_G_C_b38	-59	0.423124	host	ENSG00000084710		ENSG00000084710		N	+	exonic	UTR (3')	1	170	0	0	0.163		
+Brain-Putamen-basal-ganglia	chr2_32310701	chr2_31364276_A_G_b38	-946425	0.728435	host	ENSG00000119820		ENSG00000119820		N	+	exonic	UTR (3')	1	170	63	93	0.0		
+Brain-Putamen-basal-ganglia	chr2_37100542	chr2_37101906_C_A_b38	1364	-0.640364	host	ENSG00000055332		ENSG00000055332		Y	-	exonic	UTR (3')	1	170	69	25	0.057		
+Brain-Putamen-basal-ganglia	chr2_37204331	chr2_37314683_TAG_T_b38	110352	0.401567	host	ENSG00000218739		ENSG00000218739		Y	+	exonic	UTR (3')	1	170	2	0	0.148		
+Brain-Putamen-basal-ganglia	chr2_37204461	chr2_37204497_TG_T_b38	36	0.239485	host	ENSG00000218739	-0.397408	ENSG00000218739	-0.397408	Y	+	exonic	UTR (3')	1	170	1	0	0.221		
+Brain-Putamen-basal-ganglia	chr2_37204463	chr2_37204497_TG_T_b38	34	0.565085	host	ENSG00000218739	-0.397408	ENSG00000218739	-0.397408	Y	+	exonic	UTR (3')	1	170	1	43	0.015		
+Brain-Putamen-basal-ganglia	chr2_44318158	chr2_44320003_A_G_b38	1845	0.584692	host	ENSG00000138078		ENSG00000138078		Y	-	exonic	UTR (3')	1	170	76	24	0.037		
+Brain-Putamen-basal-ganglia	chr2_46903413	chr2_46922671_A_G_b38	19258	0.286309	host	ENSG00000180398	-0.633696			N	-	exonic	UTR (3')	1	170	4	163	0.0		
+Brain-Putamen-basal-ganglia	chr2_55541204	chr2_56287127_C_T_b38	745923	-1.02788	host	ENSG00000163001		ENSG00000163001		N	+	intronic	intronic	1	170	79	4	0.231		
+Brain-Putamen-basal-ganglia	chr2_61178391	chr2_61160701_G_A_b38	-17690	0.38433	host	ENSG00000173209	-0.751118	ENSG00000173209	-0.751118	Y	+	exonic	UTR (5')	1	170	14	133	0.0		
+Brain-Putamen-basal-ganglia	chr2_73849459	chr2_73144216_T_C_b38	-705243	0.552812	host	ENSG00000124356		ENSG00000124356		N	+	exonic	CDS	1	170	6	161	0.0		
+Brain-Putamen-basal-ganglia	chr2_86021147	chr2_86112351_C_T_b38	91204	0.409264	host	ENSG00000068654	-0.52911	ENSG00000068654	-0.52911	Y	-	exonic	UTR (3')	1	170	47	123	0.0		
+Brain-Putamen-basal-ganglia	chr2_86021148	chr2_86112351_C_T_b38	91203	0.40083	host	ENSG00000068654	-0.52911	ENSG00000068654	-0.52911	Y	-	exonic	UTR (3')	1	170	44	126	0.0		
+Brain-Putamen-basal-ganglia	chr2_86021149	chr2_86055297_G_A_b38	34148	0.440945	host	ENSG00000068654		ENSG00000068654		Y	-	exonic	UTR (3')	1	170	44	126	0.0		
+Brain-Putamen-basal-ganglia	chr2_86021152	chr2_86112351_C_T_b38	91199	0.410593	host	ENSG00000068654	-0.52911	ENSG00000068654	-0.52911	Y	-	exonic	UTR (3')	1	170	54	115	0.0		
+Brain-Putamen-basal-ganglia	chr2_86499927	chr2_86495893_G_C_b38	-4034	3.12422	intergenic					Y	-	intergenic	intergenic	1	170	1	98	0.0		
+Brain-Putamen-basal-ganglia	chr3_10151791	chr3_10150988_G_A_b38	-803	-0.54068	host	ENSG00000134086		ENSG00000134086		Y	+	exonic	UTR (3')	1	170	32	0	0.2605		
+Brain-Putamen-basal-ganglia	chr3_10152941	chr3_10152940_G_C_b38	-1	0.456311	intergenic					Y	+	intergenic	intergenic	1	170	5	3	0.077		
+Brain-Putamen-basal-ganglia	chr3_10152942	chr3_10161506_A_T_b38	8564	0.872524	intergenic					Y	+	intergenic	intergenic	1	170	5	7	0.095		
+Brain-Putamen-basal-ganglia	chr3_10153060	chr3_10151078_T_C_b38	-1982	-1.31373	intergenic					Y	+	intergenic	intergenic	1	170	12	43	0.032		
+Brain-Putamen-basal-ganglia	chr3_10153115	chr3_10152940_G_C_b38	-175	-0.598746	intergenic					Y	+	intergenic	intergenic	1	170	4	105	0.0		
+Brain-Putamen-basal-ganglia	chr3_10153206	chr3_10150988_G_A_b38	-2218	-0.278786	intergenic					Y	+	intergenic	intergenic	1	170	2	0	0.1355		
+Brain-Putamen-basal-ganglia	chr3_10153299	chr3_10150259_G_A_b38	-3040	-0.737132	intergenic					Y	+	intergenic	intergenic	1	170	2	2	0.071		
+Brain-Putamen-basal-ganglia	chr3_10153300	chr3_10150259_G_A_b38	-3041	-0.847977	intergenic					Y	+	intergenic	intergenic	1	170	1	1	0.143		
+Brain-Putamen-basal-ganglia	chr3_10153301	chr3_10143272_A_T_b38	-10029	-1.03626	intergenic					Y	+	intergenic	intergenic	1	170	0	10	0.042499999999999996		
+Brain-Putamen-basal-ganglia	chr3_10153304	chr3_10150988_G_A_b38	-2316	-0.251091	intergenic					Y	+	intergenic	intergenic	1	170	1	0	0.21		
+Brain-Putamen-basal-ganglia	chr3_125773051	chr3_125772615_A_G_b38	-436	-0.402169	intergenic					N	+	intergenic	intergenic	1	170	99	0	0.516		
+Brain-Putamen-basal-ganglia	chr3_125773052	chr3_125771110_G_T_b38	-1942	-0.40695	intergenic					N	+	intergenic	intergenic	1	170	94	0	0.4805		
+Brain-Putamen-basal-ganglia	chr3_125773057	chr3_125766780_A_G_b38	-6277	-0.449929	intergenic					N	+	intergenic	intergenic	1	170	93	0	0.259		
+Brain-Putamen-basal-ganglia	chr3_125773122	chr3_125773748_A_G_b38	626	-0.450416	intergenic					N	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr3_125773134	chr3_125776941_C_T_b38	3807	-0.476326	intergenic					N	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr3_127035871	chr3_127019477_G_A_b38	-16394	0.677275	host	ENSG00000114554		ENSG00000114554		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr3_132681432	chr3_132710678_C_A_b38	29246	0.351638	host	ENSG00000113971	-0.834893	ENSG00000113971	-0.834893	Y	-	exonic	exon (non-coding transcript)	1	170	42	126	0.0		
+Brain-Putamen-basal-ganglia	chr3_132681469	chr3_132718123_A_G_b38	36654	0.285931	host	ENSG00000113971	-0.836236	ENSG00000113971	-0.836236	Y	-	exonic	exon (non-coding transcript)	1	170	59	108	0.0		
+Brain-Putamen-basal-ganglia	chr3_139357068	chr3_139426911_G_A_b38	69843	-0.225584	host	ENSG00000175110				N	+	exonic	UTR (3')	1	170	51	119	0.0		
+Brain-Putamen-basal-ganglia	chr3_139357079	chr3_139426911_G_A_b38	69832	-0.23726	host	ENSG00000175110				N	+	exonic	UTR (3')	1	170	51	116	0.0		
+Brain-Putamen-basal-ganglia	chr3_139357086	chr3_139426911_G_A_b38	69825	-0.244379	host	ENSG00000175110				N	+	exonic	UTR (3')	1	170	56	114	0.0		
+Brain-Putamen-basal-ganglia	chr3_139357087	chr3_139426911_G_A_b38	69824	-0.244799	host	ENSG00000175110		ENSG00000175110		Y	+	exonic	UTR (3')	1	170	51	118	0.0		
+Brain-Putamen-basal-ganglia	chr3_14944591	chr3_14951705_C_T_b38	7114	0.263732	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	170	1	0	0.379		
+Brain-Putamen-basal-ganglia	chr3_14944630	chr3_14939755_A_C_b38	-4875	0.417718	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	170	1	0	0.634		
+Brain-Putamen-basal-ganglia	chr3_14944631	chr3_14944928_T_C_b38	297	0.255031	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	170	1	0	0.141		
+Brain-Putamen-basal-ganglia	chr3_14944946	chr3_14951705_C_T_b38	6759	0.422319	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	170	0	0	0.25		
+Brain-Putamen-basal-ganglia	chr3_15072727	chr3_14925302_T_A_b38	-147425	-0.92936	host	ENSG00000131381		ENSG00000131381		N	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr3_15410470	chr3_15442762_G_A_b38	32292	-0.671656	host	ENSG00000206562		ENSG00000206562		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr3_155943151	chr3_155937990_T_C_b38	-5161	1.08687	host	ENSG00000163655		ENSG00000163655		Y	+	exonic	UTR (3')	1	170	90	48	0.0		
+Brain-Putamen-basal-ganglia	chr3_156540497	chr3_156538618_T_G_b38	-1879	2.01657	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	63	81	0.0		
+Brain-Putamen-basal-ganglia	chr3_156541440	chr3_156533008_T_A_b38	-8432	0.398914	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	2	0	0.143		
+Brain-Putamen-basal-ganglia	chr3_156541574	chr3_156541559_G_A_b38	-15	-0.412138	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	170	4	0	0.25		
+Brain-Putamen-basal-ganglia	chr3_16228654	chr3_16223756_G_T_b38	-4898	0.602617	host	ENSG00000131386		ENSG00000131386		Y	+	exonic	UTR (3')	1	170	15	108	0.0		
+Brain-Putamen-basal-ganglia	chr3_16230678	chr3_16230677_C_T_b38	-1	-0.499729	host	ENSG00000131386		ENSG00000131386		Y	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr3_194641785	chr3_194656983_C_T_b38	15198	-0.263682	host	ENSG00000041802	0.961575	ENSG00000041802	0.961575	Y	-	exonic	UTR (3')	1	170	49	120	0.0		
+Brain-Putamen-basal-ganglia	chr3_194641793	chr3_194656983_C_T_b38	15190	-0.262416	host	ENSG00000041802	0.961575	ENSG00000041802	0.961575	Y	-	exonic	UTR (3')	1	170	41	127	0.0		
+Brain-Putamen-basal-ganglia	chr3_196734315	chr3_196717125_G_C_b38	-17190	0.206087	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	38	132	0.0		
+Brain-Putamen-basal-ganglia	chr3_196734327	chr3_196719290_C_T_b38	-15037	0.231112	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	36	132	0.0		
+Brain-Putamen-basal-ganglia	chr3_196734329	chr3_196719290_C_T_b38	-15039	0.217092	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	34	135	0.0		
+Brain-Putamen-basal-ganglia	chr3_196734333	chr3_196708827_G_C_b38	-25506	-0.21375	host	ENSG00000163964	0.376845	ENSG00000163964	0.376845	Y	+	exonic	UTR (3')	1	170	37	131	0.0		
+Brain-Putamen-basal-ganglia	chr3_196734362	chr3_196739633_G_A_b38	5271	-0.550698	host	ENSG00000163964		ENSG00000163964		Y	+	exonic	UTR (3')	1	170	31	89	0.0		
+Brain-Putamen-basal-ganglia	chr3_197612785	chr3_197613037_C_G_b38	252	-0.813749	host	ENSG00000214135	0.423063	ENSG00000214135	0.423063	Y	-	intronic	intronic	1	170	30	29	0.046		
+Brain-Putamen-basal-ganglia	chr3_197613097	chr3_197621915_C_A_b38	8818	-0.738505	host	ENSG00000214135	0.44214	ENSG00000214135	0.44214	Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr3_40536302	chr3_41100292_G_T_b38	563990	0.405313	host	ENSG00000172888		ENSG00000172888		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr3_57090491	chr3_57077923_G_T_b38	-12568	-0.794304	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	1	170	95	6	0.103		
+Brain-Putamen-basal-ganglia	chr3_57090544	chr3_57077318_C_CAG_b38	-13226	0.340026	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	1	170	83	1	0.19		
+Brain-Putamen-basal-ganglia	chr3_57090578	chr3_57129723_T_C_b38	39145	0.598492	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	1	170	90	41	0.0		
+Brain-Putamen-basal-ganglia	chr3_57090583	chr3_57091396_G_A_b38	813	0.599534	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	1	170	90	37	0.032		
+Brain-Putamen-basal-ganglia	chr3_57090584	chr3_57090490_C_T_b38	-94	-0.39551	host	ENSG00000144730		ENSG00000144730		N	-	exonic	UTR (3')	1	170	93	28	0.034		
+Brain-Putamen-basal-ganglia	chr3_58318568	chr3_58940014_G_A_b38	621446	0.215834	host	ENSG00000163684		ENSG00000163684		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr3_58318625	chr3_58518257_G_T_b38	199632	0.582926	host	ENSG00000163684		ENSG00000163684		Y	+	exonic	UTR (3')	1	170	102	62	0.0		
+Brain-Putamen-basal-ganglia	chr3_58322080	chr3_58299072_G_A_b38	-23008	-0.500942	host	ENSG00000163684		ENSG00000163684		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr3_58566143	chr3_58566602_C_G_b38	459	0.89405	host	ENSG00000168309		ENSG00000168309		Y	-	exonic	UTR (3')	1	170	0	4	0.007		
+Brain-Putamen-basal-ganglia	chr3_97944535	chr3_97048782_G_A_b38	-895753	0.31149	host	ENSG00000080200				N	+	exonic	UTR (3')	1	170	4	166	0.0		
+Brain-Putamen-basal-ganglia	chr3_97944548	chr3_97563208_T_C_b38	-381340	0.561034	host	ENSG00000080200				N	+	exonic	UTR (3')	1	170	3	164	0.0		
+Brain-Putamen-basal-ganglia	chr3_9841564	chr3_9836077_A_AGG_b38	-5487	-0.469826	host	ENSG00000156990		ENSG00000156990		Y	-	intronic	intronic	1	170	28	40	0.029		
+Brain-Putamen-basal-ganglia	chr3_9841748	chr3_9836077_A_AGG_b38	-5671	0.427463	host	ENSG00000156990		ENSG00000156990		Y	-	intronic	intronic	1	170	35	24	0.051		
+Brain-Putamen-basal-ganglia	chr4_107909270	chr4_107908029_T_C_b38	-1241	-0.483455	host	ENSG00000245293				N	-	intronic	intronic	1	170	71	49	0.015		
+Brain-Putamen-basal-ganglia	chr4_107909384	chr4_107909386_T_C_b38	2	-0.725048	host	ENSG00000245293				N	-	intronic	intronic	1	170	37	15	0.074		
+Brain-Putamen-basal-ganglia	chr4_17632200	chr4_17615867_T_C_b38	-16333	0.458389	host	ENSG00000118579	0.327489	ENSG00000118579	0.327489	Y	+	exonic	UTR (3')	1	170	64	1	0.195		
+Brain-Putamen-basal-ganglia	chr4_17801993	chr4_17801995_C_T_b38	2	0.498828	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	170	103	1	0.268		
+Brain-Putamen-basal-ganglia	chr4_17801994	chr4_17801995_C_T_b38	1	1.10977	host	ENSG00000163257		ENSG00000163257		Y	-	exonic	UTR (3')	1	170	105	14	0.13		
+Brain-Putamen-basal-ganglia	chr4_185415227	chr4_185427663_G_A_b38	12436	-0.236818	host	ENSG00000109775	0.909692	ENSG00000109775	0.909692	N	-	exonic	CDS	1	170	63	100	0.0		
+Brain-Putamen-basal-ganglia	chr4_39477370	chr4_40442920_C_T_b38	965550	0.413593	host	ENSG00000121897		ENSG00000121897		N	+	exonic	UTR (3')	1	170	17	140	0.0		
+Brain-Putamen-basal-ganglia	chr4_39549453	chr4_38976013_G_A_b38	-573440	0.517925	host	ENSG00000163683				N	-	exonic	UTR (3')	1	170	95	66	0.0		
+Brain-Putamen-basal-ganglia	chr4_56460851	chr4_56508490_G_C_b38	47639	-0.542306	host	ENSG00000128050		ENSG00000128050		Y	+	exonic	UTR (3')	1	170	2	1	0.3055		
+Brain-Putamen-basal-ganglia	chr5_112878012	chr5_112893472_T_C_b38	15460	-0.191334	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	170	6	160	0.0		
+Brain-Putamen-basal-ganglia	chr5_112878016	chr5_112849696_A_C_b38	-28320	0.285116	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	170	9	148	0.0		
+Brain-Putamen-basal-ganglia	chr5_112878018	chr5_112887897_T_C_b38	9879	-0.25164	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	170	9	156	0.0		
+Brain-Putamen-basal-ganglia	chr5_126492691	chr5_126008241_T_A_b38	-484450	0.5259	host	ENSG00000155324		ENSG00000155324		N	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr5_126542510	chr5_126538642_T_C_b38	-3868	-0.320188	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	170	15	0	0.215		
+Brain-Putamen-basal-ganglia	chr5_126544160	chr5_126543857_C_T_b38	-303	0.484343	host	ENSG00000164904		ENSG00000164904		N	-	exonic	UTR (3')	1	170	3	6	0.053		
+Brain-Putamen-basal-ganglia	chr5_126625390	chr5_126625389_A_G_b38	-1	-0.773248	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	170	90	35	0.03		
+Brain-Putamen-basal-ganglia	chr5_126625518	chr5_126450908_C_T_b38	-174610	-0.456583	host	ENSG00000164902		ENSG00000164902		N	+	exonic	UTR (3')	1	170	44	11	0.083		
+Brain-Putamen-basal-ganglia	chr5_126626527	chr5_126627660_C_T_b38	1133	1.14079	host	ENSG00000164902		ENSG00000164902		Y	+	exonic	UTR (3')	1	170	16	121	0.0		
+Brain-Putamen-basal-ganglia	chr5_126626576	chr5_125902180_CTCT_C_b38	-724396	0.783724	host	ENSG00000164902		ENSG00000164902		N	+	exonic	UTR (3')	1	170	13	122	0.0		
+Brain-Putamen-basal-ganglia	chr5_132345611	chr5_132371099_T_C_b38	25488	-0.160657	host	ENSG00000233006	-0.935284	ENSG00000233006	-0.935284	Y	-	intronic	intronic	1	170	13	155	0.0		
+Brain-Putamen-basal-ganglia	chr5_132345788	chr5_132366428_G_A_b38	20640	0.177093	host	ENSG00000233006	0.938653	ENSG00000233006	0.938653	N	-	intronic	intronic	1	170	14	154	0.0		
+Brain-Putamen-basal-ganglia	chr5_134856526	chr5_135800556_A_G_b38	944030	0.526389	host	ENSG00000181904		ENSG00000181904		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr5_134900409	chr5_134880156_G_C_b38	-20253	1.7726	host	ENSG00000113621		ENSG00000113621		Y	+	exonic	UTR (3')	1	170	22	78	0.0		
+Brain-Putamen-basal-ganglia	chr5_134900498	chr5_134971922_G_C_b38	71424	0.374356	host	ENSG00000113621	0.51123	ENSG00000113621	0.51123	Y	+	exonic	UTR (3')	1	170	33	0	0.333		
+Brain-Putamen-basal-ganglia	chr5_146113141	chr5_146273541_A_C_b38	160400	-0.529905	host	ENSG00000133706	0.630237	ENSG00000133706	0.630237	Y	-	exonic	UTR (3')	1	170	6	86	0.0		
+Brain-Putamen-basal-ganglia	chr5_146113337	chr5_146169642_G_A_b38	56305	-0.51975	host	ENSG00000133706	0.622039	ENSG00000133706	0.622039	Y	-	exonic	UTR (3')	1	170	7	62	0.018		
+Brain-Putamen-basal-ganglia	chr5_151268176	chr5_151274051_C_G_b38	5875	-0.529207	host	ENSG00000196743		ENSG00000196743		Y	+	exonic	UTR (3')	1	170	43	0	0.349		
+Brain-Putamen-basal-ganglia	chr5_151271933	chr5_151276987_T_C_b38	5054	-0.32326	intergenic					Y	+	intergenic	intergenic	1	170	5	0	0.229		
+Brain-Putamen-basal-ganglia	chr5_151271956	chr5_151271118_TTTG_T_b38	-838	-0.309997	intergenic					Y	+	intergenic	intergenic	1	170	3	0	0.519		
+Brain-Putamen-basal-ganglia	chr5_151271987	chr5_151271118_TTTG_T_b38	-869	0.52375	intergenic					N	+	intergenic	intergenic	1	170	3	133	0.0		
+Brain-Putamen-basal-ganglia	chr5_151271988	chr5_151271118_TTTG_T_b38	-870	0.517723	intergenic					N	+	intergenic	intergenic	1	170	3	0	0.125		
+Brain-Putamen-basal-ganglia	chr5_151271996	chr5_151271118_TTTG_T_b38	-878	-0.615778	intergenic					Y	+	intergenic	intergenic	1	170	2	6	0.082		
+Brain-Putamen-basal-ganglia	chr5_151272035	chr5_151269317_C_T_b38	-2718	-0.723316	intergenic					Y	+	intergenic	intergenic	1	170	1	22	0.029		
+Brain-Putamen-basal-ganglia	chr5_157134006	chr5_157134279_A_G_b38	273	0.479029	host	ENSG00000135077		ENSG00000135077		Y	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr5_175529259	chr5_175528581_C_T_b38	-678	1.14352	host	ENSG00000164466		ENSG00000164466		Y	+	exonic	UTR (3')	1	170	14	65	0.017		
+Brain-Putamen-basal-ganglia	chr5_175529484	chr5_175529484_T_TAAAC_b38	0	3.1322	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	105	0.0		
+Brain-Putamen-basal-ganglia	chr5_177065890	chr5_177002168_A_G_b38	-63722	0.864779	host	ENSG00000113761		ENSG00000113761		Y	+	exonic	UTR (3')	1	170	70	35	0.044		
+Brain-Putamen-basal-ganglia	chr5_181264144	chr5_181273510_G_C_b38	9366	0.356111	host	ENSG00000248275	-0.999216	ENSG00000248275	-0.999216	Y	+	exonic	exon (non-coding transcript)	1	170	31	134	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264175	chr5_181277742_CA_C_b38	13567	0.435736	host	ENSG00000248275	-0.967968			N	+	exonic	exon (non-coding transcript)	1	170	31	100	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264182	chr5_181273510_G_C_b38	9328	0.311433	host	ENSG00000248275	-0.999216			N	+	exonic	exon (non-coding transcript)	1	170	39	113	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264258	chr5_181282588_T_C_b38	18330	0.474366	host	ENSG00000248275	-0.999171	ENSG00000248275	-0.999171	Y	+	intronic	intronic	1	170	43	96	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264262	chr5_181269888_C_T_b38	5626	0.359184	host	ENSG00000248275	-0.995398			N	+	intronic	intronic	1	170	43	110	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264315	chr5_181290649_C_T_b38	26334	0.370621	host	ENSG00000248275	-0.993469			N	+	intronic	intronic	1	170	48	93	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264383	chr5_181288809_C_T_b38	24426	0.434049	host	ENSG00000248275	-0.891209	ENSG00000248275	-0.891209	Y	+	intronic	intronic	1	170	48	101	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264386	chr5_181283260_T_C_b38	18874	0.370787	host	ENSG00000248275	-0.972918	ENSG00000248275	-0.972918	Y	+	intronic	intronic	1	170	43	103	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264388	chr5_181269888_C_T_b38	5500	0.414795	host	ENSG00000248275	-0.995398	ENSG00000248275	-0.995398	Y	+	intronic	intronic	1	170	37	109	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264390	chr5_181278616_A_G_b38	14226	0.436069	host	ENSG00000248275	-0.995398	ENSG00000248275	-0.995398	Y	+	intronic	intronic	1	170	37	119	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264405	chr5_181288809_C_T_b38	24404	0.421813	host	ENSG00000248275	-0.891209			N	+	intronic	intronic	1	170	37	84	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264433	chr5_181288809_C_T_b38	24376	0.326123	host	ENSG00000248275	-0.891209	ENSG00000248275	-0.891209	Y	+	intronic	intronic	1	170	49	97	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264437	chr5_181278616_A_G_b38	14179	0.430627	host	ENSG00000248275	-0.995398			N	+	intronic	intronic	1	170	55	93	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264465	chr5_181288809_C_T_b38	24344	0.303443	host	ENSG00000248275	-0.891209			N	+	intronic	intronic	1	170	50	104	0.0		
+Brain-Putamen-basal-ganglia	chr5_181264473	chr5_181269888_C_T_b38	5415	0.264536	host	ENSG00000248275	-0.995398	ENSG00000248275	-0.995398	Y	+	intronic	intronic	1	170	64	100	0.0		
+Brain-Putamen-basal-ganglia	chr5_36872525	chr5_37621554_T_C_b38	749029	0.381506	intergenic					Y	-	intergenic	intergenic	1	170	67	61	0.0		
+Brain-Putamen-basal-ganglia	chr5_40825834	chr5_40824054_C_T_b38	-1780	-0.216078	host	ENSG00000145592	-0.189666	ENSG00000145592	-0.189666	N	-	exonic	UTR (3')	1	170	0	0	0.197		
+Brain-Putamen-basal-ganglia	chr5_40825843	chr5_40824054_C_T_b38	-1789	-0.224032	host	ENSG00000145592	-0.189666	ENSG00000145592	-0.189666	Y	-	exonic	UTR (3')	1	170	0	0	0.3205		
+Brain-Putamen-basal-ganglia	chr5_40825844	chr5_40814129_A_G_b38	-11715	-0.242869	host	ENSG00000145592	-0.196599	ENSG00000145592	-0.196599	Y	-	exonic	UTR (3')	1	170	0	0	0.1135		
+Brain-Putamen-basal-ganglia	chr5_40825948	chr5_40808844_C_G_b38	-17104	1.35247	host	ENSG00000145592		ENSG00000145592		Y	-	exonic	UTR (3')	1	170	2	15	0.03		
+Brain-Putamen-basal-ganglia	chr5_40982418	chr5_41264893_C_G_b38	282475	0.376717	host	ENSG00000112936		ENSG00000112936		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr5_71567590	chr5_71630290_A_G_b38	62700	0.377106	host	ENSG00000145734		ENSG00000145734		N	+	exonic	UTR (3')	1	170	6	162	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207941	chr5_72200592_A_G_b38	-7349	-0.422996	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	2	158	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207946	chr5_72210702_C_T_b38	2756	-0.388894	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	1	147	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207947	chr5_72210702_C_T_b38	2755	-0.422882	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	1	154	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207949	chr5_72210702_C_T_b38	2753	-0.416002	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	3	165	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207951	chr5_72210702_C_T_b38	2751	-0.444326	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	5	165	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207953	chr5_72200592_A_G_b38	-7361	-0.378313	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	5	159	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207955	chr5_72210702_C_T_b38	2747	-0.445225	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	7	158	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207957	chr5_72210702_C_T_b38	2745	-0.485825	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	9	159	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207959	chr5_72210702_C_T_b38	2743	-0.497258	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	9	157	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207961	chr5_72210702_C_T_b38	2741	-0.501129	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	10	157	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207963	chr5_72210702_C_T_b38	2739	-0.31655	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	7	157	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207965	chr5_72210702_C_T_b38	2737	-0.269656	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	6	157	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207968	chr5_72210702_C_T_b38	2734	1.2673	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	3	75	0.012		
+Brain-Putamen-basal-ganglia	chr5_72207970	chr5_72210702_C_T_b38	2732	1.30075	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	3	78	0.011		
+Brain-Putamen-basal-ganglia	chr5_72207972	chr5_72210702_C_T_b38	2730	1.44357	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	3	79	0.014		
+Brain-Putamen-basal-ganglia	chr5_72207973	chr5_72210702_C_T_b38	2729	0.7392	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	20	133	0.0		
+Brain-Putamen-basal-ganglia	chr5_72207974	chr5_72210702_C_T_b38	2728	0.970602	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	5	82	0.007		
+Brain-Putamen-basal-ganglia	chr5_77432756	chr5_77433713_C_G_b38	957	-0.274913	host	ENSG00000164253	0.533535	ENSG00000164253	0.533535	Y	-	exonic	UTR (3')	1	170	76	94	0.0		
+Brain-Putamen-basal-ganglia	chr5_77432760	chr5_77433713_C_G_b38	953	-0.291588	host	ENSG00000164253	0.533535	ENSG00000164253	0.533535	Y	-	exonic	UTR (3')	1	170	81	89	0.0		
+Brain-Putamen-basal-ganglia	chr5_77432761	chr5_77433713_C_G_b38	952	-0.327322	host	ENSG00000164253	0.533535	ENSG00000164253	0.533535	Y	-	exonic	UTR (3')	1	170	83	86	0.0		
+Brain-Putamen-basal-ganglia	chr5_77432762	chr5_77433713_C_G_b38	951	-0.311037	host	ENSG00000164253	0.533535	ENSG00000164253	0.533535	Y	-	exonic	UTR (3')	1	170	85	85	0.0		
+Brain-Putamen-basal-ganglia	chr5_80483115	chr5_80444494_G_A_b38	-38621	0.511688	host	ENSG00000249042		ENSG00000249042		N	-	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr5_80627510	chr5_80628382_C_T_b38	872	-0.386407	host	ENSG00000228716	-0.504513	ENSG00000228716	-0.504513	Y	-	exonic	UTR (3')	1	170	93	0	0.464		
+Brain-Putamen-basal-ganglia	chr5_80627542	chr5_80643438_C_G_b38	15896	-0.492469	host	ENSG00000228716	-0.504513	ENSG00000228716	-0.504513	Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr5_80627559	chr5_80716916_G_A_b38	89357	-0.799862	host	ENSG00000228716		ENSG00000228716		N	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr5_80876635	chr5_80818814_G_C_b38	-57821	1.58978	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr6_106666080	chr6_106661884_T_C_b38	-4196	-0.400773	host	ENSG00000130348	-0.525104	ENSG00000130348	-0.525104	Y	+	exonic	UTR (3')	1	170	31	64	0.021		
+Brain-Putamen-basal-ganglia	chr6_12829806	chr6_12814873_C_G_b38	-14933	-0.495265	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	170	10	0	0.1		
+Brain-Putamen-basal-ganglia	chr6_12829807	chr6_12801550_C_T_b38	-28257	-0.8606	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	170	10	1	0.112		
+Brain-Putamen-basal-ganglia	chr6_12829808	chr6_12801550_C_T_b38	-28258	-0.796781	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	170	10	1	0.139		
+Brain-Putamen-basal-ganglia	chr6_12829809	chr6_12787094_A_C_b38	-42715	-0.865861	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	170	11	0	0.226		
+Brain-Putamen-basal-ganglia	chr6_12829810	chr6_12833890_C_T_b38	4080	-0.879515	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	170	8	3	0.152		
+Brain-Putamen-basal-ganglia	chr6_12829811	chr6_12814873_C_G_b38	-14938	0.973055	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	170	9	14	0.044		
+Brain-Putamen-basal-ganglia	chr6_12829960	chr6_12835954_T_C_b38	5994	2.26615	host	ENSG00000112137		ENSG00000112137		N	+	intronic	intronic	1	170	5	78	0.004		
+Brain-Putamen-basal-ganglia	chr6_151357275	chr6_150703144_C_T_b38	-654131	0.230245	host	ENSG00000131016		ENSG00000131016		N	+	exonic	UTR (3')	1	170	4	146	0.0		
+Brain-Putamen-basal-ganglia	chr6_152277045	chr6_152275743_A_AT_b38	-1302	0.46467	host	ENSG00000131018		ENSG00000131018		N	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr6_158198680	chr6_158201756_T_C_b38	3076	0.261925	host	ENSG00000272047		ENSG00000272047		N	+	exonic	UTR (3')	1	170	70	0	0.333		
+Brain-Putamen-basal-ganglia	chr6_158198682	chr6_158200010_C_CGA_b38	1328	-0.693565	host	ENSG00000272047		ENSG00000272047		N	+	exonic	UTR (3')	1	170	68	4	0.1365		
+Brain-Putamen-basal-ganglia	chr6_159679850	chr6_159691606_A_G_b38	11756	-0.211769	host	ENSG00000112096		ENSG00000112096		Y	-	exonic	UTR (3')	1	170	0	0	0.117		
+Brain-Putamen-basal-ganglia	chr6_159679878	chr6_159658335_A_G_b38	-21543	-0.342885	host	ENSG00000112096		ENSG00000112096		Y	-	exonic	UTR (3')	1	170	0	1	0.054		
+Brain-Putamen-basal-ganglia	chr6_18128812	chr6_18135452_T_C_b38	6640	-0.600211	host	ENSG00000137364		ENSG00000137364		Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr6_30278067	chr6_30201052_C_T_b38	-77015	0.282849	host	ENSG00000270604		ENSG00000270604		Y	-	intronic	intronic	1	170	20	142	0.0		
+Brain-Putamen-basal-ganglia	chr6_31268838	chr6_31268690_G_T_b38	-148	1.06721	host	ENSG00000204525	-0.292767	ENSG00000204525	-0.292767	Y	-	exonic	UTR (3')	1	170	15	150	0.0		
+Brain-Putamen-basal-ganglia	chr6_31268839	chr6_31268690_G_T_b38	-149	1.09132	host	ENSG00000204525	-0.292767	ENSG00000204525	-0.292767	Y	-	exonic	UTR (3')	1	170	17	151	0.0		
+Brain-Putamen-basal-ganglia	chr6_31354098	chr6_31268690_G_T_b38	-85408	0.964683	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	0	80	0.001		
+Brain-Putamen-basal-ganglia	chr6_31354117	chr6_31268690_G_T_b38	-85427	1.26083	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	0	44	0.004		
+Brain-Putamen-basal-ganglia	chr6_32165769	chr6_32425100_C_T_b38	259331	-0.686619	host	ENSG00000241404		ENSG00000241404		Y	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr6_42888301	chr6_42885900_T_TCTC_b38	-2401	0.431299	host	ENSG00000146223	-0.35105	ENSG00000146223	-0.35105	N	+	exonic	UTR (3')	1	170	10	4	0.106		
+Brain-Putamen-basal-ganglia	chr6_49561797	chr6_49587215_G_A_b38	25418	0.458185	host	ENSG00000197261		ENSG00000197261		Y	+	exonic	UTR (3')	1	170	17	25	0.024		
+Brain-Putamen-basal-ganglia	chr6_70588936	chr6_70589235_A_G_b38	299	0.548452	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	170	58	0	0.933		
+Brain-Putamen-basal-ganglia	chr6_70589105	chr6_71470490_A_C_b38	881385	0.663069	host	ENSG00000154079		ENSG00000154079		N	+	exonic	UTR (3')	1	170	55	97	0.0		
+Brain-Putamen-basal-ganglia	chr6_70589220	chr6_70600428_A_G_b38	11208	-0.445002	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	170	43	6	0.079		
+Brain-Putamen-basal-ganglia	chr6_70589283	chr6_70591545_A_G_b38	2262	-0.312585	host	ENSG00000154079		ENSG00000154079		Y	+	exonic	UTR (3')	1	170	52	0	0.206		
+Brain-Putamen-basal-ganglia	chr6_70860846	chr6_70183835_C_A_b38	-677011	0.371169	host	ENSG00000112305				N	+	exonic	UTR (3')	1	170	2	166	0.0		
+Brain-Putamen-basal-ganglia	chr6_73516361	chr6_73570055_G_GTATTAGGGTTAGAAGGAAACAAGACATGGTATTCAGACGTGACA_b38	53694	-0.294174	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	20	140	0.0		
+Brain-Putamen-basal-ganglia	chr6_73516362	chr6_73491003_A_G_b38	-25359	0.279546	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	20	136	0.0		
+Brain-Putamen-basal-ganglia	chr6_73516427	chr6_73518326_A_G_b38	1899	0.231403	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	56	110	0.0		
+Brain-Putamen-basal-ganglia	chr6_73516474	chr6_73529092_G_A_b38	12618	0.239076	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	35	132	0.0		
+Brain-Putamen-basal-ganglia	chr6_73516484	chr6_73510197_G_T_b38	-6287	0.270412	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	37	125	0.0		
+Brain-Putamen-basal-ganglia	chr6_73516501	chr6_73513854_G_A_b38	-2647	0.460181	host	ENSG00000156508		ENSG00000156508		N	-	exonic	UTR (3')	1	170	35	59	0.017		
+Brain-Putamen-basal-ganglia	chr6_73516546	chr6_73529092_G_A_b38	12546	0.277977	host	ENSG00000156508		ENSG00000156508		Y	-	exonic	UTR (3')	1	170	46	119	0.0		
+Brain-Putamen-basal-ganglia	chr6_87514140	chr6_87687948_T_C_b38	173808	-0.652965	intergenic					Y	-	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr6_89358241	chr6_89361482_T_C_b38	3241	0.343119	intergenic					N	-	intergenic	intergenic	1	170	108	0	0.534		
+Brain-Putamen-basal-ganglia	chr6_89366348	chr6_89640503_G_C_b38	274155	0.484739	host	ENSG00000025039		ENSG00000025039		N	-	exonic	UTR (3')	1	170	68	96	0.0		
+Brain-Putamen-basal-ganglia	chr7_100039323	chr7_100045122_A_G_b38	5799	1.74727	host	ENSG00000106261		ENSG00000106261		Y	+	exonic	UTR (3')	1	170	14	76	0.0285		
+Brain-Putamen-basal-ganglia	chr7_100211731	chr7_100206115_C_T_b38	-5616	0.306787	host	ENSG00000239521	-0.237412	ENSG00000239521	-0.237412	Y	-	intronic	intronic	1	170	2	158	0.0		
+Brain-Putamen-basal-ganglia	chr7_100212727	chr7_100212802_A_G_b38	75	1.88922	host	ENSG00000239521		ENSG00000239521		Y	-	intronic	intronic	1	170	50	14	0.0985		
+Brain-Putamen-basal-ganglia	chr7_101091744	chr7_101090284_A_G_b38	-1460	1.02048	host	ENSG00000169871		ENSG00000169871		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr7_107919848	chr7_107911825_A_T_b38	-8023	-0.153603	host	ENSG00000091140	0.292168	ENSG00000091140	0.292168	Y	+	exonic	UTR (3')	1	170	4	166	0.0		
+Brain-Putamen-basal-ganglia	chr7_107919865	chr7_107911825_A_T_b38	-8040	-0.186117	host	ENSG00000091140	0.292168	ENSG00000091140	0.292168	Y	+	exonic	UTR (3')	1	170	5	165	0.0		
+Brain-Putamen-basal-ganglia	chr7_107919874	chr7_107911825_A_T_b38	-8049	-0.170245	host	ENSG00000091140	0.292168	ENSG00000091140	0.292168	Y	+	exonic	UTR (3')	1	170	4	163	0.0		
+Brain-Putamen-basal-ganglia	chr7_107919875	chr7_107911825_A_T_b38	-8050	-0.187382	host	ENSG00000091140	0.292168	ENSG00000091140	0.292168	Y	+	exonic	UTR (3')	1	170	4	166	0.0		
+Brain-Putamen-basal-ganglia	chr7_107919884	chr7_107911825_A_T_b38	-8059	-0.178448	host	ENSG00000091140	0.292168	ENSG00000091140	0.292168	Y	+	exonic	UTR (3')	1	170	4	165	0.0		
+Brain-Putamen-basal-ganglia	chr7_107919888	chr7_107911825_A_T_b38	-8063	-0.16635	host	ENSG00000091140	0.292168	ENSG00000091140	0.292168	Y	+	exonic	UTR (3')	1	170	4	165	0.0		
+Brain-Putamen-basal-ganglia	chr7_107919898	chr7_107911825_A_T_b38	-8073	-0.196792	host	ENSG00000091140	0.292168	ENSG00000091140	0.292168	Y	+	exonic	UTR (3')	1	170	5	164	0.0		
+Brain-Putamen-basal-ganglia	chr7_122076062	chr7_122816943_T_C_b38	740881	0.723111	host	ENSG00000008311		ENSG00000008311		N	-	exonic	exon (non-coding transcript)	0						
+Brain-Putamen-basal-ganglia	chr7_128503169	chr7_128504320_A_G_b38	1151	0.629619	host	ENSG00000165055		ENSG00000165055		Y	+	exonic	UTR (3')	1	170	101	30	0.03		
+Brain-Putamen-basal-ganglia	chr7_128503539	chr7_128510599_A_G_b38	7060	0.45767	host	ENSG00000165055		ENSG00000165055		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr7_128653379	chr7_128656049_TGGGGCA_T_b38	2670	1.29552	intergenic					Y	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr7_128770591	chr7_128757273_T_C_b38	-13318	0.445276	host	ENSG00000128595		ENSG00000128595		Y	+	exonic	UTR (3')	1	170	2	94	0.0		
+Brain-Putamen-basal-ganglia	chr7_129487058	chr7_129461571_GA_G_b38	-25487	0.635074	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	103	0	0.15		
+Brain-Putamen-basal-ganglia	chr7_129487070	chr7_129443482_T_A_b38	-43588	0.874717	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	88	0	0.3005		
+Brain-Putamen-basal-ganglia	chr7_129488024	chr7_129490723_A_C_b38	2699	0.986531	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	6	0	0.5025		
+Brain-Putamen-basal-ganglia	chr7_129488107	chr7_129473067_A_G_b38	-15040	1.08775	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	0	13	0.0235		
+Brain-Putamen-basal-ganglia	chr7_129488121	chr7_129490723_A_C_b38	2602	1.12756	host	ENSG00000128578		ENSG00000128578		Y	+	exonic	UTR (3')	1	170	0	0	0.2995		
+Brain-Putamen-basal-ganglia	chr7_129488131	chr7_129473067_A_G_b38	-15064	1.46737	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	0	34	0.0115		
+Brain-Putamen-basal-ganglia	chr7_129488146	chr7_129451126_C_T_b38	-37020	0.954401	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	0	17	0.0215		
+Brain-Putamen-basal-ganglia	chr7_129488148	chr7_129490723_A_C_b38	2575	0.602076	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	0	0	0.127		
+Brain-Putamen-basal-ganglia	chr7_129488149	chr7_129473067_A_G_b38	-15082	0.766882	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	0	0	0.227		
+Brain-Putamen-basal-ganglia	chr7_129488151	chr7_129441806_G_A_b38	-46345	0.859722	host	ENSG00000128578		ENSG00000128578		N	+	exonic	UTR (3')	1	170	0	18	0.016		
+Brain-Putamen-basal-ganglia	chr7_2611980	chr7_2612005_A_G_b38	25	0.411124	host	ENSG00000106012		ENSG00000106012		N	+	exonic	UTR (3')	1	170	99	48	0.0		
+Brain-Putamen-basal-ganglia	chr7_2722486	chr7_2721519_A_G_b38	-967	0.489245	none on edited strand			ENSG00000174945		N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	35	77	0.0		
+Brain-Putamen-basal-ganglia	chr7_2722543	chr7_2723130_AAAG_A_b38	587	0.920046	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	31	3	0.214		
+Brain-Putamen-basal-ganglia	chr7_2722544	chr7_2722492_C_T_b38	-52	1.0866	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	31	2	0.269		
+Brain-Putamen-basal-ganglia	chr7_2722650	chr7_2815380_T_C_b38	92730	-0.270713	host	ENSG00000174945		ENSG00000174945		N	+	intronic	intronic	1	170	26	144	0.0		
+Brain-Putamen-basal-ganglia	chr7_30517331	chr7_30612322_G_A_b38	94991	0.359755	host	ENSG00000196295	-1.15312	ENSG00000196295	-1.15312	Y	-	exonic	exon (non-coding transcript)	1	170	86	73	0.0		
+Brain-Putamen-basal-ganglia	chr7_30517362	chr7_30660356_G_C_b38	142994	0.374746	host	ENSG00000196295	-1.09648	ENSG00000196295	-1.09648	Y	-	exonic	exon (non-coding transcript)	1	170	65	103	0.0		
+Brain-Putamen-basal-ganglia	chr7_38723466	chr7_38721910_T_C_b38	-1556	-0.474234	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	39	0	0.703		
+Brain-Putamen-basal-ganglia	chr7_38723661	chr7_38720984_G_A_b38	-2677	-0.724834	host	ENSG00000006715		ENSG00000006715		N	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr7_38724592	chr7_38724986_T_C_b38	394	0.412583	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	55	111	0.0		
+Brain-Putamen-basal-ganglia	chr7_38724600	chr7_38724986_T_C_b38	386	0.448098	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	56	105	0.0		
+Brain-Putamen-basal-ganglia	chr7_38724601	chr7_38724986_T_C_b38	385	0.466437	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	56	107	0.0		
+Brain-Putamen-basal-ganglia	chr7_38724605	chr7_38724986_T_C_b38	381	0.467756	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	61	81	0.0		
+Brain-Putamen-basal-ganglia	chr7_38724606	chr7_38724986_T_C_b38	380	0.421009	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	61	100	0.0		
+Brain-Putamen-basal-ganglia	chr7_38724610	chr7_38724986_T_C_b38	376	0.341564	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	62	103	0.0		
+Brain-Putamen-basal-ganglia	chr7_38724631	chr7_38723977_A_T_b38	-654	0.26693	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	70	96	0.0		
+Brain-Putamen-basal-ganglia	chr7_38724659	chr7_38802258_C_T_b38	77599	-0.778311	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	76	1	0.182		
+Brain-Putamen-basal-ganglia	chr7_38724696	chr7_38803317_C_G_b38	78621	1.28516	host	ENSG00000006715		ENSG00000006715		Y	-	exonic	UTR (3')	1	170	96	13	0.0505		
+Brain-Putamen-basal-ganglia	chr7_44802329	chr7_44813611_CCTT_C_b38	11282	-0.883508	host	ENSG00000196262		ENSG00000196262		Y	+	exonic	UTR (3')	1	170	49	0	0.551		
+Brain-Putamen-basal-ganglia	chr7_44829556	chr7_44816101_C_T_b38	-13455	0.548046	host	ENSG00000105968		ENSG00000105968		Y	-	exonic	UTR (3')	1	170	16	77	0.0045		
+Brain-Putamen-basal-ganglia	chr7_44832822	chr7_44833378_G_A_b38	556	-1.5623	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	170	77	2	0.478		
+Brain-Putamen-basal-ganglia	chr7_44832888	chr7_44833301_T_C_b38	413	0.376469	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	170	75	0	0.333		
+Brain-Putamen-basal-ganglia	chr7_44833300	chr7_44833301_T_C_b38	1	-2.1534	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	1	170	59	0	0.5		
+Brain-Putamen-basal-ganglia	chr7_4770288	chr7_4769705_T_C_b38	-583	0.778763	host	ENSG00000164916		ENSG00000164916		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr7_4897790	chr7_4897762_C_CAG_b38	-28	-0.483226	intergenic					N	-	intergenic	intergenic	1	170	5	38	0.02		
+Brain-Putamen-basal-ganglia	chr7_4897800	chr7_4898845_G_A_b38	1045	-0.6236	intergenic					N	-	intergenic	intergenic	1	170	7	2	0.146		
+Brain-Putamen-basal-ganglia	chr7_4897803	chr7_4898845_G_A_b38	1042	-0.959393	intergenic					N	-	intergenic	intergenic	1	170	6	10	0.074		
+Brain-Putamen-basal-ganglia	chr7_4897814	chr7_4898845_G_A_b38	1031	0.57879	intergenic					N	-	intergenic	intergenic	1	170	5	2	0.082		
+Brain-Putamen-basal-ganglia	chr7_4898742	chr7_5279037_T_C_b38	380295	-0.423498	intergenic					N	-	intergenic	intergenic	1	170	44	0	0.273		
+Brain-Putamen-basal-ganglia	chr7_4898836	chr7_4898845_G_A_b38	9	0.506326	intergenic					N	-	intergenic	intergenic	1	170	106	0	0.429		
+Brain-Putamen-basal-ganglia	chr7_4900254	chr7_4901973_G_A_b38	1719	0.528386	intergenic					N	-	intergenic	intergenic	1	170	80	13	0.072		
+Brain-Putamen-basal-ganglia	chr7_56011371	chr7_56053188_G_A_b38	41817	-0.490027	host	ENSG00000146733		ENSG00000146733		Y	-	exonic	UTR (3')	1	170	50	42	0.0405		
+Brain-Putamen-basal-ganglia	chr7_56080285	chr7_56239941_C_T_b38	159656	0.610474	host	ENSG00000129103				N	+	exonic	UTR (3')	1	170	28	106	0.0		
+Brain-Putamen-basal-ganglia	chr7_56080342	chr7_55850755_A_C_b38	-229587	0.900618	host	ENSG00000164776				N	-	exonic	UTR (3')	1	170	1	131	0.0		
+Brain-Putamen-basal-ganglia	chr7_64520721	chr7_64563059_A_G_b38	42338	0.233683	none on edited strand			ENSG00000173041	-0.344592	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	46	124	0.0		
+Brain-Putamen-basal-ganglia	chr7_64930665	chr7_64872702_A_G_b38	-57963	0.198973	none on edited strand			ENSG00000198039	-0.236455	N	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	90	79	0.0		
+Brain-Putamen-basal-ganglia	chr7_66153379	chr7_65282759_G_A_b38	-870620	-0.653539	host	ENSG00000241258				N	+	exonic	UTR (3')	1	170	37	111	0.0		
+Brain-Putamen-basal-ganglia	chr7_66154041	chr7_66134459_G_A_b38	-19582	0.480209	host	ENSG00000241258				N	+	exonic	UTR (3')	1	170	7	56	0.023		
+Brain-Putamen-basal-ganglia	chr7_73698138	chr7_73659701_C_T_b38	-38437	3.06639	host	ENSG00000071462	0.583788	ENSG00000071462	0.583788	Y	+	exonic	UTR (3')	1	170	47	106	0.0		
+Brain-Putamen-basal-ganglia	chr7_74907437	chr7_75001194_T_C_b38	93757	0.413746	none on edited strand			ENSG00000184616	-0.607284	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Brain-Putamen-basal-ganglia	chr7_92200616	chr7_92489180_G_C_b38	288564	0.931979	host	ENSG00000001631				N	-	exonic	UTR (3')	1	170	36	91	0.0		
+Brain-Putamen-basal-ganglia	chr7_92457162	chr7_92550305_A_G_b38	93143	2.21276	host	ENSG00000157259		ENSG00000157259		Y	+	exonic	UTR (3')	1	170	85	58	0.0		
+Brain-Putamen-basal-ganglia	chr7_98846984	chr7_98846664_C_T_b38	-320	0.429842	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	4	7	0.03		
+Brain-Putamen-basal-ganglia	chr7_98846988	chr7_98835248_G_A_b38	-11740	0.483029	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	4	10	0.032		
+Brain-Putamen-basal-ganglia	chr7_98846994	chr7_98836863_T_C_b38	-10131	-0.341448	host	ENSG00000166448		ENSG00000166448		N	-	exonic	UTR (3')	1	170	4	2	0.059		
+Brain-Putamen-basal-ganglia	chr7_98847020	chr7_98835248_G_A_b38	-11772	0.414029	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	4	6	0.022		
+Brain-Putamen-basal-ganglia	chr7_98847130	chr7_98846664_C_T_b38	-466	0.410481	host	ENSG00000166448		ENSG00000166448		Y	-	exonic	UTR (3')	1	170	6	12	0.019		
+Brain-Putamen-basal-ganglia	chr8_11842864	chr8_11843821_G_A_b38	957	-1.51633	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	1	0.2945		
+Brain-Putamen-basal-ganglia	chr8_11842887	chr8_11852792_A_G_b38	9905	-0.217567	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.114		
+Brain-Putamen-basal-ganglia	chr8_11842910	chr8_11843689_G_A_b38	779	-0.190106	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	1	0	0.42		
+Brain-Putamen-basal-ganglia	chr8_11842917	chr8_11854934_A_C_b38	12017	-0.416005	host	ENSG00000164733	0.392946	ENSG00000164733	0.392946	Y	-	exonic	UTR (3')	1	170	1	0	0.045		
+Brain-Putamen-basal-ganglia	chr8_11842937	chr8_11842928_C_T_b38	-9	0.999	host	ENSG00000164733	-0.29078	ENSG00000164733	-0.29078	Y	-	exonic	UTR (3')	1	170	5	74	0.008		
+Brain-Putamen-basal-ganglia	chr8_11842949	chr8_11823026_C_T_b38	-19923	0.353689	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	140	0.0		
+Brain-Putamen-basal-ganglia	chr8_11843176	chr8_11843821_G_A_b38	645	-1.47765	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.366		
+Brain-Putamen-basal-ganglia	chr8_11843198	chr8_11843218_A_C_b38	20	-0.262971	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.112		
+Brain-Putamen-basal-ganglia	chr8_11843219	chr8_11843218_A_C_b38	-1	-0.565207	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.094		
+Brain-Putamen-basal-ganglia	chr8_11843220	chr8_11843218_A_C_b38	-2	-0.34614	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	0	0.1425		
+Brain-Putamen-basal-ganglia	chr8_11843228	chr8_11845539_C_G_b38	2311	0.278986	host	ENSG00000164733	0.397525	ENSG00000164733	0.397525	Y	-	exonic	UTR (3')	1	170	0	0	0.2545		
+Brain-Putamen-basal-ganglia	chr8_11843774	chr8_11842479_C_T_b38	-1295	-0.26732	host	ENSG00000164733	0.381619	ENSG00000164733	0.381619	Y	-	exonic	UTR (3')	1	170	2	0	0.5705		
+Brain-Putamen-basal-ganglia	chr8_11843788	chr8_10958121_C_T_b38	-885667	-0.528246	host	ENSG00000164733		ENSG00000164733		N	-	exonic	UTR (3')	1	170	9	25	0.038		
+Brain-Putamen-basal-ganglia	chr8_11844025	chr8_11844019_TCTCA_T_b38	-6	2.44926	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	170	0	111	0.0		
+Brain-Putamen-basal-ganglia	chr8_140509075	chr8_140105965_GCAAT_G_b38	-403110	0.64637	intergenic					N	-	intergenic	intergenic	1	170	82	75	0.0		
+Brain-Putamen-basal-ganglia	chr8_142771603	chr8_142771546_C_G_b38	-57	-0.468826	host	ENSG00000180155	0.24861	ENSG00000180155	0.24861	Y	-	exonic	UTR (3')	1	170	0	15	0.0135		
+Brain-Putamen-basal-ganglia	chr8_144973668	chr8_144994625_G_T_b38	20957	-0.274433	host	ENSG00000196922	0.694541	ENSG00000196922	0.694541	Y	-	exonic	exon (non-coding transcript)	1	170	93	77	0.0		
+Brain-Putamen-basal-ganglia	chr8_1761494	chr8_1764357_C_CAGGCGG_b38	2863	-0.348247	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	39	121	0.0		
+Brain-Putamen-basal-ganglia	chr8_1761495	chr8_1763992_AG_A_b38	2497	-0.316301	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	37	121	0.0		
+Brain-Putamen-basal-ganglia	chr8_1761520	chr8_1761427_C_G_b38	-93	-0.442531	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	32	120	0.0		
+Brain-Putamen-basal-ganglia	chr8_1762256	chr8_1756875_G_C_b38	-5381	-0.328281	host	ENSG00000182372		ENSG00000182372		Y	+	intronic	intronic	1	170	55	107	0.0		
+Brain-Putamen-basal-ganglia	chr8_1782164	chr8_1810106_A_G_b38	27942	-0.611376	host	ENSG00000182372		ENSG00000182372		Y	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr8_28190010	chr8_28125437_A_G_b38	-64573	-0.129225	host	ENSG00000134014	0.672903	ENSG00000134014	0.672903	N	+	exonic	UTR (3')	1	170	13	157	0.0		
+Brain-Putamen-basal-ganglia	chr8_28753337	chr8_28753176_A_C_b38	-161	2.21447	host	ENSG00000012232		ENSG00000012232		Y	+	exonic	UTR (3')	1	170	1	131	0.0		
+Brain-Putamen-basal-ganglia	chr8_30678463	chr8_30679064_A_G_b38	601	1.61984	host	ENSG00000104687		ENSG00000104687		Y	-	exonic	UTR (3')	1	170	3	0	0.68		
+Brain-Putamen-basal-ganglia	chr8_42534203	chr8_43526199_G_A_b38	991996	1.15811	host	ENSG00000168575		ENSG00000168575		N	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr8_43029275	chr8_42474837_T_C_b38	-554438	0.584038	host	ENSG00000168172				N	+	exonic	UTR (3')	1	170	52	88	0.0		
+Brain-Putamen-basal-ganglia	chr8_56065063	chr8_56085380_T_C_b38	20317	1.127	intergenic					N	-	intergenic	intergenic	1	170	40	52	0.024		
+Brain-Putamen-basal-ganglia	chr8_56070472	chr8_55181463_T_A_b38	-889009	0.341632	host	ENSG00000008988		ENSG00000008988		N	-	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr8_6643465	chr8_5868793_A_G_b38	-774672	0.897378	host	ENSG00000147316				N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr8_66861043	chr8_67089810_AG_A_b38	228767	0.555581	host	ENSG00000104205		ENSG00000104205		N	+	exonic	UTR (3')	1	170	4	156	0.0		
+Brain-Putamen-basal-ganglia	chr8_86474902	chr8_86360161_C_A_b38	-114741	0.174057	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	170	2	167	0.0		
+Brain-Putamen-basal-ganglia	chr8_86474926	chr8_86489813_C_G_b38	14887	-0.16352	host	ENSG00000123124		ENSG00000123124		Y	+	intronic	intronic	1	170	3	167	0.0		
+Brain-Putamen-basal-ganglia	chr8_90059832	chr8_89722580_C_G_b38	-337252	1.19224	host	ENSG00000104327		ENSG00000104327		N	-	exonic	UTR (3')	1	170	45	121	0.0		
+Brain-Putamen-basal-ganglia	chr9_111627275	chr9_111661907_A_G_b38	34632	0.20385	none on edited strand			ENSG00000204173	-0.585588	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	71	96	0.0		
+Brain-Putamen-basal-ganglia	chr9_111627332	chr9_111638893_C_T_b38	11561	0.218108	none on edited strand			ENSG00000204173	-0.602902	N	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	170	52	118	0.0		
+Brain-Putamen-basal-ganglia	chr9_120853718	chr9_120843433_CGAAGGCGTGAGTAATA_C_b38	-10285	0.322723	host	ENSG00000226752	-1.1461	ENSG00000226752	-1.1461	Y	+	exonic	exon (non-coding transcript)	1	170	81	84	0.0		
+Brain-Putamen-basal-ganglia	chr9_123104003	chr9_123103999_G_GTA_b38	-4	1.21629	host	ENSG00000011454		ENSG00000011454		N	+	exonic	UTR (3')	1	170	2	51	0.038		
+Brain-Putamen-basal-ganglia	chr9_128332006	chr9_129265954_T_C_b38	933948	0.615017	host	ENSG00000167113		ENSG00000167113		N	+	intronic	intronic	1	170	44	107	0.0		
+Brain-Putamen-basal-ganglia	chr9_128809749	chr9_128809748_G_A_b38	-1	0.715059	host	ENSG00000107021		ENSG00000107021		Y	+	exonic	UTR (3')	1	170	2	44	0.016		
+Brain-Putamen-basal-ganglia	chr9_129148523	chr9_129132061_A_C_b38	-16462	-0.377588	host	ENSG00000119383		ENSG00000119383		Y	+	exonic	UTR (3')	1	170	0	2	0.02		
+Brain-Putamen-basal-ganglia	chr9_129148729	chr9_129145231_T_C_b38	-3498	-0.367128	host	ENSG00000119383		ENSG00000119383		Y	+	exonic	UTR (3')	1	170	0	0	0.025		
+Brain-Putamen-basal-ganglia	chr9_129827784	chr9_129835342_T_C_b38	7558	-0.447857	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	170	8	146	0.0		
+Brain-Putamen-basal-ganglia	chr9_129827790	chr9_129833792_C_T_b38	6002	1.12539	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	170	4	84	0.0		
+Brain-Putamen-basal-ganglia	chr9_129827792	chr9_129814386_C_A_b38	-13406	0.556045	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	170	5	90	0.0		
+Brain-Putamen-basal-ganglia	chr9_132690448	chr9_132702808_G_A_b38	12360	0.567378	host	ENSG00000125484		ENSG00000125484		N	+	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr9_136441103	chr9_136453326_A_G_b38	12223	-0.75004	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	170	9	5	0.105		
+Brain-Putamen-basal-ganglia	chr9_136441145	chr9_136441147_A_G_b38	2	0.692453	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	170	8	2	0.175		
+Brain-Putamen-basal-ganglia	chr9_35766104	chr9_35734959_C_T_b38	-31145	-0.725101	intergenic					N	+	intergenic	intergenic	0						
+Brain-Putamen-basal-ganglia	chr9_36215250	chr9_36217801_G_A_b38	2551	-0.555219	host	ENSG00000159921		ENSG00000159921		Y	-	exonic	UTR (3')	0						
+Brain-Putamen-basal-ganglia	chr9_37510182	chr9_37503244_C_T_b38	-6938	-0.450857	host	ENSG00000234160		ENSG00000234160		Y	+	intronic	intronic	0						
+Brain-Putamen-basal-ganglia	chr9_62869244	chr9_62885682_A_G_b38	16438	-0.589236	host	ENSG00000234665	1.43101	ENSG00000234665	1.43101	N	-	exonic	exon (non-coding transcript)	1	170	96	74	0.0		

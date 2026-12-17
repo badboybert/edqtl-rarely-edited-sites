@@ -1,0 +1,25 @@
+implementation	zero	impute	norm	significant	kept	opposite_share	reproduced
+first	clip_0.001	mean	zscore	0	20000		False
+first	clip_0.001	mean	rank_normal	109	20000	0.6972477064220184	False
+first	clip_0.001	median	zscore	0	20000		False
+first	clip_0.001	median	rank_normal	1485	20000	1.0	True
+first	offset_0.01	mean	zscore	0	20000		False
+first	offset_0.01	mean	rank_normal	336	20000	0.9583333333333334	True
+first	offset_0.01	median	zscore	0	20000		False
+first	offset_0.01	median	rank_normal	1411	20000	0.9957476966690291	True
+first	depth_dependent	mean	zscore	0	20000		False
+first	depth_dependent	mean	rank_normal	1	20000	1.0	False
+first	depth_dependent	median	zscore	0	20000		False
+first	depth_dependent	median	rank_normal	0	20000		False
+second	clip_0.001	mean	zscore	0	20000		False
+second	offset_0.01	mean	zscore	0	20000		False
+second	depth_dependent	mean	zscore	1	20000	1.0	False
+second	clip_0.001	median	zscore	1	20000	0.0	False
+second	offset_0.01	median	zscore	0	20000		False
+second	depth_dependent	median	zscore	1	20000	1.0	False
+second	clip_0.001	mean	rank_normal	173	20000	0.901734104046243	True
+second	offset_0.01	mean	rank_normal	329	20000	0.987841945288754	True
+second	depth_dependent	mean	rank_normal	1	20000	1.0	False
+second	clip_0.001	median	rank_normal	1547	20000	1.0	True
+second	offset_0.01	median	rank_normal	1493	20000	0.995311453449431	True
+second	depth_dependent	median	rank_normal	1	20000	1.0	False

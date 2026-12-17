@@ -1,0 +1,33 @@
+# Study meta-data
+gwas_id: GCST006414
+gwas_catalog_api: https://www.ebi.ac.uk/gwas/rest/api/studies/GCST006414
+date_metadata_last_modified: 2025-01-14
+
+# Trait Information
+trait_description:
+  - Atrial fibrillation
+ontology_mapping:
+  - EFO_0000275
+
+# Genotyping Information
+genome_assembly: GRCh38
+coordinate_system: 1-based
+genotyping_technology:
+  - Genome-wide genotyping array
+
+# Sample Information
+samples:
+  - sample_ancestry_category:
+      - European
+    sample_size: 1030836
+    case_control_study: true
+
+# Summary Statistic information
+data_file_name: 30061737-GCST006414-EFO_0000275.h.tsv.gz
+file_type: ''
+data_file_md5sum: 2d2e64878c4899982f278c4964e9a857
+
+# Harmonization status
+is_harmonised: true
+is_sorted: false
+harmonisation_reference: ftp://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/dna/

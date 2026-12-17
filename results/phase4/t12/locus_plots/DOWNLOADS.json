@@ -1,0 +1,28 @@
+{
+ "dataset_id": "QTD000251",
+ "study": "GTEx (QTS000015)",
+ "sample_group": "heart_atrial_appendage",
+ "quant_method": "ge",
+ "sample_size": "372",
+ "url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000251/QTD000251.all.tsv.gz",
+ "index_url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000251/QTD000251.all.tsv.gz.tbi",
+ "date": "2026-11-29",
+ "region": "chr10:72637911-74637911 (GRCh38), the site chr10_73637911 +/- 1 Mb",
+ "byte_range": [
+  389544227,
+  394141230
+ ],
+ "bytes": 4597004,
+ "sha256_of_byte_range": "7935914c4e86c130a68325a7c5df51a6828ef03dcaca41bf15c57cf03be35951",
+ "md5_of_byte_range": "0f1a0bfebfd0b492ed14f23a798849d9",
+ "sha256_of_index": "e45236d29d6c5a9dbcb2fbe3cbfcf0b635095b382d48ccfb1b88ae0deab1dc64",
+ "bgzf_blocks_crc_ok": 525,
+ "rows_in_region_all_genes": 213522,
+ "gene_kept": "ENSG00000177791",
+ "rows_kept": 5070,
+ "raw_files": [
+  "locus_plots/downloads/QTD000251.all.tsv.gz.bytes_389544227_394141230.bin",
+  "locus_plots/downloads/QTD000251.all.tsv.gz.tbi"
+ ],
+ "note": "Fetched by region with HTTP range requests; every BGZF block CRC-checked on decompression. Only the rows of the one gene are kept."
+}

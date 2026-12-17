@@ -1,0 +1,27 @@
+{
+ "tissue": "Heart-Left-Ventricle",
+ "n_edsite": 39123,
+ "n_significant_sites": 1997,
+ "n_sig_lead_in_signif_pairs": 1997,
+ "sig_by_host_source": {
+  "host_v3_allsites": 1741,
+  "gtf_unique_span": 164,
+  "registry": 92
+ },
+ "sig_with_host_by_source": {
+  "host_v3_allsites": 1562,
+  "gtf_unique_span": 92,
+  "registry": 86
+ },
+ "n_sig_lead_is_host_eqtl": 690,
+ "matrix_rows": 46464,
+ "matrix_rows_matching_plus1": 37643,
+ "matrix_rows_matching_0": 6605,
+ "n_matrix_samples": 386,
+ "n_tpm_samples": 432,
+ "n_common": 386,
+ "n_signif_TRAP1_eqtl_variants": 31,
+ "min_abs_signif_TRAP1_eqtl_slope": 0.120265,
+ "tpm_file": "results/phase4/t11/A2_expression_adjustment/downloads/gene_tpm_2017-06-05_v8_heart_left_ventricle.gct.gz",
+ "kept_rows": 702
+}

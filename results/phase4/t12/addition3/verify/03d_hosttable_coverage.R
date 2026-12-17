@@ -1,0 +1,10 @@
+load("results/phase4/t12/addition3/verify/agg.RData")
+new <- read.delim("results/phase4/t12/strand_step/site_host_v3_t12.tsv", stringsAsFactors=FALSE, quote="")
+s <- unique(st$site); cat("distinct significant sites, 49 tissues:", length(s), "; in strand-step table:", sum(s %in% new$editing_site), "; absent:", sum(!s %in% new$editing_site), "; table rows:", nrow(new), "; table sites not significant anywhere:", sum(!new$editing_site %in% s), "\n")
+miss <- st[!st$in_host_table,]; cat("absent site-tissue pairs:", nrow(miss), "; tissues:", length(unique(miss$tissue)), "\n")
+print(table(new$edited_strand, new$host_status_v3, useNA="a"))
+# do absent sites matter for the primary rows? sheet gene_name rows with reason no_site_of_host / and site-identifier rows
+ms <- unique(miss$site); cat("site-identifier gene_names in primary rows:", length(unique(prim$gene_name[grepl('^chr',prim$gene_name)])), "; of which absent from strand table:", sum(unique(prim$gene_name[grepl('^chr',prim$gene_name)]) %in% ms), "; in table:", sum(unique(prim$gene_name[grepl('^chr',prim$gene_name)]) %in% new$editing_site), "\n")
+x <- new[match(unique(prim$gene_name[grepl('^chr',prim$gene_name)]), new$editing_site),]; print(table(status_of_site_identifier_names=x$host_status_v3, useNA="a"))
+cat("absent sites by chromosome:\n"); print(sort(table(sub("_.*","",ms)), decreasing=TRUE)[1:25])
+cat("example absent:", head(ms, 8), "\n")

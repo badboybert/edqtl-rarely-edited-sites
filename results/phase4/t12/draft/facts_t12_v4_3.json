@@ -1,0 +1,2747 @@
+{
+ "n_tissues_all": {
+  "value": "49",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine + forty tissues with all input files"
+ },
+ "n_tissues_first": {
+  "value": "nine",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine tissues of the screen"
+ },
+ "n_tissues_other": {
+  "value": "forty",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "held-out tissues"
+ },
+ "n9_pairs": {
+  "value": "11,942",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.pairs_zero + pairs_above"
+ },
+ "n9_pairs_zero": {
+  "value": "7,802",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.pairs_zero"
+ },
+ "n9_pairs_zero_pct": {
+  "value": "65.3%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "pairs_zero / all pairs, nine tissues"
+ },
+ "n9_pair_zero_kn": {
+  "value": "7,215 of 7,802",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.pair_level_zero"
+ },
+ "n9_pair_zero_pct": {
+  "value": "92.5%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.pair_level_zero"
+ },
+ "n9_pair_above_kn": {
+  "value": "2,066 of 4,140",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.pair_level_above"
+ },
+ "n9_pair_above_pct": {
+  "value": "49.9%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.pair_level_above"
+ },
+ "n9_host_zero_kn": {
+  "value": "1,982 of 2,182",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.median_zero"
+ },
+ "n9_host_zero_pct": {
+  "value": "90.8%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.median_zero share"
+ },
+ "n9_host_zero_ci": {
+  "value": "89.0 to 92.6%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.median_zero lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "n9_host_zero_full": {
+  "value": "1,982 of 2,182 (90.8%; 95% CI 89.0 to 92.6%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.median_zero"
+ },
+ "n9_host_above_kn": {
+  "value": "545 of 1,036",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.median_above_zero"
+ },
+ "n9_host_above_pct": {
+  "value": "52.6%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.median_above_zero share"
+ },
+ "n9_host_above_ci": {
+  "value": "47.9 to 57.3%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.median_above_zero lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "n9_host_above_full": {
+  "value": "545 of 1,036 (52.6%; 95% CI 47.9 to 57.3%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.median_above_zero"
+ },
+ "n9_host_genes_zero": {
+  "value": "1,003",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "nine_tissues_strand_aware_reference.host_genes_zero"
+ },
+ "ho_pairs": {
+  "value": "41,945",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "losses_held_out.entering_pairs"
+ },
+ "ho_pairs_zero": {
+  "value": "27,845",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "losses_held_out.entering_pairs_median_zero"
+ },
+ "ho_pairs_zero_pct": {
+  "value": "66.4%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "entering_pairs_median_zero / entering_pairs"
+ },
+ "ho_host_zero_kn": {
+  "value": "6,848 of 7,589",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.median_zero"
+ },
+ "ho_host_zero_pct": {
+  "value": "90.2%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.median_zero share"
+ },
+ "ho_host_zero_ci": {
+  "value": "88.6 to 91.7%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.median_zero lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "ho_host_zero_full": {
+  "value": "6,848 of 7,589 (90.2%; 95% CI 88.6 to 91.7%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.median_zero"
+ },
+ "ho_host_above_kn": {
+  "value": "1,855 of 3,700",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.median_above_zero"
+ },
+ "ho_host_above_pct": {
+  "value": "50.1%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.median_above_zero share"
+ },
+ "ho_host_above_ci": {
+  "value": "45.6 to 54.7%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.median_above_zero lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "ho_host_above_full": {
+  "value": "1,855 of 3,700 (50.1%; 95% CI 45.6 to 54.7%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.median_above_zero"
+ },
+ "ho_diff": {
+  "value": "40.1 percentage points (95% CI 35.6 to 44.5)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.difference"
+ },
+ "ho_pair_zero_kn": {
+  "value": "25,596 of 27,845",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.pair_level_zero"
+ },
+ "ho_pair_zero_pct": {
+  "value": "91.9%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.pair_level_zero"
+ },
+ "ho_pair_above_kn": {
+  "value": "6,754 of 14,100",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.pair_level_above"
+ },
+ "ho_pair_above_pct": {
+  "value": "47.9%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.pair_level_above"
+ },
+ "ho_tissues_eligible": {
+  "value": "31",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.eligible_tissues"
+ },
+ "ho_tissues_ok": {
+  "value": "31",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.eligible_tissues_at_least_65pct"
+ },
+ "ho_tissue_min": {
+  "value": "84.5%",
+  "source_file": "results/phase4/t12/addition1/per_tissue.tsv",
+  "source_locator": "min share_zero among eligible tissues (Testis)"
+ },
+ "ho_tissue_max": {
+  "value": "95.9%",
+  "source_file": "results/phase4/t12/addition1/per_tissue.tsv",
+  "source_locator": "max share_zero among eligible tissues (Artery-Coronary)"
+ },
+ "ho_tissue_above_min": {
+  "value": "38.7%",
+  "source_file": "results/phase4/t12/addition1/per_tissue.tsv",
+  "source_locator": "min share_above among eligible tissues"
+ },
+ "ho_tissue_above_max": {
+  "value": "63.4%",
+  "source_file": "results/phase4/t12/addition1/per_tissue.tsv",
+  "source_locator": "max share_above among eligible tissues"
+ },
+ "ho_host_genes": {
+  "value": "2,312",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "overlap.host_genes_held_out"
+ },
+ "ho_host_genes_also": {
+  "value": "944",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "overlap.host_genes_also_in_nine"
+ },
+ "ho_host_genes_new": {
+  "value": "1,368",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "overlap.host_genes_held_out - host_genes_also_in_nine"
+ },
+ "new_host_zero_kn": {
+  "value": "1,713 of 1,920",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "second_row_hosts_never_in_nine.median_zero"
+ },
+ "new_host_zero_pct": {
+  "value": "89.2%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "second_row_hosts_never_in_nine.median_zero share"
+ },
+ "new_host_zero_ci": {
+  "value": "87.2 to 91.1%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "second_row_hosts_never_in_nine.median_zero lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "new_host_zero_full": {
+  "value": "1,713 of 1,920 (89.2%; 95% CI 87.2 to 91.1%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "second_row_hosts_never_in_nine.median_zero"
+ },
+ "new_host_above_kn": {
+  "value": "424 of 789",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "second_row_hosts_never_in_nine.median_above_zero"
+ },
+ "new_host_above_pct": {
+  "value": "53.7%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "second_row_hosts_never_in_nine.median_above_zero share"
+ },
+ "new_host_above_ci": {
+  "value": "48.3 to 59.6%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "second_row_hosts_never_in_nine.median_above_zero lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "new_host_above_full": {
+  "value": "424 of 789 (53.7%; 95% CI 48.3 to 59.6%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "second_row_hosts_never_in_nine.median_above_zero"
+ },
+ "ho_blocks": {
+  "value": "900",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "overlap.blocks_held_out"
+ },
+ "ho_blocks_also": {
+  "value": "579",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "overlap.blocks_also_in_nine"
+ },
+ "ho_ties_zero": {
+  "value": "68",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.ties_zero"
+ },
+ "ho_ties_above": {
+  "value": "250",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "primary.ties_above"
+ },
+ "ho_sig_records": {
+  "value": "122,786",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "losses_held_out.significant_site_tissue_records"
+ },
+ "ho_with_host": {
+  "value": "106,431",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "losses_held_out.with_strand_aware_host"
+ },
+ "ho_lead_host_eqtl": {
+  "value": "43,411",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "losses_held_out.lead_is_host_eqtl"
+ },
+ "ho_no_matrix": {
+  "value": "1,466",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "losses_held_out.of_which_no_matrix_row"
+ },
+ "grid_exonic_z1_pct": {
+  "value": "52.4%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.exonic|Z1.share"
+ },
+ "grid_exonic_z1_kn": {
+  "value": "371 of 708",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.exonic|Z1"
+ },
+ "grid_exonic_z2_pct": {
+  "value": "88.6%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.exonic|Z2.share"
+ },
+ "grid_exonic_z2_kn": {
+  "value": "481 of 543",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.exonic|Z2"
+ },
+ "grid_exonic_z3_pct": {
+  "value": "95.8%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.exonic|Z3.share"
+ },
+ "grid_exonic_z3_kn": {
+  "value": "737 of 769",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.exonic|Z3"
+ },
+ "grid_exonic_z4_pct": {
+  "value": "97.4%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.exonic|Z4.share"
+ },
+ "grid_exonic_z4_kn": {
+  "value": "1,124 of 1,154",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.exonic|Z4"
+ },
+ "grid_intronic_z1_pct": {
+  "value": "52.6%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.intronic|Z1.share"
+ },
+ "grid_intronic_z1_kn": {
+  "value": "192 of 365",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.intronic|Z1"
+ },
+ "grid_intronic_z2_pct": {
+  "value": "77.6%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.intronic|Z2.share"
+ },
+ "grid_intronic_z2_kn": {
+  "value": "170 of 219",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.intronic|Z2"
+ },
+ "grid_intronic_z3_pct": {
+  "value": "81.8%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.intronic|Z3.share"
+ },
+ "grid_intronic_z3_kn": {
+  "value": "220 of 269",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.intronic|Z3"
+ },
+ "grid_intronic_z4_pct": {
+  "value": "80.5%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.intronic|Z4.share"
+ },
+ "grid_intronic_z4_kn": {
+  "value": "231 of 287",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_grid.intronic|Z4"
+ },
+ "grid_gap_min": {
+  "value": "11",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_region_gap_by_band, min of Z2-Z4 (percentage points)"
+ },
+ "grid_gap_max": {
+  "value": "17",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "a_region_gap_by_band, max of Z2-Z4 (percentage points)"
+ },
+ "n9_pairs_exonic": {
+  "value": "8,695",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "counts.region.exonic"
+ },
+ "n9_pairs_intronic": {
+  "value": "3,247",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "counts.region.intronic"
+ },
+ "model_or_zero": {
+  "value": "26.8 (95% CI 15.8 to 45.4)",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.terms.zero_share"
+ },
+ "model_p_zero": {
+  "value": "2.7e-34",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.terms.zero_share.p"
+ },
+ "model_or_missing": {
+  "value": "0.39 (95% CI 0.19 to 0.79)",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.terms.missing_frac"
+ },
+ "model_p_missing": {
+  "value": "0.009",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.terms.missing_frac.p"
+ },
+ "model_or_intronic": {
+  "value": "0.69 (95% CI 0.42 to 1.14)",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.terms.intronic"
+ },
+ "model_p_intronic": {
+  "value": "0.15",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.terms.intronic.p"
+ },
+ "model_or_dist": {
+  "value": "1.00 (95% CI 0.85 to 1.18)",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.terms.log10_dist"
+ },
+ "model_p_dist": {
+  "value": "1.00",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.terms.log10_dist.p"
+ },
+ "model_n": {
+  "value": "11,942",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.n"
+ },
+ "model_blocks": {
+  "value": "645",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "model.blocks"
+ },
+ "lowmiss_kn": {
+  "value": "490 of 527",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "filling_in"
+ },
+ "lowmiss_pct": {
+  "value": "93.0%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "filling_in share"
+ },
+ "lowmiss_ci": {
+  "value": "90.1 to 95.5%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "filling_in lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "lowmiss_full": {
+  "value": "490 of 527 (93.0%; 95% CI 90.1 to 95.5%)",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "filling_in"
+ },
+ "lowmiss_pairs": {
+  "value": "1,537",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "filling_in.pairs"
+ },
+ "nonhost_kn": {
+  "value": "6,728 of 11,526",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning"
+ },
+ "nonhost_pct": {
+  "value": "58.4%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning share"
+ },
+ "nonhost_ci": {
+  "value": "55.5 to 61.6%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "nonhost_full": {
+  "value": "6,728 of 11,526 (58.4%; 95% CI 55.5 to 61.6%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning"
+ },
+ "nonhost_records": {
+  "value": "46,871",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning.records"
+ },
+ "nonhost_near_kn": {
+  "value": "386 of 690",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning_lead_within_150bp"
+ },
+ "nonhost_near_pct": {
+  "value": "55.9%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning_lead_within_150bp share"
+ },
+ "nonhost_near_ci": {
+  "value": "49.1 to 62.3%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning_lead_within_150bp lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "nonhost_near_full": {
+  "value": "386 of 690 (55.9%; 95% CI 49.1 to 62.3%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning_lead_within_150bp"
+ },
+ "nonhost_far_kn": {
+  "value": "6,608 of 11,323",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning_lead_beyond_150bp"
+ },
+ "nonhost_far_pct": {
+  "value": "58.4%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning_lead_beyond_150bp share"
+ },
+ "nonhost_far_ci": {
+  "value": "55.2 to 61.5%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning_lead_beyond_150bp lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "nonhost_far_full": {
+  "value": "6,608 of 11,323 (58.4%; 95% CI 55.2 to 61.5%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.non_spanning_lead_beyond_150bp"
+ },
+ "nonhost_spanning_kn": {
+  "value": "491 of 620",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.spanning_genes"
+ },
+ "nonhost_spanning_pct": {
+  "value": "79.2%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.spanning_genes share"
+ },
+ "nonhost_spanning_ci": {
+  "value": "71.1 to 85.8%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.spanning_genes lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "nonhost_spanning_full": {
+  "value": "491 of 620 (79.2%; 95% CI 71.1 to 85.8%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.spanning_genes"
+ },
+ "nonhost_same_sign_pct": {
+  "value": "62.9%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_i.nonhost_slope_same_sign_as_host_slope_non_spanning"
+ },
+ "nonhost_same_sign_kn": {
+  "value": "29,494 of 46,871",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "same"
+ },
+ "sibling_kn": {
+  "value": "1,161 of 2,273",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.main"
+ },
+ "sibling_pct": {
+  "value": "51.1%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.main share"
+ },
+ "sibling_ci": {
+  "value": "40.0 to 62.9%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.main lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "sibling_full": {
+  "value": "1,161 of 2,273 (51.1%; 95% CI 40.0 to 62.9%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.main"
+ },
+ "sibling_groups": {
+  "value": "1,182",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.main.groups"
+ },
+ "sibling_hosts": {
+  "value": "246",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.main.host_genes"
+ },
+ "sibling_005_kn": {
+  "value": "538 of 1,356",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.median_at_least_0_05"
+ },
+ "sibling_005_pct": {
+  "value": "39.7%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.median_at_least_0_05 share"
+ },
+ "sibling_005_ci": {
+  "value": "31.1 to 50.6%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.median_at_least_0_05 lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "sibling_005_full": {
+  "value": "538 of 1,356 (39.7%; 95% CI 31.1 to 50.6%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.median_at_least_0_05"
+ },
+ "sibling_oppgroups_kn": {
+  "value": "1,038 of 1,647",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.groups_whose_median_zero_sites_are_mostly_opposite"
+ },
+ "sibling_oppgroups_pct": {
+  "value": "63.0%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.groups_whose_median_zero_sites_are_mostly_opposite share"
+ },
+ "sibling_oppgroups_ci": {
+  "value": "55.3 to 72.6%",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.groups_whose_median_zero_sites_are_mostly_opposite lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "sibling_oppgroups_full": {
+  "value": "1,038 of 1,647 (63.0%; 95% CI 55.3 to 72.6%)",
+  "source_file": "results/phase4/t12/addition1/results.json",
+  "source_locator": "control_ii.groups_whose_median_zero_sites_are_mostly_opposite"
+ },
+ "ratio_host_kn": {
+  "value": "705 of 766",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.host_genes"
+ },
+ "ratio_host_pct": {
+  "value": "92.0%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.host_genes share"
+ },
+ "ratio_host_ci": {
+  "value": "90.0 to 94.0%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.host_genes lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "ratio_host_full": {
+  "value": "705 of 766 (92.0%; 95% CI 90.0 to 94.0%)",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.host_genes"
+ },
+ "ratio_pairs_kn": {
+  "value": "4,770 of 5,082",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.pairs"
+ },
+ "ratio_pairs_pct": {
+  "value": "93.9%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.pairs share"
+ },
+ "ratio_pairs_ci": {
+  "value": "92.3 to 95.2%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.pairs lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "ratio_pairs_full": {
+  "value": "4,770 of 5,082 (93.9%; 95% CI 92.3 to 95.2%)",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.pairs"
+ },
+ "ratio_median_rho": {
+  "value": "−0.41",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.median_of_host_gene_medians"
+ },
+ "ratio_median_rho_pairs": {
+  "value": "−0.45",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b.median_rho_pairs"
+ },
+ "ratio_pairs_tested": {
+  "value": "5,082 of 7,802",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b_minimum_total"
+ },
+ "ratio_min_samples": {
+  "value": "10",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 4"
+ },
+ "ratio_ref_host_kn": {
+  "value": "302 of 496",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b_median_above_zero_reference.host_genes"
+ },
+ "ratio_ref_host_pct": {
+  "value": "60.9%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b_median_above_zero_reference.host_genes share"
+ },
+ "ratio_ref_host_ci": {
+  "value": "56.5 to 65.2%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b_median_above_zero_reference.host_genes lo, hi (block bootstrap, 2,000 resamples)"
+ },
+ "ratio_ref_host_full": {
+  "value": "302 of 496 (60.9%; 95% CI 56.5 to 65.2%)",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b_median_above_zero_reference.host_genes"
+ },
+ "ratio_ref_median_rho": {
+  "value": "−0.06",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b_median_above_zero_reference.median_of_host_gene_medians"
+ },
+ "sim_cells": {
+  "value": "12",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 5 grid"
+ },
+ "sim_cells_reproduced": {
+  "value": "3",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_cells_reproduced"
+ },
+ "sim_reps": {
+  "value": "20,000",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_meta.replicates_drawn"
+ },
+ "sim_a_sig": {
+  "value": "1,485 of 20,000",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.005.clip_0.001|median|rank_normal.reached"
+ },
+ "sim_a_opp": {
+  "value": "100.0%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.005.clip_0.001|median|rank_normal.opposite_share_among_reaching"
+ },
+ "sim_b_sig": {
+  "value": "1,411 of 20,000",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.005.offset_0.01|median|rank_normal.reached"
+ },
+ "sim_b_opp": {
+  "value": "99.6%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.005.offset_0.01|median|rank_normal.opposite_share_among_reaching"
+ },
+ "sim_c_sig": {
+  "value": "336 of 20,000",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.005.offset_0.01|mean|rank_normal.reached"
+ },
+ "sim_c_opp": {
+  "value": "95.8%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.005.offset_0.01|mean|rank_normal.opposite_share_among_reaching"
+ },
+ "sim_d_sig": {
+  "value": "109 of 20,000",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.005.clip_0.001|mean|rank_normal.reached"
+ },
+ "sim_d_opp": {
+  "value": "69.7%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.005.clip_0.001|mean|rank_normal.opposite_share_among_reaching"
+ },
+ "sim_rank_opp_min": {
+  "value": "95.8%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "min over reproduced cells"
+ },
+ "sim_rank_opp_max": {
+  "value": "100.0%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "max over reproduced cells"
+ },
+ "sim_z_max_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "max reached over the six z-score cells"
+ },
+ "sim_missing": {
+  "value": "19.9%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_meta.mean_share_of_samples_below_20_reads"
+ },
+ "sim_zero_share": {
+  "value": "77.3%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_meta.mean_zero_share_among_measured"
+ },
+ "sim_cmp_max_sig": {
+  "value": "1",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "c_simulation_editing_0.30_comparator, max reached"
+ },
+ "sim_true_editing": {
+  "value": "0.5%",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 5"
+ },
+ "sim_cmp_editing": {
+  "value": "30%",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 7 output 8"
+ },
+ "sim_depth": {
+  "value": "40",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 5"
+ },
+ "sim_samples": {
+  "value": "400",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 5"
+ },
+ "sim_p": {
+  "value": "1e-5",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 5"
+ },
+ "z_pairs": {
+  "value": "206",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.pairs_zero + pairs_above"
+ },
+ "z_pairs_zero": {
+  "value": "91",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.pairs_zero"
+ },
+ "z_pairs_above": {
+  "value": "115",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.pairs_above"
+ },
+ "z_hosts_zero": {
+  "value": "44",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.host_genes_zero"
+ },
+ "z_hosts_above": {
+  "value": "46",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.host_genes_above"
+ },
+ "z_median_zero": {
+  "value": "−0.27",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.median_zero_stratum"
+ },
+ "z_median_above": {
+  "value": "−0.01",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.median_above_zero_stratum"
+ },
+ "z_p": {
+  "value": "0.0002",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.p_one_sided"
+ },
+ "z_hosts_zero_neg": {
+  "value": "35 of 44",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.host_genes_zero_negative"
+ },
+ "z_hosts_above_neg": {
+  "value": "25 of 46",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "main_spearman.host_genes_above_negative"
+ },
+ "z_min_variants": {
+  "value": "1,706",
+  "source_file": "results/phase4/t12/free_computation/results.json",
+  "source_locator": "variants_per_pair_min"
+ },
+ "pub_rows": {
+  "value": "1,974",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "rows_H4_ge_0.9"
+ },
+ "pub_units": {
+  "value": "831",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "units_all_from_1974_rows"
+ },
+ "pub_units_assessable": {
+  "value": "188",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "units_assessable"
+ },
+ "pub_units_profile": {
+  "value": "89",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "units_with_profile_conservative"
+ },
+ "pub_profile_pct": {
+  "value": "47.3%",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "share_conservative_of_assessable"
+ },
+ "pub_units_any": {
+  "value": "127",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "units_with_profile_any_site"
+ },
+ "pub_any_pct": {
+  "value": "67.6%",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "share_any_site_of_assessable"
+ },
+ "pub_lower_bound_pct": {
+  "value": "10.7%",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "lower_bound_over_all_units"
+ },
+ "pub_units_unassessable": {
+  "value": "643",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "units_unassessable"
+ },
+ "pub_traits_assessable": {
+  "value": "25",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "traits_among_assessable_units"
+ },
+ "pub_traits_profile": {
+  "value": "18",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "traits_among_units_with_profile"
+ },
+ "pub_traits_primary": {
+  "value": "28",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "traits_in_primary_set"
+ },
+ "pub_hosts_assessable": {
+  "value": "144",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "host_genes_assessable"
+ },
+ "pub_hosts_profile": {
+  "value": "69",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "host_genes_with_profile"
+ },
+ "pub_rows_assessable": {
+  "value": "567",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "rows_assessable"
+ },
+ "pub_eqtl_profile": {
+  "value": "69 of 89",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "secondary.profile_with"
+ },
+ "pub_eqtl_other": {
+  "value": "71 of 99",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "secondary.other_with"
+ },
+ "pub_eqtl_p": {
+  "value": "0.40",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "secondary.fisher_p"
+ },
+ "tnf_rows": {
+  "value": "8",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 rows listed (published posterior at least 0.9)"
+ },
+ "tnf_traits": {
+  "value": "four",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "highlighted.TNFRSF14.units_in_1974_rows"
+ },
+ "tnf_pairs": {
+  "value": "2",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 distinct assessable site-tissue pairs"
+ },
+ "tnf_panc_site": {
+  "value": "chr1:2561775",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pancreas"
+ },
+ "tnf_panc_zero": {
+  "value": "97.7%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pancreas zero_share"
+ },
+ "tnf_panc_ed": {
+  "value": "−0.15",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pancreas edqtl_slope"
+ },
+ "tnf_panc_eq": {
+  "value": "0.43",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pancreas host_eqtl_slope"
+ },
+ "tnf_panc_h4": {
+  "value": "0.984 and 0.929",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pancreas published H4, in the order celiac disease, multiple sclerosis"
+ },
+ "tnf_pit_site": {
+  "value": "chr1:2561860",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pituitary"
+ },
+ "tnf_pit_zero": {
+  "value": "99.0%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pituitary zero_share"
+ },
+ "tnf_pit_ed": {
+  "value": "−0.17",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pituitary edqtl_slope"
+ },
+ "tnf_pit_eq": {
+  "value": "0.34",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pituitary host_eqtl_slope"
+ },
+ "tnf_pit_h4": {
+  "value": "0.935 and 0.924",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 Pituitary published H4, in the order inflammatory bowel disease, ulcerative colitis"
+ },
+ "tnf_spleen_median": {
+  "value": "0.014",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 spleen site median"
+ },
+ "tnf_spleen_zero": {
+  "value": "37.9%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "TNFRSF14 spleen zero_share"
+ },
+ "ckm_tests": {
+  "value": "883",
+  "source_file": "results/phase4/facts/facts.json (archived)",
+  "source_locator": "coloc_records"
+ },
+ "ckm_supported": {
+  "value": "218",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.supported"
+ },
+ "ckm_assessable": {
+  "value": "205",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.with_host_and_matrix"
+ },
+ "ckm_lead_host_eqtl": {
+  "value": "97",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.lead_is_host_eqtl_assessable"
+ },
+ "ckm_profile": {
+  "value": "56",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.with_profile"
+ },
+ "ckm_profile_pct": {
+  "value": "27.3%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.with_profile / ckm.with_host_and_matrix"
+ },
+ "ckm_profile_hosts": {
+  "value": "22",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.profile_host_genes"
+ },
+ "ckm_profile_sites": {
+  "value": "55",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.profile_sites"
+ },
+ "ckm_af": {
+  "value": "16 of 51",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.AF"
+ },
+ "ckm_ckd": {
+  "value": "0 of 9",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.CKD"
+ },
+ "ckm_hf": {
+  "value": "6 of 50",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.HF"
+ },
+ "ckm_nafld": {
+  "value": "0 of 3",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.NAFLD"
+ },
+ "ckm_stroke": {
+  "value": "14 of 31",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.Stroke"
+ },
+ "ckm_egfr": {
+  "value": "20 of 74",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.eGFR"
+ },
+ "ckm_sites_tested": {
+  "value": "17,707",
+  "source_file": "results/phase4/facts/facts.json (archived)",
+  "source_locator": "inst_sites"
+ },
+ "trap1_site": {
+  "value": "chr16:3678761",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.site"
+ },
+ "trap1_tissue": {
+  "value": "Adipose-Subcutaneous",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.tissue"
+ },
+ "trap1_host": {
+  "value": "TRAP1",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.host"
+ },
+ "trap1_zero": {
+  "value": "74.5%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.zero_share"
+ },
+ "trap1_missing": {
+  "value": "17.0%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.missing_frac"
+ },
+ "trap1_lead": {
+  "value": "rs4786429",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.lead_rsid"
+ },
+ "trap1_dist": {
+  "value": "245",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.lead_dist"
+ },
+ "trap1_ed": {
+  "value": "−0.30",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.edqtl_slope"
+ },
+ "trap1_eq": {
+  "value": "0.93",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.host_eqtl_slope"
+ },
+ "trap1_h4": {
+  "value": "0.986",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.H4_default"
+ },
+ "trap1_h4_cons": {
+  "value": "0.878",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.H4_conservative"
+ },
+ "trap1_h4_cal": {
+  "value": "0.942",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.H4_default_cal"
+ },
+ "trap1_h4_cons_cal": {
+  "value": "0.620",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.H4_conservative_cal"
+ },
+ "trap1_samples": {
+  "value": "581",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "trap1.n_samples"
+ },
+ "pick_site": {
+  "value": "chr10:73637911",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.site"
+ },
+ "pick_tissue": {
+  "value": "Heart-Atrial-Appendage",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.tissue"
+ },
+ "pick_host": {
+  "value": "MYOZ1",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.host"
+ },
+ "pick_zero": {
+  "value": "98.8%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.zero_share"
+ },
+ "pick_missing": {
+  "value": "12.9%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.missing_frac"
+ },
+ "pick_lead": {
+  "value": "rs2177843",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.lead_rsid"
+ },
+ "pick_dist": {
+  "value": "12,208",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.lead_dist"
+ },
+ "pick_ed": {
+  "value": "−0.88",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.edqtl_slope"
+ },
+ "pick_eq": {
+  "value": "1.08",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.host_eqtl_slope"
+ },
+ "pick_h4": {
+  "value": "0.996",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.H4_default"
+ },
+ "pick_h4_cons": {
+  "value": "0.963",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.H4_conservative"
+ },
+ "pick_h4_cal": {
+  "value": "0.997",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.H4_default_cal"
+ },
+ "pick_h4_cons_cal": {
+  "value": "0.971",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.H4_conservative_cal"
+ },
+ "pick_samples": {
+  "value": "372",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.n_samples"
+ },
+ "pick_outcome": {
+  "value": "heart failure",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "pick.outcome"
+ },
+ "rule_survivors": {
+  "value": "2",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "rule.pass_a_b_strict_c"
+ },
+ "scope_narrow": {
+  "value": "193 of 397 (48.6%)",
+  "source_file": "results/phase4/facts/facts.json (archived; source results/phase4/reframe/unit_ladder.tsv)",
+  "source_locator": "b5.reframe:L.r1.other"
+ },
+ "scope_wide": {
+  "value": "22 of 399 (5.5%)",
+  "source_file": "results/phase4/facts/facts.json (archived; source results/phase4/reframe/unit_ladder.tsv)",
+  "source_locator": "b5.reframe:L.r4.other"
+ },
+ "scope_narrow_supported": {
+  "value": "38 of 141 (27.0%)",
+  "source_file": "results/phase4/facts/facts.json (archived; source results/phase4/reframe/unit_ladder.tsv)",
+  "source_locator": "b5.reframe:L.r1.coloc"
+ },
+ "scope_wide_supported": {
+  "value": "1 of 144 (0.7%)",
+  "source_file": "results/phase4/facts/facts.json (archived; source results/phase4/reframe/unit_ladder.tsv)",
+  "source_locator": "b5.reframe:L.r4.coloc"
+ },
+ "pilot_pairs": {
+  "value": "208",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "rows"
+ },
+ "pilot_na": {
+  "value": "127 of 208 (61.1%)",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "call_1e5_rel == NOT ASSESSABLE"
+ },
+ "pilot_shared": {
+  "value": "38",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "call_1e5_rel == SHARED"
+ },
+ "pilot_distinct": {
+  "value": "43",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "call_1e5_rel == DISTINCT"
+ },
+ "pilot_es": {
+  "value": "59",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "lookup_call_r1 editing-specific"
+ },
+ "pilot_es_shared": {
+  "value": "0",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "editing-specific & SHARED"
+ },
+ "pilot_es_distinct": {
+  "value": "4",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "editing-specific & DISTINCT"
+ },
+ "pilot_es_na": {
+  "value": "55",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "editing-specific & NOT ASSESSABLE"
+ },
+ "pilot_distinct_lead_eqtl": {
+  "value": "35 of 43",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "lookup_call_r1_3way == 'lead is host eQTL' & DISTINCT"
+ },
+ "strand_sites": {
+  "value": "48,052",
+  "source_file": "results/phase4/t12/strand_step/site_host_v3_t12.tsv",
+  "source_locator": "rows"
+ },
+ "strand_sites_host": {
+  "value": "41,406",
+  "source_file": "results/phase4/t12/strand_step/site_host_v3_t12.tsv",
+  "source_locator": "host_status_v3 == host"
+ },
+ "strand_sites_intergenic": {
+  "value": "3,627",
+  "source_file": "results/phase4/t12/strand_step/site_host_v3_t12.tsv",
+  "source_locator": "host_status_v3 == intergenic"
+ },
+ "strand_sites_none": {
+  "value": "3,019",
+  "source_file": "results/phase4/t12/strand_step/site_host_v3_t12.tsv",
+  "source_locator": "host_status_v3 == none on edited strand"
+ },
+ "strand_one_span": {
+  "value": "33,322",
+  "source_file": "results/phase4/t12/strand_step/site_host_v3_t12.tsv",
+  "source_locator": "sites with exactly one spanning gene record"
+ },
+ "strand_one_span_differs": {
+  "value": "2,719 of 33,322 (8.2%)",
+  "source_file": "results/phase4/t12/strand_step/site_host_v3_t12.tsv",
+  "source_locator": "exactly one spanning gene, strand-aware host differs or absent"
+ },
+ "strand_multi_span": {
+  "value": "11,103 of 48,052 (23.1%)",
+  "source_file": "results/phase4/t12/strand_step/site_host_v3_t12.tsv",
+  "source_locator": "sites spanned by gene records on more than one gene"
+ },
+ "strand_new_sites": {
+  "value": "31,462",
+  "source_file": "results/phase4/t12/strand_step/site_host_v3_t12.tsv",
+  "source_locator": "in_existing_table == N"
+ },
+ "boot_n": {
+  "value": "2,000",
+  "source_file": "results/phase4/t12/PLAN_COMMON.md",
+  "source_locator": "C4"
+ },
+ "min_units": {
+  "value": "20",
+  "source_file": "results/phase4/t12/PLAN_COMMON.md",
+  "source_locator": "C5"
+ },
+ "ho_strand_checked": {
+  "value": "300",
+  "source_file": "results/phase4/t12/strand_step/verify_refbase/REPORT.md",
+  "source_locator": "sample size; all agree"
+ },
+ "a4_pairs": {
+  "value": "6,258",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "counts.pairs"
+ },
+ "a4_pairs_zero": {
+  "value": "4,178",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "counts.by_stratum.median_zero"
+ },
+ "a4_pairs_above": {
+  "value": "2,080",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "counts.by_stratum.median_above_zero"
+ },
+ "a4_samples": {
+  "value": "1,928",
+  "source_file": "results/phase4/t12/addition4/fetch_summary.json",
+  "source_locator": "sum of checkpoints over four tissues"
+ },
+ "a4_multi_id": {
+  "value": "7",
+  "source_file": "results/phase4/t12/addition4/fetch_summary.json",
+  "source_locator": "sum of more_than_one_id"
+ },
+ "a4_tissues": {
+  "value": "four",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "counts.by_tissue"
+ },
+ "a4_depth_zero_kn": {
+  "value": "774 of 788",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output1.median_zero.host_genes"
+ },
+ "a4_depth_zero_pct": {
+  "value": "98.2%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output1.median_zero.host_genes.share"
+ },
+ "a4_depth_zero_full": {
+  "value": "774 of 788 (98.2%; 95% CI 97.2 to 99.1%)",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output1.median_zero.host_genes"
+ },
+ "a4_depth_above_kn": {
+  "value": "350 of 356",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output1.median_above_zero.host_genes"
+ },
+ "a4_depth_above_pct": {
+  "value": "98.3%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output1.median_above_zero.host_genes.share"
+ },
+ "a4_depth_above_full": {
+  "value": "350 of 356 (98.3%; 95% CI 96.9 to 99.5%)",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output1.median_above_zero.host_genes"
+ },
+ "a4_depth_zero_rho": {
+  "value": "0.50",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output1.median_zero.median_of_host_gene_medians"
+ },
+ "a4_depth_above_rho": {
+  "value": "0.43",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output1.median_above_zero.median_of_host_gene_medians"
+ },
+ "a4_reads_zero_kn": {
+  "value": "152,249 of 173,392",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output2.median_zero.values_le25 / values"
+ },
+ "a4_reads_zero_pct": {
+  "value": "87.8%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output2.median_zero.overall_share"
+ },
+ "a4_reads_zero_host_median": {
+  "value": "93.4%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output2.median_zero.median_share_over_host_genes"
+ },
+ "a4_reads_zero_hosts": {
+  "value": "618",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output2.median_zero.host_genes"
+ },
+ "a4_reads_above_kn": {
+  "value": "142,767 of 659,177",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output2.median_above_zero_reference.values_le25 / values"
+ },
+ "a4_reads_above_pct": {
+  "value": "21.7%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output2.median_above_zero_reference.overall_share"
+ },
+ "a4_reads_above_host_median": {
+  "value": "26.4%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output2.median_above_zero_reference.median_share_over_host_genes"
+ },
+ "a4_reads_above_hosts": {
+  "value": "356",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "output2.median_above_zero_reference.host_genes"
+ },
+ "a4_ratio_depth_pairs_kn": {
+  "value": "2,798 of 2,805",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_ratio_against_depth_median_zero.pairs_negative"
+ },
+ "a4_ratio_depth_pairs_pct": {
+  "value": "99.8%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_ratio_against_depth_median_zero.pairs_negative.share"
+ },
+ "a4_ratio_depth_pairs_full": {
+  "value": "2,798 of 2,805 (99.8%; 95% CI 99.5 to 99.9%)",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_ratio_against_depth_median_zero.pairs_negative"
+ },
+ "a4_ratio_depth_hosts_kn": {
+  "value": "589 of 592",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_ratio_against_depth_median_zero.host_genes_negative"
+ },
+ "a4_ratio_depth_hosts_pct": {
+  "value": "99.5%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_ratio_against_depth_median_zero.host_genes_negative.share"
+ },
+ "a4_ratio_depth_hosts_full": {
+  "value": "589 of 592 (99.5%; 95% CI 98.8 to 100.0%)",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_ratio_against_depth_median_zero.host_genes_negative"
+ },
+ "a4_ratio_depth_rho": {
+  "value": "−0.80",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_ratio_against_depth_median_zero.median_rho_pairs"
+ },
+ "a4_measured_ge20_pct": {
+  "value": "99.7%",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_threshold_agreement.all.share_measured_ge_20"
+ },
+ "a4_min_values": {
+  "value": "10",
+  "source_file": "results/phase4/t12/addition4/PLAN.md",
+  "source_locator": "section 6, definitions"
+ },
+ "a4_read_cut": {
+  "value": "2.5",
+  "source_file": "results/phase4/t12/addition4/PLAN.md",
+  "source_locator": "output 2"
+ },
+ "tnf_panc_edited_samples": {
+  "value": "7 of 302",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.TNFRSF14.nonzero / measured"
+ },
+ "tnf_panc_implied_reads": {
+  "value": "1.2",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.TNFRSF14.median_product"
+ },
+ "tnf_panc_depth_rho": {
+  "value": "0.79",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.TNFRSF14.rho_depth_tpm"
+ },
+ "pick_edited_samples": {
+  "value": "4 of 324",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.MYOZ1.nonzero / measured"
+ },
+ "pick_implied_reads": {
+  "value": "1.1",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.MYOZ1.median_product"
+ },
+ "pick_depth_rho": {
+  "value": "0.91",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.MYOZ1.rho_depth_tpm"
+ },
+ "trap1_edited_samples": {
+  "value": "123 of 482",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.TRAP1.nonzero / measured"
+ },
+ "trap1_implied_reads": {
+  "value": "1.2",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.TRAP1.median_product"
+ },
+ "trap1_depth_rho": {
+  "value": "0.64",
+  "source_file": "results/phase4/t12/addition4/results.json",
+  "source_locator": "supp_examples.TRAP1.rho_depth_tpm"
+ },
+ "ckm_lfl_pct": {
+  "value": "57.7%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.with_profile / ckm.lead_is_host_eqtl_assessable"
+ },
+ "ckm_lead_pct": {
+  "value": "47.3%",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.lead_is_host_eqtl_assessable / ckm.with_host_and_matrix"
+ },
+ "ckm_egfr_n": {
+  "value": "20",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.eGFR.profile"
+ },
+ "ckm_egfr_lfl": {
+  "value": "20 of 32",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.eGFR profile of those whose lead is a host-gene eQTL"
+ },
+ "ckm_af_n": {
+  "value": "16",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.AF.profile"
+ },
+ "ckm_af_lfl": {
+  "value": "16 of 33",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.AF profile of those whose lead is a host-gene eQTL"
+ },
+ "ckm_stroke_n": {
+  "value": "14",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.Stroke.profile"
+ },
+ "ckm_stroke_lfl": {
+  "value": "14 of 23",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.Stroke profile of those whose lead is a host-gene eQTL"
+ },
+ "ckm_hf_n": {
+  "value": "6",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.HF.profile"
+ },
+ "ckm_hf_lfl": {
+  "value": "6 of 8",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.HF profile of those whose lead is a host-gene eQTL"
+ },
+ "ckm_ckd_n": {
+  "value": "0",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.CKD.profile"
+ },
+ "ckm_ckd_lfl": {
+  "value": "0 of 1",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.CKD profile of those whose lead is a host-gene eQTL"
+ },
+ "ckm_nafld_n": {
+  "value": "0",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.NAFLD.profile"
+ },
+ "ckm_nafld_lfl": {
+  "value": "0 of 0",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome.NAFLD profile of those whose lead is a host-gene eQTL"
+ },
+ "ckm_counts_four": {
+  "value": "20 for kidney function, 16 for atrial fibrillation, 14 for stroke and 6 for heart failure",
+  "source_file": "results/phase4/t12/examples.json",
+  "source_locator": "ckm.by_outcome profile counts"
+ },
+ "ckm_tissues_tested": {
+  "value": "ten",
+  "source_file": "registry/coloc_records.tsv (read only)",
+  "source_locator": "distinct tissues among the 883 tests"
+ },
+ "ckm_tissues_supported": {
+  "value": "nine",
+  "source_file": "registry/coloc_records.tsv (read only)",
+  "source_locator": "distinct tissues among supported tests; equal to the nine tissues of the first analysis (asserted)"
+ },
+ "ckm_tests_coronary": {
+  "value": "7",
+  "source_file": "registry/coloc_records.tsv (read only)",
+  "source_locator": "tests in Artery-Coronary"
+ },
+ "ckm_supported_coronary": {
+  "value": "0",
+  "source_file": "registry/coloc_records.tsv (read only)",
+  "source_locator": "supported tests in Artery-Coronary"
+ },
+ "nonhost_record_pct": {
+  "value": "61.4%",
+  "source_file": "results/phase4/t12/run/ext/*.nonhost.tsv + sites tables (records of control (i), forty tissues)",
+  "source_locator": "share of records with edQTL opposite to the non-host eQTL"
+ },
+ "nonhost_host_opp_record_pct": {
+  "value": "91.2%",
+  "source_file": "results/phase4/t12/run/ext/*.nonhost.tsv + sites tables (records of control (i), forty tissues)",
+  "source_locator": "share of the same records with edQTL opposite to the host eQTL"
+ },
+ "nonhost_predicted_pct": {
+  "value": "60.7%",
+  "source_file": "results/phase4/t12/run/ext/*.nonhost.tsv + sites tables (records of control (i), forty tissues)",
+  "source_locator": "p*s + (1-p)*(1-s): p = host-opposite share, s = share with non-host slope of the host slope's sign, same records"
+ },
+ "nonhost_predicted_in_ci": {
+  "value": "yes",
+  "source_file": "results/phase4/t12/run/ext/*.nonhost.tsv + sites tables (records of control (i), forty tissues)",
+  "source_locator": "predicted share lies inside the 95% interval of the observed share by gene (55.5 to 61.6%)"
+ },
+ "z_aorta_above": {
+  "value": "−0.10",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "median over host genes of the per-host median Spearman, Artery-Aorta, median_above_zero (15 host genes)"
+ },
+ "z_aorta_zero": {
+  "value": "−0.23",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "median over host genes of the per-host median Spearman, Artery-Aorta, median_zero (14 host genes)"
+ },
+ "z_pancreas_above": {
+  "value": "−0.01",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "median over host genes of the per-host median Spearman, Pancreas, median_above_zero (11 host genes)"
+ },
+ "z_pancreas_zero": {
+  "value": "−0.25",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "median over host genes of the per-host median Spearman, Pancreas, median_zero (14 host genes)"
+ },
+ "z_blood_above": {
+  "value": "0.03",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "median over host genes of the per-host median Spearman, Whole-Blood, median_above_zero (21 host genes)"
+ },
+ "z_blood_zero": {
+  "value": "−0.31",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "median over host genes of the per-host median Spearman, Whole-Blood, median_zero (19 host genes)"
+ },
+ "z_tissues_agree": {
+  "value": "three",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "tissues in which the rarely edited median is negative and below the other group's (asserted for all three; whole blood has the most negative)"
+ },
+ "pilot_pairs_with_stats": {
+  "value": "206",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "rows; the other 2 of 208 pairs had no eQTL statistics for the host gene"
+ },
+ "pilot_pairs_no_eqtl_stats": {
+  "value": "2",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "pilot pairs minus rows"
+ },
+ "sim_rank_cells": {
+  "value": "six",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "cells with rank-based normalization"
+ },
+ "sim_rank_reproduced": {
+  "value": "three",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "rank-normalized cells among c_cells_reproduced"
+ },
+ "sim_rank_toofew": {
+  "value": "two",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "rank-normalized cells with fewer than 100 significant simulated edQTLs (both use depth-dependent handling of zeros: True)"
+ },
+ "sim_z_cells": {
+  "value": "six",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "cells with z-score normalization"
+ },
+ "sim_min_sig": {
+  "value": "100",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 5: fewer than 100 is too few"
+ },
+ "sim_rule_pct": {
+  "value": "85%",
+  "source_file": "results/phase4/t12/addition2/PLAN.md",
+  "source_locator": "section 5: REPRODUCED if 85% or more"
+ },
+ "sim_a_pct_sites": {
+  "value": "7.4%",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "reached / replicates_kept, clip|median|rank"
+ },
+ "pub_eqtl_profile_n": {
+  "value": "69",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "secondary.profile_with"
+ },
+ "pub_eqtl_profile_pct": {
+  "value": "77.5%",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "secondary.profile_with share"
+ },
+ "pub_eqtl_other_pct": {
+  "value": "71.7%",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "secondary.other_with share"
+ },
+ "pub_units_other": {
+  "value": "99",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "assessable pairs without the pattern"
+ },
+ "ratio_ref_median_rho_pairs": {
+  "value": "0.01",
+  "source_file": "results/phase4/t12/addition2/results.json",
+  "source_locator": "b_median_above_zero_reference.median_rho_pairs (by pair; the by-host-gene median is ratio_ref_median_rho)"
+ },
+ "sim2_d_sig": {
+  "value": "173 of 20,000",
+  "source_file": "results/phase4/t12/addition2/verify/sim_cells_all_variants.tsv",
+  "source_locator": "P0_primary, clip0.001, mean, rank: sig of kept"
+ },
+ "sim2_d_opp": {
+  "value": "90.2%",
+  "source_file": "results/phase4/t12/addition2/verify/sim_cells_all_variants.tsv",
+  "source_locator": "P0_primary, clip0.001, mean, rank: opp_share_sig"
+ },
+ "sim2_variants": {
+  "value": "12",
+  "source_file": "results/phase4/t12/addition2/verify/sim_cells_all_variants.tsv",
+  "source_locator": "distinct variants of the implementation"
+ },
+ "sim2_variants_fail": {
+  "value": "2",
+  "source_file": "results/phase4/t12/addition2/verify/sim_cells_all_variants.tsv",
+  "source_locator": "variants with no combination at 100 or more significant and 85% or more opposite: S7_log10, S9_tpm_covariate"
+ },
+ "sim2_p0_cells": {
+  "value": "4",
+  "source_file": "results/phase4/t12/addition2/verify/sim_cells_all_variants.tsv",
+  "source_locator": "P0_primary combinations meeting the rule: clip0.001|mean|rankINT; offset|mean|rankINT; clip0.001|median|rankINT; offset|median|rankINT"
+ },
+ "tnf_pit_edited_samples": {
+  "value": "2 of 205",
+  "source_file": "results/phase4/t12/run/ext/Pituitary.sites.tsv",
+  "source_locator": "chr1_2561860: (n_samples - n_missing - n_zero) of (n_samples - n_missing)"
+ },
+ "trap1_sibling_site": {
+  "value": "chr16:3679110",
+  "source_file": "results/phase4/t12/EXAMPLES.md",
+  "source_locator": "section 2: site with a median above zero sharing lead and host gene"
+ },
+ "tnf_panc_lead": {
+  "value": "rs11577783",
+  "source_file": "GTEx v8 variant lookup table (rs_id_dbSNP151_GRCh38p7), via results/phase4/t12/draft/tnfrsf14_lead_rsids.json",
+  "source_locator": "lead variant chr1_2566239_A_G_b38 of chr1_2561775 in Pancreas"
+ },
+ "tnf_pit_lead": {
+  "value": "rs4648647",
+  "source_file": "GTEx v8 variant lookup table (rs_id_dbSNP151_GRCh38p7), via results/phase4/t12/draft/tnfrsf14_lead_rsids.json",
+  "source_locator": "lead variant chr1_2569454_G_A_b38 of chr1_2561860 in Pituitary"
+ },
+ "locus_myoz1_variants": {
+  "value": "2,316",
+  "source_file": "results/phase4/t12/locus_plots/checks_before_drawing.json",
+  "source_locator": "MYOZ1.shared_variants"
+ },
+ "locus_trap1_variants": {
+  "value": "743",
+  "source_file": "results/phase4/t12/locus_plots/checks_before_drawing.json",
+  "source_locator": "TRAP1.shared_variants"
+ },
+ "locus_myoz1_dataset": {
+  "value": "QTD000251",
+  "source_file": "results/phase4/t12/locus_plots/DOWNLOADS.json",
+  "source_locator": "dataset_id (GTEx heart_atrial_appendage, ge; fetched 2026-11-29)"
+ },
+ "locus_trap1_dataset": {
+  "value": "QTD000116",
+  "source_file": "results/phase4/t12/locus_plots/checks_before_drawing.json",
+  "source_locator": "TRAP1.eqtl_dataset"
+ },
+ "a8_noread_records": {
+  "value": "3,491",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.records"
+ },
+ "a8_noread_sites": {
+  "value": "1,703",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.distinct_coordinates"
+ },
+ "a8_noread_hosts": {
+  "value": "744",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.distinct_host_genes"
+ },
+ "a8_noread_pairs": {
+  "value": "1,602",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.entering_pairs"
+ },
+ "a8_noread_pair_kn": {
+  "value": "1,454 of 1,602",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.pairs"
+ },
+ "a8_noread_pair_pct": {
+  "value": "90.8%",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.pairs.share"
+ },
+ "a8_noread_pair_full": {
+  "value": "1,454 of 1,602 (90.8%; 95% CI 83.5 to 95.9%)",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.pairs"
+ },
+ "a8_noread_host_kn": {
+  "value": "1,029 of 1,122",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.host_genes_within_tissue"
+ },
+ "a8_noread_host_pct": {
+  "value": "91.7%",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.host_genes_within_tissue.share"
+ },
+ "a8_noread_host_full": {
+  "value": "1,029 of 1,122 (91.7%; 95% CI 87.9 to 94.9%)",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.host_genes_within_tissue"
+ },
+ "a8_ref_host_kn": {
+  "value": "8,830 of 9,771",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "reference_all_rarely_edited_entering_pairs_49_tissues"
+ },
+ "a8_ref_host_pct": {
+  "value": "90.4%",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "reference_all_rarely_edited_entering_pairs_49_tissues.share"
+ },
+ "a8_ref_host_full": {
+  "value": "8,830 of 9,771 (90.4%; 95% CI 88.7 to 91.9%)",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "reference_all_rarely_edited_entering_pairs_49_tissues"
+ },
+ "a8_le3_records": {
+  "value": "14,828",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "at_most_three.records"
+ },
+ "a8_le3_host_kn": {
+  "value": "3,282 of 3,557",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "at_most_three.host_genes_within_tissue"
+ },
+ "a8_le3_host_pct": {
+  "value": "92.3%",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "at_most_three.host_genes_within_tissue.share"
+ },
+ "a8_le3_host_full": {
+  "value": "3,282 of 3,557 (92.3%; 95% CI 89.7 to 94.4%)",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "at_most_three.host_genes_within_tissue"
+ },
+ "a8_sig_records_with_levels": {
+  "value": "147,466",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "significant_records_with_matrix_row"
+ },
+ "a8_pub_any": {
+  "value": "17",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.published_pairs_one_or_more_sites_such_a_record"
+ },
+ "a8_pub_every": {
+  "value": "zero",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.published_pairs_every_site_such_a_record"
+ },
+ "a8_screen": {
+  "value": "zero",
+  "source_file": "results/phase4/t12/addition8/results_8a.json",
+  "source_locator": "no_edited_read.screen_tests_at_such_a_record"
+ },
+ "a8_erap1_pairs": {
+  "value": "63",
+  "source_file": "results/phase4/t12/addition8/8a_entering_pairs_no_edited_read.tsv",
+  "source_locator": "rows with host ERAP1 (ENSG00000164307)"
+ },
+ "a8_erap1_same": {
+  "value": "58",
+  "source_file": "results/phase4/t12/addition8/8a_entering_pairs_no_edited_read.tsv",
+  "source_locator": "ERAP1 rows with opp == 0"
+ },
+ "a8_erap1_tissues": {
+  "value": "16",
+  "source_file": "results/phase4/t12/addition8/8a_entering_pairs_no_edited_read.tsv",
+  "source_locator": "ERAP1 tissues"
+ },
+ "a8_same_pairs": {
+  "value": "148",
+  "source_file": "results/phase4/t12/addition8/8a_entering_pairs_no_edited_read.tsv",
+  "source_locator": "rows with opp == 0"
+ },
+ "b8_rare_host_kn": {
+  "value": "1,014 of 1,107",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rarely_edited.host_genes"
+ },
+ "b8_rare_host_pct": {
+  "value": "91.6%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rarely_edited.host_genes.share"
+ },
+ "b8_rare_host_full": {
+  "value": "1,014 of 1,107 (91.6%; 95% CI 89.7 to 93.3%)",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rarely_edited.host_genes"
+ },
+ "b8_other_host_kn": {
+  "value": "321 of 464",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.host_genes"
+ },
+ "b8_other_host_pct": {
+  "value": "69.2%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.host_genes.share"
+ },
+ "b8_other_host_full": {
+  "value": "321 of 464 (69.2%; 95% CI 64.7 to 73.4%)",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.host_genes"
+ },
+ "b8_rare_predopp_kn": {
+  "value": "3,737 of 3,944",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rare.prediction_opposite"
+ },
+ "b8_rare_predopp_pct": {
+  "value": "94.8%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rare.prediction_opposite.share"
+ },
+ "b8_rare_predsame_kn": {
+  "value": "129 of 234",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rare.prediction_same"
+ },
+ "b8_rare_predsame_pct": {
+  "value": "55.1%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rare.prediction_same.share"
+ },
+ "b8_rare_ratio": {
+  "value": "1.9",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rare.median_observed_over_predicted"
+ },
+ "b8_rare_pairs": {
+  "value": "4,178",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rare.pairs_in"
+ },
+ "b8_other_predopp_kn": {
+  "value": "665 of 1,010",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.prediction_opposite"
+ },
+ "b8_other_predopp_pct": {
+  "value": "65.8%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.prediction_opposite.share"
+ },
+ "b8_other_predsame_kn": {
+  "value": "362 of 1,070",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.prediction_same"
+ },
+ "b8_other_predsame_pct": {
+  "value": "33.8%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.prediction_same.share"
+ },
+ "b8_other_ratio": {
+  "value": "5.6",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.median_observed_over_predicted"
+ },
+ "b8_other_pairs": {
+  "value": "2,080",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.other.pairs_in"
+ },
+ "b8_rare_always_opp_pct": {
+  "value": "92.5%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rarely_edited.always_opposite_right"
+ },
+ "b8_rare_pair_agree_pct": {
+  "value": "92.0%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rarely_edited.pairs_agree / pairs_in"
+ },
+ "b8_r_mean": {
+  "value": "−0.23",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "where_r_comes_from_rarely_edited.mean_r"
+ },
+ "b8_r_from_zero": {
+  "value": "−0.24",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "where_r_comes_from_rarely_edited.from_zero_samples"
+ },
+ "b8_r_from_edited": {
+  "value": "0.01",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "where_r_comes_from_rarely_edited.from_samples_with_an_edited_read"
+ },
+ "b8_under20_pct": {
+  "value": "0.3%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "counts.measured_records_depth_under_20 / measured_records"
+ },
+ "b8s1_rare_host_kn": {
+  "value": "977 of 1,108",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "supp1.rarely_edited.host_genes"
+ },
+ "b8s1_rare_host_pct": {
+  "value": "88.2%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "supp1.rarely_edited.host_genes.share"
+ },
+ "b8s1_rare_host_full": {
+  "value": "977 of 1,108 (88.2%; 95% CI 86.1 to 90.0%)",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "supp1.rarely_edited.host_genes"
+ },
+ "b8s1_rare_predsame_pct": {
+  "value": "65.3%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "supp1.rarely_edited.prediction_same.share"
+ },
+ "b8s1_rare_predopp_pct": {
+  "value": "94.8%",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "supp1.rarely_edited.prediction_opposite.share"
+ },
+ "b8_tnf_panc_r": {
+  "value": "−0.66",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.TNFRSF14.r"
+ },
+ "b8_tnf_panc_pred": {
+  "value": "−0.28",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.TNFRSF14.predicted_slope"
+ },
+ "b8_tnf_panc_ratio": {
+  "value": "0.5",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.TNFRSF14.observed_over_predicted"
+ },
+ "b8_pick_r": {
+  "value": "−0.58",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.MYOZ1.r"
+ },
+ "b8_pick_pred": {
+  "value": "−0.63",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.MYOZ1.predicted_slope"
+ },
+ "b8_pick_ratio": {
+  "value": "1.4",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.MYOZ1.observed_over_predicted"
+ },
+ "b8_trap1_r": {
+  "value": "−0.13",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.TRAP1.r"
+ },
+ "b8_trap1_pred": {
+  "value": "−0.12",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.TRAP1.predicted_slope"
+ },
+ "b8_trap1_ratio": {
+  "value": "2.4",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "examples.TRAP1.observed_over_predicted"
+ },
+ "c8_samples": {
+  "value": "400",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "settings.samples"
+ },
+ "c8_sites_tissue": {
+  "value": "7,000",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "settings"
+ },
+ "c8_sites_level_tissue": {
+  "value": "1,000",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "settings.sites_per_level_per_tissue"
+ },
+ "c8_levels": {
+  "value": "seven",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "settings.levels"
+ },
+ "c8_tissues": {
+  "value": "10",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "settings.seeds"
+ },
+ "c8_sites_level": {
+  "value": "10,000",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "settings"
+ },
+ "c8a_l0_sig": {
+  "value": "1,188",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.significant"
+ },
+ "c8a_l0_kept": {
+  "value": "6,230",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.kept"
+ },
+ "c8a_l0_yield": {
+  "value": "19.1%",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.yield_share"
+ },
+ "c8b_l0_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run B, level 0.significant"
+ },
+ "c8a_l1_sig": {
+  "value": "1,354",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.0004.significant"
+ },
+ "c8a_l1_kept": {
+  "value": "9,592",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.0004.kept"
+ },
+ "c8a_l1_yield": {
+  "value": "14.1%",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.0004.yield_share"
+ },
+ "c8b_l1_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run B, level 0.0004.significant"
+ },
+ "c8a_l2_sig": {
+  "value": "493",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.002.significant"
+ },
+ "c8a_l2_kept": {
+  "value": "10,000",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.002.kept"
+ },
+ "c8a_l2_yield": {
+  "value": "4.9%",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.002.yield_share"
+ },
+ "c8b_l2_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run B, level 0.002.significant"
+ },
+ "c8a_l3_sig": {
+  "value": "87",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.005.significant"
+ },
+ "c8a_l3_kept": {
+  "value": "10,000",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.005.kept"
+ },
+ "c8a_l3_yield": {
+  "value": "0.9%",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.005.yield_share"
+ },
+ "c8b_l3_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run B, level 0.005.significant"
+ },
+ "c8a_l4_sig": {
+  "value": "4",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.02.significant"
+ },
+ "c8a_l4_kept": {
+  "value": "10,000",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.02.kept"
+ },
+ "c8a_l4_yield": {
+  "value": "0.04%",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.02.yield_share"
+ },
+ "c8b_l4_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run B, level 0.02.significant"
+ },
+ "c8a_l5_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.1.significant"
+ },
+ "c8a_l5_kept": {
+  "value": "10,000",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.1.kept"
+ },
+ "c8a_l5_yield": {
+  "value": "0.00%",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.1.yield_share"
+ },
+ "c8b_l5_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run B, level 0.1.significant"
+ },
+ "c8a_l6_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.3.significant"
+ },
+ "c8a_l6_kept": {
+  "value": "10,000",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.3.kept"
+ },
+ "c8a_l6_yield": {
+  "value": "0.00%",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.3.yield_share"
+ },
+ "c8b_l6_sig": {
+  "value": "0",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run B, level 0.3.significant"
+ },
+ "c8_l0_dropped_sd": {
+  "value": "3,770",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.dropped_sd_under_0005"
+ },
+ "c8b_kept": {
+  "value": "65,822",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run B, sum of kept"
+ },
+ "c8_l1_zero_share": {
+  "value": "97.9%",
+  "source_file": "results/phase4/t12/addition8/results_8c.json",
+  "source_locator": "pooled, run A, level 0.0004.zero_share"
+ },
+ "a5_out1_pct": {
+  "value": "86.1%",
+  "source_file": "results/phase4/t12/addition5/results.json",
+  "source_locator": "primary.rarely_edited.output1.host_genes.share"
+ },
+ "a5_out2_pct": {
+  "value": "82.0%",
+  "source_file": "results/phase4/t12/addition5/results.json",
+  "source_locator": "primary.rarely_edited.output2.host_genes.share"
+ },
+ "a5_predopp_pct": {
+  "value": "92.6%",
+  "source_file": "results/phase4/t12/addition5/results.json",
+  "source_locator": "rarely_edited_primary_cross, r negative"
+ },
+ "a5_predsame_pct": {
+  "value": "91.0%",
+  "source_file": "results/phase4/t12/addition5/results.json",
+  "source_locator": "rarely_edited_primary_cross, r positive"
+ },
+ "a5_mean_out2_pct": {
+  "value": "24.3%",
+  "source_file": "results/phase4/t12/addition5/results.json",
+  "source_locator": "combo|clip_mean_rank.rarely_edited.output2.host_genes.share"
+ },
+ "a6_other_inverse_kn": {
+  "value": "27 of 36",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "a: other inverse / other total (tests)"
+ },
+ "a6_other_inverse_sites_kn": {
+  "value": "25 of 34",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "a: other inverse / other total (sites)"
+ },
+ "a6_other_inverse_hosts": {
+  "value": "14",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "a: other inverse host genes"
+ },
+ "a6_rare_same_tests": {
+  "value": "five",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "a: rarely edited same (tests)"
+ },
+ "a6_genes": {
+  "value": "35",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "b_totals.genes"
+ },
+ "a6_genes_all": {
+  "value": "15",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "b_totals.ALL"
+ },
+ "a6_genes_some": {
+  "value": "seven",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "b_totals.SOME"
+ },
+ "a6_genes_none": {
+  "value": "13",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "b_totals.NONE"
+ },
+ "a6_all_strong": {
+  "value": "five",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "b_counts ALL Strong"
+ },
+ "a6_all_strong_cons": {
+  "value": "three",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "b_counts ALL Strong, hold at conservative prior"
+ },
+ "a6_all_moderate": {
+  "value": "10",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "b_counts ALL Moderate"
+ },
+ "a6_top3_tests": {
+  "value": "27",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "pattern_tests_concentration.by_gene_top3 (sum)"
+ },
+ "a6_top3_names": {
+  "value": "*LARS*, *WHAMM* and *RAB29*",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "pattern_tests_concentration.by_gene_top3"
+ },
+ "a6_adipose_tests": {
+  "value": "24",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "pattern_tests_concentration.by_tissue.Adipose-Subcutaneous"
+ },
+ "a6_tests_strong": {
+  "value": "22",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "pattern_tests_concentration.by_support.Strong"
+ },
+ "a6_tests_moderate": {
+  "value": "34",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "pattern_tests_concentration.by_support.Moderate"
+ },
+ "a6_tests_cons": {
+  "value": "13",
+  "source_file": "results/phase4/t12/addition6/results.json",
+  "source_locator": "pattern_tests_concentration.holding_at_conservative_prior"
+ },
+ "a6_anthro_kn": {
+  "value": "56 of 115",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "Anthropometric"
+ },
+ "a6_anthro_pct": {
+  "value": "49%",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "Anthropometric"
+ },
+ "a6_immune_kn": {
+  "value": "17 of 35",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "Immune-mediated"
+ },
+ "a6_immune_pct": {
+  "value": "49%",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "Immune-mediated"
+ },
+ "a6_cardio_kn": {
+  "value": "11 of 25",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "Cardiometabolic"
+ },
+ "a6_cardio_pct": {
+  "value": "44%",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "Cardiometabolic"
+ },
+ "a6_neuro_kn": {
+  "value": "5 of 13",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "Neurological and psychiatric"
+ },
+ "a6_neuro_pct": {
+  "value": "38%",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "Neurological and psychiatric"
+ },
+ "a6d_rare": {
+  "value": "28 shared and 10 distinct",
+  "source_file": "results/phase4/t12/addition6/d_lookup_by_coloc_by_class.tsv",
+  "source_locator": "lead is host eQTL, rarely edited"
+ },
+ "a6d_rare_shared": {
+  "value": "28",
+  "source_file": "results/phase4/t12/addition6/d_lookup_by_coloc_by_class.tsv",
+  "source_locator": "rarely edited"
+ },
+ "a6d_rare_distinct": {
+  "value": "10",
+  "source_file": "results/phase4/t12/addition6/d_lookup_by_coloc_by_class.tsv",
+  "source_locator": "rarely edited"
+ },
+ "a6d_rare_undecided": {
+  "value": "25",
+  "source_file": "results/phase4/t12/addition6/d_lookup_by_coloc_by_class.tsv",
+  "source_locator": "rarely edited"
+ },
+ "a6d_other": {
+  "value": "10 shared and 25 distinct",
+  "source_file": "results/phase4/t12/addition6/d_lookup_by_coloc_by_class.tsv",
+  "source_locator": "lead is host eQTL, other"
+ },
+ "a6d_other_shared": {
+  "value": "10",
+  "source_file": "results/phase4/t12/addition6/d_lookup_by_coloc_by_class.tsv",
+  "source_locator": "other"
+ },
+ "a6d_other_distinct": {
+  "value": "25",
+  "source_file": "results/phase4/t12/addition6/d_lookup_by_coloc_by_class.tsv",
+  "source_locator": "other"
+ },
+ "a6d_other_undecided": {
+  "value": "29",
+  "source_file": "results/phase4/t12/addition6/d_lookup_by_coloc_by_class.tsv",
+  "source_locator": "other"
+ },
+ "a6e_tnf_sites": {
+  "value": "two of three",
+  "source_file": "results/phase4/t12/addition6/e_trap1_tnfrsf14_sites.tsv",
+  "source_locator": "TNFRSF14: sites rarely edited with inverse effects / sites with a published colocalization"
+ },
+ "a6e_trap1_sites": {
+  "value": "five",
+  "source_file": "results/phase4/t12/addition6/e_trap1_tnfrsf14_sites.tsv",
+  "source_locator": "TRAP1 sites with a supported colocalization"
+ },
+ "a6e_trap1_other_inverse": {
+  "value": "four",
+  "source_file": "results/phase4/t12/addition6/e_trap1_tnfrsf14_sites.tsv",
+  "source_locator": "TRAP1 other sites, inverse"
+ },
+ "a7_myoz1_hf": {
+  "value": "posterior probability 0.998 at the default prior and 0.979 at the conservative prior",
+  "source_file": "results/phase4/t12/addition7/myoz1_eqtl_coloc.tsv",
+  "source_locator": "HF: H4_1e5, H4_1e6"
+ },
+ "a7_myoz1_hf_h4": {
+  "value": "0.998",
+  "source_file": "results/phase4/t12/addition7/myoz1_eqtl_coloc.tsv",
+  "source_locator": "HF.H4_1e5"
+ },
+ "a7_myoz1_hf_h4_cons": {
+  "value": "0.979",
+  "source_file": "results/phase4/t12/addition7/myoz1_eqtl_coloc.tsv",
+  "source_locator": "HF.H4_1e6"
+ },
+ "a7_myoz1_af_h4": {
+  "value": "0.574",
+  "source_file": "results/phase4/t12/addition7/myoz1_eqtl_coloc.tsv",
+  "source_locator": "AF.H4_1e5"
+ },
+ "a7_myoz1_af_h3_cons": {
+  "value": "0.881",
+  "source_file": "results/phase4/t12/addition7/myoz1_eqtl_coloc.tsv",
+  "source_locator": "AF.H3_1e6"
+ },
+ "a7_myoz1_variants_hf": {
+  "value": "2,176",
+  "source_file": "results/phase4/t12/addition7/myoz1_eqtl_coloc.tsv",
+  "source_locator": "HF.shared_variants"
+ },
+ "a7_trap1_h4": {
+  "value": "0.924",
+  "source_file": "results/phase4/t12/addition7/trap1_eqtl_egfr_existing_rows.tsv",
+  "source_locator": "window 1000 kb, released scale: H4_1e5"
+ },
+ "a7_trap1_h4_cons": {
+  "value": "0.550",
+  "source_file": "results/phase4/t12/addition7/trap1_eqtl_egfr_existing_rows.tsv",
+  "source_locator": "H4_1e6"
+ },
+ "pick_af_h4": {
+  "value": "0.977",
+  "source_file": "registry/coloc_records.tsv",
+  "source_locator": "chr10_73637911, Heart-Atrial-Appendage, AF: H4_1e5"
+ },
+ "hf_cases": {
+  "value": "139,533",
+  "source_file": "data/phase2_downloads/gwas_catalog_k13_20261113/GCST90728695.v2.json",
+  "source_locator": "initial_sample_size"
+ },
+ "hf_controls": {
+  "value": "1,568,809",
+  "source_file": "data/phase2_downloads/gwas_catalog_k13_20261113/GCST90728695.v2.json",
+  "source_locator": "initial_sample_size"
+ },
+ "code_commit": {
+  "value": "3f6f649",
+  "source_file": "results/phase4/t12/pipeline_code/PROVENANCE.md",
+  "source_locator": "GTEx_edQTL, latest commit"
+ },
+ "code_commit_mpileup": {
+  "value": "bd2fa38",
+  "source_file": "results/phase4/t12/pipeline_code/PROVENANCE.md",
+  "source_locator": "mpileup, latest commit"
+ },
+ "rel_window_max": {
+  "value": "999,963",
+  "source_file": "data/edqtl/extracted/Pancreas.edsite.txt.gz",
+  "source_locator": "largest absolute tss_distance (PIPELINE_AS_PUBLISHED.md, point 6)"
+ },
+ "rel_over40_records": {
+  "value": "53,072",
+  "source_file": "results/phase4/t12/PIPELINE_AS_PUBLISHED.md",
+  "source_locator": "point 6: significant records with over 40% of samples below 20 reads"
+ },
+ "a6_group_pct_min": {
+  "value": "38%",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "lowest share over the four groups of traits"
+ },
+ "a6_group_pct_max": {
+  "value": "49%",
+  "source_file": "results/phase4/t12/addition6/c_by_trait_group.tsv",
+  "source_locator": "highest share over the four groups of traits"
+ },
+ "a6e_tnf_pattern": {
+  "value": "two",
+  "source_file": "results/phase4/t12/addition6/e_trap1_tnfrsf14_sites.tsv",
+  "source_locator": "TNFRSF14: sites rarely edited with inverse effects"
+ },
+ "a6e_tnf_published": {
+  "value": "three",
+  "source_file": "results/phase4/t12/addition6/e_trap1_tnfrsf14_sites.tsv",
+  "source_locator": "TNFRSF14: sites with a published colocalization"
+ },
+ "b8v_cd_host_pct": {
+  "value": "67.8%",
+  "source_file": "results/phase4/t12/addition8/verify/b_outputs.tsv",
+  "source_locator": "second analysis, zero samples given one common depth, rarely edited: agree_units (673 of 992)"
+ },
+ "b8v_cd_diff": {
+  "value": "6.2",
+  "source_file": "results/phase4/t12/addition8/verify/b_outputs.tsv",
+  "source_locator": "second analysis, zero samples given one common depth, rarely edited: diff_points"
+ },
+ "b8v_s1_host_pct": {
+  "value": "90.0%",
+  "source_file": "results/phase4/t12/addition8/verify/b_outputs.tsv",
+  "source_locator": "second analysis, across-site transform, rarely edited: agree_units (1002 of 1113)"
+ },
+ "a4_ratio_depth_host_rho": {
+  "value": "−0.78",
+  "source_file": "results/phase4/t12/figs/data/v4_fig2c_level_depth.tsv",
+  "source_locator": "median over distinct host genes of median_rho (the value printed in Fig 2C, right)"
+ },
+ "pub_trait_labels": {
+  "value": "42",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "trait_labels_in_sheet"
+ },
+ "pub_traits_sheet": {
+  "value": "30",
+  "source_file": "results/phase4/t12/addition3/results.json",
+  "source_locator": "traits_distinct_in_sheet"
+ },
+ "tnf_eqtl_coloc_yes": {
+  "value": "inflammatory bowel disease and ulcerative colitis",
+  "source_file": "results/phase4/t12/addition3/units.tsv",
+  "source_locator": "TNFRSF14 rows with eqtl_coloc_same_gene_trait = 1 (published eQTL colocalization, posterior at least 0.9, any tissue)"
+ },
+ "tnf_eqtl_coloc_no": {
+  "value": "celiac disease or multiple sclerosis",
+  "source_file": "results/phase4/t12/addition3/units.tsv",
+  "source_locator": "TNFRSF14 rows with eqtl_coloc_same_gene_trait = 0"
+ },
+ "pilot_diff_h4_first": {
+  "value": "0.817",
+  "source_file": "results/phase4/t11/A6_coloc_call_pilot/pairs.tsv",
+  "source_locator": "chr6_33302645, Whole-Blood: H4_1e5_rel (first implementation, coloc in R; call SHARED)"
+ },
+ "pilot_diff_h4_second": {
+  "value": "0.698",
+  "source_file": "results/phase4/t11/V6_rederive/pairs.tsv",
+  "source_locator": "chr6_33302645, Whole-Blood: H4_1e5 (second implementation, Python without the coloc package; call NOT ASSESSABLE; same variants)"
+ },
+ "sim_rest_max_sig": {
+  "value": "one",
+  "source_file": "results/phase4/t12/addition2/results.json; results/phase4/t12/addition2/verify/sim_cells_all_variants.tsv",
+  "source_locator": "largest count of significant edQTLs among the eight combinations that S1 Text does not name, in either implementation (first: c_simulation_editing_0.005; second: variant P0_primary, true level 0.005)"
+ }
+}

@@ -1,0 +1,7 @@
+label	k	n	share	lo	hi	group	unit
+Host gene, | rarely edited sites	6848	7589	0.9023586770325471	0.8863768553406349	0.9168809519158037	Sites of the host gene	host genes
+Better-edited sites, | groups mostly opposite	1038	1647	0.6302367941712204	0.5525657206740185	0.725780818648457	Sites of the host gene	sites
+Better-edited sites, | all groups	1161	2273	0.5107787065552134	0.3996555364366923	0.6286704963586408	Sites of the host gene	sites
+Better-edited sites, | median 0.05 or more	538	1356	0.3967551622418879	0.3105236969417971	0.5058043165133929	Sites of the host gene	sites
+Other genes that | overlap the site	491	620	0.7919354838709678	0.7113714537495026	0.8582938361594489	Other genes	genes
+Other genes that | do not overlap	6728	11526	0.5837237549887212	0.5546077457795432	0.6160569108128667	Other genes	genes

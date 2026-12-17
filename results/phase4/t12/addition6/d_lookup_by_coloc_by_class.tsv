@@ -1,0 +1,13 @@
+lookup_call_r1_3way	site_class	coloc	pairs
+editing-specific	other	distinct	4
+editing-specific	other	undecided	31
+editing-specific	rarely edited	undecided	24
+lead is host eQTL	other	distinct	25
+lead is host eQTL	other	shared	10
+lead is host eQTL	other	undecided	29
+lead is host eQTL	rarely edited	distinct	10
+lead is host eQTL	rarely edited	shared	28
+lead is host eQTL	rarely edited	undecided	25
+lead is host sQTL only	other	distinct	4
+lead is host sQTL only	other	undecided	13
+lead is host sQTL only	rarely edited	undecided	5

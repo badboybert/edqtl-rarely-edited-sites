@@ -1,0 +1,190 @@
+# Author: Bertrand Chin-Ming Tan. Addition 3: one row per assessable host gene by trait unit.
+gene	trait	rows	assessable_sites	sites_with_profile	profile_conservative	profile_any_site	eqtl_coloc_same_gene_trait
+AAK1	BMI	1	2	1	0	1	1
+ABHD11	Neuroticism_Luciano_2017	1	2	2	1	1	0
+ABO	LDL cholesterol	2	3	3	1	1	1
+ABO	Total cholesterol	2	3	3	1	1	1
+AHI1	Multiple-Sclerosis	1	1	1	1	1	1
+AMT	Height	1	1	1	1	1	1
+ARFGAP2	HDL cholesterol	1	1	0	0	0	0
+ARL6IP4	HDL cholesterol	2	1	0	0	0	1
+ARL6IP4	Schizophrenia	6	1	0	0	0	1
+ARPC1B	BMI	2	2	2	1	1	0
+ARRDC1	Height	1	4	0	0	0	0
+ASB16	BMI	1	1	0	0	0	1
+BAG5	Depression-Meta-Analysis	3	4	4	1	1	1
+BAIAP2	Height	2	34	33	0	1	0
+BORCS7	Schizophrenia	2	2	0	0	0	1
+C20orf194	Height	1	1	1	1	1	1
+C3orf18	BMI	1	1	1	1	1	0
+CALU	Height	35	3	1	0	1	1
+CARD14	Psoriasis_Tsoi_2012	1	1	1	1	1	1
+CCDC18-AS1	HDL cholesterol	1	8	8	1	1	0
+CD46	Height	16	25	8	0	1	1
+CDC16	Height	2	14	3	0	1	1
+CEP192	Height	15	42	42	1	1	1
+CHMP3	BMI	5	3	3	1	1	1
+CHMP3	Height	4	3	3	1	1	1
+CISD3	Height	1	1	0	0	0	0
+CNPY2	Height	3	3	0	0	0	1
+CRCP	Height	3	11	11	1	1	1
+CRIPAK	Height	6	15	15	1	1	0
+CTSA	Height	3	17	2	0	1	1
+CTSA	Triglycerides	8	1	0	0	0	0
+CTSB	BMI	10	7	0	0	0	1
+CTSB	Neuroticism_Luciano_2017	7	10	0	0	0	0
+CXCL16	BMI	1	2	2	1	1	0
+DCAF16	Height	4	1	0	0	0	1
+DCUN1D4	Height	7	10	0	0	0	1
+DDB2	HDL cholesterol	2	1	0	0	0	0
+DDX51	Height	13	14	14	1	1	1
+DDX6	Celiac-Disease_Trynka_2011	5	1	0	0	0	1
+DDX6	Primary-Biliary-Cirrhosis_Cordell_2015	13	2	0	0	0	1
+DDX6	Systemic-Sclerosis_Lopez-Isac_2019	17	3	0	0	0	0
+DGKQ	Systemic-Sclerosis_Lopez-Isac_2019	5	5	5	1	1	1
+DLG5	Height	4	5	5	1	1	1
+DNAJC24	Height	1	1	1	1	1	1
+DNASE2	BMI	1	18	18	1	1	1
+ELL	Height	1	2	0	0	0	1
+EMP2	Primary-Biliary-Cirrhosis_Cordell_2015	1	18	11	0	1	0
+EMP2	Type 1 diabetes	2	18	11	0	1	0
+ERAP2	Crohns-Disease	6	11	7	0	1	0
+ERAP2	Inflammatory-Bowel-Disease	1	2	2	1	1	1
+EVI5	Height	5	7	0	0	0	1
+EVI5	Multiple-Sclerosis	1	1	0	0	0	0
+EXOG	BMI	4	3	3	1	1	1
+EXOSC10	BMI	1	1	0	0	0	0
+EXOSC10	Height	1	1	1	1	1	1
+EYA3	Height	4	5	5	1	1	1
+FADS1	HDL cholesterol	5	3	1	0	1	1
+FADS1	Height	7	11	4	0	1	1
+FADS1	LDL cholesterol	2	1	1	1	1	1
+FADS1	Total cholesterol	2	1	1	1	1	1
+FADS1	Triglycerides	3	3	1	0	1	1
+FAM208A	Height	1	2	2	1	1	1
+FAM69A	BMI	1	12	12	1	1	1
+FAM69A	Height	1	9	9	1	1	1
+FAM69A	LDL cholesterol	1	12	12	1	1	1
+FAM69A	Total cholesterol	2	12	12	1	1	1
+FBXO27	Height	1	5	5	1	1	1
+FBXW8	Height	1	1	1	1	1	1
+FGD5-AS1	BMI	1	3	0	0	0	0
+FNBP4	BMI	17	3	0	0	0	1
+FUT2	Crohns-Disease	3	6	2	0	1	1
+FUT2	LDL cholesterol	4	15	7	0	1	1
+FUT2	Total cholesterol	4	15	7	0	1	1
+FUT2	Type 1 diabetes	8	15	7	0	1	1
+GAK	Parkinsons_Pankratz_2012	6	1	1	1	1	0
+GATC	BMI	1	1	0	0	0	0
+GATC	Schizophrenia	1	1	0	0	0	0
+GFOD2	HDL cholesterol	1	2	2	1	1	1
+GGCX	Coronary-Artery-Disease_Nelson_2017	11	42	18	0	1	1
+GGNBP2	BMI	1	2	0	0	0	1
+GINS1	Height	1	4	0	0	0	1
+GNA12	Height	1	6	6	1	1	1
+GSDMB	Asthma	5	4	4	1	1	1
+GSDMB	Primary-Biliary-Cirrhosis_Cordell_2015	3	7	7	1	1	1
+GSDMB	Systemic-Sclerosis_Lopez-Isac_2019	1	1	1	1	1	1
+GSDMB	Type 1 diabetes	2	5	5	1	1	1
+HINT1	BMI	2	5	0	0	0	1
+IL20RB	Schizophrenia	2	3	0	0	0	1
+ILF3-AS1	HDL cholesterol	1	1	1	1	1	0
+ILF3-AS1	Height	1	2	2	1	1	0
+INPP5B	Rheumatoid arthritis	20	36	24	0	1	1
+IQCB1	Height	1	6	0	0	0	1
+KAT8	Alzheimers_Jansen_2018	30	159	0	0	0	1
+KAT8	Height	30	151	0	0	0	1
+KCNJ3	BMI	1	1	1	1	1	1
+LINC00963	Height	1	1	1	1	1	1
+LINC02210	Height	13	117	91	0	1	1
+LINC02210	Neuroticism_Luciano_2017	1	4	2	0	1	1
+LINC02210	Parkinsons_Pankratz_2012	2	5	3	0	1	1
+LRRC37A2	Height	35	69	69	1	1	1
+LRRC37A2	Neuroticism_Luciano_2017	32	62	62	1	1	1
+LRRC37A2	Parkinsons_Pankratz_2012	12	21	21	1	1	1
+LYRM7	Crohns-Disease	1	1	1	1	1	0
+LYRM7	Inflammatory-Bowel-Disease	1	1	1	1	1	0
+MAN2C1	Height	1	1	1	1	1	1
+MEGF9	Height	1	8	8	1	1	1
+MFAP2	BMI	2	2	2	1	1	1
+MFAP2	Height	3	3	3	1	1	1
+MFSD13A	Height	4	3	0	0	0	1
+MRPS21	Atopic-Dermatitis_EAGLE_2015	15	26	5	0	1	1
+MTHFR	BMI	1	1	1	1	1	0
+MYO1F	Triglycerides	3	8	5	0	1	1
+NASP	Height	1	1	0	0	0	0
+NBR2	Atopic-Dermatitis_EAGLE_2015	1	15	11	0	1	0
+NEIL1	Height	6	47	9	0	1	1
+NOP58	Height	9	5	0	0	0	1
+NSRP1	BMI	14	4	0	0	0	0
+NT5C2	BMI	1	1	1	1	1	1
+OIP5-AS1	Height	2	2	0	0	0	1
+PABPC1L	BMI	3	2	2	1	1	1
+PABPC1L	Height	3	3	3	1	1	1
+PACSIN2	Height	26	5	0	0	0	0
+PAPD4	Height	3	1	0	0	0	0
+PARP10	LDL cholesterol	1	1	0	0	0	1
+PATJ	Triglycerides	1	3	0	0	0	1
+PDZD7	Height	2	7	1	0	1	0
+PIAS1	Height	1	44	44	1	1	1
+PICALM	BMI	1	13	13	1	1	0
+PIGP	Height	5	15	15	1	1	1
+PLEC	LDL cholesterol	2	2	2	1	1	1
+PLEC	Total cholesterol	1	2	2	1	1	1
+PLEKHA1	Height	1	1	0	0	0	1
+PLEKHM1	Height	2	3	3	1	1	1
+PNMT	Asthma	2	1	1	1	1	0
+PNO1	Height	1	1	1	1	1	1
+PNPLA2	BMI	14	5	1	0	1	1
+PSPH	Height	8	1	0	0	0	0
+PYGB	Height	2	7	0	0	0	1
+QSOX2	Height	3	10	0	0	0	1
+RAB29	Height	3	4	4	1	1	1
+RABEP1	BMI	2	5	1	0	1	1
+RBL2	Height	1	1	1	1	1	0
+RBM5	BMI	1	3	0	0	0	1
+RBM5	HDL cholesterol	7	3	0	0	0	1
+RMDN1	BMI	2	2	2	1	1	1
+RPL10A	Celiac-Disease_Trynka_2011	3	3	0	0	0	1
+SF3A3	Height	8	15	15	1	1	1
+SLC16A5	Systemic-Sclerosis_Lopez-Isac_2019	1	1	1	1	1	0
+SLC35E2	BMI	8	55	0	0	0	0
+SLC35E2B	BMI	42	9	9	1	1	0
+SMARCD2	BMI	1	2	1	0	1	1
+SMPD2	Height	1	1	1	1	1	1
+SMYD4	Height	5	7	3	0	1	1
+SNX21	Height	3	2	1	0	1	1
+STAG3L2	BMI	2	2	0	0	0	1
+TCTA	Height	1	1	0	0	0	0
+THEM4	Height	1	5	0	0	0	0
+THUMPD3	BMI	2	1	1	1	1	1
+THUMPD3-AS1	BMI	5	7	5	0	1	1
+TMED4	Total cholesterol	3	4	0	0	0	1
+TMEM184A	Height	3	3	3	1	1	1
+TNFRSF14	Celiac-Disease_Trynka_2011	1	1	1	1	1	0
+TNFRSF14	Inflammatory-Bowel-Disease	2	1	1	1	1	1
+TNFRSF14	Multiple-Sclerosis	1	1	1	1	1	0
+TNFRSF14	Ulcerative-Colitis	2	1	1	1	1	1
+TRIM22	Height	1	5	5	1	1	0
+TRIM65	BMI	2	2	0	0	0	1
+TYK2	Lupus_Bentham_2015	4	12	0	0	0	1
+TYK2	Primary-Biliary-Cirrhosis_Cordell_2015	4	12	0	0	0	1
+TYK2	Psoriasis_Tsoi_2012	4	13	0	0	0	1
+TYK2	Rheumatoid arthritis	4	13	0	0	0	1
+TYK2	Type 1 diabetes	8	13	0	0	0	1
+TYMP	Multiple-Sclerosis	2	3	3	1	1	1
+UBN1	BMI	2	2	1	0	1	1
+UBXN2A	Height	1	1	1	1	1	1
+UGGT1	Height	3	9	2	0	1	1
+UPF3A	Height	1	1	0	0	0	1
+UVSSA	Height	4	10	8	0	1	1
+VKORC1	BMI	2	1	1	1	1	1
+VKORC1L1	Height	2	3	3	1	1	1
+VPS41	Height	1	5	1	0	1	0
+WAC-AS1	Height	1	22	8	0	1	0
+WBP2	BMI	2	1	1	1	1	1
+WSB1	Height	7	16	3	0	1	1
+YME1L1	BMI	1	1	1	1	1	1
+ZBTB7B	BMI	15	7	7	1	1	1
+ZBTB7B	Height	15	7	7	1	1	1
+ZFAS1	Height	2	2	0	0	0	1

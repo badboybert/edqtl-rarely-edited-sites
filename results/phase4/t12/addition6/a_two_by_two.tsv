@@ -1,0 +1,5 @@
+site_class	direction	tests	tests_strong	tests_moderate	tests_holding_at_conservative_prior	sites_within_tissue	distinct_coordinates	host_genes	genes
+rarely edited	inverse	56	22	34	13	55	55	22	AHSA2, ARL16, CD302, CEBPZOS, CEP104, CWF19L1, FUT11, GGCX, GINM1, GNB4, HSD17B12, LARS, MEGF9, MYOZ1, NBEAL1, NPC1, NPLOC4, PALMD, RAB29, SMC6, TRAP1, WHAMM
+rarely edited	same	5	5	0	0	5	5	1	MMP24-AS1
+other	inverse	27	12	15	4	25	25	14	ARRB2, CDK10, CEBPZOS, CEP104, CYTH1, GGNBP2, GNB4, HSPB7, MDM4, NPLOC4, NUP43, PALMD, RASA4, TRAP1
+other	same	9	1	8	1	9	9	8	AHSA2, ARRB2, INPP5B, LATS1, MDM4, RASA4, TOM1L2, TRIM65

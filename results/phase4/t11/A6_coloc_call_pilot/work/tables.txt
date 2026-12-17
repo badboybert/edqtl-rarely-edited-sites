@@ -1,0 +1,176 @@
+Author: Bertrand Chin-Ming Tan
+UNITS: 234 tests, 208 site x tissue pairs, host gene x tissue pairs: 84 | by tissue (pairs): {'Artery-Aorta': 40, 'Pancreas': 56, 'Whole-Blood': 112} | tests: {'Artery-Aorta': 50, 'Pancreas': 63, 'Whole-Blood': 121}
+
+== PRIMARY (released scale, p12 = 1e-5), site x tissue pairs ==
+SHARED: 38 of 208 (18.3%)
+DISTINCT: 43 of 208 (20.7%)
+NOT ASSESSABLE: 127 of 208 (61.1%)
+assessable: 81 of 208 (38.9%); among assessable SHARED 38 (46.9%), DISTINCT 43 (53.1%)
+not assessable by reason:
+reason_1e5_rel
+NA4 ambiguous                                             109
+NA3 low power: neither trait (H0 largest)                  13
+NA3 low power: edQTL only, no eQTL signal (H1 largest)      3
+NA1 host gene has no rows in the eQTL file                  2
+
+by tissue (pairs)
+call_1e5_rel  DISTINCT  NOT ASSESSABLE  SHARED  total
+tissue                                               
+Artery-Aorta         3              36       1     40
+Pancreas             5              34      17     56
+Whole-Blood         35              57      20    112
+total               43             127      38    208
+
+not-assessable reasons by tissue (pairs)
+reason_1e5_rel  NA1 host gene has no rows in the eQTL file  NA3 low power: edQTL only, no eQTL signal (H1 largest)  NA3 low power: neither trait (H0 largest)  NA4 ambiguous  total
+tissue                                                                                                                                                                             
+Artery-Aorta                                             1                                                       0                                          5             30     36
+Pancreas                                                 0                                                       0                                          5             29     34
+Whole-Blood                                              1                                                       3                                          3             50     57
+total                                                    2                                                       3                                         13            109    127
+
+CROSS-TABLE pairs: lookup call at the narrowest scope (rows) x colocalization call (columns)
+call_1e5_rel                   DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1                                                        
+editing-specific                      4              55       0     59
+linked (eQTL or sQTL of host)        39              72      38    149
+total                                43             127      38    208
+
+CROSS-TABLE pairs: lookup call split by eQTL / sQTL-only (rows) x colocalization call
+call_1e5_rel            DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1_3way                                            
+editing-specific               4              55       0     59
+lead is host eQTL             35              54      38    127
+lead is host sQTL only         4              18       0     22
+total                         43             127      38    208
+
+pairs: outcome support (any test Strong/Moderate at tier_1e5) x colocalization call
+call_1e5_rel     DISTINCT  NOT ASSESSABLE  SHARED  total
+support                                                 
+other                  35             108      29    172
+strong/moderate         8              19       9     36
+total                  43             127      38    208
+
+CROSS-TABLE pairs, support = strong/moderate
+call_1e5_rel                   DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1                                                        
+editing-specific                      2              12       0     14
+linked (eQTL or sQTL of host)         6               7       9     22
+total                                 8              19       9     36
+
+CROSS-TABLE pairs (3-way lookup), support = strong/moderate
+call_1e5_rel            DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1_3way                                            
+editing-specific               2              12       0     14
+lead is host eQTL              5               6       9     20
+lead is host sQTL only         1               1       0      2
+total                          8              19       9     36
+
+CROSS-TABLE pairs, support = other
+call_1e5_rel                   DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1                                                        
+editing-specific                      2              43       0     45
+linked (eQTL or sQTL of host)        33              65      29    127
+total                                35             108      29    172
+
+CROSS-TABLE pairs (3-way lookup), support = other
+call_1e5_rel            DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1_3way                                            
+editing-specific               2              43       0     45
+lead is host eQTL             30              48      29    107
+lead is host sQTL only         3              17       0     20
+total                         35             108      29    172
+
+== TEST LEVEL (234 tests; a test takes the call of its site x tissue pair) ==
+
+CROSS-TABLE tests: lookup call x colocalization call
+call_1e5_rel                   DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1                                                        
+editing-specific                      4              70       0     74
+linked (eQTL or sQTL of host)        39              80      41    160
+total                                43             150      41    234
+
+tests: registry tier_1e5 Strong/Moderate vs other x colocalization call
+call_1e5_rel     DISTINCT  NOT ASSESSABLE  SHARED  total
+support                                                 
+other                  35             130      32    197
+strong/moderate         8              20       9     37
+total                  43             150      41    234
+
+CROSS-TABLE tests, support = strong/moderate
+call_1e5_rel                   DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1                                                        
+editing-specific                      2              13       0     15
+linked (eQTL or sQTL of host)         6               7       9     22
+total                                 8              20       9     37
+
+CROSS-TABLE tests, support = other
+call_1e5_rel                   DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1                                                        
+editing-specific                      2              57       0     59
+linked (eQTL or sQTL of host)        33              73      32    138
+total                                35             130      32    197
+
+tests: registry tier_1e5 x colocalization call
+call_1e5_rel  DISTINCT  NOT ASSESSABLE  SHARED  total
+tier_1e5                                             
+Ambiguous            2              54       6     62
+Distinct            31              46      14     91
+LowPower             1               9       2     12
+Moderate             7              12       6     25
+Strong               1               8       3     12
+Suggestive           1              21      10     32
+total               43             150      41    234
+
+== SECONDARY ==
+call_1e6_rel: n=208 {'NOT ASSESSABLE': 144, 'DISTINCT': 51, 'SHARED': 13} | not run: 0
+call_1e5_cal: n=203 {'NOT ASSESSABLE': 105, 'DISTINCT': 55, 'SHARED': 43} | not run: 5
+call_1e6_cal: n=203 {'NOT ASSESSABLE': 117, 'DISTINCT': 70, 'SHARED': 16} | not run: 5
+
+released (rows) x calibrated (columns) call, p12 = 1e-5, pairs with a calibration factor
+call_1e5_cal    DISTINCT  NOT ASSESSABLE  SHARED  total
+call_1e5_rel                                           
+DISTINCT              42               1       0     43
+NOT ASSESSABLE        12             102       8    122
+SHARED                 1               2      35     38
+total                 55             105      43    203
+
+p12 1e-5 (rows) x 1e-6 (columns), released scale
+call_1e6_rel    DISTINCT  NOT ASSESSABLE  SHARED  total
+call_1e5_rel                                           
+DISTINCT              43               0       0     43
+NOT ASSESSABLE         8             119       0    127
+SHARED                 0              25      13     38
+total                 51             144      13    208
+
+CROSS-TABLE pairs: lookup x colocalization call, CALIBRATED scale, p12 = 1e-5
+call_1e5_cal                   DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1                                                        
+editing-specific                      6              48       0     54
+linked (eQTL or sQTL of host)        49              57      43    149
+total                                55             105      43    203
+
+CROSS-TABLE pairs: lookup x colocalization call, released scale, p12 = 1e-6
+call_1e6_rel                   DISTINCT  NOT ASSESSABLE  SHARED  total
+lookup_call_r1                                                        
+editing-specific                      4              55       0     59
+linked (eQTL or sQTL of host)        47              89      13    149
+total                                51             144      13    208
+
+== CHECKS AGAINST THE GTEx v8 SIGNIFICANT eQTL FILE ==
+
+host gene has >= 1 significant GTEx v8 eQTL pair in the tissue (rows) x coloc posterior that the eQTL trait has a signal
+eqtl_signal_coloc             < 0.8  P(eQTL signal) >= 0.8  total
+host_is_GTEx_eGene_in_tissue                                     
+False                            28                      0     28
+True                             49                    129    178
+total                            77                    129    206
+edQTL signal posterior (H1+H3+H4) >= 0.8: 158 of 206 run pairs; edQTL official lead present in the shared variant set: 93 pairs have official lead == lowest-P shared edQTL variant
+SHARED pairs: 38 | lead is a significant GTEx host eQTL at 38 | host is a GTEx eGene at 38 | top-H4 variant is a significant GTEx host eQTL at 38
+DISTINCT pairs: 43 | lead is a significant GTEx host eQTL at 35 | host is a GTEx eGene at 43
+
+== JOIN AUDIT ==
+edQTL rows: 1014320 | after filters: 1013704 | not rsID: 616 | unmapped in lookup: 5014 | ambiguous (rsID, position) in lookup: 1316 | mapped: 1007374 (99.38% of filtered)
+shared / smaller input within the overlapping span, per pair: min 0.986 median 0.996 max 0.998 | nSNP: min 1706 median 4737 max 17201
+rsID agreement on shared variants: 979319 of 979319 | median |MAF edQTL - MAF eQTL| per pair, max over pairs: 0.0003
+calibration factor available: 203 of 208 pairs; c min/median/max 0.43 0.866 1.449

@@ -1,0 +1,216 @@
+{
+ "TNFRSF14": [
+  {
+   "trait": "Celiac-Disease_Trynka_2011",
+   "tissue": "Pancreas",
+   "H4": 0.9838908,
+   "ref_SNP": "1_2607961",
+   "site": "chr1_2561775",
+   "how": "through the tested variant",
+   "assessable": true,
+   "profile": true,
+   "median": 0.0,
+   "zero_share": 0.9768211920529801,
+   "lead": "chr1_2566239_A_G_b38",
+   "edqtl_slope": -0.149919,
+   "host_eqtl_slope": 0.429897
+  },
+  {
+   "trait": "Inflammatory-Bowel-Disease",
+   "tissue": "Brain-Nucleus-accumbens-basal-ganglia",
+   "H4": 0.9446839,
+   "assessable": false
+  },
+  {
+   "trait": "Inflammatory-Bowel-Disease",
+   "tissue": "Pituitary",
+   "H4": 0.9348885,
+   "ref_SNP": "1_2540642",
+   "site": "chr1_2561860",
+   "how": "all sites of the gene",
+   "assessable": true,
+   "profile": true,
+   "median": 0.0,
+   "zero_share": 0.9902439024390244,
+   "lead": "chr1_2569454_G_A_b38",
+   "edqtl_slope": -0.166545,
+   "host_eqtl_slope": 0.340775
+  },
+  {
+   "trait": "Inflammatory-Bowel-Disease",
+   "tissue": "Spleen",
+   "H4": 0.9415933,
+   "ref_SNP": "1_2540642",
+   "site": "chr1_2562058",
+   "how": "through the tested variant",
+   "assessable": false,
+   "profile": false,
+   "median": 0.014,
+   "zero_share": 0.3788546255506608,
+   "lead": "chr1_2566202_G_A_b38",
+   "edqtl_slope": -0.385271,
+   "host_eqtl_slope": null
+  },
+  {
+   "trait": "Multiple-Sclerosis",
+   "tissue": "Pancreas",
+   "H4": 0.9288809,
+   "ref_SNP": "1_2589088",
+   "site": "chr1_2561775",
+   "how": "through the tested variant",
+   "assessable": true,
+   "profile": true,
+   "median": 0.0,
+   "zero_share": 0.9768211920529801,
+   "lead": "chr1_2566239_A_G_b38",
+   "edqtl_slope": -0.149919,
+   "host_eqtl_slope": 0.429897
+  },
+  {
+   "trait": "Ulcerative-Colitis",
+   "tissue": "Brain-Nucleus-accumbens-basal-ganglia",
+   "H4": 0.9284726,
+   "assessable": false
+  },
+  {
+   "trait": "Ulcerative-Colitis",
+   "tissue": "Pituitary",
+   "H4": 0.9235164,
+   "ref_SNP": "1_2540642",
+   "site": "chr1_2561860",
+   "how": "all sites of the gene",
+   "assessable": true,
+   "profile": true,
+   "median": 0.0,
+   "zero_share": 0.9902439024390244,
+   "lead": "chr1_2569454_G_A_b38",
+   "edqtl_slope": -0.166545,
+   "host_eqtl_slope": 0.340775
+  },
+  {
+   "trait": "Ulcerative-Colitis",
+   "tissue": "Spleen",
+   "H4": 0.9295676,
+   "ref_SNP": "1_2540642",
+   "site": "chr1_2562058",
+   "how": "through the tested variant",
+   "assessable": false,
+   "profile": false,
+   "median": 0.014,
+   "zero_share": 0.3788546255506608,
+   "lead": "chr1_2566202_G_A_b38",
+   "edqtl_slope": -0.385271,
+   "host_eqtl_slope": null
+  }
+ ],
+ "TRAP1": {
+  "site": "chr16_3678761",
+  "tissue": "Adipose-Subcutaneous",
+  "median": 0.0,
+  "zero_share": 0.7448132780082988,
+  "missing_frac": 0.1703958691910499,
+  "n_samples": 581,
+  "lead": "chr16_3678516_C_T_b38",
+  "lead_dist": -245,
+  "edqtl_slope": -0.296339,
+  "host": "TRAP1",
+  "host_eqtl_slope": 0.93254,
+  "region": "intronic",
+  "profile": true,
+  "H4_default": 0.98629,
+  "H4_conservative": 0.877955,
+  "H4_default_cal": 0.94225953,
+  "H4_conservative_cal": 0.62004454,
+  "tiers": [
+   "Strong",
+   "Strong",
+   "Strong",
+   "Suggestive"
+  ],
+  "lead_rsid": "rs4786429"
+ },
+ "ckm": {
+  "supported": 218,
+  "with_host_and_matrix": 205,
+  "lead_is_host_eqtl_assessable": 97,
+  "with_profile": 56,
+  "by_outcome": [
+   {
+    "outcome": "AF",
+    "supported": 51,
+    "assessable": 33,
+    "profile": 16
+   },
+   {
+    "outcome": "CKD",
+    "supported": 9,
+    "assessable": 1,
+    "profile": 0
+   },
+   {
+    "outcome": "HF",
+    "supported": 50,
+    "assessable": 8,
+    "profile": 6
+   },
+   {
+    "outcome": "NAFLD",
+    "supported": 3,
+    "assessable": 0,
+    "profile": 0
+   },
+   {
+    "outcome": "Stroke",
+    "supported": 31,
+    "assessable": 23,
+    "profile": 14
+   },
+   {
+    "outcome": "eGFR",
+    "supported": 74,
+    "assessable": 32,
+    "profile": 20
+   }
+  ],
+  "not_in_extraction": 0,
+  "profile_sites": 55,
+  "profile_site_tissue": 55,
+  "profile_host_genes": 22
+ },
+ "rule": {
+  "profile_tests": 56,
+  "pass_a": 51,
+  "pass_c": 55,
+  "pass_b_strict": 4,
+  "pass_b_relaxed": 20,
+  "pass_a_b_strict_c": 2,
+  "pass_a_b_relaxed_c": 16,
+  "rule_b_used": "as written",
+  "survivors": [
+   "chr10_73637911|Heart-Atrial-Appendage|HF",
+   "chr1_99682759|Heart-Left-Ventricle|AF"
+  ],
+  "pick": "chr10_73637911|Heart-Atrial-Appendage|HF"
+ },
+ "pick": {
+  "site": "chr10_73637911",
+  "tissue": "Heart-Atrial-Appendage",
+  "median": 0.0,
+  "zero_share": 0.9876543209876543,
+  "missing_frac": 0.12903225806451613,
+  "n_samples": 372,
+  "lead": "chr10_73650119_C_T_b38",
+  "lead_dist": 12208,
+  "edqtl_slope": -0.88419,
+  "host": "MYOZ1",
+  "host_eqtl_slope": 1.08086,
+  "region": "exonic",
+  "profile": true,
+  "outcome": "HF",
+  "H4_default": 0.996182,
+  "H4_conservative": 0.963093,
+  "H4_default_cal": 0.9970581,
+  "H4_conservative_cal": 0.97133985,
+  "lead_rsid": "rs2177843"
+ }
+}

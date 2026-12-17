@@ -1,0 +1,9 @@
+pairs with tied ze: 206 max 4522 ; tied zq: 206 max 9974 
+n_variants range: 1706 17201 
+median_above_zero n 46 quantiles -0.6888 -0.1907 -0.0141 0.1514 0.8067 share<0 0.5435 
+median_zero n 44 quantiles -0.9387 -0.5063 -0.2714 -0.0513 0.6304 share<0 0.7955 
+Artery-Aorta hosts 14/15 median -0.2333 / -0.1036 W=84.0 P=0.1883
+Pancreas hosts 14/11 median -0.2507 / -0.0069 W=56.0 P=0.1335
+Whole-Blood hosts 19/21 median -0.3126 / 0.0262 W=65.0 P=7.087e-05
+pair-level medians: -0.0848 -0.3702 
+distinct sites: 206  distinct hosts: 78 

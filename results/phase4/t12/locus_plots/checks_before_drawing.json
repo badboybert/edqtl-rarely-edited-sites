@@ -1,0 +1,35 @@
+{
+ "MYOZ1": {
+  "site": "chr10_73637911",
+  "tissue": "Heart-Atrial-Appendage",
+  "gene": "ENSG00000177791",
+  "edqtl_rows_in_all_association_cache": 2351,
+  "edqtl_rows_after_filters": 2350,
+  "mapped_to_gtex_variant": 2331,
+  "eqtl_rows": 5070,
+  "eqtl_distinct_variants": 4890,
+  "shared_variants": 2316,
+  "lead_variant": "chr10_73650119_C_T_b38",
+  "lead_in_shared_set": true,
+  "window": "site +/- 1 Mb",
+  "drawable": true,
+  "lead_edqtl_beta": -1.08102,
+  "lead_eqtl_beta": 1.11935,
+  "lead_rsid": "rs2177843"
+ },
+ "TRAP1": {
+  "site": "chr16_3678761",
+  "tissue": "Adipose-Subcutaneous",
+  "gene": "ENSG00000126602",
+  "shared_variants": 743,
+  "lead_variant": "chr16_3678516_C_T_b38",
+  "lead_in_shared_set": true,
+  "window": "site +/- 250 kb (the table on disk)",
+  "eqtl_dataset": "QTD000116 (GTEx adipose_subcutaneous, ge), region on disk",
+  "drawable": true,
+  "lead_edqtl_beta": -0.311459,
+  "lead_eqtl_beta": 0.918495,
+  "lead_rsid": "rs4786429"
+ },
+ "minimum_shared_variants": 20
+}

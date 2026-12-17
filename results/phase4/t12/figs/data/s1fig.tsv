@@ -1,0 +1,7 @@
+step	nine_tissues	forty_tissues
+Sites with a significant edQTL in a tissue	33609	122786
+with a host gene on the edited strand	29826	106431
+whose lead variant is a host-gene eQTL in the tissue	12134	43411
+with editing levels available: pairs compared	11942	41945
+at rarely edited sites	7802	27845
+at other sites	4140	14100

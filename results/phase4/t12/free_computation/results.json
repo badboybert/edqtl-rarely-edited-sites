@@ -1,0 +1,43 @@
+{
+ "main_spearman": {
+  "pairs_zero": 91,
+  "pairs_above": 115,
+  "host_genes_zero": 44,
+  "host_genes_above": 46,
+  "median_zero_stratum": -0.27138959059842516,
+  "median_above_zero_stratum": -0.014052591630064459,
+  "host_genes_zero_negative": 35,
+  "host_genes_above_negative": 25,
+  "rank_sum_U": 572.0,
+  "p_one_sided": 0.00019444595337650834,
+  "category": "MIRRORS"
+ },
+ "without_host_genes_in_both_strata": {
+  "pairs_zero": 55,
+  "pairs_above": 76,
+  "host_genes_zero": 32,
+  "host_genes_above": 34,
+  "median_zero_stratum": -0.2780331899451407,
+  "median_above_zero_stratum": 0.038957377634008576,
+  "host_genes_zero_negative": 25,
+  "host_genes_above_negative": 16,
+  "rank_sum_U": 291.0,
+  "p_one_sided": 0.0005983502080578167,
+  "category": "MIRRORS"
+ },
+ "pearson": {
+  "pairs_zero": 91,
+  "pairs_above": 115,
+  "host_genes_zero": 44,
+  "host_genes_above": 46,
+  "median_zero_stratum": -0.39974844980727203,
+  "median_above_zero_stratum": -0.02109437261699151,
+  "host_genes_zero_negative": 35,
+  "host_genes_above_negative": 24,
+  "rank_sum_U": 599.0,
+  "p_one_sided": 0.0004348952892796352,
+  "category": "MIRRORS"
+ },
+ "host_genes_in_both_strata": 12,
+ "variants_per_pair_min": 1706
+}

@@ -1,0 +1,8 @@
+{
+ "n_sites": 31462,
+ "n_batches": 630,
+ "edited_strand_counts": {
+  "+": 16571,
+  "-": 14891
+ }
+}

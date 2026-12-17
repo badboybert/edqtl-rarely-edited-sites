@@ -1,0 +1,14 @@
+gene	source	site	tissue	trait	posterior	median_level	share_no_edited_read	site_class	lead	lead_is_host_gene_eqtl	edqtl_slope	host_eqtl_slope	direction	note	reached
+TRAP1	screen	chr16_3679233	Artery-Tibial	eGFR	0.780 / 0.262 (default / conservative; Moderate)	0.0185	0.45588235294117646	other	chr16_3678707_T_C_b38	yes	-0.249747	0.689909	inverse		
+TRAP1	screen	chr16_3679204	Adipose-Subcutaneous	AF	0.700 / 0.189 (default / conservative; Moderate)	0.203	0.012658227848101266	other	chr16_3678583_C_T_b38	yes	-0.291237	0.304899	inverse		
+TRAP1	screen	chr16_3679228	Adipose-Subcutaneous	AF	0.617 / 0.139 (default / conservative; Moderate)	0.024	0.38631346578366443	other	chr16_3678583_C_T_b38	yes	-0.265674	0.304899	inverse		
+TRAP1	screen	chr16_3678761	Adipose-Subcutaneous	eGFR	0.986 / 0.878 (default / conservative; Strong)	0.0	0.7448132780082988	rarely edited	chr16_3678516_C_T_b38	yes	-0.296339	0.93254	inverse		
+TRAP1	screen	chr16_3679110	Adipose-Subcutaneous	eGFR	0.973 / 0.785 (default / conservative; Strong)	0.023	0.40540540540540543	other	chr16_3678516_C_T_b38	yes	-0.280607	0.93254	inverse		
+TNFRSF14	published	chr1_2561775	Pancreas	Celiac-Disease_Trynka_2011	0.984	0.0	0.9768211920529801	rarely edited	chr1_2566239_A_G_b38	yes	-0.149919	0.429897	inverse		through the reported variant
+TNFRSF14	published		Brain-Nucleus-accumbens-basal-ganglia	Inflammatory-Bowel-Disease	0.945									no significant site hosted by the gene in this tissue	
+TNFRSF14	published	chr1_2561860	Pituitary	Inflammatory-Bowel-Disease	0.935	0.0	0.9902439024390244	rarely edited	chr1_2569454_G_A_b38	yes	-0.166545	0.340775	inverse		all sites of the gene
+TNFRSF14	published	chr1_2562058	Spleen	Inflammatory-Bowel-Disease	0.942	0.014	0.3788546255506608	other	chr1_2566202_G_A_b38	no	-0.385271		not defined (lead not a host-gene eQTL)		through the reported variant
+TNFRSF14	published	chr1_2561775	Pancreas	Multiple-Sclerosis	0.929	0.0	0.9768211920529801	rarely edited	chr1_2566239_A_G_b38	yes	-0.149919	0.429897	inverse		through the reported variant
+TNFRSF14	published		Brain-Nucleus-accumbens-basal-ganglia	Ulcerative-Colitis	0.928									no significant site hosted by the gene in this tissue	
+TNFRSF14	published	chr1_2561860	Pituitary	Ulcerative-Colitis	0.924	0.0	0.9902439024390244	rarely edited	chr1_2569454_G_A_b38	yes	-0.166545	0.340775	inverse		all sites of the gene
+TNFRSF14	published	chr1_2562058	Spleen	Ulcerative-Colitis	0.930	0.014	0.3788546255506608	other	chr1_2566202_G_A_b38	no	-0.385271		not defined (lead not a host-gene eQTL)		through the reported variant

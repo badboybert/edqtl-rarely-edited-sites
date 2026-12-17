@@ -1,0 +1,29 @@
+group	trait	published_pairs	assessable_pairs	pattern_at_every_assessable_site	pattern_at_one_or_more_sites
+Anthropometric	BMI	124	39	20	26
+Anthropometric	Height	337	76	36	52
+Cardiometabolic	Coronary-Artery-Disease_Nelson_2017	12	1	0	1
+Cardiometabolic	HDL cholesterol	27	8	3	4
+Cardiometabolic	LDL cholesterol	43	6	4	5
+Cardiometabolic	Total cholesterol	44	6	4	5
+Cardiometabolic	Triglycerides	15	4	0	2
+Immune-mediated	Asthma	7	2	2	2
+Immune-mediated	Atopic-Dermatitis_EAGLE_2015	6	2	0	2
+Immune-mediated	Autoimmune-Thyroid-Disease_Cooper_2012	1	0	0	0
+Immune-mediated	Celiac-Disease_Trynka_2011	10	3	1	1
+Immune-mediated	Crohns-Disease	25	3	1	3
+Immune-mediated	Inflammatory-Bowel-Disease	11	3	3	3
+Immune-mediated	Lupus_Bentham_2015	1	1	0	0
+Immune-mediated	Multiple-Sclerosis	10	4	3	3
+Immune-mediated	Primary-Biliary-Cirrhosis_Cordell_2015	12	4	1	2
+Immune-mediated	Primary-Sclerosing-Cholangitis_Ji_2017	2	0	0	0
+Immune-mediated	Psoriasis_Tsoi_2012	31	2	1	1
+Immune-mediated	Rheumatoid arthritis	9	2	0	1
+Immune-mediated	Systemic-Sclerosis_Lopez-Isac_2019	6	4	3	3
+Immune-mediated	Type 1 diabetes	26	4	1	3
+Immune-mediated	Ulcerative-Colitis	8	1	1	1
+Neurological and psychiatric	Alzheimers_Jansen_2018	11	1	0	0
+Neurological and psychiatric	Amyotrophic lateral sclerosis	1	0	0	0
+Neurological and psychiatric	Depression-Meta-Analysis	5	1	1	1
+Neurological and psychiatric	Neuroticism_Luciano_2017	16	4	2	3
+Neurological and psychiatric	Parkinsons_Pankratz_2012	5	3	2	3
+Neurological and psychiatric	Schizophrenia	26	4	0	0

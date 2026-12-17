@@ -1,0 +1,10 @@
+{
+ "tissue": "Pancreas",
+ "src": "<EDQTL_ROOT>/data/gtex_allpairs/Pancreas/Pancreas.nominal.allpairs.txt.gz",
+ "src_bytes": 1824277707,
+ "rows_scanned": 70721023,
+ "rows_kept": 242758,
+ "sites_wanted": 56,
+ "sites_found": 56,
+ "sites_missing": []
+}

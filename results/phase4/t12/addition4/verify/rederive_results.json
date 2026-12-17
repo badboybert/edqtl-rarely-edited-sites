@@ -1,0 +1,490 @@
+{
+  "note": "Author: Bertrand Chin-Ming Tan. Independent R re-derivation of Addition 4.",
+  "counts": {
+    "pairs": 6258,
+    "by_tissue": {
+      "Adipose-Subcutaneous": 2759,
+      "Pancreas": 987,
+      "Heart-Atrial-Appendage": 943,
+      "Whole-Blood": 1569
+    },
+    "by_stratum": {
+      "median_zero": 4178,
+      "median_above_zero": 2080
+    },
+    "by_tissue_and_stratum": {
+      "Adipose-Subcutaneous": {
+        "median_zero": 1745,
+        "median_above_zero": 1014
+      },
+      "Pancreas": {
+        "median_zero": 741,
+        "median_above_zero": 246
+      },
+      "Heart-Atrial-Appendage": {
+        "median_zero": 737,
+        "median_above_zero": 206
+      },
+      "Whole-Blood": {
+        "median_zero": 955,
+        "median_above_zero": 614
+      }
+    },
+    "samples": {
+      "Adipose-Subcutaneous": {
+        "rows_in_sites_tsv": 7090,
+        "entering_before_zero_slope_drop": 2759,
+        "entering": 2759,
+        "matrix_samples": 581,
+        "samples_with_depth": 581,
+        "npy_files": 581,
+        "npy_not_in_matrix": 0,
+        "matrix_rows": 87748,
+        "hosts_without_tpm_row": 0,
+        "sites_tsv_set_equals_depth_site_list": true,
+        "stratum_own_median_differs_from_ext": 0,
+        "max_abs_median_diff": 0,
+        "site_ids_found_in_matrix_without_minus_one": 382,
+        "n_missing_matches_ext": true,
+        "n_zero_matches_ext": true,
+        "host_genes": 587,
+        "blocks": 396
+      },
+      "Pancreas": {
+        "rows_in_sites_tsv": 2711,
+        "entering_before_zero_slope_drop": 987,
+        "entering": 987,
+        "matrix_samples": 305,
+        "samples_with_depth": 305,
+        "npy_files": 305,
+        "npy_not_in_matrix": 0,
+        "matrix_rows": 43479,
+        "hosts_without_tpm_row": 0,
+        "sites_tsv_set_equals_depth_site_list": true,
+        "stratum_own_median_differs_from_ext": 0,
+        "max_abs_median_diff": 0,
+        "site_ids_found_in_matrix_without_minus_one": 131,
+        "n_missing_matches_ext": true,
+        "n_zero_matches_ext": true,
+        "host_genes": 218,
+        "blocks": 177
+      },
+      "Heart-Atrial-Appendage": {
+        "rows_in_sites_tsv": 2807,
+        "entering_before_zero_slope_drop": 943,
+        "entering": 943,
+        "matrix_samples": 372,
+        "samples_with_depth": 372,
+        "npy_files": 372,
+        "npy_not_in_matrix": 0,
+        "matrix_rows": 54524,
+        "hosts_without_tpm_row": 0,
+        "sites_tsv_set_equals_depth_site_list": true,
+        "stratum_own_median_differs_from_ext": 0,
+        "max_abs_median_diff": 0,
+        "site_ids_found_in_matrix_without_minus_one": 128,
+        "n_missing_matches_ext": true,
+        "n_zero_matches_ext": true,
+        "host_genes": 221,
+        "blocks": 188
+      },
+      "Whole-Blood": {
+        "rows_in_sites_tsv": 3859,
+        "entering_before_zero_slope_drop": 1569,
+        "entering": 1569,
+        "matrix_samples": 670,
+        "samples_with_depth": 670,
+        "npy_files": 670,
+        "npy_not_in_matrix": 0,
+        "matrix_rows": 70020,
+        "hosts_without_tpm_row": 0,
+        "sites_tsv_set_equals_depth_site_list": true,
+        "stratum_own_median_differs_from_ext": 0,
+        "max_abs_median_diff": 0,
+        "site_ids_found_in_matrix_without_minus_one": 216,
+        "n_missing_matches_ext": true,
+        "n_zero_matches_ext": true,
+        "host_genes": 332,
+        "blocks": 239
+      }
+    },
+    "host_genes": 924,
+    "host_tissue_units": 1358,
+    "blocks": 529,
+    "host_genes_by_stratum": {
+      "median_zero": 788,
+      "median_above_zero": 356
+    }
+  },
+  "output1": {
+    "median_zero": {
+      "pairs_in_stratum": 4178,
+      "pairs_with_undefined_correlation": 0,
+      "host_genes_pooled": {
+        "k": 774,
+        "n": 788,
+        "share": 0.982233502538071,
+        "lo": 0.972073749966206,
+        "hi": 0.990631665735791,
+        "median_of_unit_medians": 0.504138927861881,
+        "label": "DEPTH RISES WITH EXPRESSION"
+      },
+      "host_genes_pooled_string_tie": {
+        "lo": 0.972073749966206,
+        "hi": 0.990631665735791
+      },
+      "host_gene_within_tissue_units": {
+        "k": 1120,
+        "n": 1134,
+        "share": 0.987654320987654,
+        "lo": 0.980733944954128,
+        "hi": 0.993636940052701,
+        "median_of_unit_medians": 0.506341023830286,
+        "label": "DEPTH RISES WITH EXPRESSION"
+      },
+      "pairs": {
+        "k": 4124,
+        "n": 4178,
+        "share": 0.987075155576831,
+        "lo": 0.977714156971981,
+        "hi": 0.993807546966447,
+        "median_rho": 0.531986122045818
+      },
+      "by_tissue": {
+        "Adipose-Subcutaneous": {
+          "pairs_k": 1696,
+          "pairs_n": 1745,
+          "median_rho_pairs": 0.435795887516893,
+          "host_genes_k": 469,
+          "host_genes_n": 480,
+          "median_of_host_gene_medians": 0.415804107066743
+        },
+        "Pancreas": {
+          "pairs_k": 741,
+          "pairs_n": 741,
+          "median_rho_pairs": 0.564653541496562,
+          "host_genes_k": 198,
+          "host_genes_n": 198,
+          "median_of_host_gene_medians": 0.539761855281856
+        },
+        "Heart-Atrial-Appendage": {
+          "pairs_k": 735,
+          "pairs_n": 737,
+          "median_rho_pairs": 0.511704134197556,
+          "host_genes_k": 190,
+          "host_genes_n": 190,
+          "median_of_host_gene_medians": 0.465298761169975
+        },
+        "Whole-Blood": {
+          "pairs_k": 952,
+          "pairs_n": 955,
+          "median_rho_pairs": 0.678022611495863,
+          "host_genes_k": 263,
+          "host_genes_n": 266,
+          "median_of_host_gene_medians": 0.684916028525125
+        }
+      }
+    },
+    "median_above_zero": {
+      "pairs_in_stratum": 2080,
+      "pairs_with_undefined_correlation": 0,
+      "host_genes_pooled": {
+        "k": 350,
+        "n": 356,
+        "share": 0.98314606741573,
+        "lo": 0.969014084507042,
+        "hi": 0.994490358126722,
+        "median_of_unit_medians": 0.428048140493632,
+        "label": "DEPTH RISES WITH EXPRESSION"
+      },
+      "host_genes_pooled_string_tie": {
+        "lo": 0.969014084507042,
+        "hi": 0.994490358126722
+      },
+      "host_gene_within_tissue_units": {
+        "k": 490,
+        "n": 501,
+        "share": 0.978043912175649,
+        "lo": 0.964729680253844,
+        "hi": 0.989754622179758,
+        "median_of_unit_medians": 0.440186129722575,
+        "label": "DEPTH RISES WITH EXPRESSION"
+      },
+      "pairs": {
+        "k": 2027,
+        "n": 2080,
+        "share": 0.974519230769231,
+        "lo": 0.959212523610136,
+        "hi": 0.986150606780108,
+        "median_rho": 0.451477175287591
+      },
+      "by_tissue": {
+        "Adipose-Subcutaneous": {
+          "pairs_k": 976,
+          "pairs_n": 1014,
+          "median_rho_pairs": 0.366945910853953,
+          "host_genes_k": 231,
+          "host_genes_n": 240,
+          "median_of_host_gene_medians": 0.347601565618978
+        },
+        "Pancreas": {
+          "pairs_k": 236,
+          "pairs_n": 246,
+          "median_rho_pairs": 0.425478232010524,
+          "host_genes_k": 53,
+          "host_genes_n": 54,
+          "median_of_host_gene_medians": 0.446079430418954
+        },
+        "Heart-Atrial-Appendage": {
+          "pairs_k": 202,
+          "pairs_n": 206,
+          "median_rho_pairs": 0.458272466116723,
+          "host_genes_k": 67,
+          "host_genes_n": 68,
+          "median_of_host_gene_medians": 0.440545483378277
+        },
+        "Whole-Blood": {
+          "pairs_k": 613,
+          "pairs_n": 614,
+          "median_rho_pairs": 0.724241797150899,
+          "host_genes_k": 139,
+          "host_genes_n": 139,
+          "median_of_host_gene_medians": 0.673534224546856
+        }
+      }
+    }
+  },
+  "output2": {
+    "median_zero": {
+      "values": 173392,
+      "values_le25": 152249,
+      "overall_share": 0.878062425025376,
+      "values_with_zero_product": 9,
+      "values_within_1e6_of_2.5_not_equal": 0,
+      "host_genes": 618,
+      "host_genes_below_minimum": 152,
+      "median_share_over_host_genes": 0.934210526315789,
+      "quartiles_over_host_genes": [0.875428082191781, 0.978704474899674],
+      "host_genes_with_share_ge_0_70": 582,
+      "label": "ONE OR TWO READS"
+    },
+    "median_above_zero_reference": {
+      "values": 659177,
+      "values_le25": 142767,
+      "overall_share": 0.216583709686473,
+      "values_with_zero_product": 1,
+      "values_within_1e6_of_2.5_not_equal": 0,
+      "host_genes": 356,
+      "host_genes_below_minimum": 0,
+      "median_share_over_host_genes": 0.264300481589551,
+      "quartiles_over_host_genes": [0.130132872114363, 0.496142811963495],
+      "host_genes_with_share_ge_0_70": 27,
+      "label": "no label"
+    }
+  },
+  "output2_literal": {
+    "median_zero": {
+      "values": 173392,
+      "values_le25": 152258,
+      "overall_share": 0.878114330534281,
+      "values_with_zero_product": 9,
+      "values_within_1e6_of_2.5_not_equal": 0,
+      "host_genes": 770,
+      "host_genes_below_minimum": 0,
+      "median_share_over_host_genes": 0.957550972024656,
+      "quartiles_over_host_genes": [0.894981868078016, 1],
+      "host_genes_with_share_ge_0_70": 730,
+      "label": "ONE OR TWO READS"
+    },
+    "median_above_zero_reference": {
+      "values": 659177,
+      "values_le25": 142768,
+      "overall_share": 0.216585226729695,
+      "values_with_zero_product": 1,
+      "values_within_1e6_of_2.5_not_equal": 0,
+      "host_genes": 356,
+      "host_genes_below_minimum": 0,
+      "median_share_over_host_genes": 0.264300481589551,
+      "quartiles_over_host_genes": [0.130132872114363, 0.496142811963495],
+      "host_genes_with_share_ge_0_70": 27,
+      "label": "no label"
+    }
+  },
+  "output2_within_tissue_units": {
+    "median_zero": {
+      "values": 173392,
+      "values_le25": 152249,
+      "overall_share": 0.878062425025376,
+      "values_with_zero_product": 9,
+      "values_within_1e6_of_2.5_not_equal": 0,
+      "host_genes": 851,
+      "host_genes_below_minimum": 246,
+      "median_share_over_host_genes": 0.939862542955326,
+      "quartiles_over_host_genes": [0.876417205676201, 0.982142857142857],
+      "host_genes_with_share_ge_0_70": 800,
+      "label": "ONE OR TWO READS"
+    },
+    "median_above_zero_reference": {
+      "values": 659177,
+      "values_le25": 142767,
+      "overall_share": 0.216583709686473,
+      "values_with_zero_product": 1,
+      "values_within_1e6_of_2.5_not_equal": 0,
+      "host_genes": 501,
+      "host_genes_below_minimum": 0,
+      "median_share_over_host_genes": 0.258953168044077,
+      "quartiles_over_host_genes": [0.120274914089347, 0.500700280112045],
+      "host_genes_with_share_ge_0_70": 37,
+      "label": "no label"
+    }
+  },
+  "supp_ratio_against_depth_median_zero": {
+    "pairs_negative": {
+      "k": 2798,
+      "n": 2805,
+      "share": 0.997504456327986,
+      "lo": 0.99497002260965,
+      "hi": 0.999319745227347
+    },
+    "host_genes_negative": {
+      "k": 589,
+      "n": 592,
+      "share": 0.994932432432432,
+      "lo": 0.988409149761435,
+      "hi": 1
+    },
+    "median_rho_pairs": -0.801011630902126,
+    "median_of_host_gene_medians": -0.782354598734561,
+    "median_zero_pairs_with_ge10_nonzero": 2805
+  },
+  "supp_threshold_agreement": {
+    "all": {
+      "measured_records": 2248324,
+      "measured_with_depth_ge_20": 2242161,
+      "share_measured_ge_20": 0.997258847034502,
+      "missing_records": 1057716,
+      "missing_with_depth_lt_20": 781951,
+      "share_missing_lt_20": 0.739282567343219
+    },
+    "by_tissue": {
+      "Adipose-Subcutaneous": {
+        "measured_records": 1055847,
+        "measured_with_depth_ge_20": 1052280,
+        "share_measured_ge_20": 0.996621669616905,
+        "missing_records": 547132,
+        "missing_with_depth_lt_20": 391387,
+        "share_missing_lt_20": 0.715342915420776
+      },
+      "Pancreas": {
+        "measured_records": 204842,
+        "measured_with_depth_ge_20": 204169,
+        "share_measured_ge_20": 0.996714540963279,
+        "missing_records": 96193,
+        "missing_with_depth_lt_20": 73286,
+        "share_missing_lt_20": 0.76186416891042
+      },
+      "Heart-Atrial-Appendage": {
+        "measured_records": 253988,
+        "measured_with_depth_ge_20": 253269,
+        "share_measured_ge_20": 0.997169157597997,
+        "missing_records": 96808,
+        "missing_with_depth_lt_20": 73413,
+        "share_missing_lt_20": 0.758336087926618
+      },
+      "Whole-Blood": {
+        "measured_records": 733647,
+        "measured_with_depth_ge_20": 732443,
+        "share_measured_ge_20": 0.998358883768352,
+        "missing_records": 317583,
+        "missing_with_depth_lt_20": 243865,
+        "share_missing_lt_20": 0.76787800354553
+      }
+    },
+    "by_stratum": {
+      "median_zero": {
+        "measured_records": 1493539,
+        "measured_with_depth_ge_20": 1489730,
+        "share_measured_ge_20": 0.997449681595191,
+        "missing_records": 660325,
+        "missing_with_depth_lt_20": 478707,
+        "share_missing_lt_20": 0.724956650134403
+      },
+      "median_above_zero": {
+        "measured_records": 754785,
+        "measured_with_depth_ge_20": 752431,
+        "share_measured_ge_20": 0.996881231079049,
+        "missing_records": 397391,
+        "missing_with_depth_lt_20": 303244,
+        "share_missing_lt_20": 0.763087236500072
+      }
+    }
+  },
+  "supp_examples": {
+    "TRAP1": {
+      "site": "chr16_3678761",
+      "tissue": "Adipose-Subcutaneous",
+      "host": "ENSG00000126602",
+      "stratum": "median_zero",
+      "samples": 581,
+      "measured": 482,
+      "zero": 359,
+      "nonzero": 123,
+      "missing": 99,
+      "median_depth_measured": 48,
+      "median_depth_zero": 44,
+      "median_depth_nonzero": 56,
+      "median_depth_missing": 17,
+      "rho_depth_tpm": 0.640357786660939,
+      "n_products": 123,
+      "products_le25": 114,
+      "products_zero": 0,
+      "share_products_le25": 0.926829268292683,
+      "median_product": 1.16,
+      "rho_ratio_depth": -0.675340463280708
+    },
+    "TNFRSF14": {
+      "site": "chr1_2561775",
+      "tissue": "Pancreas",
+      "host": "ENSG00000157873",
+      "stratum": "median_zero",
+      "samples": 305,
+      "measured": 302,
+      "zero": 295,
+      "nonzero": 7,
+      "missing": 3,
+      "median_depth_measured": 74,
+      "median_depth_zero": 74,
+      "median_depth_nonzero": 121,
+      "median_depth_missing": 20,
+      "rho_depth_tpm": 0.788442020237426,
+      "n_products": 7,
+      "products_le25": 7,
+      "products_zero": 0,
+      "share_products_le25": 1,
+      "median_product": 1.199,
+      "rho_ratio_depth": null
+    },
+    "MYOZ1": {
+      "site": "chr10_73637911",
+      "tissue": "Heart-Atrial-Appendage",
+      "host": "ENSG00000177791",
+      "stratum": "median_zero",
+      "samples": 372,
+      "measured": 324,
+      "zero": 320,
+      "nonzero": 4,
+      "missing": 48,
+      "median_depth_measured": 84.5,
+      "median_depth_zero": 83,
+      "median_depth_nonzero": 126.5,
+      "median_depth_missing": 12,
+      "rho_depth_tpm": 0.91221152710332,
+      "n_products": 4,
+      "products_le25": 4,
+      "products_zero": 0,
+      "share_products_le25": 1,
+      "median_product": 1.143,
+      "rho_ratio_depth": null
+    }
+  }
+}

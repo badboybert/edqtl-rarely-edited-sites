@@ -1,0 +1,132 @@
+tissue	site	lead	lead_dist	edqtl_slope	host_status	host_sa	host_sa_eqtl_slope	host_t11	host_t11_eqtl_slope	in_existing_table	edited_strand	region	region_detail	in_matrix	n_samples	n_missing	n_zero	median	n_nonzero_with_tpm	rho_nonzero_tpm
+Kidney-Cortex	chr11_66682957	chr11_66634169_G_C_b38	-48788	1.02734	intergenic					Y	-	intergenic	intergenic	1	73	11	1	0.132		
+Kidney-Cortex	chr11_768083	chr11_559961_TCACC_T_b38	-208122	1.09578	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	0						
+Kidney-Cortex	chr11_769112	chr11_771986_A_G_b38	2874	0.848903	host	ENSG00000177225		ENSG00000177225		Y	-	exonic	UTR (3')	1	73	4	4	0.06		
+Kidney-Cortex	chr11_93766143	chr11_93764960_C_G_b38	-1183	-0.960322	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Kidney-Cortex	chr12_56591612	chr12_56610884_G_A_b38	19272	-0.84879	host	ENSG00000076067		ENSG00000076067		Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr12_68843263	chr12_68830617_C_A_b38	-12646	-0.617244	host	ENSG00000135679		ENSG00000135679		Y	+	exonic	UTR (3')	1	73	3	0	0.347		
+Kidney-Cortex	chr14_100296407	chr14_100296403_A_G_b38	-4	-1.37743	host	ENSG00000197119		ENSG00000197119		Y	-	exonic	UTR (5')	1	73	11	4	0.083		
+Kidney-Cortex	chr15_50369871	chr15_50098382_C_T_b38	-271489	0.563956	host	ENSG00000244879		ENSG00000244879		Y	+	exonic	exon (non-coding transcript)	0						
+Kidney-Cortex	chr15_50370931	chr15_50317890_C_A_b38	-53041	-0.5941	host	ENSG00000244879	1.0218	ENSG00000244879	1.0218	Y	+	exonic	exon (non-coding transcript)	1	73	12	51	0.0		
+Kidney-Cortex	chr15_63070302	chr15_63062893_C_G_b38	-7409	1.52632	host	ENSG00000140416		ENSG00000140416		Y	+	exonic	UTR (3')	1	73	6	16	0.12		
+Kidney-Cortex	chr15_75353371	chr15_75475956_T_C_b38	122585	-0.920441	host	ENSG00000140398		ENSG00000140398		Y	+	intronic	intronic	1	73	7	6	0.104		
+Kidney-Cortex	chr15_75353746	chr15_75353624_CCT_C_b38	-122	-1.20554	host	ENSG00000140398		ENSG00000140398		Y	+	exonic	CDS	1	73	2	0	0.571		
+Kidney-Cortex	chr16_1361127	chr16_1361125_A_T_b38	-2	0.68933	host	ENSG00000090581		ENSG00000090581		Y	+	intronic	intronic	0						
+Kidney-Cortex	chr16_69322876	chr16_69322791_C_T_b38	-85	1.61311	host	ENSG00000213380		ENSG00000213380		Y	-	exonic	UTR (3')	0						
+Kidney-Cortex	chr17_3661417	chr17_3661422_T_G_b38	5	1.50756	host	ENSG00000040531		ENSG00000040531		Y	+	exonic	UTR (3')	1	73	2	50	0.0		
+Kidney-Cortex	chr17_46548839	chr17_45941033_A_G_b38	-607806	-0.523283	host	ENSG00000238083	0.966729	ENSG00000238083	0.966729	Y	+	exonic	CDS	0						
+Kidney-Cortex	chr17_46549288	chr17_45773279_C_T_b38	-776009	-0.502582	host	ENSG00000238083	0.882936			N	+	exonic	CDS	0						
+Kidney-Cortex	chr17_64322726	chr17_64322188_T_C_b38	-538	2.01677	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	73	0	22	0.061		
+Kidney-Cortex	chr17_64322728	chr17_64322188_T_C_b38	-540	0.97084	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	73	0	25	0.011		
+Kidney-Cortex	chr17_64322804	chr17_64322188_T_C_b38	-616	-0.83386	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	73	0	11	0.016		
+Kidney-Cortex	chr17_64322854	chr17_64312707_C_T_b38	-10147	-0.358429	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	73	0	0	0.065		
+Kidney-Cortex	chr17_64322880	chr17_64322512_C_T_b38	-368	-0.352647	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	73	0	0	0.229		
+Kidney-Cortex	chr17_64322886	chr17_64322512_C_T_b38	-374	-0.360832	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	73	0	0	0.098		
+Kidney-Cortex	chr17_64322997	chr17_64322512_C_T_b38	-485	-0.665579	host	ENSG00000261371		ENSG00000261371		Y	-	exonic	UTR (3')	1	73	0	0	0.058		
+Kidney-Cortex	chr17_75889923	chr17_75955783_T_C_b38	65860	-1.29082	host	ENSG00000141569		ENSG00000141569		Y	-	exonic	UTR (3')	0						
+Kidney-Cortex	chr17_76563777	chr17_76558657_C_G_b38	-5120	2.90058	host	ENSG00000163597		ENSG00000163597		Y	+	exonic	exon (non-coding transcript)	0						
+Kidney-Cortex	chr18_13073045	chr18_12992262_C_G_b38	-80783	0.369982	host	ENSG00000101639	-0.844204	ENSG00000101639	-0.844204	Y	+	exonic	CDS	0						
+Kidney-Cortex	chr18_13087630	chr18_12947463_T_C_b38	-140167	0.402502	host	ENSG00000101639	-0.965917	ENSG00000101639	-0.965917	Y	+	exonic	CDS	0						
+Kidney-Cortex	chr18_13103541	chr18_12972900_CA_C_b38	-130641	0.429991	host	ENSG00000101639	-0.960972	ENSG00000101639	-0.960972	Y	+	exonic	CDS	0						
+Kidney-Cortex	chr19_10933113	chr19_10892186_A_C_b38	-40927	0.891588	host	ENSG00000142444		ENSG00000142444		Y	+	intronic	intronic	0						
+Kidney-Cortex	chr19_13772565	chr19_13777672_T_C_b38	5107	1.06919	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	73	7	0	0.191		
+Kidney-Cortex	chr19_13773242	chr19_13754462_T_C_b38	-18780	0.399562	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	73	0	69	0.0		
+Kidney-Cortex	chr19_13773384	chr19_13773382_G_GT_b38	-2	-0.541464	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	73	1	0	0.414		
+Kidney-Cortex	chr19_13773912	chr19_13777672_T_C_b38	3760	1.71216	host	ENSG00000037757		ENSG00000037757		Y	+	exonic	UTR (3')	1	73	0	10	0.04		
+Kidney-Cortex	chr19_15661147	chr19_14791272_C_T_b38	-869875	-0.943792	host	ENSG00000186529		ENSG00000186529		Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr19_18367005	chr19_18367004_G_A_b38	-1	1.13945	host	ENSG00000130517		ENSG00000130517		Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr19_18387983	chr19_18387998_T_G_b38	15	-1.24849	host	ENSG00000130513		ENSG00000130513		Y	+	intronic	intronic	0						
+Kidney-Cortex	chr19_2248198	chr19_2248153_T_TGGAGTCCACCCTCCAGCCCCC_b38	-45	2.2654	host	ENSG00000104897		ENSG00000104897		N	+	exonic	CDS	1	73	0	33	0.009		
+Kidney-Cortex	chr19_3540318	chr19_3548059_T_C_b38	7741	-0.999805	host	ENSG00000161091		ENSG00000161091		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr19_3541925	chr19_4326784_A_C_b38	784859	0.678997	host	ENSG00000161091		ENSG00000161091		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr19_38943758	chr19_38938056_C_T_b38	-5702	-0.539767	host	ENSG00000269190		ENSG00000269190		Y	-	intronic	intronic	1	73	4	69	0.0		
+Kidney-Cortex	chr19_38943795	chr19_38938056_C_T_b38	-5739	-0.572904	host	ENSG00000269190		ENSG00000269190		Y	-	intronic	intronic	1	73	9	64	0.0		
+Kidney-Cortex	chr19_47742299	chr19_47755569_G_A_b38	13270	-0.967074	host	ENSG00000024422		ENSG00000024422		Y	+	exonic	UTR (3')	1	73	1	25	0.009		
+Kidney-Cortex	chr19_52617465	chr19_52618551_C_T_b38	1086	1.73437	host	ENSG00000167766		ENSG00000167766		Y	-	exonic	UTR (5')	1	73	1	17	0.098		
+Kidney-Cortex	chr19_52617468	chr19_52618316_G_A_b38	848	1.45334	host	ENSG00000167766		ENSG00000167766		Y	-	exonic	UTR (5')	1	73	1	0	0.4655		
+Kidney-Cortex	chr19_52617474	chr19_52618551_C_T_b38	1077	1.53978	host	ENSG00000167766		ENSG00000167766		Y	-	exonic	UTR (5')	1	73	1	0	0.56		
+Kidney-Cortex	chr19_52617551	chr19_52617918_A_G_b38	367	0.727995	host	ENSG00000167766		ENSG00000167766		Y	-	exonic	UTR (5')	0						
+Kidney-Cortex	chr19_52618482	chr19_52615776_T_C_b38	-2706	1.44011	host	ENSG00000167766		ENSG00000167766		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr19_52618491	chr19_52615913_G_A_b38	-2578	0.758447	host	ENSG00000167766	0.493356	ENSG00000167766	0.493356	Y	-	intronic	intronic	1	73	13	1	0.1395		
+Kidney-Cortex	chr19_52618535	chr19_52618551_C_T_b38	16	1.024	host	ENSG00000167766		ENSG00000167766		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr19_55039472	chr19_55037190_G_T_b38	-2282	0.996567	host	ENSG00000160439				N	-	exonic	exon (non-coding transcript)	0						
+Kidney-Cortex	chr19_57222528	chr19_57222250_G_A_b38	-278	0.867899	host	ENSG00000083844		ENSG00000083844		Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr19_6441851	chr19_6436180_C_T_b38	-5671	1.04064	host	ENSG00000125648		ENSG00000125648		Y	-	exonic	UTR (3')	1	73	0	25	0.022		
+Kidney-Cortex	chr1_151874513	chr1_152167540_G_A_b38	293027	0.603699	host	ENSG00000159445		ENSG00000159445		Y	-	exonic	UTR (3')	1	73	0	34	0.009		
+Kidney-Cortex	chr1_16025629	chr1_16012924_G_C_b38	-12705	-1.08673	host	ENSG00000186510		ENSG00000186510		Y	+	intronic	intronic	0						
+Kidney-Cortex	chr1_1663554	chr1_1665061_C_T_b38	1507	0.510092	host	ENSG00000189339	-1.0643	ENSG00000189339	-1.0643	Y	-	exonic	UTR (3')	1	73	5	67	0.0		
+Kidney-Cortex	chr1_1728605	chr1_1658830_C_G_b38	-69775	-0.678103	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	1	73	6	66	0.0		
+Kidney-Cortex	chr1_1729551	chr1_1659060_G_A_b38	-70491	-0.812795	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr1_1729597	chr1_1639685_G_A_b38	-89912	-1.12331	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr1_1729614	chr1_1665581_C_G_b38	-64033	-0.794324	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr1_1729660	chr1_1658830_C_G_b38	-70830	-1.04813	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr1_1729665	chr1_1658830_C_G_b38	-70835	-1.56529	host	ENSG00000215790		ENSG00000215790		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr1_204556406	chr1_204595109_G_C_b38	38703	0.977304	host	ENSG00000198625		ENSG00000198625		Y	+	exonic	UTR (3')	1	73	2	23	0.025		
+Kidney-Cortex	chr1_225786970	chr1_225802050_G_C_b38	15080	1.14768	host	ENSG00000143742		ENSG00000143742		Y	+	exonic	UTR (3')	1	73	1	11	0.056		
+Kidney-Cortex	chr1_3061476	chr1_3058178_A_C_b38	-3298	0.957331	host	ENSG00000177133		ENSG00000177133		N	-	exonic	exon (non-coding transcript)	1	73	9	22	0.0195		
+Kidney-Cortex	chr1_61682744	chr1_61306033_T_G_b38	-376711	0.401797	host	ENSG00000162604		ENSG00000162604		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr1_86747497	chr1_86751276_CGTT_C_b38	3779	1.50729	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	73	0	42	0.0		
+Kidney-Cortex	chr1_93338016	chr1_93348442_G_A_b38	10426	-0.520413	host	ENSG00000223745	1.0204	ENSG00000223745	1.0204	Y	-	exonic	exon (non-coding transcript)	0						
+Kidney-Cortex	chr22_17180062	chr22_17204304_T_A_b38	24242	-0.549173	host	ENSG00000093072	1.00966	ENSG00000093072	1.00966	Y	-	exonic	UTR (3')	1	73	12	58	0.0		
+Kidney-Cortex	chr22_23971857	chr22_23924644_G_C_b38	-47213	1.19304	host	ENSG00000099977				N	-	intronic	intronic	0						
+Kidney-Cortex	chr22_23971882	chr22_23992230_A_G_b38	20348	0.965634	host	ENSG00000099977				N	-	intronic	intronic	0						
+Kidney-Cortex	chr22_23971889	chr22_23924539_T_C_b38	-47350	1.27899	host	ENSG00000099977				N	-	intronic	intronic	0						
+Kidney-Cortex	chr22_23971905	chr22_23949740_C_G_b38	-22165	1.4066	host	ENSG00000099977				N	-	intronic	intronic	0						
+Kidney-Cortex	chr22_23971958	chr22_23931932_G_C_b38	-40026	1.1793	host	ENSG00000099977				N	-	intronic	intronic	0						
+Kidney-Cortex	chr22_23971962	chr22_23921287_C_T_b38	-50675	0.865345	host	ENSG00000099977		ENSG00000099977		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr22_23972127	chr22_23909330_C_T_b38	-62797	0.854614	host	ENSG00000099977		ENSG00000099977		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr22_23972129	chr22_23924644_G_C_b38	-47485	1.06196	host	ENSG00000099977				N	-	intronic	intronic	0						
+Kidney-Cortex	chr22_23972171	chr22_23905607_G_C_b38	-66564	0.851276	host	ENSG00000099977		ENSG00000099977		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr22_25453341	chr22_25448060_CTGCGTGGCG_C_b38	-5281	-0.572171	host	ENSG00000100058		ENSG00000100058		Y	+	intronic	intronic	0						
+Kidney-Cortex	chr22_39019900	chr22_39019775_A_G_b38	-125	-0.755276	host	ENSG00000244509		ENSG00000244509		Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr22_42511242	chr22_42559968_T_C_b38	48726	-0.648659	host	ENSG00000189306		ENSG00000189306		Y	-	exonic	UTR (3')	1	73	5	67	0.0		
+Kidney-Cortex	chr22_45340871	chr22_45315973_G_A_b38	-24898	0.998682	host	ENSG00000100376	-1.34061	ENSG00000100376	-1.34061	Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr22_45340872	chr22_45315973_G_A_b38	-24899	0.9589	host	ENSG00000100376	-1.34061	ENSG00000100376	-1.34061	Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr22_45341077	chr22_45431799_T_C_b38	90722	-0.811313	host	ENSG00000100376		ENSG00000100376		Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr2_108300190	chr2_108296556_A_G_b38	-3634	-0.928299	host	ENSG00000198203		ENSG00000198203		Y	+	intronic	intronic	1	73	8	16	0.062		
+Kidney-Cortex	chr2_108300191	chr2_108296556_A_G_b38	-3635	-1.09892	host	ENSG00000198203		ENSG00000198203		Y	+	intronic	intronic	1	73	10	4	0.217		
+Kidney-Cortex	chr2_108300215	chr2_108311626_C_G_b38	11411	-1.02663	host	ENSG00000198203		ENSG00000198203		Y	+	intronic	intronic	0						
+Kidney-Cortex	chr2_190934854	chr2_190879275_A_T_b38	-55579	1.53652	host	ENSG00000115419		ENSG00000115419		Y	+	exonic	UTR (3')	1	73	0	30	0.006		
+Kidney-Cortex	chr2_20618525	chr2_20618433_G_A_b38	-92	-1.17755	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	73	1	52	0.0		
+Kidney-Cortex	chr2_20618570	chr2_20629357_C_T_b38	10787	1.07418	host	ENSG00000118960		ENSG00000118960		Y	-	exonic	UTR (3')	1	73	0	16	0.037		
+Kidney-Cortex	chr2_216038719	chr2_216038027_GTGAGCC_G_b38	-692	0.897563	host	ENSG00000115425		ENSG00000115425		Y	-	exonic	UTR (3')	1	73	4	19	0.021		
+Kidney-Cortex	chr2_34722572	chr2_34722982_T_C_b38	410	1.46734	host	ENSG00000228262		ENSG00000228262		Y	+	intronic	intronic	1	73	13	28	0.0225		
+Kidney-Cortex	chr2_86499927	chr2_86541047_G_A_b38	41120	2.65897	intergenic					Y	-	intergenic	intergenic	1	73	2	44	0.0		
+Kidney-Cortex	chr3_10153060	chr3_10151078_T_C_b38	-1982	-1.4954	intergenic					Y	+	intergenic	intergenic	1	73	8	13	0.056		
+Kidney-Cortex	chr3_10153299	chr3_10151999_T_G_b38	-1300	-0.763123	intergenic					Y	+	intergenic	intergenic	1	73	0	0	0.088		
+Kidney-Cortex	chr3_10153300	chr3_10150988_G_A_b38	-2312	-0.720296	intergenic					Y	+	intergenic	intergenic	1	73	0	0	0.155		
+Kidney-Cortex	chr3_14944630	chr3_14981336_C_G_b38	36706	0.455886	host	ENSG00000225733		ENSG00000225733		Y	-	exonic	exon (non-coding transcript)	1	73	0	0	0.583		
+Kidney-Cortex	chr3_156540497	chr3_156530474_C_T_b38	-10023	1.84744	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	0						
+Kidney-Cortex	chr3_156541499	chr3_156522927_T_A_b38	-18572	0.441762	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	73	0	0	0.353		
+Kidney-Cortex	chr3_156541506	chr3_156522927_T_A_b38	-18579	0.36291	host	ENSG00000114850		ENSG00000114850		Y	-	exonic	UTR (3')	1	73	0	0	0.35		
+Kidney-Cortex	chr3_170089045	chr3_170702674_A_G_b38	613629	0.967652	host	ENSG00000173889		ENSG00000173889		Y	-	exonic	UTR (3')	0						
+Kidney-Cortex	chr3_195681664	chr3_195704241_C_T_b38	22577	1.95492	host	ENSG00000215837				N	+	exonic	exon (non-coding transcript)	0						
+Kidney-Cortex	chr4_39550355	chr4_39497845_G_A_b38	-52510	0.660185	host	ENSG00000163683		ENSG00000163683		Y	-	exonic	UTR (3')	0						
+Kidney-Cortex	chr5_112878016	chr5_112827157_T_C_b38	-50859	0.349136	host	ENSG00000129625		ENSG00000129625		Y	-	exonic	UTR (3')	1	73	5	68	0.0		
+Kidney-Cortex	chr5_175529484	chr5_175522870_A_G_b38	-6614	3.00873	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	73	11	39	0.0		
+Kidney-Cortex	chr5_80876635	chr5_80779334_T_G_b38	-97301	1.356	intergenic					Y	+	intergenic	intergenic	0						
+Kidney-Cortex	chr6_31354117	chr6_31268690_G_T_b38	-85427	1.55715	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	73	0	11	0.007		
+Kidney-Cortex	chr6_31355313	chr6_31353774_A_G_b38	-1539	-0.91722	host	ENSG00000234745		ENSG00000234745		Y	-	intronic	intronic	1	73	8	64	0.0		
+Kidney-Cortex	chr6_31355314	chr6_31353774_A_G_b38	-1540	-0.900472	host	ENSG00000234745		ENSG00000234745		Y	-	intronic	intronic	1	73	8	64	0.0		
+Kidney-Cortex	chr6_32643249	chr6_32597996_T_C_b38	-45253	-0.806511	none on edited strand					Y	-	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	0						
+Kidney-Cortex	chr6_32662023	chr6_32646994_TG_T_b38	-15029	0.640165	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	73	1	70	0.0		
+Kidney-Cortex	chr6_32662079	chr6_32667428_C_T_b38	5349	0.630156	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	73	2	68	0.0		
+Kidney-Cortex	chr6_32662088	chr6_32668369_T_C_b38	6281	0.616306	none on edited strand					Y	+	not assessed (no edited-strand candidate)	not assessed (no edited-strand candidate)	1	73	2	66	0.0		
+Kidney-Cortex	chr6_46657023	chr6_46653360_T_A_b38	-3663	0.729862	host	ENSG00000153291		ENSG00000153291		Y	+	intronic	intronic	0						
+Kidney-Cortex	chr7_100039323	chr7_100022654_G_C_b38	-16669	1.78746	host	ENSG00000106261		ENSG00000106261		Y	+	exonic	UTR (3')	1	73	12	34	0.0		
+Kidney-Cortex	chr7_100212727	chr7_100214385_G_A_b38	1658	2.27754	host	ENSG00000239521		ENSG00000239521		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr7_101091744	chr7_101093027_A_T_b38	1283	1.54115	host	ENSG00000169871		ENSG00000169871		Y	+	exonic	UTR (3')	0						
+Kidney-Cortex	chr7_128653379	chr7_128653240_G_A_b38	-139	1.88318	intergenic					Y	+	intergenic	intergenic	1	73	7	14	0.0655		
+Kidney-Cortex	chr7_128659704	chr7_128554658_C_T_b38	-105046	1.12496	intergenic					Y	+	intergenic	intergenic	0						
+Kidney-Cortex	chr7_128659707	chr7_128554658_C_T_b38	-105049	2.33505	intergenic					Y	+	intergenic	intergenic	0						
+Kidney-Cortex	chr7_44832822	chr7_44833378_G_A_b38	556	-1.19767	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr7_44833300	chr7_44833301_T_C_b38	1	-1.83979	host	ENSG00000105968		ENSG00000105968		Y	-	intronic	intronic	0						
+Kidney-Cortex	chr7_92457162	chr7_92552043_T_G_b38	94881	2.56068	host	ENSG00000157259		ENSG00000157259		Y	+	exonic	UTR (3')	1	73	10	43	0.0		
+Kidney-Cortex	chr8_11842864	chr8_11843821_G_A_b38	957	-1.52274	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	73	0	1	0.17		
+Kidney-Cortex	chr8_11843176	chr8_11843821_G_A_b38	645	-1.40423	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	73	0	0	0.336		
+Kidney-Cortex	chr8_11843219	chr8_11843218_A_C_b38	-1	-0.696544	host	ENSG00000164733		ENSG00000164733		Y	-	exonic	UTR (3')	1	73	0	0	0.1		
+Kidney-Cortex	chr8_28753337	chr8_28688507_A_G_b38	-64830	1.03972	host	ENSG00000012232		ENSG00000012232		Y	+	exonic	UTR (3')	1	73	1	64	0.0		
+Kidney-Cortex	chr8_30678463	chr8_30679064_A_G_b38	601	1.43355	host	ENSG00000104687		ENSG00000104687		Y	-	exonic	UTR (3')	1	73	0	0	0.581		
+Kidney-Cortex	chr9_129827790	chr9_129798463_A_G_b38	-29327	1.20126	host	ENSG00000136819		ENSG00000136819		Y	-	exonic	UTR (3')	1	73	4	38	0.0		
+Kidney-Cortex	chr9_136441145	chr9_136441147_A_G_b38	2	0.726743	host	ENSG00000148396		ENSG00000148396		Y	-	exonic	UTR (3')	1	73	0	0	0.145		
+Kidney-Cortex	chr9_33348200	chr9_32916869_T_A_b38	-431331	0.644776	host	ENSG00000086102		ENSG00000086102		Y	+	exonic	UTR (3')	0						
