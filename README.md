@@ -2,7 +2,7 @@
 
 Authors: Cheng-Yu Hsueh and Bertrand Chin-Ming Tan (Department of Biomedical Sciences, College of Medicine, Chang Gung University, Taoyuan City 33302, Taiwan).
 
-Repository: https://github.com/badboybert/edqtl-rarely-edited-sites. The version used for the manuscript is release v1.0.0, archived at Zenodo.
+Repository: https://github.com/badboybert/edqtl-rarely-edited-sites. The version used for the manuscript is release v1.0.1, archived at Zenodo.
 
 ## What this is
 
@@ -22,7 +22,7 @@ results/phase4/t12/            the analyses of the manuscript
     addition1 ... addition8/   analyses; each has PLAN.md, the script(s), results, and verify/ (the repeat in R, or in Python for colocalization)
     free_computation/, locus_plots/, coverage_probe/, provenance_check/
     figs/                      figs/data/*.tsv (one table per panel), render_figures_v4_3.R, figs/v4_3/ (rendered figures as PDF and PNG; the script also writes 600 dpi TIFF)
-    supporting/v4_3/           S1 to S5 Tables and S1 Dataset as .xlsx
+    supporting/v4_4/           S1 to S5 Tables and S1 Dataset as .xlsx
 docs/                          PATH_CHANGES.md, INPUTS_NOT_INCLUDED.tsv
 ```
 
@@ -69,7 +69,7 @@ All commands are run from the top of this tree with `python -X utf8 -I` (Python)
 3. First implementations: `run/20_addition1.py` (addition1), `run/30_addition2.py` (addition2), `run/39_li_highlighted.py` then `run/40_addition3.py` (addition3), `run/50_free.py` (free_computation), `run/60_examples.py` (examples.json), `addition4/10_fetch.py` then `addition4/20_analysis.py`, `addition5/10_processed.py` then `addition5/20_analysis.py`, `addition6/10_counts.py`, `addition7/10_coloc.R`, `addition8/10_8a.py`, `20_8b.py`, `30_8c.py`. `run/95_addition4.py`, `run/97_additions567.py` and `run/98_addition8.py` compare and write the summary files of the additions; they also write a results-table file that is not part of this tree.
 4. Repeats: the scripts in each `addition*/verify/` and in `free_computation/verify/` (R), `addition7/verify/` (Python). `results/phase4/t11/V6_rederive/` repeats the colocalization of the edQTL with the host-gene eQTL.
 5. Figures: `run/100_figdata.py` and `run/101_figdata_v4.py` write `figs/data/*.tsv`; `Rscript results/phase4/t12/figs/render_figures_v4_3.R` writes `figs/v4_3/`.
-6. Supporting tables: `run/113_supporting_v4_3.py` writes `supporting/v4_3/`.
+6. Supporting tables: `run/114_supporting_v4_4.py` writes `supporting/v4_4/`.
 
 Several scripts checkpoint per tissue or per seed (`ckpt*/` folders, `run/ext/*.done.json`); a script that finds a checkpoint skips that unit.
 
@@ -103,7 +103,7 @@ Every panel is drawn by `results/phase4/t12/figs/render_figures_v4_3.R` from the
 
 ## Supporting tables
 
-All six are written by `results/phase4/t12/run/113_supporting_v4_3.py` into `results/phase4/t12/supporting/v4_3/`.
+All six are written by `results/phase4/t12/run/114_supporting_v4_4.py` into `results/phase4/t12/supporting/v4_4/`.
 
 | File | Main inputs |
 |---|---|

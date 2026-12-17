@@ -6,8 +6,8 @@ import os, sys, json, glob, datetime
 import numpy as np, pandas as pd, openpyxl
 from openpyxl.styles import Font
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); from common import *
-T = os.path.abspath(os.path.join(HERE, "..")); O = os.path.join(T, "supporting", "v4_3"); os.makedirs(O, exist_ok=True); FD = os.path.join(T, "figs", "data")
-J = lambda p: json.load(open(os.path.join(T, p), encoding="utf-8")); F = J("draft/facts_t12_v4_3.json"); fv = lambda k: F[k]["value"]; num = lambda s: int(s.replace(",", ""))
+T = os.path.abspath(os.path.join(HERE, "..")); O = os.path.join(T, "supporting", "v4_4"); os.makedirs(O, exist_ok=True); FD = os.path.join(T, "figs", "data")
+J = lambda p: json.load(open(os.path.join(T, p), encoding="utf-8")); F = J("draft/facts_t12_v4_4.json"); fv = lambda k: F[k]["value"]; num = lambda s: int(s.replace(",", ""))
 A2 = J("addition2/results.json"); AUTH = "Bertrand Chin-Ming Tan"
 def book(name, title, sheets, notes):
     wb = openpyxl.Workbook(); ws = wb.active; ws.title = "Read me"; ws.append([title]); ws["A1"].font = Font(bold=True); ws.append([])
@@ -65,10 +65,10 @@ book("S3_Table", "S3 Table. Simulations: the published steps by true editing lev
      [("Published steps, pooled", c8.drop(columns="run")), ("Published steps, by tissue", c8s.drop(columns="run").rename(columns={"seed": "simulated_tissue_seed"})), ("Steps as described, first", s1), ("Steps as described, repeat", s2), ("Published steps, other settings", o5)],
      ["SHEETS 1 AND 2: simulation with the published steps (Methods). One row per true editing level and set of steps; %s simulated tissues of %s sites each. significant: simulated edQTLs with P below 1e-5; significant_opposite: those opposite to the eQTL." % (fv("c8_tissues"), fv("c8_sites_tissue")),
       "dropped_*: sites removed by the filters of the published code; kept_all_zero: kept sites at which no measured sample had an edited read.",
-      "SHEETS 3 AND 4: the simulation of the steps as described in the paper (S1 Text). It applied the steps as the paper's Methods describe them (logit, removal of host-gene expression, normalization of each site across samples), one site at a time; the published code has neither a logit nor a normalization of each site across samples.",
+      "SHEETS 3 AND 4: the simulation of the steps as described in the paper (S1 Text). It applied the steps as the paper's Methods describe them (logit, removal of host-gene expression, normalization of each site across samples), one site at a time. The published code standardizes each site across samples, then transforms each sample to normal quantiles across sites. It uses no logit transformation.",
       "Each combination of this simulation: handling of a level of zero before the logit, value given to samples below 20 reads, normalization. Significant: simulated edQTLs with P below %s; meets_rule: at least %s significant and %s or more opposite." % (fv("sim_p"), fv("sim_min_sig"), fv("sim_rule_pct")),
-      "SHEET 4 repeats sheet 3 with the second implementation of this simulation (independent code, other random numbers); same columns.",
-      "SHEET 5: the simulation with the published steps under other settings, in the second implementation (S1 Text). setting: what differs from sheets 1 and 2; simulated_tissues: the number of simulated tissues pooled; other columns as in sheet 1.",
+      "SHEET 4 repeats sheet 3 with different random seeds; same columns.",
+      "SHEET 5: the simulation with the published steps under other settings, from the repeat with different random seeds (S1 Text). setting: what differs from sheets 1 and 2; simulated_tissues: the number of simulated tissues pooled; other columns as in sheet 1.",
       "In sheet 5, dropped_sd_under_0005 counts the sites under the line of the filter on low variation; in the settings without that filter these sites are kept. yield_share is blank where no site is kept."])
 # ---------------- S4 Table ----------------
 reg = pd.read_csv(os.path.join(ROOT, "registry", "coloc_records.tsv"), sep="\t", dtype=str, keep_default_na=False, comment="#"); sup = reg[reg.tier_1e5.isin(["Strong", "Moderate"])].copy(); assert len(sup) == num(fv("ckm_supported"))

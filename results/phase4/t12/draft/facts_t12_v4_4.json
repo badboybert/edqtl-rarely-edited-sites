@@ -2743,5 +2743,20 @@
   "value": "one",
   "source_file": "results/phase4/t12/addition2/results.json; results/phase4/t12/addition2/verify/sim_cells_all_variants.tsv",
   "source_locator": "largest count of significant edQTLs among the eight combinations that S1 Text does not name, in either implementation (first: c_simulation_editing_0.005; second: variant P0_primary, true level 0.005)"
+ },
+ "a7_myoz1_af_h3": {
+  "value": "0.426",
+  "source_file": "results/phase4/t12/addition7/myoz1_eqtl_coloc.tsv",
+  "source_locator": "AF.H3_1e5 (two distinct signals, default prior)"
+ },
+ "z_hosts_both": {
+  "value": "12",
+  "source_file": "results/phase4/t12/free_computation/per_pair.tsv",
+  "source_locator": "distinct host genes with sites in both strata (same values as sheet Fig3C of S1 Dataset)"
+ },
+ "b8_rare_pred_gap": {
+  "value": "40",
+  "source_file": "results/phase4/t12/addition8/results_8b.json",
+  "source_locator": "main_zscore.rare: share opposite, prediction_opposite minus prediction_same, in points, rounded to a whole number"
  }
 }
